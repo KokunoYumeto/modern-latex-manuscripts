@@ -109,7 +109,7 @@ The Arabic text and tables, Nallino's Latin translation and apparatus, and an En
 
 ### Ernst Steinitz
 
-German text and English translation of ten of his papers: [reader-pdfs/steinitz](reader-pdfs/steinitz/).
+German text and English translation of nine of his papers: [reader-pdfs/steinitz](reader-pdfs/steinitz/).
 
 - *Ueber die Construction der Configurationen n₃* (dissertation, Breslau 1894)
 - *Ueber die Unmöglichkeit, gewisse Configurationen n₃ in einem Zuge zu durchlaufen* (Monatshefte für Mathematik 8, 1897)
