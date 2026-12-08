@@ -30,16 +30,29 @@ Papers 1–43, the 1929/30 lectures written up by M. Deuring, and the Kapferer�
 
 Partial translations: [Arabic](editions/noether/2026-10-24/ar/README.md), [Persian](editions/noether/2026-10-24/fa/README.md), [Indonesian](editions/noether/2026-10-24/id/README.md), [Turkish](editions/noether/2026-10-24/tr/README.md), [Vietnamese](editions/noether/2026-10-24/vi/README.md).
 
-### Alexander Grothendieck and the French school: EGA, FGA, SGA, *Pursuing Stacks*
+### Alexander Grothendieck and the French school: EGA, FGA, SGA, *Pursuing Stacks*, the manuscripts
+
+Index of all the EGA, FGA and SGA editions and translations: [ega-fga-sga](https://github.com/KokunoYumeto/ega-fga-sga). Many of the texts below can also be read online, one page per section with searchable statements: [kokunoyumeto.github.io/ega-fga-sga](https://kokunoyumeto.github.io/ega-fga-sga/).
 
 | Work | Editions |
 |---|---|
 | *Éléments de géométrie algébrique* (with J. Dieudonné), Chapters 0–IV | French, as printed and corrected: [ega-fr](https://github.com/KokunoYumeto/ega-fr) · English: [ega-en](https://github.com/KokunoYumeto/ega-en) · Korean: [ega-ko](https://github.com/KokunoYumeto/ega-ko) · Chinese: [ega-zh-hans-cn](https://github.com/KokunoYumeto/ega-zh-hans-cn) · Spanish, Brazilian Portuguese, Vietnamese (partial): [ega-fga-es](https://github.com/KokunoYumeto/ega-fga-es), [ega-fga-sga-pt-br](https://github.com/KokunoYumeto/ega-fga-sga-pt-br), [ega-fga-sga-vi](https://github.com/KokunoYumeto/ega-fga-sga-vi) |
 | *Fondements de la géométrie algébrique* | French: [fga-fr](https://github.com/KokunoYumeto/fga-fr) · English, with Tim Hosgood's translation: [fga-en](https://github.com/KokunoYumeto/fga-en) · Korean: [fga-ko](https://github.com/KokunoYumeto/fga-ko) · Chinese: [fga-zh-hans-cn](https://github.com/KokunoYumeto/fga-zh-hans-cn) · Spanish, Brazilian Portuguese, Vietnamese: the same three repositories as EGA |
-| *Séminaire de géométrie algébrique*, SGA 1–7 | English, a 4,157-page cumulative reader: [sga-en](https://github.com/KokunoYumeto/sga-en) · Spanish: [sga-es](https://github.com/KokunoYumeto/sga-es) · French texts and earlier readers: [reader-pdfs/sga](reader-pdfs/sga/) |
+| *Séminaire de géométrie algébrique*, SGA 1–7 and SGA 4½ | English: [sga-en](https://github.com/KokunoYumeto/sga-en) · Spanish: [sga-es](https://github.com/KokunoYumeto/sga-es) · French, checked page by page against the printed volumes, with reading books of SGA 4½, 5, 6 and 7 (diplomatic, corrected with apparatus, reading text): [sga-fr](https://github.com/KokunoYumeto/sga-fr) · earlier French readers: [reader-pdfs/sga](reader-pdfs/sga/) |
+| Grothendieck's manuscripts in the Montpellier archive | French and English, set as books by the parts of his programme (*Esquisse d'un programme*, Books I–VI, the workshop), each as a reading edition and a full edition with every deletion, insertion and marginal note: [grothendieck-montpellier-archive](https://github.com/KokunoYumeto/grothendieck-montpellier-archive). The scans are the Université de Montpellier's ([grothendieck.umontpellier.fr](https://grothendieck.umontpellier.fr/archives-grothendieck/)) and are not copied there. |
+| *La Longue Marche à travers la théorie de Galois* (1981) | Diplomatic French transcription of the manuscript (Montpellier cotes 140-1 to 140-4), reading texts in French and English, corrected texts with apparatus: [grothendieck-longue-marche](https://github.com/KokunoYumeto/grothendieck-longue-marche) |
+| *Les Dérivateurs* (1990–1991) | Grothendieck's text as read in the edition of M. Künzer, J. Malgoire and G. Maltsiniotis ([webusers.imj-prg.fr/~georges.maltsiniotis/groth/Derivateurs.html](https://webusers.imj-prg.fr/~georges.maltsiniotis/groth/Derivateurs.html)), in LaTeX, with an English translation and a critical companion; the editors' own notes are not reproduced, so read them in their edition: [grothendieck-derivateurs](https://github.com/KokunoYumeto/grothendieck-derivateurs) |
 | *Pursuing Stacks*, first episode | Japanese: [pursuing-stacks-first-episode-ja](https://github.com/KokunoYumeto/pursuing-stacks-first-episode-ja) · Korean: [pursuing-stacks-first-episode-ko-kr](https://github.com/KokunoYumeto/pursuing-stacks-first-episode-ko-kr) · Chinese: [pursuing-stacks-zh-hans-cn](https://github.com/KokunoYumeto/pursuing-stacks-zh-hans-cn) |
 
-Earlier editions in this repository: Grothendieck's Tôhoku paper ([sources/tohoku](sources/tohoku/)), Verdier's thesis ([sources/verdier](sources/verdier/)), Serre's FAC and GAGA ([sources/fac](sources/fac/), [sources/serre](sources/serre/)).
+Papers of the French school, each in its own repository:
+
+- Grothendieck, *Sur quelques points d'algèbre homologique* (Tôhoku, 1957): French as printed, corrected French, English: [grothendieck-tohoku](https://github.com/KokunoYumeto/grothendieck-tohoku)
+- Serre, *Faisceaux algébriques cohérents* (FAC, 1955) and *Géométrie algébrique et géométrie analytique* (GAGA, 1956): French as printed, corrected French, English: [serre-fac](https://github.com/KokunoYumeto/serre-fac), [serre-gaga](https://github.com/KokunoYumeto/serre-gaga)
+- Verdier, *Des catégories dérivées des catégories abéliennes* (Astérisque 239, 1996, edited and annotated by G. Maltsiniotis, with a preface by L. Illusie): French, English, Chinese (simplified) and Japanese: [verdier-categories-derivees](https://github.com/KokunoYumeto/verdier-categories-derivees)
+- Deligne, *Théorie de Hodge* I–III and *La conjecture de Weil* I–II: French as printed, corrected French, English, with correction lists: [pierre-deligne](https://github.com/KokunoYumeto/pierre-deligne)
+- Illusie, *Complexe cotangent et déformations* I–II (1971, 1972): corrected French, English, diplomatic French: [illusie-cotangent-complex-editions](https://github.com/KokunoYumeto/illusie-cotangent-complex-editions)
+
+The earlier versions of the Tôhoku paper, Verdier's thesis, FAC and GAGA remain in this repository: [sources/tohoku](sources/tohoku/), [sources/verdier](sources/verdier/), [sources/fac](sources/fac/), [sources/serre](sources/serre/).
 
 ### Évariste Galois, *Œuvres mathématiques* (1897)
 
@@ -49,6 +62,16 @@ Earlier editions in this repository: Grothendieck's Tôhoku paper ([sources/toho
 ### Carl Friedrich Gauss, collected works
 
 The original-language *Werke*, Volumes I–VIII (Volume V in selected works, Volume VII to Article 130), are available in the [Gauss collected works repository](https://github.com/KokunoYumeto/gauss-collected-works). Its English and modern German translations cover complete Volumes I, VIII and IX and works from Volumes II–VI.
+
+On [Hexagon](https://hexagonmath.org), one deposit per volume, each the original text with its English and modern German translations in one PDF:
+
+| Volume | Deposit |
+|---|---|
+| I (1863): *Disquisitiones Arithmeticae* | [hexagon:2612.00714](https://hexagonmath.org/2612.00714) |
+| II (1876): higher arithmetic | [hexagon:2612.00729](https://hexagonmath.org/2612.00729) |
+| IV (1873): probability and geometry | [hexagon:2612.00742](https://hexagonmath.org/2612.00742) |
+| VIII (1900): supplements to Volumes I–IV | [hexagon:2612.00743](https://hexagonmath.org/2612.00743) |
+| IX (1903): geodesy, continuation of Volume IV | [hexagon:2612.00744](https://hexagonmath.org/2612.00744) |
 
 Read the [English collection, 4997 pages](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/gauss-english-german-2026-11-11g/Gauss_Collected_English.pdf) or [German collection, 5144 pages](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/gauss-english-german-2026-11-11g/Gauss_Werke_Deutsch.pdf). The [editable sources](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/gauss-english-german-2026-11-11g/Gauss_English_German_Collected_LaTeX.zip) and [translation scope and scholarly credits](docs/gauss-english-german.md) accompany these readers.
 
@@ -142,13 +165,13 @@ Finding things in this repository: [reader-pdfs](reader-pdfs/README.md) (reader 
 
 ## Related collections
 
-- Translations of the Stacks Project: [French](https://github.com/KokunoYumeto/stacks-fr), [Japanese](https://github.com/KokunoYumeto/stacks-ja-jp), [Korean](https://github.com/KokunoYumeto/stacks-ko-kr), [Chinese](https://github.com/KokunoYumeto/stacks-zh-hans-cn).
+- Translations of the Stacks Project: [French](https://github.com/KokunoYumeto/stacks-fr), [Japanese](https://github.com/KokunoYumeto/stacks-ja-jp), [Korean](https://github.com/KokunoYumeto/stacks-ko-kr), [Chinese](https://github.com/KokunoYumeto/stacks-zh-hans-cn). The Stacks project and these four AI translations, one web page per section, addressed by the Stacks tag: [stacks-reader](https://github.com/KokunoYumeto/stacks-reader) ([read online](https://kokunoyumeto.github.io/stacks-reader/)); not an official publication of the Stacks project.
 - Translations of the Open Logic Project: [OpenLogic-translations](https://github.com/KokunoYumeto/OpenLogic-translations).
 - Open Mathematics Courses: [open-math-courses-public](https://github.com/KokunoYumeto/open-math-courses-public) and [openmaths.org](https://openmaths.org/).
 
 ## Rights
 
-The historical source texts are in the public domain. Unless a file or its upstream source says otherwise, the project-created metadata, manifests, scripts, notes, newly prepared TeX and translation drafts are dedicated to the public domain under CC0 1.0 ([LICENSE](LICENSE)); source scans and imported upstream projects keep their own status, credit and licences.
+Many of the source texts here are in the public domain; others are not. The rights in the works of Grothendieck, Serre, Verdier, Deligne, Illusie and the other authors still under copyright belong to their authors or the authors' representatives or heirs, and each edition's repository states the status of its work. Our transcriptions, translations, corrections and typesetting were produced by AI. They have no human author and, in our understanding, are not protected by copyright; where any right of ours exists nonetheless, it is dedicated to the public domain under CC0 1.0 ([LICENSE](LICENSE)), as are the project-created metadata, manifests, scripts and notes unless a file or its upstream source says otherwise. For a work still under copyright, all of this work reproduces or translates the original work, so nothing here licenses or authorizes any reproduction, translation or other use of that work. Source scans and imported upstream projects keep their own status, credit and licences. These editions are published for educational, non-profit purposes; if you hold rights in a work here and object to its publication, please open a GitHub issue and we will take it down.
 
 ---
 
