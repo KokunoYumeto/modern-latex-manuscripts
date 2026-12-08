@@ -109,7 +109,16 @@ The Arabic text and tables, Nallino's Latin translation and apparatus, and an En
 
 ### Ernst Steinitz
 
-German text and English translation: configurations (1894, 1897), modules in algebraic number fields (1899, 1911, 1912), continuity and irrational numbers (1899), abelian groups (1901), the one-sided polyhedron (1905), and the algebraic theory of fields, §§1–24 (1910): [reader-pdfs/steinitz](reader-pdfs/steinitz/).
+German text and English translation of ten of his papers: [reader-pdfs/steinitz](reader-pdfs/steinitz/).
+
+- *Ueber die Construction der Configurationen n₃* (dissertation, Breslau 1894)
+- *Ueber die Unmöglichkeit, gewisse Configurationen n₃ in einem Zuge zu durchlaufen* (Monatshefte für Mathematik 8, 1897)
+- *Zur Theorie der Moduln* (Mathematische Annalen 52, 1899)
+- *Stetigkeit und Differentialquotient* (Mathematische Annalen 52, 1899)
+- *Zur Theorie der Abelschen Gruppen* (Jahresbericht der DMV 9, 1901)
+- *Über ein merkwürdiges Polyeder von einseitiger Gesamtfläche* (Journal für die reine und angewandte Mathematik 130, 1905)
+- *Algebraische Theorie der Körper* (Journal für die reine und angewandte Mathematik 137, 1910), §§1–24
+- *Rechteckige Systeme und Moduln in algebraischen Zahlkörpern* I and II (Mathematische Annalen 71 and 72, 1912)
 
 ### J. J. Sylvester, *Collected Mathematical Papers*, Volume I
 
