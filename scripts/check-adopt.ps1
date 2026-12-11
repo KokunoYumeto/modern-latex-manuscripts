@@ -35,7 +35,14 @@ foreach ($trackedPath in $trackedOutput.Split("`0", [StringSplitOptions]::Remove
 
 function Get-Sha256 {
     param([byte[]]$Bytes)
-    return [Convert]::ToHexString([Security.Cryptography.SHA256]::HashData($Bytes))
+    # A missing or empty file reaches this function as $null: callers return [byte[]]@() from an if/else,
+    # and PowerShell unrolls that empty array to $null on assignment. Hash it as the empty byte string, as the
+    # callers intend. ComputeHash(byte[]) avoids SHA256.HashData, whose byte[] and Stream overloads both
+    # match $null ("Multiple ambiguous overloads"). The output is uppercase hex, as before.
+    if ($null -eq $Bytes) { $Bytes = [byte[]]::new(0) }
+    $sha = [Security.Cryptography.SHA256]::Create()
+    try { $digest = $sha.ComputeHash($Bytes) } finally { $sha.Dispose() }
+    return (-join ($digest | ForEach-Object { $_.ToString('X2') }))
 }
 
 function Add-Error {

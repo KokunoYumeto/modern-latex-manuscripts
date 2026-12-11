@@ -133,6 +133,8 @@ jobs:
           ./scripts/check-adopt.ps1 -SparseCheckout -OutputPath "$env:RUNNER_TEMP/adopt.check.json"
           $report = Get-Content -Raw -LiteralPath "$env:RUNNER_TEMP/adopt.check.json" | ConvertFrom-Json -Depth 100
           if ($report.status -cne 'PASS' -or @($report.errors).Count -ne 0) {
+            Write-Host ('Regenerated report status: ' + $report.status)
+            foreach ($e in @($report.errors)) { Write-Host ('::error title=Adoption contract::' + ($e | ConvertTo-Json -Depth 20 -Compress)) }
             throw 'The regenerated adoption validation report is not PASS/errors[].'
           }
           $checked = Get-Content -Raw -LiteralPath "manifests/adopt.check.json" | ConvertFrom-Json -Depth 100
@@ -142,7 +144,11 @@ jobs:
           foreach ($field in @('board', 'schema_file', 'map_manifest', 'stacks_reference_layer')) {
             $expected = $checked.$field | ConvertTo-Json -Depth 100 -Compress
             $actual = $report.$field | ConvertTo-Json -Depth 100 -Compress
-            if ($actual -cne $expected) { throw "Checked-in validation field is stale: $field" }
+            if ($actual -cne $expected) {
+              Write-Host "Checked-in ${field}: $expected"
+              Write-Host "Regenerated ${field}: $actual"
+              throw "Checked-in validation field is stale: $field"
+            }
           }
           foreach ($field in @(
             'stacks_architecture_layers', 'stacks_overlay_registry_entries',
@@ -159,6 +165,7 @@ jobs:
             'stacks_preflight_mutation_probes', 'stacks_preflight_mutation_rejections'
           )) {
             if ($report.aggregate.$field -cne $checked.aggregate.$field) {
+              Write-Host "aggregate.${field}: checked-in $($checked.aggregate.$field), regenerated $($report.aggregate.$field)"
               throw "Checked-in validation aggregate is stale: $field"
             }
           }
@@ -170,6 +177,7 @@ jobs:
             'map_manifest_member_replay'
           )) {
             if ($report.checks.$field -cne $checked.checks.$field) {
+              Write-Host "checks.${field}: checked-in $($checked.checks.$field), regenerated $($report.checks.$field)"
               throw "Checked-in validation check is stale: $field"
             }
           }
