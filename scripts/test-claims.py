@@ -17,7 +17,7 @@ import tempfile
 
 DEFAULT_REPOSITORY = "KokunoYumeto/modern-latex-manuscripts"
 COMMIT_RE = re.compile(r"^[0-9a-fA-F]{40}$")
-BOARD_ID = "gauss-werke-ii"
+BOARD_ID = "sylvester-v1"
 STACKS_BOARD_ID = "stacks-commons-layer"
 STACKS_UPSTREAM_REPOSITORY = "https://github.com/stacks/stacks-project"
 STACKS_UPSTREAM_LICENSE = "GNU Free Documentation License Version 1.2, November 2002"
@@ -64,7 +64,7 @@ Independently mirror/check existing work
 bounded_continuation
 
 ### Exact scope
-Gauss, Werke II, one bounded page range from the declared cursor.
+James Joseph Sylvester, Collected Mathematical Papers, Volume I, one bounded page range from the declared cursor.
 
 ### Starting evidence
 One exact approved Git commit, mapped source paths, byte lengths, and SHA-256 values.
@@ -343,8 +343,8 @@ def main() -> int:
     git_root = Path(args.git).resolve(strict=True)
     checker = Path(__file__).with_name("check-claims.py").resolve(strict=True)
     valid_fixture = [
-        issue(10, "[Adopt] bounded Gauss mirror", claim_body(BOARD_ID), "open"),
-        issue(11, "[Handback] bounded Gauss mirror", handback_body(args.repository), "closed"),
+        issue(10, "[Adopt] bounded mirror", claim_body(BOARD_ID), "open"),
+        issue(11, "[Handback] bounded mirror", handback_body(args.repository), "closed"),
         issue(12, "[Adopt] Stacks Commons layer — bounded fixture", stacks_claim_body(), "open"),
         issue(
             17,
@@ -832,7 +832,7 @@ def main() -> int:
             raise RuntimeError("invalid fixture did not preserve the unknown Board-ID error")
         if not any("missing required Stacks section: Exact upstream commit" in error for error in invalid_report.get("errors", [])):
             raise RuntimeError("invalid fixture did not fail closed on a missing Stacks commit")
-        if not any("Workflow token is not allowed for Board ID gauss-werke-ii: table_audit" in error for error in invalid_report.get("errors", [])):
+        if not any(f"Workflow token is not allowed for Board ID {BOARD_ID}: table_audit" in error for error in invalid_report.get("errors", [])):
             raise RuntimeError("invalid fixture did not reject a row-incompatible workflow")
         if not any("unknown Workflow token: not_a_registered_workflow" in error for error in invalid_report.get("errors", [])):
             raise RuntimeError("invalid fixture did not reject an unknown workflow")
@@ -850,7 +850,7 @@ def main() -> int:
             "Commons overlay namespace must be one canonical lowercase slash-delimited path",
             "commons/stacks/tree <> commons/stacks/tree/child",
             "Traceability checklist must contain exactly the required checked statements in order",
-            "unknown Board ID: gauss-werke-ii\nnoether-de-auth",
+            f"unknown Board ID: {BOARD_ID}\nnoether-de-auth",
         )
         for fragment in required_error_fragments:
             if not any(fragment in error for error in invalid_report.get("errors", [])):

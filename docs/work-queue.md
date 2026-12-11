@@ -5,7 +5,7 @@ The [adoption board](adopt.md) is the current operational queue. Its
 coverage class, readiness state, owner, allowed workflow, and continuation
 cursor. This page is a short human entry point, not a second source of truth.
 
-At the current board generation there are 78 bounded rows: 9 current, 64 ready
+At the current board generation there are 67 bounded rows: 6 current, 56 ready
 for adoption, and 5 future/source-discovery scopes. An unclaimed row is open for
 independent adoption. A current row may still welcome declared parallel review.
 Neither state implies scholarly certification.
@@ -43,8 +43,6 @@ bounded starts include:
   (`noether-ko-p09`).
 - Continue Arabic or Iranian Persian Noether Paper 6 at `P06-S0006`
   (`noether-ar-p06`, `noether-fa-p06`).
-- Recover the exact Gauss *Werke* II packet before continuing at printed p.305
-  (`gauss-werke-ii`).
 - Review or repair exact Dedekind, Dirichlet, Riemann, Cayley, Hecke, Killing,
   Maxwell, Gibbs, Sylvester, Gordan, and non-European work rows from their
   linked maps.
@@ -55,7 +53,6 @@ bounded starts include:
 |---|---|---|---|
 | `maxwell-treatise-v1` | Maxwell, *A Treatise on Electricity and Magnetism*, Vol. I | Continue at printed p.80 / IA leaf 118. | [Adoption index](adopt-index.md) |
 | `gibbs-papers-v1-p3` | Gibbs, *Scientific Papers*, Vol. I, Paper 3 | Continue at printed p.135. | [Adoption index](adopt-index.md) |
-| `gauss-werke-ii` | Gauss, *Werke*, Band II | Recover and hash-replay the exact nine-ZIP packet, then continue at printed p.305. | [Gauss map](gauss-map.md) |
 | `dedekind-gmw-i` | Dedekind, *Gesammelte mathematische Werke*, Band I | Continue with item V at printed p.40. | [Dedekind map](dedekind-map.md) |
 | `dedekind-stetigkeit` | Dedekind, *Stetigkeit und irrationale Zahlen* | Continue section 5 after printed p.328. | [Dedekind map](dedekind-map.md) |
 | `dirichlet-werke-ii-xxv` | Dirichlet, *Werke* II, item XXV | Repair printed pp.263–302 at full formula and line level. | [Dirichlet map](dirichlet-map.md) |

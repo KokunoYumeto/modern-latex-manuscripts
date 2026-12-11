@@ -170,7 +170,7 @@ Exact receipt:
 - Published successor:
   [10.5281/zenodo.21744406](https://doi.org/10.5281/zenodo.21744406)
 - GitHub package:
-  [complete linked EGA 0-IV reader](../sources/ega/ega-global-complete-linked-reader-20260801/)
+  complete linked EGA 0-IV reader (removed 27 Oct 2026)
 
 This queue item is closed. The 1,356-page cross-volume reader is the selected
 preview and contains 15,383 named destinations, 17,808 valid GoTo actions, and
@@ -192,8 +192,8 @@ Exact receipt:
 - Published successor:
   [10.5281/zenodo.21740145](https://doi.org/10.5281/zenodo.21740145)
 - GitHub packages:
-  [complete EGA IV reference-v2 reader](../sources/ega/ega4-complete-reference-v2-r4-20260801/),
-  [current EGA reader bundle](../sources/ega/ega-current-readers-and-buildable-tex-bundle-reference-v2-20260801/)
+  complete EGA IV reference-v2 reader (removed 27 Oct 2026),
+  current EGA reader bundle (removed 27 Oct 2026)
 
 This queue item is closed. EGA IV now has one complete source-aligned
 reference-v2 working reader through Sections 1-21 and EOF. The landing page
@@ -354,7 +354,7 @@ Exact receipts:
 - Published successor:
   [10.5281/zenodo.21706639](https://doi.org/10.5281/zenodo.21706639)
 - GitHub source package:
-  [complete EGA II reference-v2 checkpoint](../sources/ega/checkpoints/ega2-complete-reference-v2-r1-20260730/)
+  complete EGA II reference-v2 checkpoint (removed 27 Oct 2026)
 
 This queue item is closed. The current 165-page EGA II reader is complete
 through authority EOF and has 1,028 stable targets, 2,078 valid internal GoTo
@@ -501,7 +501,7 @@ release-packaged successor.
 - Published successor:
   [10.5281/zenodo.21697218](https://doi.org/10.5281/zenodo.21697218)
 - GitHub package:
-  [EGA IV Sections 1-10 working reader](../sources/ega/checkpoints/ega4-sections1-10-source-aligned-working-20260730/)
+  EGA IV Sections 1-10 working reader (removed 27 Oct 2026)
 
 The compact package fronts a reader-clean 268-page cumulative English working
 reader, its direct editable master, and one exact 50-member source/control ZIP.
@@ -537,7 +537,7 @@ Exact receipts:
 - Published successor:
   [10.5281/zenodo.21696776](https://doi.org/10.5281/zenodo.21696776)
 - GitHub package:
-  [complete EGA II working reader](../sources/ega/checkpoints/ega2-complete-source-aligned-working-20260730/)
+  complete EGA II working reader (removed 27 Oct 2026)
 
 The same-concept successor replaces the partial EGA II reader, master, and
 source ZIP with a 165-page source-aligned working reader through authority EOF,
@@ -656,7 +656,7 @@ Zenodo server-side transfer recovers.
 - Current published version:
   [10.5281/zenodo.21677876](https://doi.org/10.5281/zenodo.21677876)
 - GitHub package:
-  [EGA 0/III and EGA III assigned lane](../sources/ega/checkpoints/ega0-iii-and-ega3-source-first-assigned-lane-complete-20260729/)
+  EGA 0/III and EGA III assigned lane (removed 27 Oct 2026)
 
 The compact GitHub checkpoint fronts direct 120-page EGA 0 and 150-page
 EGA III readers and their master TeX files. Recursive source is grouped in

@@ -92,7 +92,7 @@ jobs:
             /manifests/stacks-compose.json
             /manifests/stacks-entry.schema.json
             /manifests/stacks-preflight.json
-            /manifests/github-custody/maps-r8.json
+            /manifests/github-custody/maps-r9.json
             /reader-pdfs/README.md
             /sources/README.md
             /scripts/check-adopt.ps1
@@ -131,6 +131,9 @@ jobs:
         shell: pwsh
         run: |
           ./scripts/check-adopt.ps1 -SparseCheckout -OutputPath "$env:RUNNER_TEMP/adopt.check.json"
+          Write-Host '::group::Regenerated adoption validation report (copy to manifests/adopt.check.json when the board changes)'
+          Get-Content -Raw -LiteralPath "$env:RUNNER_TEMP/adopt.check.json" | Write-Host
+          Write-Host '::endgroup::'
           $report = Get-Content -Raw -LiteralPath "$env:RUNNER_TEMP/adopt.check.json" | ConvertFrom-Json -Depth 100
           if ($report.status -cne 'PASS' -or @($report.errors).Count -ne 0) {
             Write-Host ('Regenerated report status: ' + $report.status)

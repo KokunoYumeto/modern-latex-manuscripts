@@ -1,7 +1,7 @@
 # GitHub Coverage Maps
 
 Use this page before starting or restarting a translation. It routes to the
-nineteen in-scope author, work, series, and mixed-shelf maps. A missing
+seventeen in-scope author, work, series, and mixed-shelf maps. A missing
 cumulative reader, an unchecked label, or an old directory name does not prove
 that a translation is absent.
 
@@ -44,20 +44,26 @@ tree. The current exact allowed-source projection is 14,901 files /
 | Non-European mathematical texts | Chinese, Indian/Sanskrit, Islamic/Arabic, and historical-reference language layers; direct versus source-only editions; revision and adverse history; combined-reader container relations. | [Non-European map](non-european-map.md) |
 | Ukrainian applied mathematics | Thirteen direct PDFs, 86 source/status files, exact module scope, distinct versus byte-identical builds, the closed public driver, and stale guide claims. | [Ukrainian map](ukrainian-map.md) |
 | Classical algebra and arithmetic | The mixed roots contain only Cayley, Dedekind, and Dirichlet: 21 readers plus 811 source/history files. Separate author shelves are not hidden inside this count. | [Classical shelf map](classical-map.md) |
-| Additional author cluster | Ten direct readers for nine named authors and only three small source-side reports; older claims about missing routed packets are not treated as GitHub byte custody. | [Additional-author map](cluster-map.md) |
+| Additional author cluster | Seven direct readers for seven named authors (three readers were removed on 24 October 2026) and only three small source-side reports; older claims about missing routed packets are not treated as GitHub byte custody. | [Additional-author map](cluster-map.md) |
 
 ## Exact Navigation Audit
 
-The nineteen map documents total 196,219 bytes. Their 1,717-byte ordinal
-canonical stream (`path<TAB>bytes<TAB>SHA256<LF>`, UTF-8 without BOM) has tree
-SHA-256
-`345C69B5A738FABCCA18BE84EC6C09E8D4D3CC510D967A84ED4FA99BD91C4F17`.
-All 643 local links resolve in the current Git tree.
+The adoption board requires fifteen of these maps: all of them except the EGA map
+and the Gauss English and German page, which no board row uses. Those fifteen
+documents total 170,898 bytes. Their 1,363-byte ordinal canonical stream
+(`path<TAB>bytes<TAB>SHA256<LF>`, UTF-8 without BOM) has tree SHA-256
+`400CE971F42BE7D96A1E73060982C16B1B70CA0A289B01BA9B3CB11AC3150B02`.
+All 545 local links resolve in the current Git tree.
 
 The exact current identities and link closure are in
-[`maps-r8.json`](../manifests/github-custody/maps-r8.json). The current
-increment preserves every coverage/cursor claim while removing machine-local
-and internal maintenance prose from four map landings. The [R7
+[`maps-r9.json`](../manifests/github-custody/maps-r9.json) (11 December 2026).
+It drops the Deligne, Gauss, and Illusie maps, which left the repository in
+October and November 2026, and the EGA map, which no board row has used since
+27 October 2026; it records the changed Dirichlet, non-European, and
+additional-author maps. The [R8
+predecessor](../manifests/github-custody/maps-r8.json) retains the nineteen-map
+generation of 12 August 2026, which removed machine-local and internal
+maintenance prose from seven map landings. The [R7
 predecessor](../manifests/github-custody/maps-r7.json) retains the Steinitz 1906
 packet-reconciliation gate and binds the provisional 1908 offprint witness plus
 its exact recovery cursor before any new transcription. The [R6
@@ -74,6 +80,6 @@ earlier generations remain immutable history.
 
 ## Boundary
 
-This index is limited to the nineteen maps above. Separately governed or
+This index is limited to the seventeen maps above. Separately governed or
 out-of-scope surfaces are intentionally absent. Their absence is a repository
 scope boundary, not evidence that their work does not exist.

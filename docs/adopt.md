@@ -8,7 +8,7 @@ record of what bytes and claims already exist. This page does not replace them.
 Use the [machine-readable board](../manifests/adopt.json) for automation or a
 Mathematics Commons mirror. Use the
 [complete author/work/series/language/corpus index](adopt-index.md) for a
-single human-readable view of all 78 rows, including priority, readiness,
+single human-readable view of all 67 rows, including priority, readiness,
 controlled coverage class, detailed coverage state, and next cursor. Use the
 [adoption issue](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues/new?template=adopt.yml)
 to announce a scope or mirror. Use the dedicated
@@ -57,7 +57,7 @@ storage surface when `source_basis` or `next_cursor` identifies work elsewhere;
 that external generation must first be bound and reconciled.
 
 The machine board makes this non-certification rule explicit with
-`item_certification_default: no_certification_asserted`. All 78 rows inherit
+`item_certification_default: no_certification_asserted`. All 67 rows inherit
 that value, regardless of words such as `complete`, `current`, `public`,
 `source_checked`, or `source_witnessed` in coverage prose. Version 2 permits no
 row-level certification override: the exact 23-field item contract rejects an
@@ -144,9 +144,6 @@ overlap and do not convert the archive bytes into a claimant's property.
 | `noether-fa-p06` | High | Emmy Noether, Iranian Persian Paper 6 opening | Exact cursor | Preserve S0002/S0004/S0005 and continue independently at `P06-S0006`; do not derive Persian mechanically from Arabic. |
 | `noether-id-p36` | High | Emmy Noether, complete Indonesian Paper 36 notice | Review-ready | Review the existing five-segment, one-page notice against source; do not retranslate it. |
 | `noether-vi-p01` | High | Emmy Noether, complete Vietnamese Paper 1 | Review-ready | Review the existing producer-complete TeX/PDF for source, language, formula, and visual correctness. |
-| `gauss-band-ii-pilots` | High | Carl Friedrich Gauss, two bounded Band II pilots | Review-ready | Bind the cited scan pages and directly audit the Theorematis and Seeber source/English pairs. |
-| `gauss-broad-readers-review` | High | Carl Friedrich Gauss, broad working readers and components | Review-ready | Select one exact band, replay its reader/component assembly, and prioritize retained grade-C/D material without replacing the bounded p.303 baseline. |
-| `gauss-bands-iv-v-source-layers` | High | Carl Friedrich Gauss, Bands IV-V component source layers | Expansion-ready | Register one exact component sequence and repair one bounded component before any successor reader assembly. |
 | `sylvester-v1` | High | James Joseph Sylvester, collected papers Volume I | Exact cursor | Continue at book p.494 from the [Sylvester map](sylvester-map.md). |
 | `gordan-invariantentheorie-v1` | High | Paul Gordan, *Vorlesungen über Invariantentheorie* I | Exact cursor | Continue after source p.28; retain the article-corpus register. See [known gaps](known-gaps.md#gordan--clebsch-gordan). |
 | `maxwell-treatise-v1` | High | James Clerk Maxwell, *Treatise on Electricity and Magnetism* I | Exact cursor | Bind the external record-20821947 p.1–79 publication snapshot as catalog evidence, then continue at printed p.80 / IA leaf 118. See the [work queue](work-queue.md#highest-value-typesetting-and-source-check-work). |
@@ -197,10 +194,7 @@ does not exist.
 |---|---|---|---|---|
 | `landau-elementary-review` | Medium | Edmund Landau, *Elementary Number Theory* | [243-page English body](<../reader-pdfs/author-cluster/02 Reader PDF - Landau - Elementary Number Theory.pdf>) | Recover title/translator/publisher and exact source closure without recreating the reader. |
 | `hensel-zahlentheorie-review` | Medium | Kurt Hensel, *Zahlentheorie* | [251-page German reader](<../reader-pdfs/author-cluster/04 Reader PDF - Hensel - Zahlentheorie.pdf>) | Recover exact source/editable closure and compare one bounded range. |
-| `oka-memoirs-review` | Medium | Kiyoshi Oka, Memoirs I–X | [141-page English collection](<../reader-pdfs/author-cluster/05 Reader PDF - Oka - Analytic Functions of Several Variables I-X.pdf>) | Bind memoir-level source and translation provenance. |
 | `hausdorff-set-theory-review` | Medium | Felix Hausdorff, *Set Theory* | [413-page English edition](<../reader-pdfs/author-cluster/06 Reader PDF - Hausdorff - Set Theory.pdf>) | Recover the source/translation closure while keeping it distinct from the German composite. |
-| `grassmann-anthology-review` | Medium | Hermann Grassmann, *Ausdehnungslehre* anthology | [613-page English anthology](<../reader-pdfs/author-cluster/07 Reader PDF - Grassmann - Ausdehnungslehre and Related Works.pdf>) | Register every component work and bind its source/provenance. |
-| `hausdorff-mengenlehre-review` | Medium | Felix Hausdorff, *Mengenlehre* and later writings | [675-page German composite](<../reader-pdfs/author-cluster/08 Reader PDF - Hausdorff - Mengenlehre and Descriptive Set Theory Writings.pdf>) | Register components and recover source closure without collapsing the English edition. |
 | `bianchi-vol1-a2` | Medium | Luigi Bianchi, Volume I / A2 through p.0135 | [Exact work-queue description](work-queue.md#highest-value-typesetting-and-source-check-work) | Audit formulas, references, terminology, index entries, and difficult glyphs against the current compact baseline. |
 | `frobenius-ra05-audit` | Medium | Ferdinand Georg Frobenius, RA05 baseline | [Exact work-queue description](work-queue.md#highest-value-typesetting-and-source-check-work) | Declare one work/range and perform a targeted source/formula/table/notation comparison. |
 

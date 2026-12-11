@@ -25,7 +25,7 @@ also collected in the [GitHub coverage-map index](../docs/github-maps.md).
 | Heinrich Weber | [Weber source shelf](weber/) | [Weber coverage](../docs/weber-map.md) |
 | Richard Dedekind | [Dedekind source shelf](dedekind/) | [Dedekind coverage](../docs/dedekind-map.md) |
 | P. G. Lejeune Dirichlet | [Dirichlet source shelf](dirichlet/) | [Dirichlet coverage](../docs/dirichlet-map.md) |
-| Carl Friedrich Gauss | [Gauss source shelf](gauss/) | [Gauss coverage](../docs/gauss-map.md) |
+| Carl Friedrich Gauss | [Gauss source shelf](gauss/) | [Gauss, English and German](../docs/gauss-english-german.md) |
 | Bernhard Riemann | [Riemann source shelf](riemann/) | [Riemann coverage](../docs/riemann-map.md) |
 | Ernst Steinitz | [Steinitz source shelf](steinitz/) | [Steinitz coverage](../docs/steinitz-map.md) |
 | James Joseph Sylvester | [Sylvester source shelf](sylvester/) | [Sylvester coverage](../docs/sylvester-map.md) |
