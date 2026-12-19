@@ -8,8 +8,8 @@ These are editable texts for readers who want to compare passages or continue an
 
 | Author and text | Extent and languages | Sources |
 |---|---|---|
-| Richard Dedekind, *Gesammelte mathematische Werke* | German and English. I, items I–X, pp. 1–100. III, items L–LXVII, pp. 315–504, including *Stetigkeit* and *Was sind und was sollen die Zahlen?* | [LaTeX](dedekind.zip) |
-| P. G. L. Dirichlet, *Werke* I | II in French, III in Latin, IV in French through p. 80. English translations of all three selections. See also the [separate text of IV](../sources/dirichlet/Band_I_Paper_IV_20260921/). | [LaTeX](dirichlet.zip) |
+| Richard Dedekind, *Gesammelte mathematische Werke* | German and English. I, items I–X, pp. 1–100, with a second reading of pp. 1–6. III, items L–LXVII, pp. 315–504, including *Stetigkeit* and *Was sind und was sollen die Zahlen?* | [LaTeX](dedekind.zip) |
+| P. G. L. Dirichlet, *Werke* I | I, pp. 1–20, and II, pp. 23–46, are distinct French printings. III is in Latin, pp. 47–62. IV is in French, pp. 65–80, with a [separate text through p. 98](../sources/dirichlet/Band_I_Paper_IV_20260921/edition/editions/). English translations accompany all four. | [LaTeX, terms and symbols](dirichlet.zip) |
 | Gotthold Eisenstein, *Mathematische Abhandlungen* (1847) | German. Scan pages 1–68, through printed p. 56. Gauss wrote the preface. | [LaTeX](eisenstein/abhandlungen.zip) |
 | Eisenstein, papers and correspondence | 787 page and plate files in their original languages. The 54 texts of articles, instalments and letters have an appendix of doubtful readings and possible misprints. Compare them with the print. | [Collected LaTeX](eisenstein/collection.zip) · [By printed page](eisenstein/papers.zip) |
 | Felix Klein and Robert Fricke, *Elliptische Modulfunctionen* I | German and English. Scan pages 1–42, through §8. | [LaTeX](klein-fricke.zip) |

@@ -1,6 +1,6 @@
 # P. G. Lejeune Dirichlet
 
-[Original languages and English for Volume I, Papers II–IV](../../working-texts/dirichlet.zip)
+[Volume I, Papers I–IV in the original languages and English, with terms and symbols for III and IV](../../working-texts/dirichlet.zip)
 
 Zenodo record: 22873449; stable concept DOI.
 

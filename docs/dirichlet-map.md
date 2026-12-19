@@ -1,6 +1,19 @@
 # Dirichlet GitHub Coverage Map
 
-[Volume I, Papers II–IV](../working-texts/dirichlet.zip) includes the French text of II, the Latin of III, the two French portions of IV through p. 80 and the corresponding English translations. Use the September text of IV as a separate witness. [Printed readers](../reader-pdfs/dirichlet/) include Volume II, I–XLI.
+[Download Volume I sources and vocabulary](../working-texts/dirichlet.zip) · [Read Paper IV and Volume II](../reader-pdfs/dirichlet/)
+
+## Volume I
+
+Leopold Kronecker’s preface distinguishes the two French versions of the memoir on fifth-degree equations. The first is based on the copy found among Dirichlet’s papers. The second follows Crelle’s journal. The titles are nearly identical.
+
+| Paper | Original and translation | Printed pages |
+|---|---|---|
+| I | French and English in the 01 directory. The [Zürich copy](https://doi.org/10.3931/e-rara-17606) and [Toronto copy](https://archive.org/details/werkehrsgaufvera01lejeuoft) supply the French readings. | 1–20, with a blank verso at 2 |
+| II | French and English in 02_crelle. | Text on 23–46, after the title at 21 and blank verso at 22 |
+| III | Latin and English in 03_forms. | 47–62 |
+| IV | French and English in the [page files](../sources/dirichlet/Band_I_Paper_IV_20260921/edition/editions/). The 04a and 04b texts offer a second reading of the opening. | 65–98, with the opening leaves at 63–64 separate. The second reading stops at 80. |
+
+The two vocabulary tables cover terms and mathematical symbols in III and the opening of IV. Their page ranges distinguish local uses of the same symbol. The mixed [early anthology](../working-texts/early/dirichlet.zip) contains a group labelled I, pp. 201–250 whose headings disagree with the volume contents. Its label cannot establish coverage of those pages.
 
 ## Earlier selections
 

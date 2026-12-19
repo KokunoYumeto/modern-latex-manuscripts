@@ -1,6 +1,6 @@
 # Dedekind GitHub Coverage Map
 
-[German and English sources](../working-texts/dedekind.zip) include Volume I, items I–X, pp. 1–100, and Volume III, L–LXVII, pp. 315–504. This includes both *Stetigkeit* and *Was sind und was sollen die Zahlen?* Compare p. 100 before continuing at p. 101. Check the readings on pp. 328–334 in the existing texts.
+[German and English sources](../working-texts/dedekind.zip) include Volume I, items I–X, pp. 1–100, and Volume III, L–LXVII, pp. 315–504. The opening of the first paper on Eulerian integrals has a separate German and English text for pp. 1–6 in I/opening. Volume III includes both *Stetigkeit* and *Was sind und was sollen die Zahlen?* Compare p. 100 before continuing at p. 101. Check the readings on pp. 328–334 in the existing texts.
 
 ## Earlier selections
 
