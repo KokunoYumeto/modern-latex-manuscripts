@@ -1,0 +1,2316 @@
+\documentclass[11pt,fontset=none]{ctexart}
+% Embed an explicit open CJK font; do not depend on viewer-side Adobe-GB1 maps.
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,array}
+\usepackage{unicode-math}
+% The diplomatic source contains TeX's historical fraction primitive.
+% Restore it after amsmath's warning wrapper; final output remains subject to
+% two-pass log review and page-by-page visual QA.
+\makeatletter
+\let\over\@@over
+\makeatother
+\setmainfont{Latin Modern Roman}
+\setmathfont{Latin Modern Math}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0.25em}
+\allowdisplaybreaks
+\newcommand{\Cl}{\operatorname{Cl}}
+\newcommand{\Md}{\operatorname{Md}}
+\newcommand{\Nm}{\operatorname{Nm}}
+\newcommand{\Rg}{\operatorname{Rg}}
+\newcommand{\Gd}{\operatorname{Gd}}
+\newcommand{\Dg}{\operatorname{Dg}}
+\newcommand{\tht}{\vartheta}
+\begin{document}
+
+% ---- input: 01_p001_016.tex
+\section*{模论}
+\begin{center}
+夏洛滕堡的 \emph{Ernst Steinitz}。
+\end{center}
+
+以下研究涉及由 \emph{Dedekind} 引入数论的那些模。在他所编订的 \emph{Dirichlet} 讲义第十一篇增补中，模论的基本轮廓已有阐述。此外，这里还须考虑两篇论文：\emph{Frobenius}：《具有整数系数的线性形式理论》；\emph{Frobenius} 与 \emph{Stickelberger}：《论可交换元素群》（《纯粹与应用数学杂志》，第 86、88 卷）。后一篇阐明了模与可交换元素群之间的联系；据此，将一种理论所得的结果转移到另一种理论便轻而易举。因此，尽管同时考察群论问题本是顺理成章的，我仍将只讨论模。
+
+我先以此后始终采用的形式和记号，列举 \emph{Dedekind} 与 \emph{Frobenius} 在这方面最重要的定理。
+
+\section*{§ 1. 矩形系统；其分类。}
+
+\subsection*{1. 矩形系统。}
+
+下文用大写拉丁字母表示按行和列排列的有理整数系统\footnote{我们将始终坚持各元素均为有理整数这一假设。}。对此类系统，加法、减法和乘法均按通常方式施行。加法和减法可行，要求两个矩形系统具有相同的行数和相同的列数；乘法可行，则要求每一因子的列数等于下一因子的行数。乘积的行数等于第一个因子的行数，列数等于最后一个因子的列数。
+
+矩形系统 $A$ 的列数称为它的阶数。若该数等于 $n$，且 $0<k\le n$，则把所有 $k$ 阶行列式在 $A$ 中的最大公因子称为“第 $k$ 个行列式因子（属于 $A$）”。还须说明，给定诸数的最大公因子取正值；仅当这些数全为零时，才规定其 $=0$。若行数为 $r$ 的系统满足 $A<n$，仍计有 $n$ 个行列式因子，规定当 $k>r$ 时第 $k$ 个行列式因子置为 $=0$。一个矩形系统中非零行列式因子的数目称为它的“秩”。
+
+若系统 $A$ 为方形，则当对角线以外的所有元素均为零时，称它为对角系统。若 $a_1,a_2,\ldots,a_n$ 是该系统的对角元素，也以 $\Dg(a_1\mid a_2\mid\cdots\mid a_n)$ 表示它。若各元素 $a$ 均非负，且每一元素都是后一元素的因子，则此对角系统称为“主系统”。若方形系统 $A$ 的“范数” $(\Nm A)$，即其行列式的绝对值，等于 1，则称它为幺模系统。字母 $E$ 始终只表示幺模系统，符号 $E_+$ 表示行列式为 $+1$ 的此类系统。若 $E^0$ 为全部对角元素均等于 1 的 $n$ 阶对角系统，则对任一 $n$ 阶方形系统 $A$，有等式 $AE^0=A$、$E^0A=A$；并且每一幺模系统 $E$ 都有另一个系统 $E^{-1}$，使得
+\[
+EE^{-1}=E^{-1}E=E^0
+\]
+成立。
+
+\subsection*{2. 方形系统的分类。}
+
+现在先把考察限制在方形系统上。
+
+\emph{定义 1.} 设 $A$ 与 $B$ 为同一阶数 $n$ 的方形系统；若 $A$ 可以表示成一个以 $B$ 为因子的乘积，则称：“系统 $A$ 的类 $(\Cl A)$ 可被系统 $B$ 的类整除”。
+
+若 $\Cl A$ 可被 $\Cl B$ 整除，而 $\Cl B$ 可被 $\Cl C$ 整除，则显然 $\Cl A$ 也可被 $\Cl C$ 整除。
+
+\emph{定义 2.} 若两个类彼此相除，则称这两个类相等。
+
+这些定义的合理性很容易验证。据此，所有方形系统被划分成类；每个类由其中任一系统唯一而完全地确定。
+
+现在产生如下问题：给定两个方形系统 $A$ 和 $B$，判定 $\Cl A$ 是否可被 $\Cl B$ 整除，以及系统 $A$ 与 $B$ 是否属于同一类。这些问题由两个定理解决；它们大概最先由 \emph{Frobenius} 建立，以下称为基本定理 I 和 II。
+
+\emph{基本定理 I.} 两个方形系统 $A$ 与 $B$ 属于同一类的充要条件，是它们具有相同的行列式因子。若满足此条件，则 $A$ 总能表示为
+\[
+ A=EBE'
+\]
+的形式；若 $A$ 与 $B$ 的行列式连同符号也相同，则还可表示为
+\[
+ A=E_+BE'_+
+\]
+的形式。
+
+与此定理相伴的还有下一个定理；它同时揭示了行列式因子的一项重要性质。
+
+\emph{Ia.} 每个类包含且只包含一个主系统。
+
+若 $\Dg(e_1\mid e_2\mid\cdots\mid e_n)$ 是主系统，$d_1,d_2,\ldots,d_n$ 是它的行列式因子，则 $d_k=e_1e_2\cdots e_k$。因此，若 $d_1,d_2,\ldots,d_n$ 是任一方形系统的行列式因子，其中前 $r$ 个非零，则
+\[
+ e_1=d_1,\qquad e_2={d_2\over d_1},\quad \ldots,\quad e_r={d_r\over d_{r-1}},\qquad e_{r+1}=0,\ldots,e_n=0
+\]
+便是其所属类的主系统的元素；因而下列商
+\[
+ {d_1\over 1},\quad {d_2\over d_1},\quad \ldots,\quad {d_r\over d_{r-1}}
+\]
+中，每一个都是后一个的因子。
+
+主系统的对角元素称为该类的“初等因子”或“不变量”，也称为该类中任一系统的不变量。下文用大写希腊字母表示类，也可列出其不变量来表示；若 $a_1,a_2,\ldots,a_n$ 是 $\Cl A=A$ 的不变量，则置
+\[
+ A=\Cl(a_1\mid a_2\mid\cdots\mid a_n)
+\]
+同一类 $A$ 的所有系统在阶数、秩、范数和行列式因子上均一致，因此也可以谈类 $A$ 的阶数、秩等等。
+
+\emph{基本定理 II.} 类 $A$ 可被类 $B$ 整除，当且仅当 $A$ 的每个不变量都可被 $B$ 的对应不变量整除。
+
+为使表述简便，现在再引入若干简单记号。$s$ 个数 $a_1,a_2,\ldots,a_s$ 的最大公因子记为
+\[
+ (a_1,a_2,\ldots,a_s)
+\]
+其最小公倍数记为
+\[
+ [a_1,a_2,\ldots,a_s].
+\]
+只要其中一个数 $a$ 为零，后一数便置为 $=0$；否则取正值。现在设 $A_1,A_2,\ldots,A_s$ 为 $n$ 阶类，且
+\[
+ A_i=\Cl(a_{i1}\mid a_{i2}\mid\cdots\mid a_{in})\qquad (i=1,\ldots,s)
+\]
+并置
+\[
+ (a_{1k},a_{2k},\ldots,a_{sk})=d_k,\\qquad [a_{1k},a_{2k},\ldots,a_{sk}]=c_k \qquad (k=1,\ldots,n)
+\]
+则 $d_1,d_2,\ldots,d_n$ 构成某个 $n$ 阶类的不变量系统，$c_1,c_2,\ldots,c_n$ 亦然。把前一个类记为
+\[
+ (A_1,A_2,\ldots,A_s),
+\]
+后一个类记为
+\[
+ [A_1,A_2,\ldots,A_s]
+\]
+$(A_1,A_2,\ldots,A_s)$ 是最大公因子，$[A_1,A_2,\ldots,A_s]$ 是类 $A_1,A_2,\ldots,A_s$ 的最小公倍数；换言之，类 $A_1,\ldots,A_s$ 的所有公因子恰为 $(A_1,\ldots,A_s)$ 的全部因子，而类 $A_1,A_2,\ldots,A_s$ 的所有公倍数恰为 $[A_1,\ldots,A_s]$ 的全部倍数。所有不变量均等于 1 的 $n$ 阶类因而是每个 $n$ 阶类的因子，记为 $E^{(n)}$（若阶数由上下文可知，则只记为 $E$）。若两个类 $A,B$ 满足 $(A,B)=E$，则称其互素。
+
+\subsection*{3. 正范数的类。}
+
+设 $A=\Cl(a_1\mid a_2\mid\cdots\mid a_n)$ 是正范数类，且 $\Nm A=a$ 是互素数 $a'$ 与 $a''$ 的乘积，则 $A$ 只有一个因子 $A'$ 的范数为 $a'$，也只有一个因子 $A''$ 的范数为 $a''$。这些类
+\[
+ A'=\Cl((a_1,a')\mid(a_2,a')\mid\cdots\mid(a_n,a')),
+\]
+\[
+ A''=\Cl((a_1,a'')\mid(a_2,a'')\mid\cdots\mid(a_n,a''))
+\]
+称为 $A$ 的“分量”，并称 $A$ 可“分解”为分量 $A'$ 和 $A''$。这种可分解性的特征关系为
+\[
+ (A',A'')=E,
+ \qquad [A',A'']=A.
+\]
+$A$ 的分解可继续进行，直到得到初级类，即范数为某个素数之幂的类。一般地，设 $m$ 为正整数、$p$ 为素数，以 $m_p$ 表示整除 $m$ 的最高 $p$ 次幂，并相应地置
+\[
+ A_p=\Cl((a_1)_p\mid(a_2)_p\mid\cdots\mid(a_n)_p),
+\]
+则 $A_p$ 是 $A$ 中与素数 $p$ 对应的初级分量。对于素数 $p$，若它不整除 $\Nm A$，则 $A_p=E$。每个正范数类 $A$ 都能且只能以一种方式分解为初级分量，并且是这些分量的最小公倍数。若 $A$ 可被 $B$ 整除，则对每一素数 $p$，$A_p$ 可被 $B_p$ 整除；反之，若对每一素数 $p$，$A_p$ 可被 $B_p$ 整除，则 $A$ 可被 $B$ 整除。若 $A_1,A_2,\ldots,A_s,\Delta,\Gamma$ 是正范数类，则关系
+\[
+ (A_1,A_2,\ldots,A_s)=\Delta,\qquad [A_1,A_2,\ldots,A_s]=\Gamma
+\]
+分别等价于关系组
+\[
+ ((A_1)_p,(A_2)_p,\ldots,(A_s)_p)=\Delta_p,
+ \qquad [(A_1)_p,(A_2)_p,\ldots,(A_s)_p]=\Gamma_p .
+\]
+
+\subsection*{4. 矩形系统的分类。}
+
+为把所有矩形系统也纳入这些类，规定每一矩形系统 $A$ 属于与 $A$ 具有相同行列式因子的类。若类 $\Cl A$ 的不变量也称为系统 $A$ 的不变量，则有定理：
+
+设 $A$ 与 $B$ 为矩形系统，则形如
+\[
+ A=P\cdot B\cdot Q
+\]
+的等式可能成立的充要条件是 $\Rg A\le \Rg B$，且 $A$ 的每个正不变量都可被 $B$ 的对应不变量整除。
+
+若 $A$ 与 $B$ 阶数相同，这一条件等价于 $\Cl A$ 必须可被 $\Cl B$ 整除。若矩形系统 $A$ 与 $B$ 具有相同的阶数 $(n)$ 和相同的行数 $(r)$，且 $\Cl A$ 可被 $\Cl B$ 整除，则在形如 $A=P\cdot B\cdot Q$ 的等式中，$P$ 与 $Q$ 是方形系统；若 $\Cl A=\Cl B$，则总可使 $P$ 与 $Q$ 成为幺模系统。
+
+\section*{§ 2. 模。}
+
+\subsection*{1. 模。}
+
+依 \emph{Dedekind}，若一个数系中任意两数之差仍属于该数系，则称这一数系为“模”。模 $\mathfrak a$ 称为可被模 $\mathfrak b$ 整除（即为 $\mathfrak b$ 的倍数，且 $\mathfrak b$ 是 $\mathfrak a$ 的因子），如果 $\mathfrak a$ 的每个数也都包含在 $\mathfrak b$ 中。若诸数
+\[
+ \alpha_1,\alpha_2,\ldots,\alpha_r
+\]
+属于模 $\mathfrak a$，则每个形如
+\begin{equation}
+ \alpha=c_1\alpha_1+c_2\alpha_2+\cdots+c_r\alpha_r,
+\tag{1}
+\end{equation}
+的数也属于该模，其中系数 $c$ 表示有理整数。若能从模 $\mathfrak a$ 中选出有限个数 $\alpha_1,\alpha_2,\ldots,\alpha_r$，使 $\mathfrak a$ 中每个数都能表示成 (1) 的形式，则称其为有限模。此时称诸数 $\alpha_1,\alpha_2,\ldots,\alpha_r$ 构成 $\mathfrak a$ 的一个基，并以
+\[
+ \mathfrak a=\Md(\alpha_1,\alpha_2,\ldots,\alpha_r)
+\]
+表示。若表达式 (1) 只有在所有系数均为零时才会为零，则称该基为既约基。此时，每个数 $\alpha$ 在 $\mathfrak a$ 中都只能以一种方式写成 (1) 的形式，$\mathfrak a$ 的每个基都至少由 $r$ 个数组成，并称模 $\mathfrak a$ 为 $r$ 元模。一个 $r$ 元模的每个倍数至多是 $r$ 元的。
+
+设有一个 $n$ 元模
+\[
+ \mathfrak e=\Md(\eta_1,\eta_2,\ldots,\eta_n),
+\]
+若只考察这个模中的数，并且对这些数只施行加法和减法，则可把基元素 $\eta_1,\eta_2,\ldots,\eta_n$ 看作未定量。这等价于：不考察 $\mathfrak e$ 中的数
+\[
+ \eta=c_1\eta_1+\cdots+c_n\eta_n
+\]
+本身，而考察 $n$ 个系数所成的系统
+\[
+ c_1,c_2,\ldots,c_n,
+\]
+这些系数给出数 $\eta$ 由 $\eta_1,\eta_2,\ldots,\eta_n$ 合成的方式。我们总把这样的系数系统排成一个横行。这样做而保留此前的其他记号后，所谓模便应理解为一些系统或“行” $\sigma$ 的总体，它在减法下封闭。
+
+现在设
+\[
+ \mathfrak a=\Md(\alpha_1,\alpha_2,\ldots,\alpha_r)
+\]
+为任一模。构造矩形系统 $A$，使其各行为 $\alpha_1,\alpha_2,\ldots,\alpha_r$，则模 $\mathfrak a$ 由它完全确定。我们称矩形系统 $A$ 为模 $\mathfrak a$ 的一个基，并置：
+\[
+ \mathfrak a=\Md A.
+\]
+模 $\mathfrak b=\Md B$ 可被模 $\mathfrak a=\Md A$ 整除的充要条件，显然是存在形如
+\[
+ B=P\cdot A.
+\]
+的等式。结合 § 1 中给出的定义和定理，便得到：
+
+若矩形系统 $A_1,A_2,\ldots$ 是同一模 $\mathfrak a$ 的基，则它们都属于同一类。宜将此类称为模 $\mathfrak a$ 的类，于是
+\[
+ \Cl A_1=\Cl A_2=\cdots=\Cl\mathfrak a
+\]
+成立。把此前为类引入的概念转用于属于该类的模，便自然得到模 $\mathfrak a$ 的阶数、秩、范数 $(\Gd\mathfrak a,\allowbreak \Rg\mathfrak a,\allowbreak \Nm\mathfrak a)$ 以及它的行列式因子和不变量的含义。容易看出，模的秩正是此前所称的元数，故秩为 $r$ 的模是 $r$ 元模。可除性当然只能发生在阶数相同的模之间。
+
+现在列举模论中若干重要定理，后文将多次用到。
+
+\emph{I.} 若 $\Rg\mathfrak a=r$，则模 $\mathfrak a$ 具有由 $k$ 个系统组成的基，当且仅当 $k\ge r$。由于 $\Gd\mathfrak a\ge\Rg\mathfrak a$，每个 $n$ 阶模也有一个由 $n$ 个系统组成的基（方形基）。
+
+\emph{II.} 每个模 $\mathfrak a$ 都有形如 $AE$ 的方形基，其中 $A$ 是 $\Cl\mathfrak a$ 的主系统。类 $E^{(n)}$ 只含一个模；该模是每个 $n$ 阶模的因子，记为 $\mathfrak e^{(n)}$（或 $\mathfrak e$）。每个 $n$ 阶幺模系统都是 $\mathfrak e^{(n)}$ 的一个基。定理 II 也可表述为：
+
+\emph{IIa.} 若 $\Cl\mathfrak a=A=\Cl(a_1\mid a_2\mid\cdots\mid a_n)$，则可给出 $n$ 个行 $\alpha_1,\alpha_2,\ldots,\alpha_n$，使得
+\[
+ \Md(\alpha_1,\alpha_2,\ldots,\alpha_n)=\mathfrak e,
+ \qquad
+ \Md(a_1\alpha_1,a_2\alpha_2,\ldots,a_n\alpha_n)=\mathfrak a
+\]
+成立。若 $\Rg\mathfrak a=r$，则 $\mathfrak a$ 也等于 $\Md(a_1\alpha_1,\ldots,a_r\alpha_r)$。
+
+\emph{III.} 若模 $\mathfrak a$ 是 $\mathfrak b$ 的倍数，则 $\Cl\mathfrak a$ 是 $\Cl\mathfrak b$ 的倍数；若类 $A$ 是 $B$ 的倍数，则 $A$ 中每个模在 $B$ 中至少有一个因子，而 $B$ 中每个模在 $A$ 中至少有一个倍数。
+
+\emph{IV.} 若 $\mathfrak a$ 是 $\mathfrak b$ 的倍数，而 $\Cl\mathfrak a$ 是 $\Cl\mathfrak b$ 的因子，则 $\mathfrak a=\mathfrak b$。
+
+设 $\mathfrak a_1=\Md A_1$、$\mathfrak a_2=\Md A_2$、\ldots、$\mathfrak a_s=\Md A_s$ 是同一阶数 $n$ 的模，则它们有最大公因子：即存在一个确定的模 $\mathfrak b$，使模 $\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_s$ 的每个公因子都是 $\mathfrak b$ 的因子，反之亦然。以矩形系统 $A_1,A_2,\ldots,A_s$ 的所有行为行所组成的矩形系统，就是这个模的一个基。模 $\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_s$ 也有最小公倍数：即存在一个确定的模 $\mathfrak c$，使 $\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_s$ 的每个公倍数都是 $\mathfrak c$ 的倍数，反之亦然。简单考察即可看出，即使其中有范数为零的模，也能通过有限次运算求得这个模 $\mathfrak c$ 的一个基。记
+\[
+ (\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_s),
+ \qquad
+ [\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_s]\footnote{在 Dedekind 的记号中分别为 $\mathfrak a_1+\mathfrak a_2+\cdots+\mathfrak a_s$ 和 $\mathfrak a_1-\mathfrak a_2-\cdots-\mathfrak a_s$。}
+\]
+分别为模 $\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_s$ 的最大公因子和最小公倍数。
+
+模 $\mathfrak a$ 是模 $\mathfrak b$ 的倍数，可由任一等式
+\[
+ (\mathfrak a,\mathfrak b)=\mathfrak b,
+ \qquad
+ [\mathfrak a,\mathfrak b]=\mathfrak a
+\]
+表示；又因为 $(\mathfrak a,\mathfrak b)$ 无论如何都是 $\mathfrak b$ 的因子，依定理 IV，也可由等式
+\[
+ \Cl(\mathfrak a,\mathfrak b)=\Cl\mathfrak b.
+\]
+表示。这给出了一个简单方法，用以判定分别由一个基给出的两个模 $\mathfrak a,\mathfrak b$ 中，前者是否以后者为因子。事实上，此时也有 $(\mathfrak a,\mathfrak b)$ 的一个基，因而可立即确定模 $(\mathfrak a,\mathfrak b)$ 的类，只需看它是否与 $\Cl\mathfrak b$ 相同。
+
+\emph{V.} 两个模 $\mathfrak a,\mathfrak b$、它们的最大公因子及最小公倍数的范数之间有关系：
+\[
+ \Nm\mathfrak a\,\Nm\mathfrak b
+ =\Nm(\mathfrak a,\mathfrak b)\,\Nm[\mathfrak a,\mathfrak b].
+\]
+若 $A$ 是类 $A$ 的主系统，则称模 $\Md A$ 为类 $A$ 的“主模”。类 $A$ 可被 $B$ 整除的充要条件，是 $A$ 的主模可被 $B$ 的主模整除。类 $A_1,A_2,\ldots,A_s$ 的主模的最大公因子（或最小公倍数），是类 $(A_1,A_2,\ldots,A_s)$（或 $[A_1,A_2,\ldots,A_s]$）的主模。若两个模 $\mathfrak a,\mathfrak b$ 满足 $(\mathfrak a,\mathfrak b)=\mathfrak e$，则称其互素。
+
+\subsection*{2. 幺模变换。}
+
+设 $A$ 与 $B$ 是 $n$ 阶方形系统，$E$ 是同阶幺模系统，且 $A$ 与 $B$ 之间有形如
+\begin{equation}
+ A=CB,
+\tag{2}
+\end{equation}
+的等式，则
+\begin{equation}
+ AE=CBE.
+\tag{3}
+\end{equation}
+反之，(2) 也是 (3) 的推论。此结果可表述为：
+
+若 $\Md A$ 可被 $\Md B$ 整除，则 $\Md AE$ 可被 $\Md BE$ 整除，反之亦然。因此，下列两个关系
+\begin{equation}
+ \Md A=\Md B,
+ \qquad
+ \Md AE=\Md BE
+\tag{4}
+\end{equation}
+中，每一个都是另一个的推论。故对每个方形基 $A$，若它属于确定的模 $\mathfrak a$，则 $AE$ 表示另一个确定模 $\mathfrak a'$ 的基。因此我们说：
+
+“模 $\mathfrak a$ 经幺模变换 $[E]$ 变为模 $\mathfrak a'$”
+
+并置
+\[
+ \mathfrak a'=\mathfrak a E.
+\]
+逆变换 $[E^{-1}]$ 将 $\mathfrak a'$ 变回 $\mathfrak a$。
+
+由等式 (2)、(3) 的等价性还可推出：
+
+\emph{VI.} 若模 $\mathfrak a$ 可被模 $\mathfrak b$ 整除，则 $\mathfrak a E$ 可被 $\mathfrak bE$ 整除，反之亦然。
+
+由此经简单考察可得：
+
+\emph{VII.} 模 $\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_s$ 的最大公因子（最小公倍数），在幺模变换 $[E]$ 下变为各变换后模的最大公因子（或最小公倍数）；亦即关系
+\[
+ (\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_s)E
+ =(\mathfrak a_1E,\mathfrak a_2E,\ldots,\mathfrak a_sE),
+\]
+\[
+ [\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_s]E
+ =[\mathfrak a_1E,\mathfrak a_2E,\ldots,\mathfrak a_sE]
+\]
+恒成立。
+
+若 $A$ 是模 $\mathfrak a$ 的方形基，且 $\mathfrak aE=\mathfrak a'$，则 $\mathfrak a'=\Md AE$，$\Cl\mathfrak a'=\Cl AE=\Cl A=\Cl\mathfrak a$。反之，若 $\mathfrak a'=\Md A'$ 是类 $\Cl\mathfrak a$ 中的一个模，且 $A'$ 为方形系统，则由基本定理 I 可置 $A'=E_1AE_2$，从而
+\[
+ \mathfrak a'=\Md E_1AE_2=\Md AE_2=\mathfrak a E_2.
+\]
+所以：
+
+\emph{VIII.} 一个模 $\mathfrak a$ 可由幺模变换变为其所属类中的任一模，但不能变为该类以外的模。
+
+正因如此，一个模的所有本质性质都由它的类确定。
+
+我们要解决的一个最重要问题，是确定属于同一个类 $A$（由其不变量系统给定）的模的数目。这个数目是“$A$ 的一个函数”，我们记为
+\[
+ \psi(A).
+\]
+容易看出，对于范数为零的类，$\psi(A)=\infty$；唯一例外是 $A$ 的全部不变量均为零，此时显然应置 $\psi(A)=1$。因此，我们只需确定正范数类的函数 $\psi$。
+
+\subsection*{3. 模乘以一个数。}
+
+设 $\alpha_1,\alpha_2,\ldots,\alpha_r$ 是各含 $n$ 个整数的行，$m$ 是任一整数，则模 $\Md(m\alpha_1,m\alpha_2,\ldots,m\alpha_r)$ 由模 $\Md(\alpha_1,\alpha_2,\ldots,\alpha_r)$ 中各行乘以 $m$ 所得的全部行组成。我们将其记为“$m\cdot\mathfrak a$”，并假设 $m>0$。若 $\mathfrak a$ 可被 $\mathfrak b$ 整除，则 $m\mathfrak a$ 可被 $m\mathfrak b$ 整除，反之亦然。若模 $\mathfrak a$ 的不变量为 $a_1,a_2,\ldots,a_n$，则 $m\mathfrak a$ 的不变量为 $ma_1,ma_2,\ldots,ma_n$；另一方面，若模 $\mathfrak c$ 的不变量为 $ma_1,ma_2,\ldots,ma_n$，则可置 $\mathfrak c=m\mathfrak a'$，此时 $a_1,a_2,\ldots,a_n$ 是 $\mathfrak a'$ 的不变量。因此，若 $A=\Cl(a_1\mid a_2\mid\cdots\mid a_n)$ 是任一类，并置 $\Cl(ma_1\mid ma_2\mid\cdots\mid ma_n)=mA$，则类 $A$ 与 $mA$ 含有相同数目的模，即
+\[
+\text{IX.}\qquad \psi(mA)=\psi(A).
+\]
+类 $E$ 只含模 $\mathfrak e$，故 $mE$ 也只含唯一的模 $m\mathfrak e$；于是对每个幺模系统 $E$，有 $m\mathfrak eE=m\mathfrak e$。
+
+\emph{X.} 模 $\mathfrak a$ 是 $m\mathfrak e$ 的因子或倍数的充要条件，是 $\Cl\mathfrak a=A$ 是 $mE$ 的因子或倍数（必要性来自定理 III）。
+
+事实上，若所述条件成立，则主模 $\mathfrak a'$（属于 $A$）是 $m\mathfrak e$ 的因子或倍数。又可由定理 VIII 置 $\mathfrak a=\mathfrak a'E$，从而 $\mathfrak a$ 是 $m\mathfrak eE=m\mathfrak e$ 的因子或倍数。完全类似地可证明：
+
+\emph{XI.} 若 $A$ 是与 $E$ 同阶的任一类，$\mathfrak a$ 是 $A$ 中任一模，则
+\[
+ \Cl(\mathfrak a,m\mathfrak e)=(A,mE),
+ \qquad
+ \Cl[\mathfrak a,m\mathfrak e]=[A,mE].
+\]
+
+\subsection*{4. 正范数的模。}
+
+\emph{XII.} 设 $\mathfrak a$ 是类 $A$ 中的模，$\Nm\mathfrak a=\Nm A=a>0$，$a$ 是互素数 $a'$ 与 $a''$ 的乘积；又设 $A'$ 与 $A''$ 是 $A$ 中范数分别为 $a',a''$ 的分量。则 $\mathfrak a$ 有且只有一个因子 $\mathfrak a'$ 属于类 $A'$，也有且只有一个因子 $\mathfrak a''$ 属于类 $A''$，并且
+\[
+ \mathfrak a=[\mathfrak a',\mathfrak a''].
+\]
+
+\emph{XIII.} 若模 $\mathfrak a'$ 与 $\mathfrak a''$ 的类互素，则
+\[
+ \Cl[\mathfrak a',\mathfrak a'']=[\Cl\mathfrak a',\Cl\mathfrak a''].
+\]
+
+\emph{证明：} 在 XII 的假设下，$\mathfrak a$ 有因子 $\mathfrak a'$ 属于 $A'$，这已由定理 III 断言。现在证明，除 $\mathfrak a'$ 外，$\mathfrak a$ 根本没有另一个范数为 $a'$ 的因子。若另有这样的模 $\mathfrak a'_1$，则 $\mathfrak a'$ 与 $\mathfrak a'_1$ 都是 $\mathfrak a$ 的因子，并由定理 X 也是 $a'\mathfrak e$ 的因子；故 $[\mathfrak a',\mathfrak a'_1]$ 是 $(\mathfrak a,a'\mathfrak e)$ 的因子，$\Cl[\mathfrak a',\mathfrak a'_1]$ 是 $\Cl(\mathfrak a,a'\mathfrak e)=(A,a'E)=A'=\Cl\mathfrak a'$ 的因子。定理 IV 遂给出 $[\mathfrak a',\mathfrak a'_1]=\mathfrak a'$，即 $\mathfrak a'_1$ 是 $\mathfrak a'$ 的因子。但 $\mathfrak a'$ 与 $\mathfrak a'_1$ 的范数为正且相等，故 $\mathfrak a'_1=\mathfrak a'$。因此，$\mathfrak a$ 只有一个因子 $\mathfrak a'$ 属于 $A'$，同理也只有一个因子 $\mathfrak a''$ 属于 $A''$。
+
+由类 $A'=\Cl\mathfrak a'$ 与 $A''=\Cl\mathfrak a''$ 互素，已经可以推出 $[\mathfrak a',\mathfrak a'']$ 属于类 $A=[A',A'']$。事实上，置 $\Cl[\mathfrak a',\mathfrak a'']=A_1$，则 $\Nm A_1=\Nm[\mathfrak a',\mathfrak a'']$ 可被 $[a',a'']=a$ 整除；另一方面，由定理 V，
+\[
+ \Nm A_1=\Nm[\mathfrak a',\mathfrak a'']
+ ={a'a''\over \Nm(\mathfrak a',\mathfrak a'')}
+ ={a\over \Nm(\mathfrak a',\mathfrak a'')}
+\]
+是 $a$ 的因子，故 $\Nm A_1=a$。根据前述唯一性，模 $\mathfrak a',\mathfrak a''$ 由它们的范数为 $a',a''$ 且为 $[\mathfrak a',\mathfrak a'']$ 的因子这两项条件唯一确定；因此它们必须属于分量 $A'_1,A''_1$（属于 $A_1$），后者满足 $\Nm A'_1=a'$、$\Nm A''_1=a''$。这些分量与 $A',A''$ 相同，当且仅当 $A_1=A$。最后，$\mathfrak a$ 可被 $\mathfrak a',\mathfrak a''$ 整除，因而也可被 $[\mathfrak a',\mathfrak a'']$ 整除；又有 $\Cl\mathfrak a=\Cl[\mathfrak a',\mathfrak a'']$，所以
+\[
+ \mathfrak a=[\mathfrak a',\mathfrak a''].
+\]
+至此，定理 XII、XIII 得证。
+
+\emph{XIV.} 设模 $\mathfrak a$ 的范数为 $a(>0)$，且可被模 $\mathfrak b$（范数为 $b$）整除；$a$ 是互素数 $a'$ 与 $a''$ 的乘积，$\mathfrak a',\mathfrak a''$ 是 $\mathfrak a$ 中范数为 $a',a''$ 的因子。则模 $\mathfrak b'=(\mathfrak a',\mathfrak b)$、$\mathfrak b''=(\mathfrak a'',\mathfrak b)$ 的范数分别为 $b'=(a',b)$、$b''=(a'',b)$，且其最小公倍数为 $\mathfrak b$。
+
+\emph{证明：}
+\[
+ \Nm[\mathfrak a',\mathfrak b]
+ ={a'b\over \Nm(\mathfrak a',\mathfrak b)}
+\]
+是 $a'b$ 的因子，同时也是 $\Nm\mathfrak a=a=a'a''$ 的因子，因此也是 $a'(a'',b)=a'b''$ 的因子。故
+\[
+ \Nm\mathfrak b'=\Nm(\mathfrak a',\mathfrak b)
+ ={a'b\over \Nm[\mathfrak a',\mathfrak b]}
+\]
+可被 $a'b/(a'b'')=b/b''=b'$ 整除。另一方面，$\Nm\mathfrak b'$ 显然是 $(a',b)=b'$ 的因子。因此 $\Nm\mathfrak b'=b'$，同理 $\Nm\mathfrak b''=b''$。由于 $b'$ 与 $b''$ 互素，由 XII 与 XIII 可得：$\Nm[\mathfrak b',\mathfrak b'']=[b',b'']=\Nm\mathfrak b$；又因 $\mathfrak b$ 可被 $[\mathfrak b',\mathfrak b'']$ 整除，故必有 $[\mathfrak b',\mathfrak b'']=\mathfrak b$。
+
+若 $\mathfrak a'$ 是模 $\mathfrak a$ 的因子，且 $\Cl\mathfrak a'=A'$ 是 $\Cl\mathfrak a=A$ 的一个分量，则称 $\mathfrak a'$ 为“$\mathfrak a$ 的分量”。由 XII、XIII 可知，$A$ 的每个分量都对应于 $\mathfrak a$ 的一个确定分量，而 $A$ 分解为两个分量 $A',A''$ 的每种分解，都对应于 $\mathfrak a$ 分解为两个分量 $\mathfrak a'$ 与 $\mathfrak a''$ 的一种分解，且 $[\mathfrak a',\mathfrak a'']=\mathfrak a$。令 $\mathfrak a'$ 遍取 $A'$ 中的每个模，$\mathfrak a''$ 遍取 $A''$ 中的每个模，则 $[\mathfrak a',\mathfrak a'']$ 将 $A$ 中每个模恰好表示一次，因而有关系
+\begin{equation}
+ \psi(A)=\psi(A')\cdot\psi(A'').
+\tag{5}
+\end{equation}
+模 $\mathfrak a$ 的分解可继续进行，直到得到范数为素数幂的初级分量。用 $\mathfrak a_p$ 表示属于类 $A_p$ 的 $\mathfrak a$ 的分量。由 XIV 得到：
+
+\emph{XV.} 若 $\mathfrak a$ 与 $\mathfrak b$ 是正范数模，则 $\mathfrak a$ 可被 $\mathfrak b$ 整除的充要条件，是对每一素数 $p$，$\mathfrak b_p$ 是 $\mathfrak a_p$ 的因子。
+
+由此又可推出：
+
+\emph{XVI.} 若 $\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_s$ 是正范数模，则关系
+\[
+ (\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_s)=\mathfrak b,
+ \qquad
+ [\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_s]=\mathfrak c
+\]
+分别等价于关系组
+\[
+ ((\mathfrak a_1)_p,(\mathfrak a_2)_p,\ldots,(\mathfrak a_s)_p)=\mathfrak b_p,
+ \qquad
+ [(\mathfrak a_1)_p,(\mathfrak a_2)_p,\ldots,(\mathfrak a_s)_p]=\mathfrak c_p.
+\]
+最后，由 (5) 还得到公式：
+\[
+\text{XVII.}\qquad \psi(A)=\prod_p \psi(A_p),
+\]
+其中乘积可遍及所有素数，也可只遍及整除 $\Nm A$ 的素数，因为对其他素数有 $A_p=E$、$\psi(A_p)=1$。
+
+\section*{§ 3. 同余；函数 $\varphi_r$ 与 $\varphi$。}
+
+两个行 $\sigma,\sigma'$ 各含 $n$ 个元素；称它们关于 $n$ 阶模 $\mathfrak a$ 同余，
+\[
+ \sigma\equiv\sigma'\pmod{\mathfrak a},
+\]
+如果 $\sigma-\sigma'$ 属于模 $\mathfrak a$。若 $R,R'$ 是 $n$ 阶且各有 $r$ 行的矩形系统，则
+\[
+ R\equiv R'\pmod{\mathfrak a},
+\]
+表示 $R$ 的每一行都与 $R'$ 的对应行同余。每个含 $n$ 个元素的行表示模 $\mathfrak a$ 的一个确定剩余类，这里的含义是把同余的行看作同一剩余类的代表。同样，一个 $n$ 阶且有 $r$ 行的矩形系统表示一个确定的 $r$ 行剩余类（属于 $\mathfrak a$）。由同余式
+\[
+ R\equiv R'\pmod{\mathfrak a}
+\]
+可得
+\[
+ RE\equiv R'E\pmod{\mathfrak aE},
+\]
+其中 $E$ 为任一幺模系统。幺模变换 $[E]$ 把 $\mathfrak a$ 变为 $\mathfrak aE$，同时也把 $\mathfrak a$ 的每个剩余类变为 $\mathfrak aE$ 的一个确定剩余类。由于此变换可唯一逆转，它在 $\mathfrak a$ 与 $\mathfrak aE$ 的剩余类之间建立了一一对应。由此及 § 2, VIII 可知，同一类中所有模具有相同数目的给定行数的剩余类。考察类 $A$ 的主模可见，若 $\Nm A\ne 0$，则 $A$ 中一个模的一行剩余类数等于 $\Nm A$，因而 $r$ 行剩余类数等于 $(\Nm A)^r$。若 $\Nm A=0$，则剩余类数显然为无穷。
+
+把模 $\mathfrak a$ 的一个基与矩形系统 $R$ 的各行合在一起，便得到模
+\[
+ (\mathfrak a,\Md R),
+\]
+的一个基；为简便起见，我们将该模只记为
+\[
+ (\mathfrak a,R)
+\]
+$(\mathfrak a,R)$ 是 $\mathfrak a$ 的因子。若 $R\equiv R'\pmod{\mathfrak a}$，则
+\[
+ (\mathfrak a,R')=(\mathfrak a,R).
+\]
+
+现在假设 $\Nm\mathfrak a>0$，且等式
+\[
+ \mathfrak a=[\mathfrak a',\mathfrak a'']
+\]
+给出 $\mathfrak a$ 的一个分量分解，从而 $(\mathfrak a',\mathfrak a'')=\mathfrak e$。此时，每个剩余类 $R$（属于 $\mathfrak a$）都对应于一个确定剩余类 $R'$（属于 $\mathfrak a'$）和一个剩余类 $R''$（属于 $\mathfrak a''$），它们满足同余式
+\begin{equation}
+ R\equiv R'\pmod{\mathfrak a'},
+ \qquad
+ R\equiv R''\pmod{\mathfrak a''}
+\tag{1}
+\end{equation}
+反之，也容易看出（例如比较模 $\mathfrak a,\mathfrak a',\mathfrak a''$ 的剩余类数），从 $\mathfrak a'$ 的一个剩余类与 $\mathfrak a''$ 的一个具有相同行数的剩余类所组成的每个组合，都对应于一个剩余类 $R$（属于 $\mathfrak a$），它由同余式 (1) 确定。现在证明定理：
+
+\emph{I.} 若等式
+\[
+ \mathfrak a=[\mathfrak a',\mathfrak a'']
+\]
+给出 $\mathfrak a$ 的一个分量分解，且剩余类 $R,R',R''$（分别属于 $\mathfrak a,\mathfrak a',\mathfrak a''$）之间满足同余式 (1)，则模
+\[
+ \mathfrak b=(\mathfrak a,R),
+ \qquad
+ \mathfrak b'=(\mathfrak a',R'),
+ \qquad
+ \mathfrak b''=(\mathfrak a'',R'')
+\]
+之间有等式
+\[
+ \mathfrak b=[\mathfrak b',\mathfrak b''].
+\]
+
+\emph{证明：} 有
+\[
+ \mathfrak b'=(\mathfrak a',R')=(\mathfrak a',R)=((\mathfrak a,\mathfrak a'),R)
+ =(\mathfrak a',(\mathfrak a,R))=(\mathfrak a',\mathfrak b),
+\]
+同理 $\mathfrak b''=(\mathfrak a'',\mathfrak b)$，故由 § 2, XIV，$[\mathfrak b',\mathfrak b'']=\mathfrak b$。
+
+现在以 $r$ 表示一个正整数，并把使
+\[
+ (\mathfrak a,R)=\mathfrak e
+\]
+成立的 $\mathfrak a$ 的 $r$ 行剩余类的数目记为
+\[
+ \varphi_r(\mathfrak a)
+\]
+由于对每个剩余类 $R$ 和每个幺模系统 $E$，都有关系
+\[
+ (\mathfrak aE,RE)=(\mathfrak a,R)E
+\]
+故函数 $\varphi_r$ 对同一类中的所有模取相同值。因此，$\varphi_r(\mathfrak a)$ 只依赖于 $\mathfrak a$ 的类；若 $\Cl\mathfrak a=A$，我们便置
+\[
+ \varphi_r(\mathfrak a)=\varphi_r(A).
+\]
+现在转而确定函数 $\varphi_r(A)$，并排除 $\Nm A=0$ 的情形。
+
+仍设
+\[
+ \mathfrak a=[\mathfrak a',\mathfrak a'']
+\]
+给出 $\mathfrak a$ 的一个分量分解；令 $R$ 遍取 $\mathfrak a$ 的每个 $r$ 行剩余类，令 $R',R''$ 遍取由 $\mathfrak a'$ 的一个 $r$ 行剩余类和 $\mathfrak a''$ 的一个 $r$ 行剩余类组成的每个组合，但使 $R,R',R''$ 由同余式 (1) 联系。由 I 可知，等式
+\begin{equation}
+ (\mathfrak a,R)=\mathfrak e
+\tag{2}
+\end{equation}
+等价于等式组
+\begin{equation}
+ (\mathfrak a',R')=\mathfrak e,
+ \qquad
+ (\mathfrak a'',R'')=\mathfrak e.
+\tag{3}
+\end{equation}
+由于 (2) 由 $\varphi_r(\mathfrak a)$ 个剩余类 $R$ 满足，而 (3) 由 $\varphi_r(\mathfrak a')\cdot\varphi_r(\mathfrak a'')$ 个组合 $R',R''$ 满足，故
+\[
+ \varphi_r(\mathfrak a)=\varphi_r(\mathfrak a')\cdot\varphi_r(\mathfrak a''),
+\]
+或令 $\Cl\mathfrak a'=A'$、$\Cl\mathfrak a''=A''$，得
+\[
+ \varphi_r(A)=\varphi_r(A')\cdot\varphi_r(A'').
+\]
+继续分解 $A$ 直到初级分量，得到
+\[
+\text{II.}\qquad
+ \varphi_r(A)=\prod_p \varphi_r(A_p).
+\]
+因此，只需确定初级类的函数 $\varphi_r$。
+
+设 $A$ 是初级类 $A=A_p$ 的主系统，因而 $\Md A=\mathfrak a$ 是其主模。假设 $A$ 的不变量中只有最后 $q$ 个可被 $p$ 整除，所以前 $n-q$ 个均等于 1。若要使一个 $r$ 行矩形系统 $R$ 满足 $(\mathfrak a,R)=\mathfrak e$，则由 $A$ 与 $R$ 的各行组成的矩形系统中，所有 $n$ 阶行列式的最大公因子必须为 1。这显然只有在 $r\ge q$ 时才可能。因此，当 $r<q$ 时，$\varphi_r(A)=0$。现在假设 $r\ge q$。$(\mathfrak a,R)=\mathfrak e$ 成立的充要条件，是从 $R$ 的最后 $q$ 列取得的 $q$ 阶行列式不全可被 $p$ 整除。模 $(\mathfrak a,p\mathfrak e)$ 是类 $(A,pE)$ 的主模；该类的前 $n-q$ 个不变量等于 1，最后 $q$ 个不变量等于 $p$。若矩形系统 $R$ 满足条件 $(\mathfrak a,R)=\mathfrak e$，则也有 $(\mathfrak a,p\mathfrak e,R)=\mathfrak e$；反之，由 $(\mathfrak a,p\mathfrak e,R)=\mathfrak e$ 可推出 $(\mathfrak a,R)=\mathfrak e$。再考虑到 $(\mathfrak a,p\mathfrak e)$ 的一个确定 $r$ 行剩余类的代表中，恰有
+\[
+ {\Nm\mathfrak a\over p^q}
+\]
+个关于模 $\mathfrak a$ 彼此不同余的剩余类，便得关系
+\begin{equation}
+ \varphi_r(\mathfrak a)=\left({\Nm\mathfrak a\over p^q}\right)^r\cdot \varphi_r(\mathfrak a,p\mathfrak e).
+\tag{4}
+\end{equation}
+
+两个矩形系统 $R_1,R_2$ 关于 $(\mathfrak a,p\mathfrak e)$ 同余，当且仅当由它们最后 $q$ 列组成的矩形系统 $R'_1,R'_2$ 关于 $p$ 同余。（所谓两个阶数和行数相同的矩形系统以一个数为模同余，是指这两个矩形系统的每一对对应元素关于该数同余。）因此，$\varphi_r(\mathfrak a,p\mathfrak e)$ 表示模 $p$ 两两不同余的矩形系统的数目；这些矩形系统有 $r$ 行和 $q$ 个 $(\le r)$ 列，且其所有 $q$ 阶行列式不全可被 $p$ 整除。简单计算表明\footnote{参见 C. Jordan, Traité des substitutions Nr. 123.}，此数等于
+\[
+ p^{qr}\left(1-{1\over p^r}\right)
+ \left(1-{1\over p^{r-1}}\right)
+ \cdots
+ \left(1-{1\over p^{r-q+1}}\right)
+\]
+于是考虑 (4)，得到
+\begin{equation}
+ \varphi_r(A)=(\Nm A)^r
+ \left(1-{1\over p^r}\right)
+ \left(1-{1\over p^{r-1}}\right)
+ \cdots
+ \left(1-{1\over p^{r-q+1}}\right).
+\tag{5}
+\end{equation}
+此等式对 $q>r$ 也仍然成立，因为这时 (5) 右端的表达式为零。
+
+所以得到以下定理：
+
+\emph{III.} 若 $A=A_p$ 是初级类，且其 $q$ 个不变量可被 $p$ 整除（其余不变量因而等于 1），则
+\[
+ \varphi_r(A)=(\Nm A)^r
+ \left(1-{1\over p^r}\right)
+ \left(1-{1\over p^{r-1}}\right)
+ \cdots
+ \left(1-{1\over p^{r-q+1}}\right).
+\]
+值得注意的是，$\varphi_r(A)$ 的表达式完全不含类 $A$ 的阶数。但现在还要在计算中引入一个确实涉及该阶数的函数：若 $n$ 是 $A$ 的阶数，则把 $\varphi_n(A)$ 简记为 $\varphi(A)$。函数 $\varphi$ 满足关系
+\[
+\text{IIa.}\qquad
+ \varphi(A)=\prod_p \varphi(A_p).
+\]
+为简化记号，置
+\[
+ \tht(p,k)=\left(1-{1\over p}\right)
+ \left(1-{1\over p^2}\right)\cdots
+ \left(1-{1\over p^k}\right)\qquad (k>0),
+\]
+\[
+ \tht(p,0)=1,
+\]
+则由定理 III 得到：
+
+\emph{IIIa.} 若 $A=A_p$ 是 $n$ 阶初级类，且其 $q$ 个不变量可被 $p$ 整除（因而前 $n-q$ 个等于 1），则
+\[
+ \varphi(A)=(\Nm A)^n\cdot {\tht(p,n)\over \tht(p,n-q)}.
+\]
+
+
+% ---- input: 02_p017_032.tex
+\section*{§ 4. 同构；函数 $\chi$。}
+
+\subsection*{同构的定义。}
+
+若能在模 $\mathfrak a$ 的余类 $\rho$ 与模 $\mathfrak a'$ 的余类 $\rho'$ 之间建立这样一种一一对应关系：当 $\rho_i,\rho_i'$ 和 $\rho_k,\rho_k'$ 是两对相互对应的余类时，$\rho_i+\rho_k$ 与 $\rho_i'+\rho_k'$ 也总构成一对相互对应的余类，则称所建立的对应为 $\mathfrak a$ 与 $\mathfrak a'$ 之间的一种“同构”关系。容许至少一种同构关系的两个模 $\mathfrak a,\mathfrak a'$ 称为“彼此同构”。\footnote{“同构”这一名称取自群论。}因此，同构关系总是相互的。
+
+若 $\rho_1,\rho_2,\ldots$ 是 $\mathfrak a$ 的全部余类，而 $\rho_1',\rho_2',\ldots$ 按此次序是与它们同构对应的 $\mathfrak a'$ 的余类，则以
+\[
+ \rho_i\parallel \rho_i'
+\]
+表示当前的同构关系。由同构的定义容易看出，一般而言，
+\[
+ \sum_i c_i\rho_i,
+ \qquad
+ \sum_i c_i\rho_i'
+\]
+是 $\mathfrak a$ 与 $\mathfrak a'$ 的对应余类。若 $\mathfrak a'$ 与 $\mathfrak a''$ 同构，且
+\[
+ \rho_i'\parallel \rho_i''
+\]
+表示 $\mathfrak a'$ 与 $\mathfrak a''$ 之间的一种同构关系，则
+\[
+ \rho_i\parallel \rho_i''
+\]
+是 $\mathfrak a$ 与 $\mathfrak a''$ 之间的一种同构关系，称为“由 $\rho_i\parallel\rho_i'$ 与 $\rho_i'\parallel\rho_i''$ 复合而成”。若把同构关系 $\rho_i\parallel\rho_i'$ 依次与从 $\mathfrak a'$ 到 $\mathfrak a''$ 的全部不同同构关系复合，便得到同样多个 $\mathfrak a$ 与 $\mathfrak a''$ 之间的同构关系，而且这些关系已穷尽所有可能。因此，若以
+\[
+ \chi(\mathfrak a\parallel\mathfrak a')
+\]
+表示两个模 $\mathfrak a$ 与 $\mathfrak a'$ 之间现有同构关系的数目，则有如下定理：
+
+若 $\mathfrak a$ 与 $\mathfrak a'$ 同构，$\mathfrak a'$ 与 $\mathfrak a''$ 同构，则 $\mathfrak a$ 与 $\mathfrak a''$ 同构，并且
+\[
+ \chi(\mathfrak a\parallel\mathfrak a'')=
+ \chi(\mathfrak a'\parallel\mathfrak a'')=
+ \chi(\mathfrak a\parallel\mathfrak a').
+\]
+当然，模 $\mathfrak a,\mathfrak a',\mathfrak a''$ 不必全都不同。令 $\mathfrak a=\mathfrak a''$，并假定 $\mathfrak a$ 与 $\mathfrak a'$ 同构，便得到
+\[
+ \chi(\mathfrak a\parallel\mathfrak a')=
+ \chi(\mathfrak a\parallel\mathfrak a)=
+ \chi(\mathfrak a'\parallel\mathfrak a').
+\]
+
+一个模 $\mathfrak a$ 到自身的同构关系可以解释为其余类之间的一种置换。由此得到的置换构成一个群；$\chi(\mathfrak a\parallel\mathfrak a)$，也可简写为
+\[
+ \chi(\mathfrak a)
+\]
+就是这个群的阶。
+
+现在来详细考察两个模 $\mathfrak a$ 与 $\mathfrak a'$ 在何种条件下同构。容易看出，当它们属于同一类时便是如此。事实上，若此时 $[E]$ 是把 $\mathfrak a$ 变换为 $\mathfrak a'$ 的一个幺模变换，那么它也把 $\mathfrak a$ 的每一个余类变换为 $\mathfrak a'$ 的一个余类（第2节），由此在 $\mathfrak a$ 与 $\mathfrak a'$ 的余类之间建立一一对应，而这一对应显然是同构的。
+
+反过来，现在要证明同阶的两个同构模 $\mathfrak a,\mathfrak a'$ 必须也属于同一类。根据前面的考察，在不损害证明一般性的前提下，可以假定 $\mathfrak a$ 与 $\mathfrak a'$ 是各自类中的主模。此外，排除 $\mathfrak a$ 与 $\mathfrak a'$ 的范数为零的情形，因为它与我们的目的无关。设
+\[
+ \rho_i\parallel \rho_i'
+\]
+表示 $\mathfrak a$ 与 $\mathfrak a'$ 之间的一种同构关系，$m$ 是任意整数，并令 $\rho_i,\rho_i'$ 依次取遍 $\mathfrak a,\mathfrak a'$ 的所有余类，则系统 $m\rho_i$ 属于模 $\mathfrak a$ 的次数，恰等于系统 $m\rho_i'$ 属于模 $\mathfrak a'$ 的次数。在假定 $\mathfrak a,\mathfrak a'$ 为主模时，所求数目的计算尤其简单。若 $a_1,a_2,\ldots,a_n$ 是 $\mathfrak a$ 的不变量，$a_1',a_2',\ldots,a_n'$ 是 $\mathfrak a'$ 的不变量，则立即可知，使 $m\rho_i$ 包含于 $\mathfrak a$ 的余类 $\rho_i$ 的数目等于
+\[
+ (m,a_1)(m,a_2)\cdots(m,a_n)
+\]
+同样，使 $m\rho_i'$ 属于模 $\mathfrak a'$ 的余类 $\rho_i'$ 的数目为
+\[
+ (m,a_1')(m,a_2')\cdots(m,a_n').
+\]
+因此，对每个数 $m$ 都必须有等式
+\[
+ (m,a_1)(m,a_2)\cdots(m,a_n)=(m,a_1')(m,a_2')\cdots(m,a_n')
+\]
+成立；简单考察即可看出，只有当
+\[
+ a_1=a_1',\quad a_2=a_2',\quad\ldots,\quad a_n=a_n'
+\]
+时才可能如此，亦即 $\mathfrak a$ 与 $\mathfrak a'$ 属于同一类时才可能如此。
+
+不过，不同阶的两个模完全可能同构；两个模的同构问题由下述定理解决。
+
+\emph{I.} 两个模同构的充要条件，是删去化为 $1$ 的不变量后，它们的不变量系统完全相同。
+
+为了证明所述条件是充分的，设模 $\mathfrak a$ 的不变量为
+\[
+ a_1=1,\ldots,a_r=1,a_{r+1},a_{r+2},\ldots,a_n,
+\]
+而模 $\mathfrak a'$ 的不变量为
+\[
+ a_1'=a_{r+1},\quad a_2'=a_{r+2},\quad\ldots,\quad a_{n-r}'=a_n,
+\]
+则须证明 $\mathfrak a$ 与 $\mathfrak a'$ 同构。可以假定 $\mathfrak a$ 与 $\mathfrak a'$ 是主模；在这一假定下，证明十分简单。事实上，若
+\[
+ \rho_1,\rho_2,\ldots
+\]
+构成关于 $\mathfrak a$ 的一个完全余类系，并令 $\rho_i'$ 表示从 $\rho_i$ 中删去前 $r$ 个元素后所得的行，那么立即可以看出，
+\[
+ \rho_1',\rho_2',\ldots
+\]
+构成 $\mathfrak a'$ 的一个完全余类系，并且
+\[
+ \rho_i\parallel\rho_i'
+\]
+表示 $\mathfrak a$ 与 $\mathfrak a'$ 之间的一种同构关系。把刚得到的结果与先前的结果结合起来——按照先前结果，同阶的模只有属于同一类时才同构——定理 I 所述条件的必要性便很清楚了。
+
+关于函数 $\chi$，可从此定理得到一些简单推论。首先可以看出，对类 $A$ 的所有模 $\mathfrak a$，$\chi$ 都具有同一值，因而符号 $\chi(\mathfrak a)$ 宜改写为
+\[
+ \chi(A)
+\]
+其次有如下定理：
+
+\emph{II.} 若删去化为 $1$ 的不变量以后，类 $A$ 与 $A'$ 的不变量系统完全相同，则
+\[
+ \chi(A)=\chi(A').
+\]
+
+\section*{§ 5. 函数 $\varphi$、$\chi$、$\psi$ 之间的关系。}
+
+我们所考察的函数 $\varphi,\chi,\psi$ 之间存在一种十分简单的关系，下述考察即可阐明这一点。
+
+设 $A$ 是一个 $n$ 阶类，$\mathfrak a$ 是 $A$ 中的一个模，而 $R$ 是 $\mathfrak a$ 的一个 $r$ 行余类。简单考察可得如下定理：要使
+\begin{equation}
+ (\mathfrak a,R)=\mathfrak e
+\tag{1}
+\end{equation}
+成立，其充要条件是：对每一个由 $n$ 个元素组成的行 $\rho$，都能找到一个由 $r$ 个元素组成的行 $\sigma$，满足同余式
+\begin{equation}
+ \sigma R\equiv\rho\pmod{\mathfrak a}
+\tag{2}
+\end{equation}
+现在假定等式 (1) 成立且 $r=n$，那么，使 $\sigma R$ 包含于 $\mathfrak a$ 的全体 $\sigma$ 构成一个 $n$ 阶模 $\mathfrak a'$；满足形如 (2) 的同余式（其中 $\rho$ 视为已给定）的全体 $\sigma$，是 $\mathfrak a'$ 的某个确定余类的代表元；反过来，对 $\mathfrak a'$ 的某个确定余类的所有代表元，$\sigma R$ 表示 $\mathfrak a$ 的同一个余类。因此，令 $\mathfrak a'$ 的每个余类 $\sigma$ 对应于 $\mathfrak a$ 的余类 $\sigma R$，便在 $\mathfrak a$ 与 $\mathfrak a'$ 的余类之间得到一一对应；容易看出，这一关系是同构的。由此可知，模 $\mathfrak a'$ 属于类 $A$（第4节定理 I）。我们称 $\mathfrak a$ 的余类 $R$ 属于模 $\mathfrak a'$，并以 $[R]$ 表示由 $R$ 给出的同构关系。
+
+若 $R'$ 也是 $\mathfrak a$ 的一个满足条件 (1) 的 $n$ 行余类，但不同于 $R$，则 $R'$ 固然可以属于同一个模 $\mathfrak a'$，但同构关系 $[R']$ 不同于 $[R]$。否则，对每一行 $\sigma$ 都必须有同余式
+\[
+ \sigma R\equiv\sigma R'\pmod{\mathfrak a}
+\]
+成立；若依次令 $\sigma$ 取系统
+\[
+ E^0=\begin{pmatrix}
+ 1&0&0&\cdots&0\\
+ 0&1&0&\cdots&0\\
+ 0&0&1&\cdots&0\\
+ \vdots&\vdots&\vdots&&\vdots\\
+ 0&0&0&\cdots&1
+ \end{pmatrix}
+\]
+的各行，就会推出同余式
+\[
+ R'\equiv R\pmod{\mathfrak a}
+\]
+
+
+另一方面，容易证明：若令 $R$ 取遍 $\mathfrak a$ 的每个满足条件 (1) 的 $n$ 行余类，则符号 $[R]$ 恰好各一次地表示 $\mathfrak a$ 与类 $A$ 中任意一个模 $\mathfrak a'$ 之间所有可能的同构关系。事实上，设 $\mathfrak a$ 与 $\mathfrak a'$ 之间给定一种这样的关系；若该关系把 $\mathfrak a'$ 中由 $E^0$ 的 $n$ 行所代表的余类分别对应于 $\mathfrak a$ 的余类 $\rho_1,\rho_2,\ldots,\rho_n$，并以 $R$ 表示由这些余类组成的 $n$ 行余类，那么根据同构的定义，$\mathfrak a'$ 的余类 $\sigma$ 必须对应于 $\mathfrak a$ 的余类 $\sigma R$。于是，每个 $\mathfrak a$ 的余类都能写成 $\sigma R$ 的形式，因而首先可知 $R$ 满足条件
+\[
+ (\mathfrak a,R)=\mathfrak e
+\]
+进而可知当前同构关系与符号 $[R]$ 所表示的关系相同。
+
+上述考察的结果是：数目为 $\varphi(A)$ 的每个余类 $R$ 都属于类 $A$ 的 $\psi(A)$ 个模中的某一个确定模；而类 $A$ 的每个模 $\mathfrak a'$ 都有 $\chi(A)$ 个余类 $R$ 属于它，恰与 $\mathfrak a$ 和 $\mathfrak a'$ 之间同构关系的数目相同。由此得到重要关系
+\[
+\text{I.}\qquad \varphi(A)=\chi(A)\cdot\psi(A).
+\]
+由此以及诸公式（第3节定理 II；第2节定理 XVII），还得到关系
+\[
+ \chi(A)=\prod_p \chi(A_p),
+\]
+当然，这一关系也很容易直接证明。
+
+\section*{§ 6. 函数 $\psi$ 与 $\chi$ 的确定。}
+
+根据第2节定理 IX、第4节定理 II 和第5节定理 I，现在很容易先把函数 $\psi$ 与 $\chi$ 表示成 $\varphi$ 函数之积的商。
+
+设 $A=\Cl(a_1\mid a_2\mid\cdots\mid a_n)$ 为任意一个正范数的 $n$ 阶类，并置
+\[
+ A'=\Cl\left(1\mid {a_2\over a_1}\mid {a_3\over a_1}\mid\cdots\mid {a_n\over a_1}\right),
+\]
+\[
+ A_i=\Cl\left({a_{i+1}\over a_i}\mid {a_{i+2}\over a_i}\mid\cdots\mid {a_n\over a_i}\right),
+\qquad
+ A_i'=\Cl\left(1\mid {a_{i+2}\over a_{i+1}}\mid {a_{i+3}\over a_{i+1}}\mid\cdots\mid {a_n\over a_{i+1}}\right),
+\]
+于是 $A_i,A_i'$ 是 $n-i$ 阶类。此时
+\[
+ A=a_1A',\qquad A_i={a_{i+1}\over a_i}A_i',
+\]
+\[
+ \psi(A)=\psi(A'),\quad \psi(A_i)=\psi(A_i')\quad \text{（第2节定理 IX），}
+\]
+\[
+ \psi(A')={\varphi(A')\over\chi(A')},\quad
+ \psi(A_i')={\varphi(A_i')\over\chi(A_i')}\quad \text{（第5节定理 I），}
+\]
+\[
+ \chi(A')=\chi(A_1),\quad \chi(A_i')=\chi(A_{i+1})\quad \text{（第4节定理 II），}
+\]
+\[
+ \chi(A_1)={\varphi(A_1)\over\psi(A_1)},\quad
+ \chi(A_{i+1})={\varphi(A_{i+1})\over\psi(A_{i+1})}\quad \text{（第5节定理 I），}
+\]
+因而
+\[
+ \psi(A)={\varphi(A')\over\varphi(A_1)}\psi(A_1),
+ \qquad
+ \psi(A_i)={\varphi(A_i')\over\varphi(A_{i+1})}\psi(A_{i+1}).
+\]
+由于 $\psi(A_{n-1})=1$，由这些关系可得
+\[
+\text{I.}\qquad
+ \psi(A)={\varphi(A')\varphi(A_1')\cdots\varphi(A_{n-2}')
+ \over
+ \varphi(A_1)\varphi(A_2)\cdots\varphi(A_{n-1})},
+\]
+\[
+\text{II.}\qquad
+ \chi(A)={\varphi(A)\varphi(A_1)\cdots\varphi(A_{n-1})
+ \over
+ \varphi(A')\varphi(A_1')\cdots\varphi(A_{n-2}')}.
+\]
+
+下一步的计算这里只对函数 $\psi$ 进行；为此，必须先处理初级类的情形。于是设
+\[
+ \Cl(a_1\mid a_2\mid\cdots\mid a_n)=A=A_p=
+ \Cl(p^{r_1}\mid p^{r_2}\mid\cdots\mid p^{r_n})
+\]
+从而
+\[
+ r_1\le r_2\le\cdots\le r_n.
+\]
+以 $e_1,e_2,\ldots,e_k$ 按自然次序表示指数 $r$ 中彼此不同的值。若在指数 $r$ 中，$e_1$ 出现 $s_1$ 次、$e_2$ 出现 $s_2$ 次、……、$e_k$ 出现 $s_k$ 次，则
+\begin{equation}
+ s_1+s_2+\cdots+s_k=n.
+\tag{1}
+\end{equation}
+在所有 $m>l$ 的差 $r_m-r_l$ 中，差 $e_i-e_h$（$i>h$）出现 $s_i\cdot s_h$ 次。因此
+\begin{equation}
+ \sum_{i>h}(e_i-e_h)s_i s_h=\sum_{m>l}r_m-r_l
+ =(1-n)r_1+(3-n)r_2+(5-n)r_3+\cdots+(n-3)r_{n-1}+(n-1)r_n.
+\tag{2}
+\end{equation}
+现在置
+\[
+ s_1+s_2+\cdots+s_i=t_i\qquad (i=1,2,\ldots,k),
+\]
+则由
+\begin{equation}
+ p^{e_1}=a_1=a_2=\cdots=a_{t_1},\quad
+ p^{e_2}=a_{t_1+1}=\cdots=a_{t_2},\quad\ldots,\quad
+ p^{e_k}=a_{t_{k-1}+1}=\cdots=a_{t_k},
+\tag{3}
+\end{equation}
+可知，在 (I) 中只有诸类
+\[
+ A',\ A_1',\ldots,A_{k-2}'
+ \quad\text{以及}\quad
+ A_1,\ldots,A_{k-1}
+\]
+彼此有本质区别。更精确地说，得到
+\begin{equation}
+ \psi(A)=
+ {\varphi(A')\varphi(A_1')\cdots\varphi(A_{k-2}')
+ \over
+ \varphi(A_1)\varphi(A_2)\cdots\varphi(A_{k-1})}.
+\tag{4}
+\end{equation}
+不过，类 $A'$、$A_i$、$A_i'$ 的阶数分别为 $n$、$n-t_i$、$n-t_i$，而它们可被 $p$ 整除的不变量数目分别等于 $n-t_1$、$n-t_i$、$n-t_{i+1}$；所以（第3节定理 IIIa）
+\[
+ \varphi(A')=(\Nm A')^n {\tht(p;n)\over\tht(p;t_1)}=(\Nm A')^n {\tht(p;n)\over\tht(p;s_1)},
+\]
+\[
+ \varphi(A_i)=(\Nm A_i)^{n-t_i}\tht(p;n-t_i),
+\]
+\[
+ \varphi(A_i')=(\Nm A_i')^{n-t_i}
+ {\tht(p;n-t_i)\over\tht(p;t_{i+1}-t_i)}
+ = (\Nm A_i')^{n-t_i}{\tht(p;n-t_i)\over\tht(p;s_{i+1})}.
+\]
+所以，由 (4) 得
+\begin{equation}
+ \psi(A)=
+ { (\Nm A')^n(\Nm A_1')^{n-t_1}\cdots(\Nm A_{k-2}')^{n-t_{k-2}}
+ \over
+ (\Nm A_1)^{n-t_1}(\Nm A_2)^{n-t_2}\cdots(\Nm A_{k-1})^{n-t_{k-1}} }
+ {\tht(p;n)\over\tht(p;s_1)\tht(p;s_2)\cdots\tht(p;s_k)}.
+\tag{5}
+\end{equation}
+现在有
+\[
+ { (\Nm A_{i-1}')^{n-t_{i-1}}
+ \over (\Nm A_i)^{n-t_i} }
+ =\left({\Nm A_{i-1}'\over\Nm A_i'}\right)^{n-t_i}(\Nm A_{i-1}')^{t_i-t_{i-1}},
+\]
+所以
+\begin{equation}
+\begin{aligned}
+ &{ (\Nm A')^n(\Nm A_1')^{n-t_1}\cdots(\Nm A_{k-2}')^{n-t_{k-2}}
+ \over
+ (\Nm A_1)^{n-t_1}(\Nm A_2)^{n-t_2}\cdots(\Nm A_{k-1})^{n-t_{k-1}} }\\
+ &\quad=\left({\Nm A'\over\Nm A_1}\right)^{t_1}
+ \left({\Nm A_1'\over\Nm A_2}\right)^{t_2}\cdots\\
+ &\qquad\quad{}
+ \left({\Nm A_{k-3}'\over\Nm A_{k-2}}\right)^{t_{k-2}}
+ (\Nm A_{k-2}')^{t_{k-1}}.
+\end{aligned}
+\tag{6}
+\end{equation}
+此外，得到
+\[
+ {\Nm A_{i-1}'\over\Nm A_i'}=\left({a_{t_i+1}\over a_{t_i}}\right)^{n-t_i},
+ \qquad
+ \Nm A_{k-2}'=\left({a_n\over a_{t_{k-1}}}\right)^{n-t_{k-1}},
+\]
+\begin{equation}
+ \prod_{i=1}^{k-2}\left({\Nm A_{i-1}'\over\Nm A_i'}\right)^{t_i}
+ (\Nm A_{k-2}')^{t_{k-1}}
+ =\prod_{i=1}^{k-1}\left({a_{t_i+1}\over a_{t_i}}\right)^{(n-t_i)t_i}
+ =\prod_{i=1}^{n-1}\left({a_{i+1}\over a_i}\right)^{i(n-i)}
+ =\prod_{i=1}^n a_i^{2i-1-n}.
+\tag{7}
+\end{equation}
+由 (5)、(6)、(7)，现在得到
+\[
+\text{III.}\qquad
+ \psi(A)=a_1^{1-n}a_2^{3-n}a_3^{5-n}\cdots a_{n-1}^{n-3}a_n^{n-1}
+ {\tht(p;n)\over\tht(p;s_1)\tht(p;s_2)\cdots\tht(p;s_k)}.
+\]
+或者，考虑 (2)、(3)，可写成
+\[
+\text{IIIa.}\qquad
+ \psi(A)=p^{\sum_{i>h}s_i s_h(e_i-e_h)}
+ {\tht(p;n)\over\tht(p;s_1)\tht(p;s_2)\cdots\tht(p;s_k)}.
+\]
+
+通过等式
+\begin{equation}
+ g(x;n,m)=
+ { (1-x^n)(1-x^{n-1})\cdots(1-x^{n-m+1})
+ \over
+ (1-x)(1-x^2)\cdots(1-x^m) },
+\tag{8}
+\end{equation}
+引入函数 $g(x;n,m)$\footnote{它就是 Gauss 的论文《Summatio quarundam serierum singularium》中以 $(n,m)$ 表示的那个函数。}，其中 $n$ 表示整数，$m$ 表示正整数，则
+\begin{equation}
+ g(x;n,m)=g(x;n-1,m)+x^{n-m}g(x;n-1,m-1),
+\tag{9}
+\end{equation}
+若规定
+\begin{equation}
+ g(x;n,0)=1,
+\tag{10}
+\end{equation}
+\begin{equation}
+ g(x;n,m)=0\qquad (m<0)
+\tag{11}
+\end{equation}
+则该等式对任意整数 $m$ 也成立。此外还有关系
+\begin{equation}
+ g(x;n,m)=x^{m(n-m)}g\left({1\over x};n,m\right).
+\tag{12}
+\end{equation}
+由等式 (9)、(10)、(11) 可知，当 $n\ge0$ 时，$g(x;n,m)$ 是 $x$ 的整函数，其系数全为非负整数。当 $n\ge m\ge0$ 时，函数 $g$ 与 $\tht$ 之间有关系
+\begin{equation}
+ g\left({1\over x};n,m\right)={\tht(x;n)\over\tht(x;m)\tht(x;n-m)}.
+\tag{13}
+\end{equation}
+为简写起见，置
+\begin{equation}
+ \psi(A)=p^{\sum_{i>h}s_i s_h(e_i-e_h)}\bar\psi(A)
+ =a_1^{1-n}a_2^{3-n}\cdots a_n^{n-1}\bar\psi(A)
+\tag{14}
+\end{equation}
+于是函数 $\psi$、$\bar\psi$ 有如下表达式：
+\begin{equation}
+ \bar\psi(A)=
+ g\left({1\over p};n,s_1\right)
+ g\left({1\over p};n-s_1,s_2\right)
+ \cdots
+ g\left({1\over p};n-s_1-\cdots-s_{k-2},s_{k-1}\right),
+\tag{15}
+\end{equation}
+\begin{equation}
+\text{IIIb.}\qquad
+ \psi(A)=p^{\sum_{i>h}s_i s_h(e_i-e_h-1)}
+ g(p;n,s_1)g(p;n-s_1,s_2)\cdots
+ g(p;n-s_1-\cdots-s_{k-2},s_{k-1}).
+\tag{16}
+\end{equation}
+由这一表示可见，$\psi(A)$ 是 $p$ 的整函数；还可看出，$p$ 的最高次幂的系数等于 1，其余系数均为非负整数。
+
+对于任意一个正范数类 $A$，第2节定理 XVII 把 $\psi(A)$ 的计算归结为初级类的情形。置
+\[
+ \prod_p\bar\psi(A_p)=\bar\psi(A),
+\]
+便得到
+\[
+ \psi(A)=\prod_p\left((a_1)_p^{1-n}(a_2)_p^{3-n}\cdots(a_n)_p^{n-1}\bar\psi(A_p)\right)
+ =a_1^{1-n}a_2^{3-n}\cdots a_n^{n-1}\bar\psi(A),
+\]
+所以等式 (14) 具有一般效力。
+
+把所得结果应用于 $n=2$ 的情形，对 $A=\Cl(a_1\mid a_2)$ 得
+\[
+ \psi(A)={a_2\over a_1}\bar\psi(A)
+ ={a_2\over a_1}\prod_{p\mid a_2/a_1}\bar\psi(A_p)
+ ={a_2\over a_1}\prod_{p\mid a_2/a_1}{\tht(p;2)\over(\tht(p;1))^2}
+ ={a_2\over a_1}\prod_{p\mid a_2/a_1}\left(1+{1\over p}\right),
+\]
+其中乘积遍取整除 $a_2/a_1$ 的素数。
+
+\emph{例：}当
+\[
+ a_1=3,\\ a_2=90
+\]
+时，
+\[
+ {a_2\over a_1}=30=2\cdot3\cdot5,
+\]
+\[
+ \psi(A)=30\cdot {3\over2}\cdot {4\over3}\cdot {6\over5}=72.
+\]
+对于
+\[
+ n=3,
+ \qquad A=\Cl(a_1\mid a_2\mid a_3)
+\]
+有
+\[
+ \psi(A)=\left({a_3\over a_1}\right)^2\bar\psi(A)
+ =\left({a_3\over a_1}\right)^2
+ \prod_{p\mid a_3/a_1}{\tht(p;3)\over\tht(p;1)\tht(p;2)}
+ \prod_{\substack{p\mid a_2/a_1\\ p\mid a_3/a_2}}
+ {\tht(p;2)\over\tht(p;1)\tht(p;1)},
+\]
+所以
+\[
+ \psi(A)=\left({a_3\over a_1}\right)^2
+ \prod_{p\mid a_3/a_1}\left(1+{1\over p}+{1\over p^2}\right)
+ \prod_{\substack{p\mid a_2/a_1\\ p\mid a_3/a_2}}
+ \left(1+{1\over p}\right),
+\]
+其中第一个乘积遍取整除 $a_3/a_1$ 的素数，第二个乘积遍取同时整除 $a_2/a_1$ 与 $a_3/a_2$ 的素数。
+
+\emph{例：}当
+\[
+ a_1=2,\qquad a_2=210,\qquad a_3=6930
+\]
+时，
+\[
+ {a_3\over a_1}=3465=3^2\cdot5\cdot7\cdot11,
+ \qquad {a_2\over a_1}=105=3\cdot5\cdot7,
+ \qquad {a_3\over a_2}=33=3\cdot11.
+\]
+\[
+ \psi(A)=(3465)^2\cdot {13\over9}\cdot {31\over25}\cdot {57\over49}\cdot {133\over121}\cdot {4\over3}=36661716.
+\]
+
+\section*{§ 7. 引入若干依赖于多个类的函数。}
+
+函数 $\psi$ 是确定另一些函数的基础；这些函数对模论很重要，将在下文加以讨论。这里我们只考察正范数的模和类。
+
+容易看出，一个正范数模 $\mathfrak a$ 只有有限多个因子；它们分布在 $\Cl\mathfrak a$ 的诸因子类中（第2节定理 III）。现在来考察 $\mathfrak a$ 中属于某个给定类 $B$ 的那些因子。若这些模为
+\[
+ \mathfrak b_1,\mathfrak b_2,\ldots,\mathfrak b_k
+\]
+而 $E$ 表示一个幺模系统，则（第2节定理 VI）
+\[
+ \mathfrak b_1E,\mathfrak b_2E,\ldots,\mathfrak b_kE
+\]
+是 $\mathfrak aE$ 在类 $B$ 中的全部因子。由此可知，$\mathfrak a$ 在 $B$ 中的因子数目只依赖于类 $A=\Cl\mathfrak a$ 与 $B$。以
+\[
+ t(A\mid B).
+\]
+表示这一数目。同样可以看出，类 $B$ 的一个模 $\mathfrak b$ 在类 $A$ 中所具有的倍数数目，也只是类 $A$ 与 $B$ 的函数。以
+\[
+ v(A\mid B)
+\]
+表示它。满足条件
+\[
+ \Cl\mathfrak a_i=A,
+ \qquad
+ \Cl\mathfrak b_k=B,
+ \qquad
+ (\mathfrak a_i,\mathfrak b_k)=\mathfrak b_k
+\]
+的模对 $\mathfrak a_i,\mathfrak b_k$ 的数目，可以分别由 $\psi(A)t(A\mid B)$ 和 $\psi(B)v(A\mid B)$ 表示，所以
+\[
+\text{I.}\qquad
+ \psi(A)t(A\mid B)=\psi(B)v(A\mid B).
+\]
+此外，由第2节定理 XV 得到公式
+\[
+\text{II.}\qquad t(A\mid B)=\prod_p t(A_p\mid B_p),
+\]
+\[
+\text{III.}\qquad v(A\mid B)=\prod_p v(A_p\mid B_p).
+\]
+根据第2节定理 III，我们知道，$t(A\mid B)$ 和 $v(A\mid B)$ 在 $A$ 可被 $B$ 整除时非零，在不能整除时等于零。最后，对每个类 $A$ 都有关系（第2节定理 IV）
+\[
+\text{IV.}\qquad t(A\mid A)=v(A\mid A)=1.
+\]
+
+下述考察将引出另外一些类函数。
+
+若不必全都不同的模 $\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_s$ 都是模 $\mathfrak c$ 的因子，则它们的最小公倍数 $[\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_s]$ 也是 $\mathfrak c$ 的因子。于是可以提出如下问题：对于给定的 $\mathfrak c$，确定 $s$ 个模 $\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_s$，使得
+\[
+ [\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_s]=\mathfrak c
+\]
+显然，这一问题总可解，而且一般有多种解。但是，如果再要求每个模 $\mathfrak a_i$ 都属于某个给定的类 $A_i$，情形便有所不同。由第2节定理 VII 得到如下定理：若类 $\Gamma$ 中有某一个模 $\mathfrak c$ 能够表示为 $s$ 个模 $\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_s$ 的最小公倍数，而这些模分别属于类 $A_1,A_2,\ldots,A_s$，则类 $\Gamma$ 的每个模都能这样表示。更一般地，对类 $\Gamma$ 的每个模 $\mathfrak c$，满足条件
+\[
+ \Cl\mathfrak a_1=A_1,
+ \quad
+ \Cl\mathfrak a_2=A_2,
+ \quad\ldots\quad
+ \Cl\mathfrak a_s=A_s;
+ \qquad
+ [\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_s]=\mathfrak c
+\]
+的、每组含 $s$ 个模 $\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_s$ 的系统数目都相同。以
+\[
+ \bar\gamma(\Gamma;A_1,A_2,\ldots,A_s),
+\]
+表示这一数目；它是类 $\Gamma,A_1,\ldots,A_s$ 的函数，并且关于 $A_1,\ldots,A_s$ 对称。因此，类 $\Gamma$ 的一个模 $\mathfrak c$ 能否表示为分别属于类 $A_1,\ldots,A_s$ 的 $s$ 个模 $\mathfrak a_1,\ldots,\mathfrak a_s$ 的最小公倍数，与 $\bar\gamma(\Gamma;A_1,\ldots,A_s)>0$ 是否成立是同一个问题。对于每个给定情形，当然可以通过有限次试验作出判定。问题在于，能否建立一般而清晰的关系，使类 $\Gamma,A_1,\ldots,A_s$ 之间存在这些关系，恰好成为函数 $\bar\gamma(\Gamma;A_1,\ldots,A_s)$ 不为零的充要条件。
+
+首先可以看出，只有当 $\Gamma$ 可被类 $A_1,\ldots,A_s$ 中的每一个整除时，$\bar\gamma(\Gamma;A_1,\ldots,A_s)$ 才可能不为零。因此，若把类 $A_1,\ldots,A_s$ 视为给定，它们的最小公倍数 $\Gamma'=[A_1,\ldots,A_s]$ 在某种意义上是使 $\bar\gamma(\Gamma;A_1,\ldots,A_s)>0$ 的那些类 $\Gamma$ 中的最小者：第一，$\bar\gamma(\Gamma';A_1,\ldots,A_s)>0$，因为 $\Gamma'$ 的主模是 $A_1,\ldots,A_s$ 各自主模的最小公倍数；第二，每个满足 $\bar\gamma(\Gamma;A_1,\ldots,A_s)>0$ 的类 $\Gamma$ 都是 $\Gamma'$ 的倍数。进一步考察可知，所论类 $\Gamma$ 中还存在一个最大者，即其中有一个类——记为 $\Gamma''$——可被其余各类整除。稍后将给出类 $\Gamma''$ 的构成方式。
+
+考察诸模的最大公因子时，会得到完全类似的结果。以
+\[
+ \bar\delta(\Delta;A_1,\ldots,A_s)
+\]
+表示每组含 $s$ 个模 $\mathfrak a_1,\ldots,\mathfrak a_s$ 的系统数目，其中这些模分别取自类 $A_1,\ldots,A_s$，并以类 $\Delta$ 的一个给定模 $\mathfrak b$ 为最大公因子。若把类 $A_1,\ldots,A_s$ 视为给定，则使 $\bar\delta(\Delta;A_1,\ldots,A_s)>0$ 的全部类 $\Delta$ 位于一个最大者 $\Delta'$ 与一个最小者 $\Delta''$ 之间，因而
+\[
+ \bar\delta(\Delta';A_1,\ldots,A_s)>0,
+ \qquad
+ \bar\delta(\Delta'';A_1,\ldots,A_s)>0,
+\]
+并且所论种类的每个其他类都是 $\Delta'$ 的因子和 $\Delta''$ 的倍数。这里，$\Delta'$ 显然是类 $A_1,\ldots,A_s$ 的最大公因子。
+
+要得到类 $\Gamma''$、$\Delta''$，须按如下方式进行。设
+\[
+ A_i=\Cl(a_{i1}\mid a_{i2}\mid\cdots\mid a_{in})\qquad (i=1,2,\ldots,s).
+\]
+由类 $A_1,\ldots,A_s$ 的全部 $s\cdot n$ 个不变量
+\[
+ a_{11},\ldots,a_{1n},\ldots,a_{s1},\ldots,a_{sn}
+\]
+构造一个对角系统 $K$，并确定其类 $K$。这个类的阶数为 $s\cdot n$，且显然与类 $A_1,\ldots,A_s$ 的排列次序无关。$K$ 的前 $n$ 个不变量构成一个 $n$ 阶类的不变量系统；我们称此类为类 $A_1,\ldots,A_s$ 的“极限因子”，并以
+\[
+ (\!|A_1,\ldots,A_s|\!)
+\]
+表示。同样，$K$ 的后 $n$ 个不变量构成一个 $n$ 阶类的不变量系统。称这个类为类 $A_1,\ldots,A_s$ 的“极限倍数”，并以
+\[
+ [\!|A_1,\ldots,A_s|\!]
+\]
+表示。它正是上述使 $\bar\gamma(\Gamma;A_1,\ldots,A_s)>0$ 的类 $\Gamma$ 中的最大者；同样，$A_1,\ldots,A_s$ 的极限因子是使 $\bar\delta(\Delta;A_1,\ldots,A_s)>0$ 的类 $\Delta$ 中的最小者。不对函数 $\bar\gamma$ 和 $\bar\delta$ 作一般求值，也不难证明这一点。但现在又产生一个问题：反过来，对于每个位于 $[\!|A_1,\ldots,A_s|\!]$ 与 $[A_1,\ldots,A_s]$ 之间的类 $\Gamma$，以及每个位于 $(A_1,\ldots,A_s)$ 与 $(\!|A_1,\ldots,A_s|\!)$ 之间的类 $\Delta$，函数 $\bar\gamma(\Gamma;A_1,\ldots,A_s)$ 和 $\bar\delta(\Delta;A_1,\ldots,A_s)$ 是否也都 $>0$？只有深入研究函数 $\bar\gamma$ 与 $\bar\delta$，我才能判定这个问题；结果表明答案是肯定的。于是得到下述双重定理，它对于可交换元素群的理论尤其重要：
+
+\emph{V. a.} 类 $\Gamma$ 的一个模 $\mathfrak c$ 能够表示为分别属于类 $A_1,\ldots,A_s$ 的 $s$ 个模 $\mathfrak a_1,\ldots,\mathfrak a_s$ 的最小公倍数，其充要条件是 $\Gamma$ 位于类 $A_1,\ldots,A_s$ 的极限倍数与最小公倍数之间。
+
+\emph{b.} 类 $\Delta$ 的一个模 $\mathfrak b$ 能够表示为分别属于类 $A_1,\ldots,A_s$ 的 $s$ 个模 $\mathfrak a_1,\ldots,\mathfrak a_s$ 的最大公因子，其充要条件是 $\Delta$ 位于类 $A_1,\ldots,A_s$ 的最大公因子与极限因子之间。
+
+下文将通过对函数 $\bar\gamma$ 与 $\bar\delta$ 的研究，完整地证明这一定理。
+
+由第2节定理 XVI 得到关系
+\[
+\text{VI.}\qquad
+ \bar\gamma(\Gamma;A_1,\ldots,A_s)
+ =\prod_p \bar\gamma(\Gamma_p;(A_1)_p,\ldots,(A_s)_p),
+\]
+\[
+ \bar\delta(\Delta;A_1,\ldots,A_s)
+ =\prod_p \bar\delta(\Delta_p;(A_1)_p,\ldots,(A_s)_p).
+\]
+由此也容易看出，要证明定理 V，只须对初级类证明即可。
+
+\section*{§ 8. 用函数 $\psi$ 表示函数 $t$ 与 $v$。}
+
+现在进一步考察函数 $t(A\mid B)$ 与 $v(A\mid B)$，并先说明如何借助 $\psi$ 函数表示它们。这可以用不同方式做到。
+
+设 $A=\Cl(a_1\mid a_2\mid\cdots\mid a_n)$、$B=\Cl(b_1\mid b_2\mid\cdots\mid b_n)$，$\mathfrak a$ 是 $A$ 中任意一个模，最后设
+\begin{equation}
+ \mathfrak b_1,\mathfrak b_2,\ldots,\mathfrak b_{\psi(B)}
+\tag{1}
+\end{equation}
+为 $B$ 的全部模。模 $\mathfrak a$ 可被 $a_1\mathfrak e$ 整除（第2节定理 X）；因此，若 $\mathfrak a$ 可被 $\mathfrak b_k$ 整除，它也可被 $[a_1\mathfrak e,\mathfrak b_k]$ 整除，反之亦然。诸模
+\begin{equation}
+ [a_1\mathfrak e,\mathfrak b_1],
+ [a_1\mathfrak e,\mathfrak b_2],\ldots,
+ [a_1\mathfrak e,\mathfrak b_{\psi(B)}]
+\tag{2}
+\end{equation}
+全都属于类 $[a_1E,B]$（第2节定理 XI）；简单考察可知，$[a_1E,B]$ 的每个模在序列 (2) 中出现的次数相同，即出现
+\[
+ {\psi(B)\over\psi([a_1E,B])}
+\]
+次。由于 $\mathfrak a$ 可被类 $[a_1E,B]$ 的 $t(A\mid [a_1E,B])$ 个模整除，便得到定理：
+
+\emph{I.} 若 $a_1$ 是类 $A$ 的第一个不变量，则
+\[
+ t(A\mid B)={\psi(B)\over\psi([a_1E,B])}\cdot t(A\mid [a_1E,B]).
+\]
+此外还有如下定理：
+
+\emph{II.} 若类
+\[
+ A=\Cl(a_1\mid a_2\mid\cdots\mid a_n)
+ \quad\text{与}\quad
+ B=\Cl(b_1\mid b_2\mid\cdots\mid b_n)
+\]
+具有相同的第一个不变量 $a_1=b_1$，并置
+\[
+ A'=\Cl(a_2\mid\cdots\mid a_n),
+ \qquad
+ B'=\Cl(b_2\mid\cdots\mid b_n)
+\]
+则
+\[
+ t(A\mid B)=t(A'\mid B').
+\]
+
+\emph{证明：}设 $A$ 是类 $A$ 的主系统，$\alpha$ 是它的第一行，$\Md A=\mathfrak a$；设 $\mathfrak a'$ 是 $A'$ 的主模，而 $\mathfrak b=\Md B$ 是 $\mathfrak a$ 在类 $B$ 中的任意一个因子。若
+\[
+ B=\begin{pmatrix}
+ b_{11}&\cdots&b_{1n}\\
+ \vdots&&\vdots\\
+ b_{n1}&\cdots&b_{nn}
+ \end{pmatrix}
+\]
+并以 $\beta_1,\beta_2,\ldots,\beta_n$ 表示 $B$ 的各行，则首先有 $\mathfrak b=\Md(\beta_1,\ldots,\beta_n)$；又因为 $\mathfrak a$ 可被 $\mathfrak b$ 整除，因而行 $\alpha$ 属于模 $\mathfrak b$，所以
+\[
+ \mathfrak b=\Md(\alpha,\beta_1,\ldots,\beta_n).
+\]
+由 $\Cl B=B$、$a_1=b_1$ 可知，元素 $b_{i1}$ 全都可被 $a_1$ 整除。现在置 $b_{i1}=m_i a_1$（$i=1,\ldots,n$）、$\beta_i-m_i\alpha=\gamma_i$，便有
+\[
+ \mathfrak b=\Md(\alpha,\gamma_1,\ldots,\gamma_n).
+\]
+$\gamma_i$ 的第一个元素 $=0$；以 $\gamma_i'$ 表示删去这个零后剩下的由 $n-1$ 个元素组成的行，则 $\mathfrak b'=\Md(\gamma_1',\ldots,\gamma_n')$ 是一个 $n-1$ 阶模。若
+\begin{equation}
+ B'=\begin{pmatrix}
+ b_{11}'&\cdots&b_{1,n-1}'\\
+ \vdots&&\vdots\\
+ b_{n-1,1}'&\cdots&b_{n-1,n-1}'
+ \end{pmatrix}
+\tag{3}
+\end{equation}
+是这个模的任意一个方形基，则
+\begin{equation}
+ \bar B=\begin{pmatrix}
+ a_1&0&\cdots&0\\
+ 0&b_{11}'&\cdots&b_{1,n-1}'\\
+ \vdots&\vdots&&\vdots\\
+ 0&b_{n-1,1}'&\cdots&b_{n-1,n-1}'
+ \end{pmatrix}
+\tag{4}
+\end{equation}
+是 $\mathfrak b$ 的一个基。由 $\Cl\bar B=B$ 容易推出 $\Cl\mathfrak b'=\Cl B'=B'$；由 $\mathfrak a$ 可被 $\mathfrak b$ 整除，又可知 $\mathfrak a'$ 可被 $\mathfrak b'$ 整除。反过来，容易看出如下事实：若有由 (3)、(4) 表示的两个方形系统 $B'$、$\bar B$，且 $\Md B'=\mathfrak b'$ 是 $\mathfrak a'$ 的因子、$\Cl B'=B'$，则 $\Md\bar B=\mathfrak b$ 是 $\mathfrak a$ 的因子，且 $\Cl\bar B=B$。最后还可看出，按上述方式，模 $\mathfrak b'$ 由模 $\mathfrak b$ 唯一确定，模 $\mathfrak b$ 也由模 $\mathfrak b'$ 唯一确定。因此，$\mathfrak a$ 在类 $B$ 中的因子数与 $\mathfrak a'$ 在类 $B'$ 中的因子数相同，即
+\[
+ t(A\mid B)=t(A'\mid B').
+\]
+
+现在设 $A=\Cl(a_1\mid a_2\mid\cdots\mid a_n)$ 可被 $B=\Cl(b_1\mid b_2\mid\cdots\mid b_n)$ 整除，并置
+\begin{equation}
+\left\{
+\begin{aligned}
+ \Cl(a_{i+1}\mid a_{i+2}\mid\cdots\mid a_n)&=A_i,\\
+ \Cl([a_i,b_{i+1}]\mid[a_i,b_{i+2}]\mid\cdots\mid[a_i,b_n])&=B_i,\\
+ \Cl([a_{i+1},b_{i+1}]\mid[a_{i+1},b_{i+2}]\mid\cdots\mid[a_{i+1},b_n])&=\bar B_i,
+\end{aligned}
+\right.
+\quad (i=0,1,\ldots,n-1)
+\tag{5}
+\end{equation}
+于是
+\[
+ \bar B_i=[a_{i+1}E,B_i]
+\]
+故由定理 I，
+\[
+ t(A_i\mid B_i)={\psi(B_i)\over\psi(\bar B_i)}\,t(A_i\mid\bar B_i),
+\]
+此外，$[a_{i+1},b_{i+1}]=a_{i+1}$，由此按定理 II，
+\[
+ t(A_i\mid\bar B_i)=t(A_{i+1}\mid B_{i+1})
+\]
+最后考虑到 $t(A_{n-1}\mid B_{n-1})=1$，便得到公式
+\[
+\text{III.}\qquad
+ t(A\mid B)=
+ {\psi(B)\psi(B_1)\cdots\psi(B_{n-2})
+ \over
+ \psi(\bar B)\psi(\bar B_1)\cdots\psi(\bar B_{n-2})}.
+\]
+应用与定理 I、II 构成对偶类比的两个定理，也可把函数 $v(A\mid B)$ 表示为 $\psi$ 函数之积的商。不过，利用第7节公式 I 与刚刚得到的函数 $t(A\mid B)$ 的公式，也能达到同一目的。于是得到
+\[
+\text{IV.}\qquad
+ v(A\mid B)=
+ {\psi(A)\psi(B_1)\cdots\psi(B_{n-2})
+ \over
+ \psi(\bar B)\psi(\bar B_1)\cdots\psi(\bar B_{n-2})}.
+\]
+函数 $t(A\mid B)$ 与 $v(A\mid B)$ 的进一步计算可限于初级类，但要到后文才进行。
+
+\section*{§ 9. 用 $t$ 函数表示函数 $\bar\gamma$，用 $v$ 函数表示函数 $\bar\delta$。}
+
+第8节已经说明如何用 $\psi$ 函数表示函数 $t$ 与 $v$；现在要说明如何借助函数 $t$ 与 $v$ 表示函数 $\bar\gamma$ 与 $\bar\delta$。
+
+
+% ---- input: 03_p033_057.tex
+% STZ-W03 zh-Hans production unit 03: source pages 33--57.
+% German authority: moduln_body_de_p033-057.tex; English is auxiliary only.
+
+设 $A_1,\ldots,A_s,\Gamma,\Delta$ 为任意 $n$ 次类，并设
+\[
+ \mathfrak a^{(i)}_1,\mathfrak a^{(i)}_2,\ldots,
+ \mathfrak a^{(i)}_{\psi(A_i)}\qquad (i=1,2,\ldots,s)
+\]
+为 $A_i$ 的全部模。分别属于 $A_1,A_2,\ldots,A_s$ 的、每组由 $s$ 个模组成的系统
+\begin{equation}
+ \mathfrak a^{(1)}_{q_1},\mathfrak a^{(2)}_{q_2},\ldots,
+ \mathfrak a^{(s)}_{q_s},
+\tag{1}
+\end{equation}
+共有
+\[
+ \psi(A_1)\psi(A_2)\cdots\psi(A_s).
+\]
+个。在这些系统 (1) 中，使其最小公倍数
+\begin{equation}
+ [\mathfrak a^{(1)}_{q_1},\mathfrak a^{(2)}_{q_2},\ldots,
+ \mathfrak a^{(s)}_{q_s}]
+\tag{2}
+\end{equation}
+等于类 $\Theta$ 中某一指定模的系统数，由函数
+$\bar\gamma(\Theta;A_1,\ldots,A_s)$ 表示。因此，若 $\mathfrak c$ 是 $\Gamma$ 中任一模，则使 (2) 成为 $\mathfrak c$ 的、属于类 $\Theta$ 的某个因子的系统 (1) 的数目等于
+\[
+ t(\Gamma\mid\Theta)\bar\gamma(\Theta;A_1,\ldots,A_s).
+\]
+最后，为求出使 (2) 成为 $\mathfrak c$ 的某个因子的全部系统 (1) 的数目，只须作和
+\[
+ \sum_{\Theta}t(\Gamma\mid\Theta)\bar\gamma(\Theta;A_1,\ldots,A_s)
+\]
+其中 $\Theta$ 遍历所有 $n$ 次类。但应注意，模 (2) 成为 $\mathfrak c$ 的因子，当且仅当系统 (1) 的每一个模都是 $\mathfrak c$ 的因子。因此，刚才所算的数目也由表达式
+\[
+ t(\Gamma\mid A_1)t(\Gamma\mid A_2)\cdots t(\Gamma\mid A_s)
+\]
+表示。于是得到关系
+\[
+\text{I.}\qquad
+ \sum_{\Theta}t(\Gamma\mid\Theta)\bar\gamma(\Theta;A_1,\ldots,A_s)
+ =t(\Gamma\mid A_1)t(\Gamma\mid A_2)\cdots t(\Gamma\mid A_s).
+\]
+此关系对类的每一个系统 $\Gamma,A_1,\ldots,A_s$ 都成立，并已足以完全定义函数 $\bar\gamma$。
+
+先由 I 可知：若 $\Gamma$ 不是每个类 $A_1,\ldots,A_s$ 的倍数，则 $\bar\gamma(\Gamma;A_1,\ldots,A_s)$ 消失。因为在这种情形下，I 右端的乘积为零。现在假定对于 $\Gamma$ 本身以外的所有 $\Gamma$ 的因子，此断言均已证明；于是，对每个不同于 $\Gamma$ 的 $\Theta$，求和号下乘积中都有一个因子消失，而 $t(\Gamma\mid\Gamma)=1$。故得
+\[
+ \bar\gamma(\Gamma;A_1,\ldots,A_s)=0.
+\]
+由此，对每个类 $\Gamma$，关系 I 均可写成
+\begin{equation}
+ \sum_{\substack{(\Theta,\Gamma)=\Theta\\(\Theta,\Gamma')=\Gamma'}}
+ t(\Gamma\mid\Theta)\bar\gamma(\Theta;A_1,\ldots,A_s)
+ =t(\Gamma\mid A_1)\cdots t(\Gamma\mid A_s),
+\tag{3}
+\end{equation}
+其中 $\Gamma'$ 表示类 $A_1,\ldots,A_s$ 的最小公倍数，求和遍及位于 $\Gamma$ 与 $\Gamma'$ 之间（包括两端）的所有类 $\Theta$。因此，当 $\Gamma=\Gamma'$ 时，简单地得到
+\[
+ \bar\gamma(\Gamma';A_1,\ldots,A_s)=t(\Gamma'\mid A_1)\cdots t(\Gamma'\mid A_s),
+\]
+若 $\Gamma$ 是 $\Gamma'$ 的倍数却不同于 $\Gamma'$，则在计算 $\bar\gamma(\Gamma;A_1,\ldots,A_s)$ 之前，设想已经算出有限多个表达式 $\bar\gamma(\Theta;A_1,\ldots,A_s)$；其中 $\Theta$ 位于 $\Gamma$ 与 $\Gamma'$ 之间并且不同于 $\Gamma$。于是由 (3) 得
+\[
+\text{Ia.}\quad
+ \bar\gamma(\Gamma;A_1,\ldots,A_s)
+ =t(\Gamma\mid A_1)\cdots t(\Gamma\mid A_s)
+ -\sum_{\substack{(\Theta,\Gamma)=\Theta\\(\Theta,\Gamma')=\Gamma'\\\Theta\ne\Gamma}}
+ t(\Gamma\mid\Theta)\bar\gamma(\Theta;A_1,\ldots,A_s),
+\]
+而右端只含已知量。
+
+同理，若令
+\[
+ \Delta'=(A_1,\ldots,A_s)
+\]
+则对 $\bar\delta$ 有
+\[
+\text{II.}\qquad
+ \sum_{\Theta}v(\Theta\mid\Delta)\bar\delta(\Theta;A_1,\ldots,A_s)
+ =v(A_1\mid\Delta)\cdots v(A_s\mid\Delta),
+\]
+\[
+\text{IIa.}\quad
+ \bar\delta(\Delta;A_1,\ldots,A_s)=v(A_1\mid\Delta)\cdots v(A_s\mid\Delta)
+ -\sum_{\substack{(\Theta,\Delta)=\Delta\\(\Theta,\Delta')=\Theta\\\Theta\ne\Delta}}
+ v(\Theta\mid\Delta)\bar\delta(\Theta;A_1,\ldots,A_s).
+\]
+递推公式 Ia、IIa 表明，函数 $\bar\gamma$ 和 $\bar\delta$ 可由 $t$ 函数或 $v$ 函数经加、减、乘运算组成。但这种表示远比用 $\psi$ 函数表示 $t$ 与 $v$ 复杂。在后一种表示中，所用 $\psi$ 函数的数目受所考察各类的次数 $n$ 限制；而在表示 $\bar\gamma(\Gamma;A_1,\ldots,A_s)$、$\bar\delta(\Delta;A_1,\ldots,A_s)$ 时，所用 $t$ 函数和 $v$ 函数的数目虽在每一具体情形下有限，却即使在次数 $n$ 和数目 $s$ 已给定时也没有统一的上界。此外，公式中的减法使判断 $\bar\gamma$ 函数和 $\bar\delta$ 函数是否消失变得很困难。所幸这些困难可以消除：我们能够把已得的 $\bar\gamma$ 与 $\bar\delta$ 的表达式改写成若干函数的乘积，从而更容易总览其性质。
+
+\section*{§ 10. 预备考察。}
+
+1. 从现在起，我们只考察素类。这样的类
+\[
+ A=\Cl(p^{r_1}\mid p^{r_2}\mid\cdots\mid p^{r_n})
+\]
+由指数系统
+\begin{equation}
+ r_1,r_2,\ldots,r_n
+\tag{1}
+\end{equation}
+和素数 $p$ 完全确定。若只给出指数系统 (1)，我们所面对的就是一个所谓“半确定”的素类。下文中的小写希腊字母始终表示半确定素类。若 $\alpha$ 是这样的类，且 (1) 是它的指数系统，我们也写作
+\[
+ \alpha=\Cl(r_1\mid r_2\mid\cdots\mid r_n).
+\]
+若如 § 6 中那样
+\[
+\begin{gathered}
+ r_1=\cdots=r_{s_1}=e_1,
+ \\
+ r_{s_1+1}=\cdots=r_{s_1+s_2}=e_2,
+ \qquad \ldots,\qquad
+ r_{n-s_k+1}=\cdots=r_n=e_k,\
+ e_1<e_2<\cdots<e_k,
+\end{gathered}
+\]
+则由 § 6, III; a, b 得
+\begin{align}
+\psi(\alpha)
+&=p^{\sum_{i>h}s_i s_h(e_i-e_h)}
+ {\vartheta(p;n)\over \vartheta(p;s_1)\vartheta(p;s_2)\cdots\vartheta(p;s_k)} \notag\\
+&=p^{\sum_{i>h}s_i s_h(e_i-e_h-1)}
+ g(p;n,s_1)g(p;n-s_1,s_2)\cdots
+ g(p;n-s_1-\cdots-s_{k-2},s_{k-1})
+\tag{2}
+\end{align}
+作为不定素数 $p$ 的整式。
+
+同时考察若干类 $\alpha,\beta,\ldots$ 时，总假定其中的不定素数 $p$ 相同。于是，诸如“$\alpha$ 可被 $\beta$ 整除”等说法的含义便很清楚。设有 $s$ 个类
+\[
+ \alpha_i=\Cl(a_{i1}\mid a_{i2}\mid\cdots\mid a_{in})\qquad (i=1,\ldots,s),
+\]
+并设
+\[
+ \gamma'=[\alpha_1,\ldots,\alpha_s]=\Cl(c'_1\mid\cdots\mid c'_n)
+\]
+为它们的最小公倍数，
+\[
+ \delta'=(\alpha_1,\ldots,\alpha_s)=\Cl(d'_1\mid\cdots\mid d'_n)
+\]
+为它们的最大公因数，则 $c'_k$ 是数 $a_{1k},\ldots,a_{sk}$ 中最大的一个，$d'_k$ 是其中最小的一个。此外，由 § 7 中给出的定义容易看出，如何求得类 $\alpha_1,\ldots,\alpha_s$ 的极限倍数
+\[
+ \gamma''=[|\alpha_1,\ldots,\alpha_s|]
+\]
+与极限因子
+\[
+ \delta''=(|\alpha_1,\ldots,\alpha_s|)
+\]
+把 $\alpha_1,\ldots,\alpha_s$ 的 $ns$ 个指数按大小排列成一个处处不减的序列。若 $d''_1,\ldots,d''_n$ 是最小的 $n$ 个，$c''_1,\ldots,c''_n$ 是最大的 $n$ 个，则
+\[
+ \gamma''=\Cl(c''_1\mid\cdots\mid c''_n),\qquad
+ \delta''=\Cl(d''_1\mid\cdots\mid d''_n).
+\]
+我们以不等式 $\alpha\ge\beta$ 或 $\beta\le\alpha$ 表示 $\alpha$ 可被 $\beta$ 整除；记号 $\alpha>\beta$、$\beta<\alpha$ 则排除两类 $\alpha$ 与 $\beta$ 相等的情形。
+
+若不等式 $\alpha\ge\beta$ 不成立，则 $t(\alpha\mid\beta)$ 和 $v(\alpha\mid\beta)$ 恒等消失，即对每个 $p$ 均为零。否则，$t(\alpha\mid\beta)$ 和 $v(\alpha\mid\beta)$ 的含义由 § 8, III, IV 的公式给出，正如函数 $\bar\gamma(\gamma;\alpha_1,\ldots,\alpha_s)$、$\bar\delta(\delta;\alpha_1,\ldots,\alpha_s)$ 的含义由 § 9, Ia, IIa 的公式给出一样。容易看出，所有这些函数都是 $p$ 的整式。若把 $p$ 看作实数域内可任意变化的量，表示会更为直观。为在记号上体现这一点，我们用字母 $x$ 代替 $p$。
+
+2. 于是现在有
+\[
+\begin{aligned}
+ \psi(\alpha)
+ &=x^{\sum_{i>h}s_i s_h(e_i-e_h)}
+ {\vartheta(x;n)\over \vartheta(x;s_1)\cdots\vartheta(x;s_k)}\\
+ &=x^{\sum_{i>h}s_i s_h(e_i-e_h-1)}\\
+ &\qquad{}\cdot
+ g(x;n,s_1)\cdots g(x;n-s_1-\cdots-s_{k-2},s_{k-1}),
+\end{aligned}
+\]
+其中 $s_1,\ldots,s_k,e_1,\ldots,e_k$ 仍具有先前的含义。因此，若 $\alpha$ 的指数没有给出具体数值，为了组成表达式 $\psi(\alpha)$，还必须知道数 $s_1,\ldots,s_k$；换言之，还须说明任意两个相邻指数是否相等。对于函数 $t$ 与 $v$，不便之处更甚，而 $\bar\gamma$ 与 $\bar\delta$ 的处理更会因此变得全然难以总览。可用另一些量来替代指数，从而消除这些困难；下面把这些量以“指标”之名引入考察。
+
+我们把一个类 $\alpha$ 的“指标序列”定义为整数的无限序列
+\[
+ a_1,a_2,a_3,\ldots,
+\]
+其第 $h$ 项 $a_h$ 表示 $\alpha$ 的指数中小于 $h$ 的个数。例如，类
+\[
+ \Cl(2\mid3\mid3\mid5\mid8),\qquad \Cl(0\mid4\mid7)
+\]
+所对应的序列分别为
+\[
+ 0,0,1,3,3,4,4,4,5,5,5,\ldots;
+ \qquad
+ 1,1,1,1,2,2,2,3,3,\ldots.
+\]
+下列命题显然成立：
+
+1) 一个 $n$ 次类的指标序列，是一个由非负整数构成的、永不递减并最终升至 $n$ 的无限序列。
+
+2) 反过来，每个具有 1) 中所述性质的序列，都是某个 $n$ 次类 $\alpha$ 的指标序列。
+
+3) 依定义，$\alpha$ 的第 $h$ 个指标给出小于 $h$ 的指数个数。
+
+4) 反过来，$\alpha$ 的第 $h$ 个指数给出满足 $\le h$ 的指标个数。
+
+还可设想把类的指标序列 $a_1,a_2,\ldots$ 向负方向延伸；这时应置 $a_0=0$、$a_{-1}=0$、$a_{-2}=0,\ldots$。
+
+在命题 1) 至 4) 之后，再补充下列同样易证的命题。
+
+5) 若 $\alpha$ 与 $\beta$ 是 $n$ 次类，$a_h$ 是 $\alpha$ 的指标，$b_h$ 是 $\beta$ 的指标，则不等式 $\alpha\ge\beta$ 成立，当且仅当对每个 $h$ 都有 $a_h\le b_h$。
+
+现在设 $\alpha_1,\alpha_2,\ldots,\alpha_s$ 为 $n$ 次类，并令
+\[
+ [\alpha_1,\alpha_2,\ldots,\alpha_s]=\gamma',\quad
+ (\alpha_1,\alpha_2,\ldots,\alpha_s)=\delta',
+\]
+\[
+ [|\alpha_1,\alpha_2,\ldots,\alpha_s|]=\gamma'',\quad
+ (|\alpha_1,\alpha_2,\ldots,\alpha_s|)=\delta''
+\]
+用 $a_h^{(i)}$ $(i=1,2,\ldots,s)$、$c'_h,d'_h,c''_h,d''_h$ 分别表示类 $\alpha_i$、$\gamma'$、$\delta'$、$\gamma''$、$\delta''$ 的指标。由 5) 得：
+
+6) $\alpha_1,\ldots,\alpha_s$ 的最小公倍数 $\gamma'$ 的第 $h$ 个指标 $c'_h$，等于 $\alpha_1,\ldots,\alpha_s$ 的第 $h$ 个指标 $a_h^{(1)},\ldots,a_h^{(s)}$ 中最小的一个；$\alpha_1,\ldots,\alpha_s$ 的最大公因数 $\delta'$ 的第 $h$ 个指标 $d'_h$，等于其中最大的一个。
+
+对于极限倍数和极限因子的指标序列，有下列命题：
+
+7) 类 $\alpha_1,\ldots,\alpha_s$ 的极限倍数 $\gamma''$ 的第 $h$ 个指标 $c''_h$，等于下列两数中较大的一个：
+\[
+ 0\quad\hbox{和}\quad n-\sum_{i=1}^s(n-a_h^{(i)})=\biggl(\sum_{i=1}^s a_h^{(i)}\biggr)-(s-1)n,
+\]
+它们的极限因子 $\delta''$ 的第 $h$ 个指标 $d''_h$，等于下列两数中较小的一个：
+\[
+ n\quad\hbox{和}\quad \sum_{i=1}^s a_h^{(i)}.
+\]
+这里 $a_h^{(i)}$ 表示 $\alpha_i$ 的指标。
+
+由 4) 容易得到：
+
+8) 类 $\alpha$ 的指标 $a_h$ 与指数 $\bar a_1,\ldots,\bar a_n$ 之间，除其他关系外，还有
+\begin{equation}
+ (1-n)\bar a_1+(3-n)\bar a_2+(5-n)\bar a_3+\cdots+(n-1)\bar a_n
+ =\sum_h a_h(n-a_h).
+\tag{3}
+\end{equation}
+无须指明求和应延伸到什么界限，因为只要令 $h$ 遍历所有整数，此关系无论如何都成立。
+
+3. § 6 引入了函数 $g(x;n,m)$，并对 $n$ 与 $m$ 的所有整数值作了定义。这里汇集一些以后要用到的有关公式和命题。
+\[
+\begin{array}{ll}
+1)&\displaystyle g(x;n,m)={ (1-x^n)(1-x^{n-1})\cdots(1-x^{n-m+1})\over(1-x)(1-x^2)\cdots(1-x^m)}\quad(m>0),\\[1.0ex]
+2)&g(x;n,0)=1,\\
+3)&g(x;n,m)=0\quad(m<0),\\
+4)&g(x;0,m)=0\quad(m\ne0),\qquad g(x;0,0)=1,\\
+5)&g(x;n,m)=g(x;n-1,m)+x^{n-m}g(x;n-1,m-1),\\
+6)&g(x;n,m)=g(x;n-1,m-1)+x^m g(x;n-1,m),\\
+7)&g(x;n,m)=x^{m(n-m)}g(1/x;n,m),\\
+8)&g(x;s,q)g(x;s-q,r)=g(x;s,r)g(x;s-r,q),\\
+9)&g(x;-n,m)=(-1)^m x^{-mn-{m(m-1)\over2}}g(x;n+m-1,m),\\
+10)&g(x;n,m)=g(x;n,n-m)\quad(n\ge0),\\[0.5ex]
+11)&\displaystyle g(1/x;n,m)={\vartheta(x;n)\over\vartheta(x;m)\vartheta(x;n-m)}\quad(n\ge m\ge0).
+\end{array}
+\]
+12) 在所有情形下，把 $g$ 展开成 $x$ 的幂时都只出现有限多个正幂和负幂，且各系数均为非负整数。
+
+13) 当 $n\ge0$ 时，$g(x;n,m)$ 是 $x$ 的整式；当 $n>0$、$m\ge0$ 时，它不恒等消失。
+
+\section*{§ 11. 用指标表示函数 $\psi(\alpha)$、$t(\alpha\mid\beta)$、$v(\alpha\mid\beta)$。}
+
+若类
+\[
+ \alpha=\Cl(\bar a_1\mid\bar a_2\mid\cdots\mid\bar a_n)
+\]
+的指标为 $a_h$，则 $a_h-a_{h-1}$ 表示等于 $h-1$ 的指数个数。考虑到 $\vartheta(x;0)=1$，由 § 6, III 得公式
+\begin{equation}
+ \psi(\alpha)=x^{(1-n)\bar a_1+(3-n)\bar a_2+\cdots+(n-1)\bar a_n}
+ {\vartheta(x;n)\over\prod_h\vartheta(x;a_h-a_{h-1})}.
+\tag{1}
+\end{equation}
+而由 § 10, 2, 8) 有
+\[
+ (1-n)\bar a_1+(3-n)\bar a_2+\cdots+(n-1)\bar a_n=\sum_h(n-a_h)a_h,
+\]
+并且
+\begin{align*}
+ {\vartheta(x;n)\over\prod_h\vartheta(x;a_h-a_{h-1})}
+ &=\prod_h {\vartheta(x;n-a_{h-1})\over\vartheta(x;n-a_h)\vartheta(x;a_h-a_{h-1})}\\
+ &=\prod_h g(1/x;n-a_{h-1},n-a_h)\\
+ &=\prod_h g(1/x;a_h,a_{h-1}).
+\end{align*}
+故考虑 § 10, 3, 7) 后，得到
+\begin{align*}
+\text{I.}\quad
+\psi(\alpha)&=x^{\sum_h(n-a_h)a_h}\prod_h g(1/x;n-a_{h-1},n-a_h)\\
+&=x^{\sum_h(n-a_h)a_h}\prod_h g(1/x;a_h,a_{h-1})\\
+&=x^{\sum_h(n-a_h)a_{h-1}}\prod_h g(x;n-a_{h-1},n-a_h)\\
+&=x^{\sum_h(n-a_h)a_{h-1}}\prod_h g(x;a_h,a_{h-1}).
+\end{align*}
+
+在类
+\[
+ \alpha=\Cl(a'_1\mid\cdots\mid a'_n),\qquad
+ \beta=\Cl(b'_1\mid\cdots\mid b'_n)=\beta_0
+\]
+中，若第一个可被第二个整除，则由 § 8, III 有
+\begin{equation}
+ t(\alpha\mid\beta)=
+ {\psi(\beta)\psi(\beta_1)\cdots\psi(\beta_{n-2})
+  \over
+  \psi(\bar\beta)\psi(\bar\beta_1)\cdots\psi(\bar\beta_{n-2})}
+ = {\psi(\beta)\psi(\beta_1)\cdots\psi(\beta_{n-1})
+  \over
+  \psi(\bar\beta)\psi(\bar\beta_1)\cdots\psi(\bar\beta_{n-1})}.
+\tag{2}
+\end{equation}
+这里，各类 $\bar\beta=\bar\beta_0,\beta_i,\bar\beta_i$ $(i=1,\ldots,n-1)$ 的含义由 § 8, (5) 给出。我们以
+\[
+ a_h,
+ \quad b_h=b_h^{(0)},\quad \bar b_h=\bar b_h^{(0)},
+ \quad b_h^{(i)},\quad \bar b_h^{(i)}\qquad(i=1,\ldots,n-1)
+\]
+表示类 $\alpha,\beta=\beta_0,\bar\beta=\bar\beta_0,\beta_i,\bar\beta_i$ 的指标。由于 $\beta_i$ 和 $\bar\beta_i$ $(i=0,\ldots,n-1)$ 的次数为 $n-i$，得到
+\begin{align}
+ t(\alpha\mid\beta)
+&=x^{\sum_h\sum_{i=0}^{n-1}\{(n-i-b_h^{(i)})b_h^{(i)}-(n-i-\bar b_h^{(i)})\bar b_h^{(i)}\}}
+ \prod_h\prod_{i=0}^{n-1}
+ {g(1/x;b_h^{(i)},b_{h-1}^{(i)})\over
+ g(1/x;\bar b_h^{(i)},\bar b_{h-1}^{(i)})}.
+\tag{3}
+\end{align}
+现在要改写刚得到的表达式，使其中只含 $\alpha$ 与 $\beta$ 的指标。
+
+当 $a_h<i$ 时，$\alpha$ 的指数小于 $h$；因此，由 § 8, (5) 可知
+\[
+ b_h^{(i)}=0,
+ \qquad \bar b_h^{(i)}=0.
+\]
+当 $a_h=i$ 时，有 $a'_i<h\le a'_{i+1}$，所以
+\[
+ \bar b_h^{(i)}=0,
+ \qquad b_h^{(i)}=b_h-i=b_h-a_h.
+\]
+当 $a_h>i$ 时，有 $a'_{i+1}<h$，故
+\[
+ b_h^{(i)}=\bar b_h^{(i)}=b_h-i.
+\]
+由此得
+\begin{equation}
+ \sum_h\sum_{i=0}^{n-1}\{(n-i-b_h^{(i)})b_h^{(i)}-(n-i-\bar b_h^{(i)})\bar b_h^{(i)}\}
+ =\sum_h(n-b_h)(b_h-a_h),
+\tag{4}
+\end{equation}
+以及
+\[
+\prod_{i=0}^{n-1}
+ {g(1/x;b_h^{(i)},b_{h-1}^{(i)})\over
+ g(1/x;\bar b_h^{(i)},\bar b_{h-1}^{(i)})}
+ =g(1/x;b_h-a_{h-1},b_{h-1}-a_{h-1}).
+\]
+因而得到
+\begin{align*}
+\text{II.}\quad
+ t(\alpha\mid\beta)
+ &=x^{\sum_h(n-b_h)(b_h-a_h)}
+ \prod_h g(1/x;b_h-a_{h-1},b_{h-1}-a_{h-1})\\
+ &=x^{\sum_h(n-b_h)(b_{h-1}-a_{h-1})}
+ \prod_h g(x;b_h-a_{h-1},b_{h-1}-a_{h-1})\\
+ &=x^{\sum_h(n-b_h)(b_h-a_h)}
+ \prod_h g(1/x;b_h-a_{h-1},b_h-b_{h-1})\\
+ &=x^{\sum_h(n-b_h)(b_{h-1}-a_{h-1})}
+ \prod_h g(x;b_h-a_{h-1},b_h-b_{h-1}).
+\end{align*}
+现在由 § 7, I 有
+\[
+ v(\alpha\mid\beta)={\psi(\alpha)\over\psi(\beta)}t(\alpha\mid\beta).
+\]
+但
+\[
+ {\psi(\alpha)\over\psi(\beta)}=
+ x^{\sum_h(n-a_h)a_h-\sum_h(n-b_h)b_h}
+ \prod_h {g(1/x;a_h,a_{h-1})\over g(1/x;b_h,b_{h-1})},
+\]
+而用公式 § 10, 3, 8), 11)，便化为
+\begin{align*}
+\text{III.}\quad
+ v(\alpha\mid\beta)&=x^{\sum_h(b_h-a_h)a_h}
+ \prod_h g(1/x;b_h-a_{h-1},b_h-a_h)\\
+ &=x^{\sum_h(b_h-a_h)a_{h-1}}
+ \prod_h g(x;b_h-a_{h-1},b_h-a_h)\\
+ &=x^{\sum_h(b_h-a_h)a_h}
+ \prod_h g(1/x;b_h-a_{h-1},a_h-a_{h-1})\\
+ &=x^{\sum_h(b_h-a_h)a_{h-1}}
+ \prod_h g(x;b_h-a_{h-1},a_h-a_{h-1}).
+\end{align*}
+所有这些表达式都是在 $\alpha\ge\beta$ 的假设下推出的。若这一假设不成立，则可选取 $h$，使 $b_{h-1}<a_{h-1}\le b_h$；此时 II 中的四个表达式恒等消失，III 中的四个表达式亦然。又因为在当前情形下确有 $t(\alpha\mid\beta)=0$、$v(\alpha\mid\beta)=0$，所以所给公式不受任何限制地成立。
+
+\section*{§ 12. 函数 $\psi$、$t$、$v$、$\bar\gamma$、$\bar\delta$ 的次数。}
+
+下文不再需要把不同次数的类并列考察，故现在约定：出现的所有类的次数均以 $n$ 表示。
+
+公式 § 11, I 表明，$\psi(\alpha)$ 是具有整数系数的 $x$ 的整式，其最高次幂的系数等于 1；若以 $a_h$ 表示 $\alpha$ 的指标，则 $\psi(\alpha)$ 的次数等于
+\begin{equation}
+ \sum_h(n-a_h)a_h
+\tag{1}
+\end{equation}
+若 $\beta$ 是 $\alpha$ 的因子，则由 § 11, II, III，$t(\alpha\mid\beta)$、$v(\alpha\mid\beta)$ 也是具有整数系数的 $x$ 的整式，并且它们的最高次幂系数同样等于 1。若以 $b_h$ 表示 $\beta$ 的指标，则函数 $t(\alpha\mid\beta)$、$v(\alpha\mid\beta)$ 的次数分别为
+\begin{equation}
+ \sum_h(n-b_h)(b_h-a_h),
+\tag{2}
+\end{equation}
+\begin{equation}
+ \sum_h(b_h-a_h)a_h.
+\tag{3}
+\end{equation}
+对于函数 $\bar\gamma(\gamma;\alpha_1,\ldots,\alpha_s)$、$\bar\delta(\delta;\alpha_1,\ldots,\alpha_s)$，由 § 9, IIa, IIIa 有关系
+\begin{equation}
+\left\{
+\begin{aligned}
+ \bar\gamma(\gamma;\alpha_1,\ldots,\alpha_s)
+ &=t(\gamma\mid\alpha_1)\cdots t(\gamma\mid\alpha_s)
+ -\sum_{\gamma'\le\mu<\gamma}t(\gamma\mid\mu)\bar\gamma(\mu;\alpha_1,\ldots,\alpha_s),\\
+ \bar\delta(\delta;\alpha_1,\ldots,\alpha_s)
+ &=v(\alpha_1\mid\delta)\cdots v(\alpha_s\mid\delta)
+ -\sum_{\delta'\ge\mu>\delta}v(\mu\mid\delta)\bar\delta(\mu;\alpha_1,\ldots,\alpha_s),
+\end{aligned}
+\right.
+\tag{4}
+\end{equation}
+其中 $\gamma'=[\alpha_1,\ldots,\alpha_s]$、$\delta'=(\alpha_1,\ldots,\alpha_s)$，求和应遍历满足求和号下所列条件的全部类 $\mu$。由 (4) 及函数 $t$、$v$ 的性质可知，$\bar\gamma$ 和 $\bar\delta$ 是具有整数系数的 $x$ 的整式；并且，当条件 $\gamma\ge\gamma'$ 不成立时 $\bar\gamma$ 消失，当条件 $\delta\le\delta'$ 不成立时 $\bar\delta$ 消失。
+
+先进一步研究 $\bar\delta$ 的次数，并假设 $\delta\le\delta'$。任何 $\bar\delta$ 函数的最高次幂系数都不可能为负，因为当 $x$ 取任一素数值时，该函数表示某个计数，因而不能为负。由 (4) 可知，$\bar\delta(\delta;\alpha_1,\ldots,
+\alpha_s)$ 的次数至多等于 $v(\alpha_1\mid\delta)\cdots v(\alpha_s\mid\delta)$ 的次数。若以 $a_h^{(i)}$、$d_h$ 分别表示 $\alpha_i$ $(i=1,
+\ldots,s)$、$\delta$ 的指标，此次数即
+\begin{equation}
+ \sum_{i=1}^s\sum_h(d_h-a_h^{(i)})a_h^{(i)}
+\tag{5}
+\end{equation}
+而且只可能出现以下两种情形：或者所有函数
+\begin{equation}
+ v(\mu\mid\delta)\bar\delta(\mu;\alpha_1,\ldots,\alpha_s)
+\tag{6}
+\end{equation}
+$(\delta'\ge\mu>\delta)$ 的次数都小于表达式 (5)，此时 $\bar\delta$ 达到上述最高可能次数，且最高次幂系数为 1；或者函数 (6) 中有一个达到次数 (5)，此时 $\bar\delta$ 的次数低于该表达式。
+
+我们将证明：函数 $\bar\delta(\delta;\alpha_1,
+\ldots,\alpha_s)$ 达到上述最高可能次数 (5)，当且仅当已经假设为 $\delta'$ 因子的类 $\delta$，是类 $\alpha_1,
+\ldots,\alpha_s$ 的极限因子 $\delta''$ 的倍数。为此，以 $m_h$ 表示可变类 $\mu$ 的指标，则
+\[
+ v(\mu\mid\delta)\bar\delta(\mu;\alpha_1,\ldots,\alpha_s)
+\]
+的次数的上界为
+\begin{align}
+&\sum_h(d_h-m_h)m_h+\sum_{i=1}^s\sum_h(m_h-a_h^{(i)})a_h^{(i)} \notag\\
+&\qquad =\sum_{i=1}^s\sum_h(d_h-a_h^{(i)})a_h^{(i)}
+ -\sum_h\biggl\{(d_h-m_h)\biggl(\sum_{i=1}^s a_h^{(i)}-m_h\biggr)\biggr\}.
+\tag{7}
+\end{align}
+此外，由 § 10, 2, 7) 及 5)，$\delta$ 是 $\delta''$ 的倍数，当且仅当对每个 $h$ 都有
+\begin{equation}
+ d_h\le\sum_{i=1}^s a_h^{(i)}
+\tag{8}
+\end{equation}
+若此不等式恒成立，则由 $\mu>\delta$ 可知，和式
+\begin{equation}
+ \sum_h\biggl\{(d_h-m_h)\biggl(\sum_{i=1}^s a_h^{(i)}-m_h\biggr)\biggr\}
+\tag{9}
+\end{equation}
+中没有一项为负。另一方面，其中至少有一项为正，因为已经排除 $\mu$ 与 $\delta$ 相等；所以至少对某个 $h$，差 $d_h-m_h$ 为正，从而
+\[
+ \biggl(\sum_{i=1}^s a_h^{(i)}\biggr)-m_h>0
+\]
+故在所考察的情形下，对每个 $\mu$，表达式 (7) 都小于表达式 (5)。
+
+反之，若条件 (8) 并非全部成立，令
+\[
+ [\delta,\delta'']=\mu',
+\]
+那么 $\mu'$ 的指标 $m'_h$ 等于 $\sum_{i=1}^s a_h^{(i)}$ 与 $d_h$ 两数中较小的一个；又因 $\delta'\ge\mu'>\delta''$，类 $\mu'$ 出现在所考察的类 $\mu$ 中。由 $m'_h\le\sum_{i=1}^s a_h^{(i)}$ 及刚才的证明可知，函数 $\bar\delta(\mu';\alpha_1,
+\ldots,\alpha_s)$ 的次数确实达到
+\[
+ \sum_{i=1}^s\sum_h(m'_h-a_h^{(i)})a_h^{(i)}
+\]
+函数
+\[
+ v(\mu'\mid\delta)\bar\delta(\mu';\alpha_1,\ldots,\alpha_s)
+\]
+的次数达到
+\[
+ \sum_{i=1}^s\sum_h(d_h-a_h^{(i)})a_h^{(i)}
+ -\sum_h\biggl\{(d_h-m'_h)\biggl(\sum_{i=1}^s a_h^{(i)}-m'_h\biggr)\biggr\}
+\]
+又因为对每个 $h$，乘积
+\[
+ (d_h-m'_h)\biggl(\sum_{i=1}^s a_h^{(i)}-m'_h\biggr)
+\]
+都消失，所以
+\[
+ v(\mu'\mid\delta)\bar\delta(\mu';\alpha_1,
+\ldots,\alpha_s)
+\]
+的次数等于
+\[
+ \sum_{i=1}^s\sum_h(d_h-a_h^{(i)})a_h^{(i)}.
+\]
+
+以完全类似的方式可得函数 $\bar\gamma(\gamma;\alpha_1,
+\ldots,\alpha_s)$ 的下列结果：若 $\gamma$ 是 $\gamma'=[\alpha_1,
+\ldots,\alpha_s]$ 的倍数，则 $\bar\gamma(\gamma;\alpha_1,
+\ldots,\alpha_s)$ 的次数至多为
+\begin{equation}
+ \sum_{i=1}^s\sum_h(n-a_h^{(i)})(a_h^{(i)}-c_h),
+\tag{10}
+\end{equation}
+其中 $c_h$ 表示 $\gamma$ 的指标。若 $\gamma$ 是 $\gamma''=[|\alpha_1,
+\ldots,\alpha_s|]$ 的因子，则函数达到此次数，且最高次幂系数为 1；在其他情形下，不达到这一最高可能次数。
+
+在函数 $\bar\gamma$ 和 $\bar\delta$ 达到上述最高可能次数的情形下，它们不恒等消失，故只要 $x$ 超过某个正数，函数便始终为正。后文将证明，这在 $x>1$ 时已经成立，因此这些函数在 $x$ 取任何素数值时都不消失。后文还将表明，在其余情形下——目前只证明了函数未达到该最高可能次数——函数 $\bar\gamma$ 和 $\bar\delta$ 恒等消失。
+
+这样便将完整证明 § 7, V 的定理。然而，要实现这一目标，仅考察函数 $\bar\gamma$ 与 $\bar\delta$ 的次数还不够；必须进一步研究它们的性质。我们先考察这样一些函数：以后将证明，$\bar\gamma$ 与 $\bar\delta$ 可由它们相乘，再添上一个仅为 $x$ 的幂的因子而得到；这正如函数 $\psi,t,v$ 可借助 $g$ 函数表示一样。
+
+\section*{§ 13. $\omega$ 函数。}
+
+1. 我们以
+\[
+ \omega(x\mid k\mid e\mid q_1,r_1;q_2,r_2;\ldots;q_s,r_s)
+\]
+表示和式
+\begin{equation}
+ \sum_m(-1)^m x^{{m(m-1)\over2}-km}
+ g(x;e,m)g(x;q_1-m,r_1)g(x;q_2-m,r_2)\cdots g(x;q_s-m,r_s).
+\tag{1}
+\end{equation}
+$x$ 称为 $\omega$ 函数的自变量，$k$ 为第一参数，$e$ 为第二参数；$q_1$ 与 $r_1$ 组成第一参数对，$q_2$ 与 $r_2$ 组成第二参数对，$\ldots$，$q_s$ 与 $r_s$ 组成第 $s$ 参数对。所有参数均取整数，求和遍历所有整数 $m$。若 $e\ge0$——在这里我们可以限于这种情形——则和式中只有有限项不为零。此时，$\omega$ 函数是 $x$ 的有理函数，仅在 $x=0$ 和 $x=\infty$ 时可能成为无穷大。
+
+若函数 (1) 没有负参数，并且
+\[
+ q_i\ge \begin{cases}e,\\ r_i,
+ \end{cases}\qquad(i=1,\ldots,s)
+\]
+则称它为一个“正规”$\omega$ 函数。在这种情形下，表达式
+\[
+ k+r_1+\cdots+r_s-e
+\]
+称为该 $\omega$ 函数的临界数；我们很快就会看到它的意义。
+
+2. 先考察不含参数对的 $\omega$ 函数
+\[
+ \omega(x\mid k\mid e)=\sum_m(-1)^m x^{{m(m-1)\over2}-km}g(x;e,m).
+\]
+有
+\begin{equation}
+ \omega(x\mid k\mid0)=1
+\tag{2}
+\end{equation}
+而当 $e>0$ 时，由
+\[
+ g(x;e,m)=g(x;e-1,m-1)+x^m g(x;e-1,m)
+\]
+得到公式
+\begin{align}
+\omega(x\mid k\mid e)
+&=\sum_m(-1)^m x^{{m(m-1)\over2}-km}g(x;e-1,m-1)\notag\\
+&\quad+\sum_m(-1)^m x^{{m(m-1)\over2}-(k-1)m}g(x;e-1,m).
+\tag{3}
+\end{align}
+又因为
+\[
+ {m(m-1)\over2}-km={(m-1)(m-2)\over2}-(k-1)(m-1)-k,
+\]
+从而
+\begin{align*}
+&\sum_m(-1)^m x^{{m(m-1)\over2}-km}g(x;e-1,m-1)\\
+&\quad=-x^{-k}\sum_m(-1)^{m-1}x^{{(m-1)(m-2)\over2}-(k-1)(m-1)}g(x;e-1,m-1)\\
+&\quad=-x^{-k}\sum_m(-1)^m x^{{m(m-1)\over2}-(k-1)m}g(x;e-1,m),
+\end{align*}
+故由 (3) 得
+\begin{equation}
+ \omega(x\mid k\mid e)=(1-x^{-k})\omega(x\mid k-1\mid e-1)
+\tag{4}
+\end{equation}
+再考虑 (2)，进而得到
+\begin{equation}
+ \omega(x\mid k\mid e)=(1-x^{-k})(1-x^{-k+1})\cdots(1-x^{-k+e-1}).
+\tag{5}
+\end{equation}
+现在设所考察的 $\omega$ 函数是正规的，即
+\[
+ k\ge0,
+ \qquad e\ge0.
+\]
+那么 $k-e$ 是其临界数；由 (5) 可见，当临界数为负时，函数恒等消失；否则，对每个 $x>1$，函数均取正的非零值。
+
+3. 对于含有 $s$ 个参数对的 $\omega$ 函数，先只假定其第二参数 $e$ 非负。应用关系
+\[
+ g(x;q_s-m,r_s)=g(x;q_s-1-m,r_s-1)+x^{r_s}g(x;q_s-1-m,r_s)
+\]
+可得公式
+\begin{align}
+&\omega(x\mid k\mid e\mid q_1,r_1;\ldots;q_s,r_s)\notag\\
+&\quad=x^{r_s}\omega(x\mid k\mid e\mid q_1,r_1;\ldots;q_{s-1},r_{s-1};q_s-1,r_s)\notag\\
+&\qquad+\omega(x\mid k\mid e\mid q_1,r_1;\ldots;q_{s-1},r_{s-1};q_s-1,r_s-1),
+\tag{6}
+\end{align}
+并由此更一般地得到
+\begin{align}
+&\omega(x\mid k\mid e\mid q_1,r_1;\ldots;q_s,r_s)\notag\\
+&\quad=\sum_{l=0}^t C'_l\,
+ \omega(x\mid k\mid e\mid q_1,r_1;\ldots;q_{s-1},r_{s-1};q_s-t,r_s-l),
+\tag{7}
+\end{align}
+其中 $t$ 表示任一非负整数。容易通过归纳求得系数 $C'_l$ 为
+\[
+ x^{l(r_s-t)}g(x;t,l),
+\]
+我们所要用到的是：对每个正的 $x$，该系数本身为正。
+
+4. 考察特殊情形 $q_s=e$，并假定 $e\ge0$。由
+\[
+ g(x;e,m)g(x;e-m,r_s)=g(x;e,r_s)g(x;e-r_s,m)
+\]
+得到
+\begin{align}
+&\omega(x\mid k\mid e\mid q_1,r_1;\ldots;q_{s-1},r_{s-1};e,r_s)\notag\\
+&\quad=g(x;e,r_s)\omega(x\mid k\mid e-r_s\mid q_1,r_1;\ldots;q_{s-1},r_{s-1}).
+\tag{8}
+\end{align}
+右端的 $\omega$ 函数少含一个参数对。当 $r_s<0$ 或 $r_s>e$ 时，因子 $g(x;e,r_s)$ 消失；否则，它对正的 $x$ 取正值。
+
+5. 现在设
+\[
+ \omega(x\mid k\mid e\mid q_1,r_1;\ldots;q_s,r_s)
+\]
+为正规 $\omega$ 函数。于是 $q_s-e\ge0$；在公式 (7) 中取 $t=q_s-e$，继而应用公式 (8)，得到
+\begin{align}
+&\omega(x\mid k\mid e\mid q_1,r_1;\ldots;q_s,r_s)\notag\\
+&\quad=\sum_{l=0}^{q_s-e}C'_l g(x;e,r_s-l)\,
+ \omega(x\mid k\mid e-r_s+l\mid q_1,r_1;\ldots;q_{s-1},r_{s-1}).
+\tag{9}
+\end{align}
+令 $r_s-l=h$，于是
+\begin{align}
+&\omega(x\mid k\mid e\mid q_1,r_1;\ldots;q_s,r_s)\notag\\
+&=\sum_{\substack{r_s+e-q_s\le h\le r_s\\0\le h\le e}}
+ C'_{r_s-h}g(x;e,h)\omega(x\mid k\mid e-h\mid q_1,r_1;\ldots;q_{s-1},r_{s-1})\notag\\
+&=\sum_{\substack{r_s+e-q_s\le h\le r_s\\0\le h\le e}}
+ C_h\,\omega(x\mid k\mid e-h\mid q_1,r_1;\ldots;q_{s-1},r_{s-1}).
+\tag{10}
+\end{align}
+求和遍及满足条件
+\[
+ \max(0,r_s+e-q_s)\le h\le \min(e,r_s)
+\]
+的所有 $h$；各系数 $C$ 对每个正的 $x$ 均取正值。(10) 右端的 $\omega$ 函数都是正规的，并且只含 $s-1$ 个参数对。由此可知，每个正规 $\omega$ 函数都能线性且齐次地表示成不含参数对的正规 $\omega$ 函数，并使全部系数对正的 $x$ 均为正。
+
+所考察 $\omega$ 函数的临界数为
+\[
+ k+r_1+\cdots+r_s-e,
+\]
+而函数
+\[
+ \omega(x\mid k\mid e-h\mid q_1,r_1;\ldots;q_{s-1},r_{s-1})
+\]
+的临界数为
+\[
+ k+r_1+\cdots+r_{s-1}+h-e,
+\]
+对于所涉及的所有 $h$ 值，该数均满足
+\[
+ \le k+r_1+\cdots+r_s-e
+\]
+由此可知，临界数为负的正规 $\omega$ 函数，可以线性且齐次地表示成同类的不含参数对的 $\omega$ 函数，因而恒等消失。
+
+现在假定临界数
+\[
+ k+r_1+\cdots+r_s-e\ge0
+\]
+在 (10) 右端，临界数为负的 $\omega$ 函数消失；但至少还剩下一个临界数非负的 $\omega$ 函数，即令 $h$ 等于 $e$ 与 $r_s$ 中较小者所得的函数。因此，在此情形下，给定的 $\omega$ 函数可以线性且齐次地表示成临界数非负且不含参数对的正规 $\omega$ 函数，而且该表达式中至少确实出现一个这样的函数。又因为出现的系数对正的 $x$ 本身为正，而当 $x>1$ 时各 $\omega$ 函数为正，所以 $\omega(x\mid k\mid e\mid q_1,r_1;\ldots;q_s,r_s)$ 对 $x>1$ 也取正值。
+
+由此得到如下重要结果：
+
+I. 临界数 $<0$ 的正规 $\omega$ 函数恒等消失。
+
+II. 临界数 $\ge0$ 的正规 $\omega$ 函数对 $x>1$ 取正值。
+
+\section*{§ 14. 函数 $\bar t$ 与 $\bar v$。}
+
+当 $e>0$ 时，有
+\begin{equation}
+ 0=\omega(x\mid0\mid e)=\sum_m(-1)^m x^{m(m-1)/2}g(x;e,m).
+\tag{1}
+\end{equation}
+因此，若整数 $a,b,c$ 满足条件
+\begin{equation}
+ 0\le c\le a<b
+\tag{2}
+\end{equation}
+则在等式 (1) 中以 $b-a$ 代替 $e$、以 $b-m$ 代替 $m$，它便化为
+\[
+ \sum_m(-1)^{b-m}x^{(b-m)(b-m-1)/2}g(x;b-a,b-m)=0,
+\]
+再乘以
+\[
+ x^{c(b-a)}g(x;b-c,a-c)
+\]
+并利用恒等式
+\begin{align*}
+ g(x;b-a,b-m)g(x;b-c,a-c)
+ &=g(x;m-c,a-c)g(x;b-c,b-m)\\
+ &=g(x;m-c,m-a)g(x;b-c,b-m)
+\end{align*}
+便得到关系
+\begin{equation}
+ \sum_m(-1)^{b-m}x^{(b-m)(b-m-1)/2+c(b-a)}
+ g(x;m-c,m-a)g(x;b-c,b-m)=0.
+\tag{3}
+\end{equation}
+现在设 $\alpha$ 与 $\beta$ 为两个类，其指标分别记为 $a_h,b_h$。那么，对每个 $h$，当 $m_h$ 遍历所有整数时，和式
+\begin{align}
+F_h&=\sum_{m_h}(-1)^{b_h-m_h}
+ x^{(b_h-m_h)(b_h-m_h-1)/2+(m_h-a_h)a_{h-1}+(b_h-m_h)b_{h-1}}\notag\\
+&\quad\cdot g(x;m_h-a_{h-1},m_h-a_h)g(x;b_h-b_{h-1},b_h-m_h)
+\tag{4}
+\end{align}
+只有有限多项不消失。还可看出，当 $h\le0$，或 $h$ 大于 $\alpha$ 与 $\beta$ 的所有指数时，$F_h=1$。
+
+因为求和时可以限于满足条件
+\begin{equation}
+ b_h\ge m_h\ge\begin{cases}b_{h-1},\\ a_h
+ \end{cases}
+\tag{5}
+\end{equation}
+的 $m_h$，所以当 $a_h>b_h$ 时，$F_h$ 消失。若 $a_{h-1}=b_{h-1}$ 且同时 $a_h<b_h$，$F_h$ 也消失。事实上，这时令 $a_{h-1}=b_{h-1}=c$、$a_h=a$、$b_h=b$，表达式 (4) 就化为 (3)，且条件 (2) 得到满足。反之，若 $a_{h-1}=b_{h-1}$、$a_h=b_h$，则 $F_h=1$。因而乘积
+\[
+ \prod_hF_h
+\]
+的值为 1 或 0，分别对应于类 $\alpha$ 与 $\beta$ 相等或不相等。由 § 7 中对函数 $\bar\gamma$ 和 $\bar\delta$ 所给的定义，在 $\bar\gamma(\gamma;\alpha_1,\ldots,\alpha_s)$、$\bar\delta(\delta;\alpha_1,
+\ldots,\alpha_s)$ 中出现的类 $\alpha$ 的数目 $s$ 减为 1 时，$\bar\gamma(\gamma;\alpha)=1$ 或 $0$，$\bar\delta(\delta;\alpha)=1$ 或 $0$，分别依 $\gamma$ 与 $\alpha$、或 $\delta$ 与 $\alpha$ 相等或不相等而定。因此，关于 $\prod_hF_h$ 的上述结果可写成等式
+\begin{equation}
+ \prod_hF_h=\bar\delta(\alpha;\beta).
+\tag{6}
+\end{equation}
+由 (4) 得
+\begin{align}
+\prod_hF_h
+&=\sum_{\ldots,m_0,m_1,\ldots}
+\biggl\{(-1)^{\sum_h(b_h-m_h)}
+ x^{\sum_h{(b_h-m_h)(b_h-m_h-1)\over2}+\sum_h(b_h-m_h)b_{h-1}}\notag\\
+&\quad\cdot
+ \prod_h g(x;b_h-b_{h-1},b_h-m_h)\\
+&\quad\cdot
+ x^{\sum_h(m_h-a_h)a_{h-1}}
+ \prod_h g(x;m_h-a_{h-1},m_h-a_h)\biggr\}.
+\tag{7}
+\end{align}
+给每个 $h$ 的 $m_h$ 任意指定一个确定值，便得到此和式的一项。但可把范围限于满足条件 (5) 的值列 $m_h$；其他值列给出消失项，因而可任意加入或删去。所以，考虑满足
+\begin{equation}
+ b_h\ge m_h\ge a_h,
+ \qquad m_h\ge m_{h-1},
+\tag{8}
+\end{equation}
+的所有值列，甚至考虑满足
+\begin{equation}
+ m_h\ge m_{h-1}\ge0,
+ \qquad \lim_{h=\infty}m_h=n,
+\tag{9}
+\end{equation}
+的全部值列，都能完整得到和式 (7)。后一组条件恰好说明 $m_h$ 构成某个 $n$ 次类 $\mu$ 的指标；而 (8) 还表示该类满足不等式
+\[
+ \alpha\ge\mu\ge\beta
+\]
+在 $m_h$ 构成类 $\mu$ 的指标这一假设下，(7) 求和号内的第二个因子正是函数 $v(\alpha\mid\mu)$；第一个因子则给出 $\beta$ 与 $\mu$ 的一个定义明确的函数，我们把它记作 $\bar v(\mu\mid\beta)$：
+\begin{equation}
+ \bar v(\mu\mid\beta)=(-1)^{\sum_h(b_h-m_h)}
+ \prod_h x^{(b_h-m_h)(b_h-m_h-1)/2+(b_h-m_h)b_{h-1}}
+ g(x;b_h-b_{h-1},b_h-m_h).
+\tag{10}
+\end{equation}
+于是等式 (6) 化为
+\begin{equation}
+ \sum_{\mu}v(\alpha\mid\mu)\bar v(\mu\mid\beta)=\bar\delta(\alpha;\beta),
+\tag{11}
+\end{equation}
+其中求和可遍及全部类 $\mu$，也可只遍及位于 $\alpha$ 与 $\beta$ 之间的类。
+
+由 (11) 得
+\begin{align*}
+&\sum_\nu\sum_\mu v(\alpha\mid\nu)\bar v(\nu\mid\mu)v(\mu\mid\beta)
+ =\sum_\mu\bar\delta(\alpha;\mu)v(\mu\mid\beta),\\
+&\sum_\nu\sum_\mu v(\alpha\mid\nu)\bar v(\nu\mid\mu)v(\mu\mid\beta)=v(\alpha\mid\beta),
+\tag{12}
+\end{align*}
+以及
+\begin{equation}
+ \bar v(\alpha\mid\beta)=\bar\delta(\alpha;\beta)
+ -\sum_{\mu<\alpha}v(\alpha\mid\mu)\bar v(\mu\mid\beta).
+\tag{13}
+\end{equation}
+右端的和遍及类 $\mu$，其中这些类满足 $<\alpha$；若对所有这些类，$\bar v(\mu\mid\beta)$ 已知，则 (13) 给出 $\bar v(\alpha\mid\beta)$ 的计算方法。因此，关系 (11) 完全定义了函数 $\bar v(\alpha\mid\beta)$。
+
+若 $\alpha$ 不是 $\beta$ 的倍数，则 $\bar v(\alpha\mid\beta)=0$；从 (13) 可见这一点，只须假定对 $\mu<\alpha$，等式 $\bar v(\mu\mid\beta)=0$ 已经证明。继而由 (13) 可知，当 $\alpha=\beta$ 时，$\bar v(\alpha\mid\beta)=1$。在这两种情形下都有
+\begin{equation}
+ \sum_\mu\bar v(\alpha\mid\mu)v(\mu\mid\beta)=\bar\delta(\alpha;\beta).
+\tag{14}
+\end{equation}
+现在对尚未考察的情形 $\alpha>\beta$ 证明 (14) 时，可以再次假定，对每个类 $\nu<\alpha$，等式
+\[
+ \sum_\mu\bar v(\nu\mid\mu)v(\mu\mid\beta)=\bar\delta(\nu;\beta)
+\]
+已经证明。由此得
+\begin{align}
+\sum_{\nu<\alpha}\sum_\mu v(\alpha\mid\nu)\bar v(\nu\mid\mu)v(\mu\mid\beta)
+ &=\sum_{\nu<\alpha}v(\alpha\mid\nu)\bar\delta(\nu;\beta),\notag\\
+\sum_{\nu<\alpha}\sum_\mu v(\alpha\mid\nu)\bar v(\nu\mid\mu)v(\mu\mid\beta)&=v(\alpha\mid\beta).
+\tag{15}
+\end{align}
+从 (12) 减去 (15)，右端为零，左端为
+\[
+ \sum_\mu v(\alpha\mid\alpha)\bar v(\alpha\mid\mu)v(\mu\mid\beta)
+ =\sum_\mu\bar v(\alpha\mid\mu)v(\mu\mid\beta).
+\]
+至此，(14) 得到一般证明。
+
+对函数
+\begin{equation}
+ \bar t(\mu\mid\beta)={\psi(\beta)\over\psi(\mu)}\bar v(\mu\mid\beta)
+\tag{16}
+\end{equation}
+利用
+\[
+ t(\alpha\mid\mu)\bar t(\mu\mid\beta)
+ ={\psi(\beta)\over\psi(\alpha)}v(\alpha\mid\mu)\bar v(\mu\mid\beta),
+\]
+\[
+ \bar t(\alpha\mid\mu)t(\mu\mid\beta)
+ ={\psi(\beta)\over\psi(\alpha)}\bar v(\alpha\mid\mu)v(\mu\mid\beta),
+\]
+\[
+ {\psi(\beta)\over\psi(\alpha)}\bar\delta(\alpha;\beta)=\bar\delta(\alpha;\beta)=\bar\gamma(\alpha;\beta)
+\]
+并考虑 (11)、(14)，得到
+\begin{equation}
+ \sum_\mu t(\alpha\mid\mu)\bar t(\mu\mid\beta)=\bar\gamma(\alpha;\beta),
+\tag{17}
+\end{equation}
+\begin{equation}
+ \sum_\mu\bar t(\alpha\mid\mu)t(\mu\mid\beta)=\bar\gamma(\alpha;\beta).
+\tag{18}
+\end{equation}
+借助 $v$ 与 $\psi$ 的公式计算 $\bar t$，由 (16) 得\footnote{参见第 41 页对 $v(\alpha\mid\beta)$ 的计算。}
+\begin{equation}
+ \bar t(\mu\mid\beta)=(-1)^{\sum_h(b_h-m_h)}
+ \prod_h x^{(b_h-m_h)(b_h-m_h-1)/2+(n-m_h)(b_{h-1}-m_{h-1})}
+ g(x;m_h-m_{h-1},b_{h-1}-m_{h-1}).
+\tag{19}
+\end{equation}
+由 § 9, I, II 有
+\begin{equation}
+ \sum_\mu t(\nu\mid\mu)\bar\gamma(\mu;\alpha_1,\ldots,\alpha_s)
+ =t(\nu\mid\alpha_1)t(\nu\mid\alpha_2)\cdots t(\nu\mid\alpha_s),
+\tag{20}
+\end{equation}
+\begin{equation}
+ \sum_\mu v(\mu\mid\lambda)\bar\delta(\mu;\alpha_1,\ldots,\alpha_s)
+ =v(\alpha_1\mid\lambda)v(\alpha_2\mid\lambda)\cdots v(\alpha_s\mid\lambda).
+\tag{21}
+\end{equation}
+分别以 $\bar t(\gamma\mid\nu)$、$\bar v(\lambda\mid\delta)$ 乘 (20)、(21)，再分别对 $\nu$、$\lambda$ 求和；应用 (18)、(11)，左端分别成为
+\[
+ \sum_{\nu,\mu}\bar t(\gamma\mid\nu)t(\nu\mid\mu)\bar\gamma(\mu;\alpha_1,\ldots,\alpha_s)
+ =\sum_\mu\bar\gamma(\gamma;\mu)\bar\gamma(\mu;\alpha_1,\ldots,\alpha_s)
+ =\bar\gamma(\gamma;\alpha_1,\ldots,\alpha_s),
+\]
+以及
+\[
+ \sum_{\lambda,\mu}v(\mu\mid\lambda)\bar v(\lambda\mid\delta)\bar\delta(\mu;\alpha_1,\ldots,\alpha_s)
+ =\sum_\mu\bar\delta(\mu\mid\delta)\bar\delta(\mu;\alpha_1,\ldots,\alpha_s)
+ =\bar\delta(\delta;\alpha_1,\ldots,\alpha_s),
+\]
+因此得到等式
+\begin{equation}
+ \bar\gamma(\gamma;\alpha_1,
+\ldots,\alpha_s)=\sum_\nu \bar t(\gamma\mid\nu)t(\nu\mid\alpha_1)\cdots t(\nu\mid\alpha_s),
+\tag{22}
+\end{equation}
+\begin{equation}
+ \bar\delta(\delta;\alpha_1,
+\ldots,\alpha_s)=\sum_\lambda \bar v(\lambda\mid\delta)v(\alpha_1\mid\lambda)\cdots v(\alpha_s\mid\lambda).
+\tag{23}
+\end{equation}
+
+\section*{§ 15. 用 $\omega$ 函数表示 $\bar\gamma$ 与 $\bar\delta$。}
+
+最后两个等式直接给出用 $\omega$ 函数表示 $\bar\gamma(\gamma;\alpha_1,
+\ldots,\alpha_s)$、$\bar\delta(\delta;\alpha_1,
+\ldots,\alpha_s)$ 的方法。以 $a_h^{(i)},c_h,d_h$ 分别表示 $\alpha_i$ $(i=1,\ldots,s)$、$\gamma$、$\delta$ 的指标。
+
+我们只对函数 $\bar\delta$ 作较详细的处理。代入先前所得的函数 $v,\bar v$ 的表达式，得到等式
+\begin{align}
+&\bar v(\mu\mid\delta)v(\alpha_1\mid\mu)\cdots v(\alpha_s\mid\mu)\notag\\
+&=\prod_h\biggl\{(-1)^{d_h-m_h}
+ x^{(d_h-m_h)(d_h-m_h-1)/2+(d_h-m_h)d_{h-1}+(m_h-a_h^{(1)})a_{h-1}^{(1)}+\cdots+(m_h-a_h^{(s)})a_{h-1}^{(s)}}
+\notag\\
+&\qquad\cdot g(x;d_h-d_{h-1},d_h-m_h)g(x;m_h-a_{h-1}^{(1)},a_h^{(1)}-a_{h-1}^{(1)})
+ \cdots g(x;m_h-a_{h-1}^{(s)},a_h^{(s)}-a_{h-1}^{(s)})\biggr\},
+\tag{1}
+\end{align}
+其中 $m_h$ 表示 $\mu$ 的指标。为得到 $\bar\delta(\delta;\alpha_1,
+\ldots,\alpha_s)$，须对不同值列 $m_h$ 所产生的所有这类乘积求和。此时 $m_h$ 受 $n$ 次类指标所应满足的限制。但立刻可以看出，对每个不是某个 $n$ 次类指标的数列 $m_h$，(1) 右端的乘积都消失，故可取消上述限制。于是得到
+\begin{align}
+&\bar\delta(\delta;\alpha_1,\ldots,\alpha_s)
+ =\sum_\mu \bar v(\mu\mid\delta)v(\alpha_1\mid\mu)\cdots v(\alpha_s\mid\mu)\notag\\
+&=\prod_h\biggl\{\sum_{m_h}\biggl[(-1)^{d_h-m_h}
+ x^{(d_h-m_h)(d_h-m_h-1)/2+(d_h-m_h)d_{h-1}+(m_h-a_h^{(1)})a_{h-1}^{(1)}+\cdots+(m_h-a_h^{(s)})a_{h-1}^{(s)}}\notag\\
+&\qquad\cdot g(x;d_h-d_{h-1},d_h-m_h)g(x;m_h-a_{h-1}^{(1)},a_h^{(1)}-a_{h-1}^{(1)})\cdots g(x;m_h-a_{h-1}^{(s)},a_h^{(s)}-a_{h-1}^{(s)})\biggr]\biggr\}.
+\tag{2}
+\end{align}
+为简写起见，令
+\begin{align}
+(d_h-a_h^{(1)})a_{h-1}^{(1)}+\cdots+(d_h-a_h^{(s)})a_{h-1}^{(s)}&=f_h,
+\tag{3}\\
+a_{h-1}^{(1)}+\cdots+a_{h-1}^{(s)}-d_{h-1}&=k_{h-1},
+\tag{4}\\
+d_h-d_{h-1}&=e_h,
+\tag{5}\\
+d_h-a_{h-1}^{(i)}=q_h^{(i)},\qquad a_h^{(i)}-a_{h-1}^{(i)}&=r_h^{(i)}\quad(i=1,\ldots,s),
+\tag{6}
+\end{align}
+则 (2) 中的和式等于
+\[
+ x^{f_h}\omega(x\mid k_{h-1}\mid e_h\mid q_h^{(1)},r_h^{(1)};\ldots;q_h^{(s)},r_h^{(s)}),
+\]
+从而得到
+\[
+\text{I.}\qquad
+ \bar\delta(\delta;\alpha_1,
+\ldots,\alpha_s)=\prod_h x^{f_h}\,
+ \omega(x\mid k_{h-1}\mid e_h\mid q_h^{(1)},r_h^{(1)};\ldots;q_h^{(s)},r_h^{(s)}).
+\]
+这里出现的每个 $\omega$ 函数
+\begin{equation}
+ \omega_h=\omega(x\mid k_{h-1}\mid e_h\mid q_h^{(1)},r_h^{(1)};\ldots;q_h^{(s)},r_h^{(s)})
+\tag{7}
+\end{equation}
+都由一个仅含有限多个非零项的和式表示，因为由 (5) 有 $e_h\ge0$。当 $h\le0$，或 $h$ 大于类 $\delta,\alpha_1,\ldots,
+\alpha_s$ 的全部指数时，有 $f_h=0$、$\omega_h=1$，因为 $\omega_h$ 除第一参数外的所有参数都变为 0。因此，在乘积 I 中只有有限多个因子不同于 1。
+
+由 (5) 与 (6) 有
+\begin{equation}
+ e_h\ge0,
+ \qquad r_h^{(i)}\ge0.
+\tag{8}
+\end{equation}
+要使 $\bar\delta(\delta;\alpha_1,
+\ldots,\alpha_s)$ 不恒等消失，充要条件是没有一个 $\omega_h$ 消失。假定此条件成立，并考察由此能够推出什么。
+
+当 $h\le0$ 时，$q_h^{(i)}=0=r_h^{(i)}$。现在设 $h$ 是满足 $q_{h-1}^{(i)}\ge r_{h-1}^{(i)}$ 的任一整数，则
+\[
+ 0\le q_{h-1}^{(i)}-r_{h-1}^{(i)}=d_{h-1}-a_{h-1}^{(i)}\le d_h-a_{h-1}^{(i)}=q_h^{(i)},
+\]
+故 $q_h^{(i)}\ge0$。若 $q_h^{(i)}<r_h^{(i)}$，则由 $r_h^{(i)}>q_h^{(i)}\ge0$ 将得 $\omega_h=0$。这与假设矛盾，所以对每个 $h$ 都有
+\begin{equation}
+ q_h^{(i)}\ge r_h^{(i)}\qquad(i=1,
+\ldots,s).
+\tag{9}
+\end{equation}
+由 $q_h^{(i)}-r_h^{(i)}=d_h-a_h^{(i)}=q_{h+1}^{(i)}-e_{h+1}$ 可知，条件 (9) 分别与下列两个条件等价：
+\begin{equation}
+ d_h\ge a_h^{(i)}\qquad(i=1,
+\ldots,s),
+\tag{10}
+\end{equation}
+\begin{equation}
+ q_h^{(i)}\ge e_h\qquad(i=1,
+\ldots,s).
+\tag{11}
+\end{equation}
+当 $h\le0$ 时，$k_h=0$。若 $h$ 是满足 $k_{h-1}\ge0$ 的任一整数，则依 (8)、(9)、(10)、(11)，$\omega_h$ 是正规 $\omega$ 函数。其临界数为
+\[
+ k_{h-1}+r_h^{(1)}+\cdots+r_h^{(s)}-e_h=k_h
+\]
+而要使 $\omega_h$ 不消失，此数必须 $\ge0$。所以对每个 $h$ 都有
+\begin{equation}
+ k_h\ge0.
+\tag{12}
+\end{equation}
+反过来，由 (8) 至 (12) 可知，每个 $\omega_h$ 都是临界数非负的正规 $\omega$ 函数；从而由 § 13, II，不仅 $\bar\delta$ 不恒等消失，而且对每个 $x>1$，$\bar\delta$ 都取正值。关系 (12) 等价于
+\begin{equation}
+ d_h\le\sum_{i=1}^s a_h^{(i)}
+\tag{13}
+\end{equation}
+关系 (10) 等价于 (9) 和 (11)，而 (8) 自动成立。因此，函数
+\[
+ \bar\delta(\delta;\alpha_1,
+\ldots,\alpha_s)
+\]
+不消失的充要条件由关系 (10) 与 (13) 给出；其中第一项说明 $\delta$ 必须是 $\delta'=(\alpha_1,
+\ldots,\alpha_s)$ 的因子，第二项说明 $\delta$ 必须是 $\delta''=(|\alpha_1,
+\ldots,\alpha_s|)$ 的倍数。
+
+对于函数 $\bar\gamma(\gamma;\alpha_1,
+\ldots,\alpha_s)$，若相应地令
+\[
+\begin{gathered}
+ (n-a_{h+1}^{(1)})(a_h^{(1)}-c_h)+\cdots+(n-a_{h+1}^{(s)})(a_h^{(s)}-c_h)=f_h,\\
+ (n-a_{h+1}^{(1)})+\cdots+(n-a_{h+1}^{(s)})-(n-c_{h+1})=k_{h+1},\\
+ c_{h+1}-c_h=e_h,\\
+ a_{h+1}^{(i)}-c_h=q_h^{(i)},
+ \qquad a_{h+1}^{(i)}-a_h^{(i)}=r_h^{(i)}\quad(i=1,\ldots,s)
+\end{gathered}
+\]
+则以同样方式得到
+\[
+\text{II.}\qquad
+ \bar\gamma(\gamma;\alpha_1,
+\ldots,\alpha_s)=\prod_h x^{f_h}\,
+ \omega(x\mid k_{h+1}\mid e_h\mid q_h^{(1)},r_h^{(1)};\ldots;q_h^{(s)},r_h^{(s)}).
+\]
+要使 $\bar\gamma$ 不消失，所有函数
+\[
+ \omega_h=\omega(x\mid k_{h+1}\mid e_h\mid q_h^{(1)},r_h^{(1)};\ldots;q_h^{(s)},r_h^{(s)})
+\]
+都必须是临界数非负的正规 $\omega$ 函数；此时，对每个 $x>1$，$\bar\gamma$ 都取正值。其充要条件由关系
+\[
+ c_h\le a_h^{(i)},
+ \qquad
+ c_h\ge n-\sum_{i=1}^s(n-a_h^{(i)}),
+\]
+给出；第一项说明 $\gamma$ 必须是 $\gamma'=[\alpha_1,
+\ldots,\alpha_s]$ 的倍数，第二项说明 $\gamma$ 必须是 $\gamma''=[|\alpha_1,
+\ldots,\alpha_s|]$ 的因子。
+
+至此，§ 7 的定理 V 得到完整证明。
+
+夏洛滕堡，1898 年 4 月 9 日。
+
+
+
+\end{document}

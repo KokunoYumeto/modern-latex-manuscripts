@@ -1,0 +1,1200 @@
+\documentclass[11pt,a4paper,fontset=none]{ctexart}
+% Embed an explicit open CJK font; do not depend on viewer-side Adobe-GB1 maps.
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\usepackage[
+  a4paper,
+  top=27mm,
+  bottom=25mm,
+  left=24mm,
+  right=24mm,
+  headheight=15pt,
+  headsep=8mm,
+  footskip=13mm
+]{geometry}
+\usepackage{fontspec}
+\setmainfont{Latin Modern Roman}
+\usepackage{unicode-math}
+\setmathfont{Latin Modern Math}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={条件收敛级数与凸系统。},
+  pdfauthor={Ernst Steinitz},
+  pdfsubject={1913 年德文论文的完整简体中文翻译},
+  pdfkeywords={Ernst Steinitz, 条件收敛, 凸系统, 线性流形, 级数重排},
+  pdflang={zh-CN}
+}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize Ernst Steinitz（1913）}
+\fancyhead[R]{\footnotesize 条件收敛级数与凸系统 I}
+\fancyfoot[C]{\footnotesize\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0.18em}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\allowdisplaybreaks
+\newcommand{\Rsys}{\mathrm R}
+\newcommand{\Psys}{\mathrm P}
+\newcommand{\Msys}{\mathrm M}
+\newcommand{\Nsys}{\mathrm N}
+\newcommand{\Asys}{\mathrm A}
+\newcommand{\Bsys}{\mathrm B}
+\newcommand{\Lns}{\mathrm{Ln}.}
+\newcommand{\Mds}{\mathrm{Md}.}
+\begin{document}
+% ---- input: w15_bedingtI_zh_hans.tex
+\begin{center}
+{\LARGE 条件收敛级数与凸系统。}\par
+\vspace{0.4em}
+布雷斯劳的 \textit{Ernst Steinitz}。
+\end{center}
+
+\section*{引言。}
+
+\textit{Cauchy} 首先注意到某些级数的收敛性依赖于其项的排列顺序，并因此发现了今天被称为条件收敛的现象。\textit{Dirichlet} 证明了每一绝对收敛的级数都是无条件收敛的，并且在任何排列下都得到相同的和。他还进一步认识到，对于某些非绝对收敛的级数，通过重新排列其项可以得到具有不同和的收敛级数。这两个观察结果被 \textit{Riemann} 的研究所补充，他一方面证明了绝对收敛与无条件收敛的完全等价性，另一方面证明了任何条件收敛的实数级数都可以通过重排得到具有任意给定（实数）和的收敛级数，或者说，这样的级数的“和的取值域”包含所有实数。
+
+自然地，我们提出关于复数域中和的取值域的问题。在这里，我们立即面临两种不同类型的条件收敛级数。设$g$是复数平面上的一条直线，$\alpha$是$g$上的一点，$\omega\ne0$是通过原点所作平行线上的一个点，最后\[
+ a_1+a_2+\cdots+a_n+\cdots
+\]是一个条件收敛的实数级数，那么根据黎曼定理，复数级数\[
+ \alpha+a_1\omega+a_2\omega+\cdots+a_n\omega+\cdots
+\]可以取到任何形如$\alpha+r\omega$的复数值，其中$r$代表任意实数；也就是说，\textit{该级数的和的取值域是直线$g$}。此外，设\[
+ b_1+b_2+\cdots+b_n+\cdots
+\]是另一个任意的条件收敛实数级数，那么\[
+ b_1 i+b_2 i+\cdots+b_n i+\cdots
+\]可以取到任何纯虚数值，而由\[
+ a_1,b_1 i,a_2,b_2 i,\ldots,a_n,b_n i,\ldots
+\]所构成的级数的和的取值域包括\textit{整个平面}。
+
+然而，随之而来的问题是，我们刚才通过例子所指出的这两种类型是否涵盖了所有条件收敛复数级数的类型。事实上，确实如此，即\textit{条件收敛复数级数的和的取值域要么是一条直线，要么是整个平面}。当我们将研究扩展到具有 $n$ 个单位的复数，通常将其解释为 $n$ 维空间中的点时，得到了类似的结果：\textit{条件收敛级数的和的取值域始终是一条线性流形}。
+
+我在七年前得出了这一结论，并在当时将它告知了 \textit{E. Landau}；不久以后，他向我指出了一篇刚刚发表的 \textit{P. Lévy} 的论文\footnote{Sur les séries semi-convergentes, Nouv. ann. d. Math. 64, 4. Sér. 5 (1905).}，其中讨论了同一问题。我粗略浏览这篇论文后，发现它采用了与我相近、但更为简单的思路，因而一度以为可以不再发表自己的研究。然而，我一年后发表的论文《论具有 $n$ 个边界面的、不能由四面体经 $n-4$ 个平面截割而导出的凸多面体》\footnote{Arch. d. Math. und Phys., III. Reihe, XIV, p. 1 (1907).}，与我对级数问题的处理有着密切关系。近年来，凸点集理论愈来愈显示出它作为数学各领域研究工具的重要性。因此，我认为应当系统地阐明它的基础。\footnote{最近，\textit{C. Carathéodory} 在论文《论正调和函数的傅里叶常数的变动范围》（Rend. del Circ. mat. di Palermo XXXII (1911)）中，就其研究目的所需的范围，简明而清晰地叙述了凸点集的基本定理。我愿在此预先指出，我对凸概念的理解与 \textit{Minkowski} 和 \textit{Carathéodory} 略有不同：我不把这一概念限制在闭的、并且完全位于有限区域内的点集上。这一点对处理级数问题至关重要。} 本文将完成这项工作。我在这一脉络中仍要处理级数问题，其动因来自 Landau 先生：他发现近来的分析学教科书关于复数级数竟有错误陈述，并且在审阅 Lévy 的论文时也无法确信那些陈述是正确的。这促使我重新极其仔细地研读该文。文章写得非常简略，甚至颇为跳跃，措辞也往往不够清楚。尚不知道解法的人，在某些地方几乎无法猜出作者的意思；知道解法以后，则不难确认：对于普通复数的情形，问题的主要困难所在的那些观点，的确已经被找到了。然而，要确认各项具体论述虽然不足以彻底解决问题、却仍然正确，即便如此也颇为费力。以如此不完备的形式发表论文，致使读者还须借助详尽评注才能理解，固然很应受到批评；但必须承认，Lévy 先生在所引论文中已经证明了关于普通复数级数的上述定理的大部分。一般复数的情形则不同，因为文中只给出了结果。这并不是说 Lévy 先生没有找到一般情形的证明，更不是说他不能找到；但不能说该证明已包含在其论文中，因为它还需要在 $n$ 维空间中作补充研究，而这些研究只有在 $n=2$ 时才是平凡的。为了详细说明这一点，我在本文第五部分中大体按照自己最初发现的形式给出了一般证明，并明确说明 Lévy 先生已经具有哪些对证明至关重要的要点，又缺少哪些要点。第四部分则给出一个建立在完全不同基础上的证明，这是我直到几年前才找到的。这个证明的优点是更直接地处理问题，而且对任意 $n$ 也更简短。那里还对无条件收敛级数之和所对应的点，以及更一般地对表示条件收敛级数和的取值域的线性流形，给出了简单的几何解释。本文处处使用的 $n$ 维几何基础，本来可以假定为已知；但我宁愿重新推导它们。当然，这里的一切都取决于表述形式。我相信本文所选形式自有其优点，因而不会显得多余。
+
+\section*{I. 线性流形。}
+
+\subsection*{\S 1.}
+
+我们同时考虑两个数系：
+
+1) 实数系 $\Rsys$，
+
+2) 从 $\Rsys$ 推导出的一个复数系 $\Psys_n=\Psys$，具有 $n$ 个单位 $\varepsilon_1,\varepsilon_2,\ldots,\varepsilon_n$，即满足以下规定的系统：
+
+\textit{每一个 $\Psys$ 中的元素都是如下形式的表达式}
+\[
+ \gamma=c_1\varepsilon_1+c_2\varepsilon_2+\cdots+c_n\varepsilon_n,
+\]
+\textit{其中 $c_1,c_2,\ldots,c_n$ 是任意实数}。设
+\[
+ \alpha=a_1\varepsilon_1+\cdots+a_n\varepsilon_n,
+ \qquad
+ \beta=b_1\varepsilon_1+\cdots+b_n\varepsilon_n
+\]
+是任意两个复数，那么只有当 $a_1=b_1,\ldots,a_n=b_n$ 时，才认为 $\alpha=\beta$。此外，
+\[
+ \alpha+\beta=(a_1+b_1)\varepsilon_1+\cdots+(a_n+b_n)\varepsilon_n,
+ \qquad
+ \alpha-\beta=(a_1-b_1)\varepsilon_1+\cdots+(a_n-b_n)\varepsilon_n
+\]
+以及，当 $c$ 表示任意实数时，
+\[
+ c\alpha=(ca_1)\varepsilon_1+\cdots+(ca_n)\varepsilon_n
+\]
+成立。
+
+在后续内容中，我们始终用小写拉丁字母表示实数，用小写希腊字母表示复数；大写拉丁字母和大写希腊字母表示实数或复数的系统。这两种数的类型被视为完全不同的；因此，不应将 $\Rsys$ 视为 $\Psys$ 的子系统。然而，我们用 0 同时表示实数以及复数 $c_1\varepsilon_1+\cdots+c_n\varepsilon_n$，其所有系数 $c$ 均等于 0。由于我们将复数也视为一个$n$-维空间中的点，因此我们将复数$\gamma$的系数$c$也称为\textit{$\gamma$的坐标}。$p$个复数$\gamma_1,\ldots,\gamma_p$被称为\textit{线性相关}，如果存在一个线性关系$c_1\gamma_1+\cdots+c_p\gamma_p=0$，其中并非所有系数$c$都为零；否则，它们被称为\textit{线性无关}。如果复数$\gamma,\gamma_1,\ldots,\gamma_p$之间存在形式为$\gamma=c_1\gamma_1+\cdots+c_p\gamma_p$的关系，那么$\gamma$被称为\textit{可由$\gamma_1,\ldots,\gamma_p$线性表出}。
+
+\subsection*{\S 2. 模。}
+
+一个复数系统 $\Msys$ 称为一个 \textit{模}，如果它满足以下两个条件：
+
+a) 若 $\alpha$ 是 $\Msys$ 的一个元素，$c$ 是任意一个实数，则 $c\alpha$ 也必定属于 $\Msys$。
+
+b) 若 $\alpha,\beta$ 是 $\Msys$ 的元素，则 $\alpha+\beta$ 也必定属于 $\Msys$。
+
+从这个定义可以立即得出：
+
+\textit{每个模都包含元素 $0$，并且这个元素本身构成一个模。}
+
+\textit{若有一个由有限或无限多个模组成的系统，则所有这些模所共有的复数全体又构成一个模}。-- 这个模被称为 \textit{给定模的交}。
+
+若 $\Asys$ 是任意复数系统，$\Delta$ 是所有包含 $\Asys$ 的模的交（至少存在这样一个模，即全体复数构成的系统 $\Psys$），则 $\Delta$ 也是包含 $\Asys$ 的模，因而可称为包含 $\Asys$ 的最小模。\textit{因此，对于每一个复数系统 $\Asys$，都存在一个包含 $\Asys$ 的最小模} -- 用 $\Mds\Asys$ 表示 -- \textit{它包含于每一个包含 $\Asys$ 的模中}。系统 $\Asys$ 也称为 $\Mds\Asys$ 的\textit{基}。
+
+\textit{若 $\Asys$ 是一个有限系统，由以下复数组成}
+\[
+ \alpha_1,\ldots,\alpha_p,
+\]
+\textit{则 $\Mds\Asys$ 由所有从 $\alpha_1,\ldots,\alpha_p$ 可线性表出的复数组成}。因为从模的定义可以立即得出，每个包含 $\Asys$ 的模都必须包含所有从 $\Asys$ 可线性表出的复数，并且这些复数的全体本身构成一个模。
+
+我们继续假设 $\Asys$ 由复数 $\alpha_1,\ldots,\alpha_p$ 组成，并且在 $\Msys=\Mds\Asys$ 中有 $r$ 个线性无关的复数 $\beta_1,\ldots,\beta_r$。设 $k\ge0$ 是这些 $\beta$ 中同时也在 $\Asys$ 中的复数的个数。若 $k<r$，则假设 $\beta_r$ 不在 $\Asys$ 中。现在我们将 $\beta_r$ 表示为
+\begin{equation}
+ \beta_r=c_1\alpha_1+\cdots+c_p\alpha_p
+\end{equation}
+的形式，并在等式右边去掉所有系数为 0 的项，那么至少会有一个 $\alpha_i$ 剩下，它与 $\beta_1,\ldots,\beta_r$ 不同，否则 $\beta$ 之间将存在线性关系。然后我们可以将等式 (1.) 解出 $\alpha_i$，并得出，若 $\Asys'$ 是由 $\Asys$ 中 $\alpha_i$ 被 $\beta_r$ 替换后得到的系统，则 $\Mds\Asys'=\Mds\Asys=\Msys$。$\Asys'$ 是 $\Msys$ 的一个基，它包含 $p$ 个复数，其中 $k+1$ 个是 $\beta_1,\ldots,\beta_r$ 中的复数。若 $k+1<r$，我们可以重复同样的推理。因此最终得出：
+
+\textit{若模 $\Msys$ 有一个由 $p$ 个复数组成的基，并且它包含 $r$ 个线性无关的复数 $\beta_1,\ldots,\beta_r$，则它也包含一个由 $p$ 个复数组成的基，其中包含所有 $\beta_1,\ldots,\beta_r$。}
+
+由此进一步得出：
+
+\textit{在一个具有 $p$ 个复数基的模中，不可能存在多于 $p$ 个线性无关的复数}，并且 -- 因为所有复数的系统 $\Psys$ 的基是 $\varepsilon_1,\ldots,\varepsilon_n$ --
+
+\textit{不存在多于 $n$ 个线性无关的复数。}
+
+从一个模中可以取出的线性无关元素的最大数量被称为 \textit{模的秩} 或 \textit{模的维数}。据此，$\Psys$ 的维数是 $n$，而数字 0 则是唯一一个维数为 0 的模。
+
+如果 $\Msys$ 是一个维数为 $r>0$ 的模，那么根据前述内容，$\Msys$ 的一个基不能包含少于 $r$ 个元素。如果一个数系 $\Asys$ 由 $r$ 个数构成，要成为 $\Msys$ 的一个基，那么这些数不能线性相关；否则，就可以用其他数来组成其中的一个数，从而通过省略这个数来减少基 $\Asys$。但是如果 $\Asys$ 由 $r$ 个线性无关的数 $\alpha_1,\ldots,\alpha_r$ 构成，而 $\alpha$ 是来自 $\Msys$ 的任意一个元素，那么由于 $r$ 是 $\Msys$ 的维数，$\alpha,\alpha_1,\ldots,\alpha_r$ 之间存在一种关系，在这个关系中，$\alpha$ 的系数不可能为零。因此，$\alpha$ 可以由 $\alpha_1,\ldots,\alpha_r$ 组成，从而 $\Mds\Asys=\Msys$。因此得出：
+
+\textit{若 $\Msys$ 是一个维数为 $r>0$ 的模，则 $\Msys$ 中的 $r$ 个复数 $\alpha_1,\ldots,\alpha_r$ 当且仅当它们线性无关时，才构成 $\Msys$ 的基}。我们立即可以补充，\textit{在后一种情况下，$\Msys$ 中的每个复数都可以唯一地表示为 $c_1\alpha_1+\cdots+c_r\alpha_r$ 的形式}。
+
+进一步得出：\textit{如果两个模$\Msys$和$\Nsys$具有相同的维数$r$，其中一个$\Msys$包含另一个$\Nsys$，那么它们是相同的}。因为由$r$个元素组成的基$\Nsys$根据前面的定理同时也是$\Msys$的基。-- \textit{因此，所有复数的系统$\Psys$是唯一具有维数$n$的模}。--
+
+若 $\Asys,\Bsys$ 是任意两个模，$\Delta$ 是它们的交，而 $\Gamma$ 是所有同时包含 $\Asys$ 与 $\Bsys$ 的模之交（也就是其中最小的模），则 $\Asys,\Bsys,\Gamma,\Delta$ 的维数 $a,b,c,d$ 之间满足关系
+\[
+ a+b=c+d.
+\]
+因为若 $\delta_1,\ldots,\delta_d$ 是 $\Delta$ 的一个基，则通过添加 $\Asys$ 中的 $a-d$ 个复数 $\alpha_1,\ldots,\alpha_{a-d}$，或 $\Bsys$ 中的 $b-d$ 个复数 $\beta_1,\ldots,\beta_{b-d}$，可以得到 $\Asys$ 或 $\Bsys$ 的一个基。然后，如可轻易看出，$a+b-d$ 个复数 $\delta_1,\ldots,\delta_d,\alpha_1,\ldots,\alpha_{a-d},\beta_1,\ldots,\beta_{b-d}$ 构成 $\Gamma$ 的一个不可约基。
+
+\subsection*{\S 3. 线性变换。}
+
+定义。设 $\alpha=a_1\varepsilon_1+\cdots+a_n\varepsilon_n$，$\beta=b_1\varepsilon_1+\cdots+b_n\varepsilon_n$ 是任意两个复数，那么我们用 $\alpha\beta$ 表示实数 $a_1b_1+\cdots+a_nb_n$ (\textit{Grassmann 内积}).
+
+以下恒等式成立：
+\begin{align}
+ \alpha\beta&=\beta\alpha,\quad c(\alpha\beta)=(c\alpha)\beta,\quad c(\alpha+\beta)=c\alpha+c\beta,\quad (\alpha+\beta)\gamma=\alpha\gamma+\beta\gamma,\tag{2.}\\
+ \xi&=(\varepsilon_1\xi)\varepsilon_1+\cdots+(\varepsilon_n\xi)\varepsilon_n.\tag{3.}
+\end{align}
+
+定义。复变量 $\eta=\varphi(\xi)$ 称为变量 $\xi$ 的 \textit{线性（齐次）函数}，如果 $\varphi(\xi)$ 对于每个 $\xi$ 都唯一定义，并且对于任意的 $c,\xi,\xi_1,\xi_2$，以下等式成立：
+\[
+ \varphi(c\xi)=c\varphi(\xi),\qquad \varphi(\xi_1+\xi_2)=\varphi(\xi_1)+\varphi(\xi_2)
+\]
+
+设 $\alpha_1,\ldots,\alpha_n$ 为 $n$ 个固定的线性无关复数，使得当坐标 $c$ 遍历全体实数时，表达式 $c_1\alpha_1+\cdots+c_n\alpha_n$ 恰好一次取遍所有复数值。再任取固定的复数 $\beta_1,\ldots,\beta_n$，并令
+\[
+ \xi=c_1\alpha_1+\ldots+c_n\alpha_n,
+ \qquad
+ \varphi(\xi)=c_1\beta_1+\ldots+c_n\beta_n,
+\]
+由线性函数的定义立即可知，$\varphi(\xi)$ 是 $\xi$ 的线性函数，而且是唯一一个在 $\alpha_1,\ldots,\alpha_n$ 处分别取值 $\beta_1,\ldots,\beta_n$ 的线性函数。\textit{因此，只要指定线性函数 $\varphi(\xi)$ 在 $n$ 个线性无关点处的值，就可将它确定下来。} 为使 $\varphi(\xi)$ 能取遍所有复数值——或者等价地，为使 $\varphi(\xi)$ 仅在 $\xi=0$ 时为零——必要且充分的条件是 $\beta_1,\ldots,\beta_n$ 线性无关。在这种情况下，反过来 $\xi$ 也是 $\varphi(\xi)$ 的唯一线性函数。此时称 $\varphi$ 为\textit{线性（齐次）变换}；它使每个 $\xi$ 与 $\eta=\varphi(\xi)$ 一一可逆地对应。
+
+同样，由线性函数 $\varphi(\xi)$ 的定义立即得出：\textit{线性函数之和仍是线性函数。若 $\varphi(\xi)$ 是 $\xi$ 的线性函数，则 $c\cdot\varphi(\xi)$ 也仍是线性函数。以 $\xi$ 的线性函数为自变量的线性函数，仍是 $\xi$ 的线性函数。-- $(\alpha\xi)\cdot\beta$（其中 $\alpha,\beta$ 为任意常数）表示 $\xi$ 的线性函数。当 $\xi$ 遍历一个以 $\alpha_1,\ldots,\alpha_r$ 为基的 $r$ 维模时，$\varphi(\xi)$ 遍历以 $\varphi(\alpha_1),\ldots,\varphi(\alpha_r)$ 为基的模中所有的数，因而所得模的维数为 $\le r$。在线性变换的情形下，这两个模的维数必定相同。}
+
+现在设 $\Msys$ 为任意一个模，且设数字 $\alpha_1,\ldots,\alpha_r$ 构成 $\Msys$ 的一个基。那么满足以下 $r$ 个方程
+\[
+ \alpha_1\xi=0,\ldots,\alpha_r\xi=0
+\]
+的数 $\xi$ 构成另一个模 $\Nsys$；并且，如果 $\alpha$ 是 $\Msys$ 中的任意一个数，那么 $\Nsys$ 中的每个数也都满足方程 $\alpha\xi=0$。由此可知，模 $\Nsys$ 由模 $\Msys$ 唯一确定。我们称 $\Nsys$ 为 $\Msys$ 的\textit{互补模}。如果 $\Msys$ 仅含数 0，那么 $\Nsys$ 包含所有复数；如果 $\Msys$ 包含所有复数，那么由恒等式 (3.) 可知，$\Nsys$ 仅含数 0。假设 $\Msys$ 的维数为 $r$，且 $0<r<n$；设 $\alpha_1,\ldots,\alpha_r$ 构成 $\Msys$ 的一个基，再选取 $n-r$ 个数 $\alpha_{r+1},\ldots,\alpha_n$，使 $\alpha_1,\ldots,\alpha_n$ 线性无关。于是每个复数 $\gamma$ 都可由 $\alpha_1,\ldots,\alpha_n$ 线性表出；而当 $\xi\ne0$ 时，$\gamma\xi$ 不可能对每个 $\gamma$ 都等于 0，所以 $\alpha_1\xi,\ldots,\alpha_n\xi$ 中至少有一个不等于 0。因此，令
+\[
+ \eta=\varphi(\xi)=(\alpha_1\xi)\varepsilon_1+\ldots+(\alpha_n\xi)\varepsilon_n,
+\]
+那么 $\eta$ 是 $\xi$ 的线性函数，它仅在 $\xi=0$ 时为零，因而每个值恰取一次。由于方程
+\[
+ \alpha_1\xi=0,\ldots,\alpha_r\xi=0
+\]
+恰对 $\Nsys$ 中的数 $\xi$ 成立，因此当 $\xi$ 遍历模 $\Nsys$ 时，$\eta$ 遍历以 $\varepsilon_{r+1},\ldots,\varepsilon_n$ 为基的 $(n-r)$ 维模。因此，$\Nsys$ 的维数也是 $n-r$。由此，与 $\Nsys$ 互补的模 $\Msys'$ 必须具有维数 $n-(n-r)=r$；又因它显然包含 $r$ 维模 $\Msys$ 的所有元素，所以它与 $\Msys$ 相同。\textit{因此，所有模两两组成互补模对。在每一对中，各模都由与另一模中每个数的内积为 0 的那些数组成。两个互补模的维数之和为 $n$。}
+
+\subsection*{\S 4. 线性流形。}
+
+定义：设 $\delta$ 是一个复数，$\Asys$ 是一个复数系统。那么我们用 $\Asys+\delta$ 或 $\Asys-\delta$ 表示所有形如 $\alpha+\delta$ 或 $\alpha-\delta$ 的数的系统，其中 $\alpha$ 是 $\Asys$ 中的任意一个数。系统 $\Asys$ 和 $\Asys+\delta$（或 $\Asys-\delta$）称为 \textit{平行}。由此显然可知，如果两个系统与第三个系统平行，那么它们彼此之间也必须平行。
+
+定义。若 $\Msys$ 是一个模，则称两个数 $\alpha,\beta$ 模 $\Msys$ 相同 -- 记作
+\[
+ \alpha\equiv\beta\pmod{\Msys}
+\]
+--，当且仅当差 $\beta-\alpha$ 属于模 $\Msys$。
+
+由模的定义立即得出以下定理：\textit{若 $\alpha\equiv\beta\pmod{\Msys}$，则 $\beta\equiv\alpha\pmod{\Msys}$ 且 $c\alpha\equiv c\beta\pmod{\Msys}$ 对任意 $c$ 成立。若 $\alpha\equiv\beta\pmod{\Msys}$，$\gamma\equiv\delta\pmod{\Msys}$，则 $\alpha+\gamma\equiv\beta+\delta\pmod{\Msys}$。每个数都与自身同余，且若两个数与第三个数 $\pmod{\Msys}$ 同余，则它们彼此之间也 $\pmod{\Msys}$ 同余。}
+
+由此得出，可以将复数模 $\Msys$ 分为 \textit{余类}，即由同余数构成的系统。若 $\Msys$ 已知，这样的类由其任意一个元素确定；若它包含数 0，则它与 $\Msys$ 重合；若它包含数 $\alpha$，则它由 $\Msys+\alpha$ 表示。
+
+定义：所谓 \textit{线性流形}，是指与某个模 $\Msys$ 平行的复数系统，或者说 -- 根据前述内容，这等价于 -- 由某个模 $\Msys$ 的余类构成的复数系统。
+
+如果我们把“复数”也称为“点”，那么我们也可以用几何形式表达上述结论：
+
+\textit{两个平行的线性流形若有一个公共点，则它们重合。通过给定的一个点，可以唯一地作一条与给定线性流形平行的流形。在与给定线性流形平行的流形中，有一个模，即通过点 $0$ 的流形}。\footnote{我们仅在维度数相同的流形之间使用“平行”这一术语。}
+
+所谓 \textit{线性流形的维数}，是指其对应的平行模的维数。由此可知，线性流形有 $0,1,2,\ldots,n$ 维。0 维的流形是单个点，而所有点的全体 $\Psys$ 是唯一的 $n$ 维流形。我们将在下文中将 1 维和 $(n-1)$ 维的线性流形分别称为 \textit{直线} 和 \textit{平面}。
+
+\textit{若一个由有限或无限多个线性流形 $\Lambda$ 组成的系统至少有一个公共点 $\alpha_0$，则这些流形的交集仍然是一个线性流形}。因为若将系统中的每个流形 $\Lambda$ 用其平行模 $\Lambda-\alpha_0$ 替代，则这些模的交集是一个模 $\Msys$，而 $\Msys+\alpha_0$ 就是这些线性流形的交集。-- 若我们用 $\Asys$ 表示任意一个点集（= 复数集合），则用 $\Lns\Asys$ 表示包含 $\Asys$ 的所有线性流形的交集，即这些流形中\textit{最小}的一个，显然有恒等式
+\[
+ \Lns(\Asys-\alpha_0)=\Lns\Asys-\alpha_0
+\]
+或
+\[
+ \Lns\Asys=\Lns(\Asys-\alpha_0)+\alpha_0.
+\]
+若 $\alpha_0$ 是 $\Asys$ 的元素，则 $\Lns(\Asys-\alpha_0)$ 是一个模，而 $\Asys-\alpha_0$（或从 $\Asys-\alpha_0$ 中去掉 0 后的系统）是这个模的一个基。因此，若 $\Asys$ 由点 $\alpha_0,\alpha_1,\ldots,\alpha_r$ 构成，则 $\Lns(\Asys-\alpha_0)=\Mds(\Asys-\alpha_0)$ 包含所有形如
+\[
+ c_1(\alpha_1-\alpha_0)+\cdots+c_r(\alpha_r-\alpha_0)
+\]
+的点，其中 $c$ 是任意系数，$\Lns\Asys$ 包含所有形如
+\[
+ \alpha_0+c_1(\alpha_1-\alpha_0)+\cdots+c_r(\alpha_r-\alpha_0)=c_0\alpha_0+c_1\alpha_1+\cdots+c_r\alpha_r,
+\]
+的点，其中 $c_0$ 为 $1-c_1-\ldots-c_r$。$\Lns\Asys$ 与 $\Lns(\Asys-\alpha_0)=\Mds(\Asys-\alpha_0)$ 一样，最多具有维数 $r$。\textit{因此，包含 $r+1$ 个给定的点 $\alpha_0,\alpha_1,\ldots,\alpha_r$（或“连接”）的最小线性流形 $\Lambda$ 由所有形如}
+\[
+ c_0\alpha_0+c_1\alpha_1+\ldots+c_r\alpha_r,
+\]
+\textit{的点组成，其中系数 $c$ 仅受条件}
+\[
+ c_0+c_1+\ldots+c_r=1
+\]
+\textit{的约束，且最多具有维数 $r$}。-- \textit{另一方面，每个 $r$ 维线性流形 $\Lambda$ 都可以表示为连接 $r+1$ 个点 $\alpha_0,\alpha_1,\ldots,\alpha_r$ 的最小线性流形}。为此，只要 $\alpha_0$ 在 $\Lambda$ 中任意选取，必要且充分的条件是选择 $\alpha_1,\ldots,\alpha_r$，使得差 $\alpha_1-\alpha_0,\ldots,\alpha_r-\alpha_0$ 属于模 $\Lambda-\alpha_0$ 且线性无关，从而构成该模的一个基。若满足此条件，则 $\alpha_0+c_1(\alpha_1-\alpha_0)+\cdots+c_r(\alpha_r-\alpha_0)$ 就能唯一地表示 $\Lambda$ 中的每个点。现在，$\alpha_1-\alpha_0,\ldots,\alpha_r-\alpha_0$ 的独立性条件体现在方程 $a_1(\alpha_1-\alpha_0)+\cdots+a_r(\alpha_r-\alpha_0)=0$ 仅当 $a_1=a_2=\cdots=a_r=0$ 时才成立。若设 $1-c_1-\ldots-c_r=c_0$，$-a_1-\ldots-a_r=a_0$，使得
+\begin{align*}
+ \alpha_0+c_1(\alpha_1-\alpha_0)+\cdots+c_r(\alpha_r-\alpha_0)&=c_0\alpha_0+c_1\alpha_1+\ldots+c_r\alpha_r,\\
+ a_1(\alpha_1-\alpha_0)+\cdots+a_r(\alpha_r-\alpha_0)&=a_0\alpha_0+a_1\alpha_1+\ldots+a_r\alpha_r,
+\end{align*}
+则得出：\textit{$r+1$ 个点 $\alpha_0,\alpha_1,\ldots,\alpha_r$ 在 $r$ 维线性流形 $\Lambda$ 中确定该流形当且仅当不存在形如 $a_0\alpha_0+\ldots+a_r\alpha_r=0$ 的关系，其中系数 $a$ 的和为 $0$，但这些系数并非全部为零}。
+
+\textit{在这种情况下，$\Lambda$ 中的每个点都可以唯一地表示为 $c_0\alpha_0+\ldots+c_r\alpha_r$，其中系数 $c$ 满足 $c_0+\ldots+c_r=1$ 的条件。}
+
+如果 $r$ 是线性流形 $\Lambda$ 的维数，且小于 $n$，$\alpha_0$ 是 $\Lambda$ 的一个点，$\Msys$ 是与 $\Lambda$ 平行的模，$\Nsys$ 是与 $\Msys$ 互补的模（其维数等于 $n-r$），而 $\beta_1,\ldots,\beta_{n-r}$ 是 $\Nsys$ 的一个基，那么 $\Lambda$ 由所有满足 $\xi-\alpha_0$ 属于 $\Msys$ 的点 $\xi$ 组成，而 $\Msys$ 由所有满足
+\[
+ \beta_i(\xi-\alpha_0)=0 \qquad (i=1,\ldots,n-r)
+\]
+的点 $\xi-\alpha_0$ 组成。因此，若令 $\beta_i\alpha_0=c_i$ $(i=1,\ldots,n-r)$，便可看出：\textit{一个 $r$ 维流形 $(r<n)$ 的各点恰是 $n-r$ 个方程的公共解}
+\[
+ \beta_i\xi=c_i \qquad (i=1,\ldots,n-r)
+\]
+\textit{，其中 $\beta_1,\ldots,\beta_{n-r}$ 线性无关}。从几何上说：\textit{这个 $r$ 维流形是 $n-r$ 个超平面之交}。反过来，从 $n-r$ 个方程
+\begin{equation}
+ \beta_i\xi=c_i \qquad (i=1,\ldots,n-r)
+\end{equation}
+出发，其中 $\beta_1,\ldots,\beta_{n-r}$ 线性无关，即构成一个 $(n-r)$ 维模 $\Nsys$ 的基；若 $r>0$，再选取 $r$ 个数 $\beta_{n-r+1},\ldots,\beta_n$，使 $n$ 个数 $\beta_1,\ldots,\beta_n$ 也线性无关，那么
+\[
+ \varphi(\xi)=(\beta_1\xi)\varepsilon_1+\cdots+(\beta_n\xi)\varepsilon_n
+\]
+会随着 $\xi$ 遍历所有复数值。这表明方程（4.）有解。若 $\xi=\alpha_0$ 是一个解，则可把方程改写为
+\[
+ \beta_i(\xi-\alpha_0)=0 \qquad (i=1,\ldots,n-r)
+\]
+由此可见，所有解构成 $r$ 维线性流形 $\Msys+\alpha_0$，其中 $\Msys$ 是与 $\Nsys$ 互补的模。若固定 $\beta_i$ 而改变 $c_i$，则 $\Msys$ 保持不变，而 $\alpha_0$ 可以任取（只须令 $c_i=\beta_i\alpha_0$）；这样得到的恰是所有与 $\Msys$ 平行的流形。
+
+还应提及一个几乎直接由前一定理得出的命题，它也可作为线性流形的定义。\textit{点集 $\Lambda$ 是线性流形，当且仅当它满足如下条件：若 $\alpha$ 和 $\beta$ 是 $\Lambda$ 中任意两个（相同或不同的）点，$a,b$ 是和为 $1$ 的两个实数，则 $a\alpha+b\beta$ 始终属于 $\Lambda$。}
+
+\subsection*{\S 5. 度量概念的引入。}
+
+在推导前述所有定理时，我们在 \S~1 中所作的一个假设——$\Rsys$ 是实数域——其实是多余的。不难看出，只要作为基础的系统 $\Rsys$（其元素仍以小写拉丁字母表示）是现代文献所用广义意义下的域，前述结果便全都保持不变。\footnote{特别参见 \textit{H. Weber}, Math. Ann. 43, S. 521; \textit{E. Steinitz}, 本刊 137, S. 167.} 只有下文才会用到实数域的特殊性质。
+
+设 $\alpha$ 为任意一个数，则 $\alpha\alpha$（也记作 $\alpha^2$）满足 $\geq 0$，且等号 $=0$ 仅当 $\alpha=0$ 时成立。$\sqrt{\alpha^2}$ 称为 $\alpha$ 的\textit{绝对值}，记作 $|\alpha|$。差的绝对值 $|\alpha-\beta|=|\beta-\alpha|$ 称为\textit{距离}，或称为\textit{点 $\alpha,\beta$ 之间的距离}。-- 有 $|c\alpha|=|c|\cdot|\alpha|$。
+
+若$\alpha\ne0$，则$\frac{\alpha}{|\alpha|}$是一个绝对值为1的数。我们称这些数为\textit{方向}。由一个绝对值为1的数$\alpha$所代表的方向称为\textit{方向$\alpha$}。方向$\alpha$和$-\alpha$称为\textit{相反}。若$\alpha$和$\beta$是两个不同的点，则方向$\frac{\beta-\alpha}{|\beta-\alpha|}$称为\textit{从$\alpha$到$\beta$的方向}；它与从$\beta$到$\alpha$的方向相反。若$\Lambda$是一个$r$维流形，$r>0$，则$\Lambda$中各点之间的方向称为\textit{$\Lambda$的方向}。若$\Msys$是与$\Lambda$平行的模，则$\Lambda$的方向由$\Msys$中绝对值为1的数所代表。由此立即得出，平行的线性流形可以通过相同的方向系统来表征，并且在一条直线上只会出现两种相反的方向。
+
+通过点 $\alpha$、方向为 $\delta,-\delta$ 的直线，由所有点 $\alpha+c\delta$ 组成。直线上异于 $\alpha$ 的一点，从 $\alpha$ 看去，其方向是 $\delta$ 或 $-\delta$，取决于 $c$ 为正还是负。于是，点 $\alpha$ 把直线分成两个点集，称为\textit{半直线}或\textit{射线}。我们把点 $\alpha$ 计入这两条\textit{相反射线}中的每一条，并称它为两者的\textit{原点}。\textit{一条射线由其原点和方向确定}。若在点列 $\alpha_1,\alpha_2,\ldots,\alpha_p$ 中，从每一点 $\alpha_i$ 到下一点 $\alpha_{i+1}$ 的方向都是同一个 $\delta$，则显然 $\delta$ 也是从 $\alpha_1$ 到 $\alpha_p$ 的方向。因此，直线上的三个不同点 $\alpha,\beta,\gamma$ 中，总有一个位于另外两点之间，也就是说，从它到另外两点的方向相反。仍以 $\delta,-\delta$ 表示该直线的两个方向，则有
+\[
+ \alpha=\gamma+a\delta,
+ \qquad
+ \beta=\gamma+b\delta,
+\]
+由此得出
+\[
+ \gamma={b\over b-a}\alpha+{a\over a-b}\beta
+\]
+设$\frac{b}{b-a}=a'$，$\frac{a}{a-b}=b'$，则$\gamma=a'\alpha+b'\beta$，且$a'+b'=1$。若$a$和$b$符号不同，即$a'>0$，$b'>0$，则$\gamma$位于$\alpha$和$\beta$之间。-- 我们也将$\alpha$和$\beta$本身计入位于$\alpha$和$\beta$之间的点，并且当$\alpha=\beta$时，将点$\alpha=\beta$视为位于$\alpha$和$\beta$之间。因此，一般地：\textit{位于$\alpha$和$\beta$之间的点$\gamma$具有形式$\gamma=a'\alpha+b'\beta$，其中$a'+b'=1$，$a'\geq0$，$b'\geq0$}。
+
+由恒等式$(\alpha\pm\beta)^2=\alpha^2+\beta^2\pm2\alpha\beta$得出，若$\alpha$和$\beta$是方向，则
+\[
+ (\alpha\pm\beta)^2=2(1\pm\alpha\beta);
+\]
+并且由于$(\alpha\pm\beta)^2\geq0$，且其中等号$=0$仅在$\alpha\pm\beta=0$时成立，因此得出：\textit{对于两个方向$\alpha,\beta$，有$\alpha\beta\leq1$；等式$\alpha\beta=1$，$\alpha\beta=-1$只在$\alpha=\beta$或$\alpha=-\beta$时成立}。$\arccos\alpha\beta$在$\geq0$和$\leq\pi$之间取值，称为\textit{方向$\alpha$和$\beta$之间的角度}$(\angle(\alpha,\beta))$。因此有
+\[
+ \angle(\alpha,\beta)= {\pi\over2}-{\alpha\beta\over1}-{1\over2}{(\alpha\beta)^3\over3}-{1\over2}\cdot{3\over4}{(\alpha\beta)^5\over5}-\cdots .
+\]
+
+若 $\alpha,\beta$ 为任意数但均 $\ne0$，则 $\frac{\alpha}{|\alpha|}$、$\frac{\beta}{|\beta|}$ 都是方向；因此
+\[
+ {\alpha\over|\alpha|}\,{\beta\over|\beta|}\leq1,
+ \quad\hbox{因此}\quad
+ \alpha\beta\leq |\alpha|\cdot|\beta|,
+\]
+其中等号仅在 $\frac{\alpha}{|\alpha|}=\frac{\beta}{|\beta|}$ 时成立。若数 $\alpha,\beta$ 中有一个等于 0，则 $\alpha\beta=|\alpha|\cdot|\beta|=0$。因此，不等式 $\alpha\beta\leq |\alpha|\cdot|\beta|$（同样 $|\alpha\beta|\leq |\alpha|\cdot|\beta|$）无条件成立。由此进一步得出
+\begin{align*}
+ |\alpha+\beta|
+ &=\sqrt{(\alpha+\beta)^2}
+ =\sqrt{\alpha^2+\beta^2+2\alpha\beta}
+ \leq \sqrt{|\alpha|^2+|\beta|^2+2|\alpha||\beta|}
+ =|\alpha|+|\beta|,\\
+ |\alpha+\beta|&\leq |\alpha|+|\beta|,
+\end{align*}
+其中等号仅在数 $\alpha,\beta$ 中有一个等于 0，或方向 $\frac{\alpha}{|\alpha|}$ 与 $\frac{\beta}{|\beta|}$ 相同时成立。-- 因此，对于三个点 $\alpha,\beta,\gamma$ 有
+\[
+ |\alpha-\beta|+|\beta-\gamma|\geq |\alpha-\gamma|;
+\]
+并且这里的等号仅在 $\beta$ 位于 $\alpha$ 与 $\gamma$ 之间时成立。因此，在三角形中，任意两边之和大于第三边。
+
+一个方向系统称为\textit{正交}，如果它仅由一个方向组成，或者系统中任意两个方向之间的角度为$\frac{\pi}{2}$。-- 若$\alpha_1,\ldots,\alpha_r$是一个正交方向系统，则由$\alpha_i^2=1$，$\alpha_i\alpha_k=0$ $(i\ne k)$，对于任意系数$c$，有等式
+\[
+ (c_1\alpha_1+\cdots+c_r\alpha_r)^2=c_1^2+\cdots+c_r^2,
+\]
+这表明\textit{正交方向系统的元素是线性无关的}。-- 单位$\varepsilon_1,\ldots,\varepsilon_n$构成一个正交方向系统。
+
+设$\Msys$是一个$r$维模，$r>0$。若$\alpha\ne0$是$\Msys$中的一个数，则方向$\frac{\alpha}{|\alpha|}$也属于模$\Msys$。包含在$\Msys$中的正交方向系统不能有超过$r$个元素，因为在$\Msys$中不能有超过$r$个线性无关的数。另一方面，若在$\Msys$中有$k$个正交方向$\alpha_1,\ldots,\alpha_k$，且$k<r$，则可以在$\Msys$中找到一个不能由$\alpha_1,\ldots,\alpha_k$线性表出的数$\beta$。设$c_1,\ldots,c_k$为任意数，并设$\beta'=\beta-(c_1\alpha_1+\cdots+c_k\alpha_k)$，则$\beta'\ne0$，且$\alpha_{k+1}=\frac{\beta'}{|\beta'|}$是$\Msys$中包含的一个方向。但此时
+\[
+ \alpha_{k+1}\alpha_i={\beta'\alpha_i\over |\beta'|}={\beta\alpha_i-c_i\over |\beta'|}\qquad (i=1,\ldots,k).
+\]
+若选择 $c_i=\beta\alpha_i$ $(i=1,\ldots,k)$，则 $\alpha_{k+1}\alpha_i=0$，且 $\alpha_1,\ldots,\alpha_k,\alpha_{k+1}$ 构成 $\Msys$ 中的一个正交方向系统。由此得出：\textit{在一个 $r$ 维模 $\Msys$ 中可以找到 $r$ 个正交方向；更进一步，若已经有一个含 $k$ 个这种方向的系统，则可在 $\Msys$ 内把它补全为含 $r$ 个方向的系统}。这个系统 $\alpha_1,\ldots,\alpha_r$ 构成 $\Msys$ 的一个基。所有数构成的模为 $n$ 维，因此在 $r<n$ 时，还可添加 $n-r$ 个不在 $\Msys$ 中的方向 $\alpha_{r+1},\ldots,\alpha_n$，使系统 $\alpha_1,\ldots,\alpha_n$ 正交。$\alpha_{r+1},\ldots,\alpha_n$ 构成一个 $(n-r)$ 维模 $\Nsys$ 的基；由 $\alpha_i\alpha_k=0$ $(i\ne k)$ 可知，模 $\Msys$ 与 $\Nsys$ 是一对互补模，即 $\Msys$ 中每个方向都与 $\Nsys$ 中每个方向正交。反过来，每个模 $\Msys,\Nsys$ 也都包含所有与另一模中每个方向正交的方向。-- 每个复数 $\gamma$ 都可以唯一地表示为
+\[
+ \gamma=c_1\alpha_1+\cdots+c_n\alpha_n=(c_1\alpha_1+\cdots+c_r\alpha_r)+(c_{r+1}\alpha_{r+1}+\cdots+c_n\alpha_n),
+\]
+即唯一地表示为$\gamma=\mu+\nu$，其中$\mu$属于$\Msys$，$\nu$属于$\Nsys$。
+
+现在设 $\Lambda$ 是与 $\Msys$ 平行的流形，$\Lambda^*$ 是与 $\Nsys$ 平行的流形，即
+\[
+ \Lambda=\Msys+\alpha,
+ \qquad
+ \Lambda^*=\Nsys+\beta.
+\]
+将 $\alpha$ 和 $\beta$ 表示为
+\[
+ \alpha=\mu_1+\nu_1,
+ \qquad
+ \beta=\mu_2+\nu_2
+\]
+其中 $\mu_1,\mu_2$ 属于 $\Msys$，$\nu_1,\nu_2$ 属于 $\Nsys$，再令 $\mu_2+\nu_1=\gamma$。由于 $\Msys+\mu_1=\Msys=\Msys+\mu_2$，且 $\Nsys+\nu_2=\Nsys=\Nsys+\nu_1$，所以
+\[
+ \Lambda=\Msys+\gamma,
+ \qquad
+ \Lambda^*=\Nsys+\gamma,
+\]
+从而 $\gamma$ 是 $\Lambda$ 与 $\Lambda^*$ 的公共点。再设 $\lambda$ 是 $\Lambda$ 中任意一点，$\lambda^*$ 是 $\Lambda^*$ 中任意一点，则 $\lambda-\gamma$ 属于模 $\Msys$，$\lambda^*-\gamma$ 属于互补模 $\Nsys$，而点 $\lambda,\lambda^*$ 之间距离的平方为
+\[
+ (\lambda^*-\lambda)^2=[(\lambda^*-\gamma)-(\lambda-\gamma)]^2=(\lambda^*-\gamma)^2+(\lambda-\gamma)^2.
+\]
+因此，若 $\lambda=\lambda^*$，就必有 $\lambda=\lambda^*=\gamma$，即\textit{$\gamma$ 是 $\Lambda$ 与 $\Lambda^*$ 的唯一公共点}。此外，上式表明：固定 $\lambda^*$ 而让 $\lambda$ 在 $\Lambda$ 中变化时，$\gamma$ 比 $\Lambda$ 中任何其他点都更接近 $\lambda^*$。若 $\lambda^*$ 与 $\gamma$ 不同，则连接 $\lambda^*$ 与 $\gamma$ 的直线，也是通过 $\lambda^*$、与 $\Lambda$ 相交并垂直于 $\Lambda$（即垂直于 $\Lambda$ 的一切方向）的唯一直线。因为，若 $\xi$ 是这样一条直线同 $\Lambda$ 的交点，则 $\xi-\lambda^*$ 必须属于 $\Nsys$，从而 $\xi$ 属于 $\Nsys+\lambda^*=\Lambda^*$，故 $\xi=\gamma$。因此已经证明：\textit{若 $\Lambda$ 是一个维数为 $r>0$ 且 $<n$ 的线性流形，则通过每个点 $\lambda^*$（位于 $\Lambda$ 外）恰有一条与 $\Lambda$ 相交并垂直于 $\Lambda$ 的直线。该直线与 $\Lambda$ 的交点 $\gamma$，是 $\Lambda$ 中离 $\lambda^*$ 最近的点}。-- 距离 $|\lambda^*-\gamma|$ 称为\textit{点 $\lambda^*$ 到流形 $\Lambda$ 的距离}。
+
+若$\Lambda$，以及与$\Lambda$平行的模$\Msys$，是一个平面，则与$\Msys$互补的模$\Nsys$是一条直线。若$\alpha,-\alpha$是这条直线的方向，则$\Lambda$由所有满足某种形式方程
+\[
+ \alpha\xi=c
+\]
+的点$\xi$组成。$\Lambda$外的每个点$\lambda^*$都位于$\Lambda$的某条\textit{法线}上，即位于一条与$\Lambda$垂直且原点$\gamma$在$\Lambda$上的射线（半直线）上。这条法线的方向$\frac{\lambda^*-\gamma}{|\lambda^*-\gamma|}$是$\alpha$或$-\alpha$，取决于$\alpha\cdot\frac{\lambda^*-\gamma}{|\lambda^*-\gamma|}=\frac{\alpha\lambda^*-c}{|\lambda^*-\gamma|}$是正还是负。（在任何情况下，都有$1=\alpha^2=\frac{|\alpha\lambda^*-c|^2}{|\lambda^*-\gamma|^2}$，因此$|\alpha\lambda^*-c|$是点$\lambda^*$到平面$\Lambda$的距离。）因此，平面$\Lambda$对应于将$\Lambda$外的所有点集划分为两个区域，即\textit{$\Lambda$的两侧}，这两个区域分别对应于与$\Lambda$垂直的两个方向$\alpha,-\alpha$。$\alpha$-侧由满足$\alpha\lambda^*>c$的点$\lambda^*$组成。
+
+\section*{II. 极限。}
+
+\subsection*{\S 6. 点集的界。}
+
+设 $A$ 是一个实数集，并取一个数 $m$。若 $A$ 中所有数均不大于它（记作 $A\leq m$；下界情形相应记作 $\geq m$），就称后者为该集合的\textit{上界（下界）}。具有上界（下界）的数集 $A$ 称为\textit{向上（向下）有界}。若 $A$ 同时向上和向下有界，即其元素的绝对值均小于某个固定量，则称它\textit{绝对有界}。若 $A$ 向上（向下）有界，则在所有上界（下界）中存在一个最小的（最大的），称为\textit{上确界（下确界）}。
+
+在此我们引入一些记号，其中一部分我们将在后面使用。设 $a$ 是一个实数，$\alpha$ 是一个复数，$B$ 是一个实数集合，$\Bsys$ 是一个复数集合（点集），设 $b$ 表示 $B$ 中的任意一个数，$\beta$ 表示 $\Bsys$ 中的任意一个数。则我们称 $aB$ 或 $\alpha\Bsys$ 或 $|\Bsys|$ 为由实数 $ab$ 或复数 $\alpha\beta$ 或 $|\beta|$ 所构成的集合；称 $a\Bsys$ 或 $\Bsys\alpha$ 为由复数 $a\beta$ 或 $b\alpha$ 所构成的集合。
+
+法向为 $\alpha,-\alpha$、由所有满足方程 $\alpha\xi=c$ 的点 $\xi$ 构成的超平面 $\Lambda$，称为\textit{点集 $Z$ 在方向 $\alpha$ 上的一个界}，如果 $Z$ 中没有点位于 $\Lambda$ 的 $\alpha$ 侧，也就是说，$c$ 是 $\alpha Z$ 的上界。若点集 $Z$ 在方向 $\alpha$ 上有一个界，也就是说实数集 $\alpha Z$ 有上界，就称它\textit{在方向 $\alpha$ 上有界}。若 $g$ 是 $\alpha Z$ 的上确界，则方程为 $\alpha\xi=g$ 的超平面称为\textit{边界超平面}，或称为\textit{点集 $Z$ 在方向 $\alpha$ 上的支撑超平面}。它也属于方向 $\alpha$ 上的界，并且在这些界中具有如下特征：它要么包含 $Z$ 中的点，要么这些点可任意逼近它。
+
+由恒等成立的方程和不等式
+\[
+ |(c\gamma)\zeta|=|c|\cdot|\gamma\zeta|,
+ \qquad
+ |(\gamma_1+\gamma_2)\zeta|\leq |\gamma_1\zeta|+|\gamma_2\zeta|
+\]
+（以及第 2 节中的模定义）可知，使 $\gamma Z$ 绝对有界的复数 $\gamma$ 构成一个模。在复数级数理论中，某些点集格外重要，我们称它们为\textit{全向的}。若点集 $Z$ 对每一对相反方向 $\alpha,-\alpha$ 都具有相同的有界性，即或者在两个方向上均有界，或者在两个方向上均无界，就称它为全向的。-- 设 $Z$ 是全向点集，且 $\gamma\ne0$。若 $\gamma Z$ 有上界，则 $Z$ 在方向 $\frac{\gamma}{|\gamma|}$ 上有界，因而在相反方向上也有界。所以 $-\gamma Z$ 有上界，即 $\gamma Z$ 有下界；于是 $\gamma Z$ 绝对有界。既然使 $\gamma Z$ 绝对有界的复数 $\gamma$ 总构成一个模，在这里，使 $\gamma Z$ 有上界的复数 $\gamma$ 也构成一个模。这个模 $\Msys$ 恰好包含所有使 $Z$ 有界的方向。
+
+当然，也可能有点集 $Z$ 在任何方向上都没有界；我们称它\textit{完全无界}。此时模 $\Msys$ 退化为 0。若模 $\Msys$ 的维数为 $r$，则称 $Z$ 为\textit{$(n-r)$ 类全向点集}（或称第 $n-r$ 类）。第 $n$ 类包含完全无界的点集，第 0 类包含在所有方向上都有界的点集。后一类恰是绝对有界点集。事实上，若 $Z$ 绝对有界，设 $m$ 是 $|Z|$ 的上界，则由一般不等式 (\S~5) $\alpha\zeta\leq |\alpha|\cdot|\zeta|$ 可知：若 $\alpha$ 是一个方向，$\zeta$ 是 $Z$ 中的一个数，就有 $\alpha\zeta\leq |\zeta|\leq m$，所以 $Z$ 在每个方向上都有界。反过来，若 $Z$ 在每个方向上都有界，把这一条件用于方向 $\varepsilon_1,\ldots,\varepsilon_n$ 及其反方向，便可得 $|\varepsilon_1\zeta|,\ldots,|\varepsilon_n\zeta|$ 都小于某个固定值 $m$；再由恒等式
+\[
+ \zeta=(\varepsilon_1\zeta)\varepsilon_1+\cdots+(\varepsilon_n\zeta)\varepsilon_n
+\]
+可得
+\[
+ |\zeta|\leq |(\varepsilon_1\zeta)\varepsilon_1|+\cdots+|(\varepsilon_n\zeta)\varepsilon_n|=|\varepsilon_1\zeta|+\cdots+|\varepsilon_n\zeta|\leq nm,
+\]
+即 $Z$ 是绝对有界的。-- 每个线性 $r$-维流形显然都是一个全向的第 $r$ 类点集；上面用 $\Msys$ 表示的模，即包含使得 $\Lambda$ 有界的那些方向的模，与平行于 $\Lambda$ 的模是互补的。
+
+\subsection*{\S 7. 闭点集。}
+
+点 $\alpha$ 的\textit{邻域}是指由所有同 $\alpha$ 的距离不超过某个给定正数 $m$ 的点组成的集合。-- 点集 $Z$ 的\textit{聚点}是一个点（可以属于 $Z$，也可以不属于）$\alpha$，在 $\alpha$ 的任意小邻域内，至少有一个 $Z$ 中不同于 $\alpha$ 的点。-- 点集 $Z$（依 \textit{G. Cantor}）称为\textit{闭的}，如果它没有聚点，或者其聚点本身全是 $Z$ 中的点。
+
+我们还特别指出：正如这里既不引入无穷大的（实数或复数）数，也不引入无穷远点一样，我们也不承认无穷远聚点的存在。因此，例如，我们说所有坐标均为整数的点集没有聚点，并相应地把它看作闭集；尽管在另一些研究中，也许适宜把定义扩充得使这种集合不再算作闭集。\footnote{直到第七部分讨论射影空间中的情形时，才会引入适合这一目的的定义。}
+
+每一个线性流形 $\Lambda$ 都是闭点集，因为每个位于 $\Lambda$ 外的点都有到 $\Lambda$ 的最短距离 (\S~5)，因而不是 $\Lambda$ 的聚点。再者，给定一点 $\alpha$ 与一个正数 $m$ 后，满足条件 $|\xi-\alpha|\leq m$ 的点，以及满足条件 $|\xi-\alpha|\geq m$ 的点 $\xi$，各自构成一个闭点集。
+
+若一个由有限或无限多个闭点集 $\Pi$ 组成的系统至少有一个公共点，则该系统的交集 $\Delta$ 仍是闭点集。因为 $\Delta$ 的每个聚点也是各个集合 $\Pi$ 的聚点，因而是每个集合的点，从而也是 $\Delta$ 的点。-- 每个点集 $Z$ 都有一个包含 $Z$ 的最小闭点集，即所有包含 $Z$ 的闭点集之交。以后在原符号上加撇号来表示这个点集。$Z'$ 必须包含 $Z$ 的所有点，也包含 $Z$ 的所有聚点。反之，若一点 $\alpha$ 既不是 $Z$ 的点也不是其聚点，则可选取 $m>0$，使得对 $Z$ 中的每个点 $\zeta$ 都有 $|\zeta-\alpha|\geq m$。所有满足条件 $|\xi-\alpha|\geq m$ 的点 $\xi$ 构成一个闭点集，它包含 $Z$，但不包含点 $\alpha$。因此，$\alpha$ 不可能属于 $Z'$，亦即所有包含 $Z$ 的闭点集之交。所以，$Z'$ 恰由 $Z$ 的所有点和聚点组成。
+
+\subsection*{\S 8. 收敛。}
+
+设有一复数序列
+\[
+ \gamma_0,\gamma_1,\ldots,\gamma_p,\ldots
+\]
+存在。-- 由 $|\gamma(\xi_1+\xi_2)|\leq |\gamma\xi_1|+|\gamma\xi_2|$ 和 $|\gamma(c\xi)|=|c|\cdot|\gamma\xi|$ 可得，那些使得实序列
+\[
+ \gamma_0\xi,\gamma_1\xi,\ldots,\gamma_p\xi,\ldots
+\]
+具有极限值 0 的数构成一个模。因此，若对于 $n$ 个线性无关的值 $\xi$ 有 $\lim_{p=\infty}\gamma_p\xi=0$，则此等式对每个 $\xi$ 都成立。在这种情况下，写作 $\lim_{p=\infty}\gamma_p=0$。等式 $\lim_{p=\infty}\gamma_p=0$ 意味着 $n$ 个坐标序列 $\gamma_0\varepsilon_i,\gamma_1\varepsilon_i,\ldots$ $(i=1,\ldots,n)$ 具有极限值 0。由
+\begin{equation}
+ |\gamma_p\varepsilon_i|\leq |\gamma_p|\leq |\gamma_p\varepsilon_1|+\cdots+|\gamma_p\varepsilon_n| \qquad (i=1,\ldots,n;\ p=0,1,\ldots)
+ \tag{1.}
+\end{equation}
+进一步得出，等式 $\lim_{p=\infty}\gamma_p=0$ 与等式 $\lim_{p=\infty}|\gamma_p|=0$ 是等价的。
+
+等式 $\lim_{p=\infty}\gamma_p=\gamma$ 的含义是 $\lim_{p=\infty}(\gamma_p-\gamma)=0$。这也等价于：各坐标序列 $\gamma_0\varepsilon_i,\gamma_1\varepsilon_i,\ldots$ $(i=1,\ldots,n)$ 以 $\gamma$ 的相应坐标为极限；或者，对每个 $\xi$ 都有 $\lim_{p=\infty}\gamma_p\xi=\gamma\xi$。
+
+若存在两复数序列 $\alpha_0,\alpha_1,\ldots$; $\beta_0,\beta_1,\ldots$ 和一实数序列 $c_0,c_1,
+\ldots$，它们都具有极限值，则由关于实数序列的已知定理可直接得出：
+\[
+ \lim_{p=\infty}(\alpha_p\pm\beta_p)=\lim_{p=\infty}\alpha_p\pm\lim_{p=\infty}\beta_p,
+ \qquad
+ \lim_{p=\infty}(c_p\alpha_p)=\lim_{p=\infty}c_p\cdot\lim_{p=\infty}\alpha_p,
+\]
+\[
+ \lim_{p=\infty}(\alpha_p\beta_p)=\lim_{p=\infty}\alpha_p\cdot\lim_{p=\infty}\beta_p
+\]
+以及对于每个线性函数 $\varphi(\xi)$
+\[
+ \lim_{p=\infty}\varphi(\alpha_p)=\varphi\!\bigl(\lim_{p=\infty}\alpha_p\bigr).
+\]
+
+设 $\gamma_0,\gamma_1,\ldots$ 是任意复数序列，若对于 $\xi=\xi_1$ 和 $\xi=\xi_2$，实序列 $\gamma_0\xi,\gamma_1\xi,\ldots$ 具有极限值，则由 $\lim_{p=\infty}\gamma_p(\xi_1+\xi_2)=\lim_{p=\infty}\gamma_p\xi_1+\lim_{p=\infty}\gamma_p\xi_2$ 和 $\lim_{p=\infty}\gamma_p(c\xi_1)=c\lim_{p=\infty}\gamma_p\xi_1$ 可得：那些使得序列 $\gamma_0\xi,\gamma_1\xi,\ldots$ 具有极限值的数 $\xi$ 构成一个模 $\Msys$。若 $\Msys$ 的秩为 $r$，则存在一个特定的 $(n-r)$-维流形 $\Lambda$，其性质为：对于 $\Lambda$ 中的每个数 $\gamma$ 和 $\Msys$ 中的每个数 $\xi$，等式 $\lim_{p=\infty}\gamma_p\xi=\gamma\xi$ 成立。因为若 $r=0$，则 $\xi$ 只能取值 0，且等式 $\lim_{p=\infty}\gamma_p\xi=\gamma\xi$ 对每个 $\gamma$ 都成立。若 $r>0$，$\alpha_1,\ldots,\alpha_r$ 是 $\Msys$ 的一个基，且设 $\lim_{p=\infty}\gamma_p\alpha_i=c_i$ $(i=1,\ldots,r)$，则等式 $\lim_{p=\infty}\gamma_p\xi=\gamma\xi$ 要求 $\gamma$ 满足 $r$ 个方程 $\gamma\alpha_i=c_i$ $(i=1,\ldots,r)$。这些方程定义了一个 $(n-r)$-维流形 $\Lambda$。另一方面，若 $\gamma$ 是该流形中的任意元素，$\xi$ 是 $\Msys$ 中的任意数，则 $\xi$ 具有形式 $\xi=a_1\alpha_1+\cdots+a_r\alpha_r$，且有
+\begin{align*}
+ \lim_{p=\infty}\gamma_p\xi
+ &=\lim_{p=\infty}a_1\gamma_p\alpha_1+\cdots+\lim_{p=\infty}a_r\gamma_p\alpha_r
+ =a_1\lim_{p=\infty}(\gamma_p\alpha_1)+\cdots+a_r\lim_{p=\infty}(\gamma_p\alpha_r)\\
+ &=a_1c_1+\cdots+a_rc_r=a_1\gamma\alpha_1+\cdots+a_r\gamma\alpha_r=\gamma\xi.
+\end{align*}
+
+设 $\gamma_0+\gamma_1+\cdots+\gamma_p=\sigma_p$ $(p=0,1,\ldots)$，则称序列
+\[
+ \gamma_0+\gamma_1+\cdots+\gamma_p+\cdots
+\]
+收敛，当且仅当序列 $\sigma_0,\sigma_1,
+\ldots,\sigma_p,
+\ldots$ 具有极限值 $\sigma$；$\sigma$ 称为该级数的和。复数级数收敛的要求等价于实级数 $\gamma_0\xi+\gamma_1\xi+
+\cdots$ 对每个 $\xi$ 都收敛，或等价于 $n$ 个坐标序列 $\gamma_0\varepsilon_i+\gamma_1\varepsilon_i+
+\cdots$ $(i=1,\ldots,n)$ 都收敛。这些序列的和即为复数序列和 $\sigma$ 的坐标 $\sigma\varepsilon_i$。-- 在任何情况下，使得序列 $\gamma_0\xi+\gamma_1\xi+
+\cdots$ 收敛的数 $\xi$ 构成一个模 $\Msys$，且对于该模中的每个数 $\xi$，都有 $\gamma_0\xi+\gamma_1\xi+
+\cdots=\sigma\xi$，其中 $\sigma$ 可在某个特定的线性流形 $\Lambda$ 中任取，其维数为 $n-r$，其中 $r$ 表示 $\Msys$ 的维数。
+
+复数级数 $\gamma_0+\gamma_1+\cdots$ 无条件收敛，即在任意排列下都收敛，当且仅当 $n$ 个坐标级数无条件收敛，也就是绝对收敛。此时，无论怎样排列其项，该级数的和都相同。由不等式 (1.) 可得，无条件收敛的必要且充分条件也可表述为 $|\gamma_0|+|\gamma_1|+
+\cdots$ 收敛，即绝对收敛。
+
+\section*{III. 凸点集。}
+
+\subsection*{\S 9.}
+
+一点集 $Z$ 被称为 \textit{凸} 的，如果它满足以下条件：若 $\alpha$ 和 $\beta$ 是 $Z$ 中的点，则 $\alpha$ 和 $\beta$ 之间的每一点也属于集合 $Z$。这里 $\alpha$ 和 $\beta$ 不一定必须不同。因此，我们也将一个单独的点视为一个凸点集。
+
+\textit{1. 一个由有限或无限多个凸点集 $\Pi$（这些集合至少有一个公共点）组成的交集 $\Delta$ 是一个凸点集。}
+
+因为，若 $\alpha$ 和 $\beta$ 属于 $\Delta$，则它们也属于每一个集合 $\Pi$。因此，$\alpha$ 和 $\beta$ 之间的每一点都是每一个集合 $\Pi$ 中的点，从而也是 $\Delta$ 中的点。-- 每一个点集都包含在一个凸点集中，即包含所有点的集合 $\Psys$ 中。由此可得：
+
+\textit{2. 对于每一个点集 $Z$，存在一个包含 $Z$ 的最小凸点集，即所有包含 $Z$ 的凸点集的交集。}
+
+我们将这个点集用上划线表示，此处用 $\overline Z$ 表示。
+
+\textit{3. 若点集 $Z$ 是凸的，则 $Z'$（包含 $Z$ 的最小闭点集，\S~7）也是凸的。}
+
+设 $\alpha$ 和 $\beta$ 是来自 $Z'$ 的点，$\gamma$ 是位于 $\alpha$ 和 $\beta$ 之间的点。$\alpha$ 和 $\beta$ 是 $Z$ 的点或聚点。因此，若给定任意小的正数 $d$，则在 $Z$ 中存在两个点 $\alpha_1,\beta_1$（可能与 $\alpha,\beta$ 重合），使得
+\begin{equation}
+ |\alpha_1-\alpha|<d,
+ \qquad
+ |\beta_1-\beta|<d
+ \tag{1.}
+\end{equation}
+成立。由于 $\gamma$ 位于 $\alpha$ 和 $\beta$ 之间，因此有方程
+\begin{equation}
+ \gamma=c\alpha+(1-c)\beta.
+ \qquad (0\leq c\leq1)
+ \tag{2.}
+\end{equation}
+由于 $Z$ 的凸性，位于 $\alpha_1$ 和 $\beta_1$ 之间的点
+\begin{equation}
+ \gamma_1=c\alpha_1+(1-c)\beta_1
+ \tag{3.}
+\end{equation}
+属于 $Z$。由 (1.)、(2.)、(3.) 可得
+\[
+ |\gamma_1-\gamma|=|c(\alpha_1-\alpha)+(1-c)(\beta_1-\beta)|
+ \leq c|\alpha_1-\alpha|+(1-c)|\beta_1-\beta|\leq cd+(1-c)d=d.
+\]
+这表明，在 $\gamma$ 的每个邻域中都存在一点 $\gamma_1$ 属于 $Z$；也就是说，$\gamma$ 是 $Z$ 的点或聚点，因而必为 $Z'$ 的点。因此，$Z'$ 是凸的。
+
+设 $Z$ 是任意一点集。若一个包含 $Z$ 的点集 $\Pi$ 是凸且闭的，则它必须包含 $\overline Z$，从而也包含包含 $\overline Z$ 的最小闭点集 $(\overline Z)'$，我们简称为 $\overline Z'$。但根据 3.，$Z'$ 也是凸的，因此：
+
+\textit{4. $\overline Z'=(\overline Z)'$ 是所有包含 $Z$ 的同时凸且闭的点集中的最小者（即所有这些点集的交集）。}
+
+线性流形是凸闭点集的一个例子。再设 $\alpha$ 表示一个方向。由所有满足条件 $\alpha\xi\leq c$ 的点 $\xi$ 组成的系统 $A$，也就是由超平面 $\alpha\xi=c$ 上的所有点 $\xi$ 及其 $(-\alpha)$ 侧的所有点组成的“半空间”，是凸的且闭的。事实上，若 $\xi_1,\xi_2$ 是 $A$ 中的点，而 $\xi$ 位于 $\xi_1$ 与 $\xi_2$ 之间，则
+\[
+ \alpha\xi_1\leq c,
+ \quad
+ \alpha\xi_2\leq c,
+ \quad
+ \xi=a\xi_1+(1-a)\xi_2,
+ \qquad (0\leq a\leq1)
+\]
+因此
+\[
+ \alpha\xi=a\alpha\xi_1+(1-a)\alpha\xi_2\leq ac+(1-a)c=c.
+\]
+$\xi$ 属于 $A$，所以 $A$ 是凸的。再设 $\beta$ 是不属于 $A$ 的点，且 $\alpha\beta=c_1$，则 $c_1>c$；对于 $A$ 中的每个点 $\xi$，有
+\[
+ |\beta-\xi|=|\alpha|\,|\beta-\xi|\geq \alpha(\beta-\xi)=\alpha\beta-\alpha\xi\geq c_1-c.
+\]
+因此 $\beta$ 不是 $A$ 的聚点，故 $A$ 是闭的。
+
+设 $Z$ 是一个凸点集，但不包含空间中的所有点。如果 $\alpha$ 是一个不属于 $Z$ 的点，$a>0$，$b>0$，那么 $\alpha$ 位于 $\alpha+a\varepsilon_1$ 和 $\alpha-b\varepsilon_1$ 之间，因此这两个点不可能同时属于集合 $Z$。因此，可以从这两个数 $\varepsilon_1,-\varepsilon_1$ 中选出一个——我们称其为 $\varepsilon_1'$——使得点集 $\alpha+c_1\varepsilon_1'$ $(c_1>0)$ 不包含任何来自 $Z$ 的点。——现在设 $k$ 是这些数 $1,2,
+\ldots,n$ 中的一个。假设可从前 $k$ 对 $\varepsilon_1,-\varepsilon_1;
+\ldots;
+\varepsilon_k,-\varepsilon_k$ 中各选出一个数 $\varepsilon_1',\ldots,\varepsilon_k'$，使得点集 $\Delta_k$
+\[
+ \alpha+c_1\varepsilon_1'+\cdots+c_k\varepsilon_k'
+ \qquad (c_1>0,
+\ldots,c_k>0)
+\]
+不与 $Z$ 有共同点——这一假设，正如我们所看到的，对于 $k=1$ 来说是确定成立的。如果此时 $k<n$，并考虑两个点
+\[
+ \gamma=\alpha+c_1\varepsilon_1'+\cdots+c_k\varepsilon_k'+a\varepsilon_{k+1},
+\]
+\[
+ \delta=\alpha+d_1\varepsilon_1'+\cdots+d_k\varepsilon_k'-b\varepsilon_{k+1}',
+\]
+其中 $a,b$ 和所有系数 $c_i,d_i$ 都是正数，那么位于 $\gamma$ 和 $\delta$ 之间的点
+\[
+ {b\over a+b}\gamma+{a\over a+b}\delta
+ =\alpha+{bc_1+ad_1\over a+b}\varepsilon_1'+\cdots+{bc_k+ad_k\over a+b}\varepsilon_k'
+\]
+属于集合 $\Delta_k$，因此不属于集合 $Z$，所以至少有一个点 $\gamma,\delta$ 位于 $Z$ 之外。因此，可以从这两个数 $\varepsilon_{k+1},-\varepsilon_{k+1}$ 中选出一个数 $\varepsilon_{k+1}'$，使得所有点的系统 $\Delta_{k+1}$
+\[
+ \alpha+c_1\varepsilon_1'+\cdots+c_{k+1}\varepsilon_{k+1}'
+ \qquad (c_1>0,
+\ldots,c_{k+1}>0)
+\]
+不包含任何来自 $Z$ 的点。从 $k$ 到 $k+1$ 的这一推论表明，符合关于 $\Delta_k$ 所作假设的系统，对于每一个值 $k=1,
+\ldots,n$ 都存在。——现在考虑一个系统 $\Delta_n$ 和来自 $\Delta_n$ 的任意一个固定点
+\[
+ \omega=\alpha+c_1\varepsilon_1'+\cdots+c_n\varepsilon_n'
+ \qquad (c_1>0,
+\ldots,c_n>0)
+\]
+。设 $c_p$ 是系数 $c_1,
+\ldots,c_n$ 中的最小值。由于 $\varepsilon_1',\ldots,\varepsilon_n'$ 是线性无关的，对于来自 $Z$ 的每个点 $\xi$，都有一个表示
+\[
+ \xi=\alpha+a_1\varepsilon_1'+\cdots+a_n\varepsilon_n',
+\]
+其中并非所有系数 $a$ 都能为正。例如，设 $a_i\leq0$。那么可以得出
+\[
+ |\xi-\omega|\geq c_i-a_i\geq c_i\geq c_p.
+\]
+这个不等式表明，来自 $\Delta_n$ 的任何点都不是 $Z$ 的聚点。因此，$\Delta_n$ 与 $Z'$ 也没有任何共同点。——这些论述的唯一目的是证明以下定理：
+
+\textit{5. 若一个凸点集 $Z$ 不包含所有点，则 $Z'$ 也不包含所有点。}
+
+\subsection*{\S 10. 包含点集 $Z$ 的最小凸点集的解析表示。}
+
+设非零数 $\gamma$ 可以由数 $\alpha_1,
+\ldots,\alpha_p$ 通过正系数线性表出；即存在等式
+\begin{equation}
+ \gamma=a_1\alpha_1+
+\cdots+a_p\alpha_p.
+ \qquad (a_1>0,
+\ldots,a_p>0)
+ \tag{4.}
+\end{equation}
+如果这些数 $\alpha$ 不是线性无关的，即它们属于一个维数小于 $p$ 的模，那么存在关系
+\begin{equation}
+ 0=b_1\alpha_1+\cdots+b_p\alpha_p,
+ \tag{5.}
+\end{equation}
+其中并非所有系数 $b$ 都为零。设 $c'$ 是 $\frac{|b_1|}{a_1},
+\ldots,\frac{|b_p|}{a_p}$ 中的最大值，且 $\frac{|b_i|}{a_i}=c'$，则设 $c=c'$ 或 $c=-c'$，视 $b_i$ 为正或负而定。于是有
+\[
+ \left|{b_k\over c}\right|={|b_k|\over c'}=a_k {|b_k|\over a_k}\cdot {1\over c'}\leq a_k,
+ \quad
+ a_k-{b_k\over c}\geq0,
+ \qquad (k=1,
+\ldots,p)
+\]
+\[
+ a_i-{b_i\over c}=a_i-{|b_i|\over c'}=0,
+\]
+因此在由 (4.) 和 (5.) 推出的关系
+\begin{equation}
+ \gamma=\left(a_1-{b_1\over c}\right)\alpha_1+
+\cdots+
+\left(a_p-{b_p\over c}\right)\alpha_p
+ \tag{6.}
+\end{equation}
+中，没有一个系数为负，至少有一个为零，且由于 $\gamma\ne0$，至少有一个为正。如果从 (6.) 中去掉系数为零的项，则 $\gamma$ 的表示形式与 (4.) 相同，只是不再包含所有 $\alpha$。由于只要剩余的 $\alpha$ 线性相关，就可以进行这种约简，因此得出：
+
+\textit{1. 如果非零数 $\gamma$ 可以由 $\alpha_1,
+\ldots,\alpha_p$ 通过正系数线性表出，那么可以从 $\alpha_1,
+\ldots,\alpha_p$ 中选出 $n$ 个或少于 $n$ 个（如果这些数属于一个维数为 $r$ 的模，则为 $r$ 个或少于 $r$ 个）数，使得 $\gamma$ 也可以由这些数通过正系数线性表出。}
+
+如果 $p+1$ 个点 $\alpha_0,
+\ldots,\alpha_p$ 属于一个 $r$-维流形 $\Lambda$，则差 $\alpha_1-\alpha_0,
+\ldots,
+\alpha_p-\alpha_0$ 属于与 $\Lambda$ 平行的模。如果 $p>r$，则这些差是线性相关的，存在关系
+\[
+ b_1(\alpha_1-\alpha_0)+
+\cdots+b_p(\alpha_p-\alpha_0)=0
+\]
+或
+\begin{equation}
+ b_0\alpha_0+\cdots+b_p\alpha_p=0,
+ \tag{7.}
+\end{equation}
+其中
+\begin{equation}
+ b_0+\cdots+b_p=0
+ \tag{8.}
+\end{equation}
+成立，且并非所有系数 $b$ 都为零。如果现在 $\gamma$（$\gamma=0$ 不排除）可以表示为
+\begin{equation}
+ \gamma=a_0\alpha_0+
+\cdots+a_p\alpha_p
+ \tag{9.}
+\end{equation}
+其中系数 $a$ 为正，且它们的和
+\begin{equation}
+ a_0+
+\cdots+a_p=1
+ \tag{10.}
+\end{equation}
+成立，那么有
+\begin{equation}
+ \gamma=\left(a_0-{b_0\over c}\right)\alpha_0+
+\cdots+
+\left(a_p-{b_p\over c}\right)\alpha_p
+ \tag{11.}
+\end{equation}
+对任意 $c\ne0$ 成立，且根据 (8.) 和 (10.)，(11.) 右边系数的和等于 1。如果再次选择 $c$，使得 $|c|$ 等于 $\frac{|b_0|}{a_0},
+\ldots,\frac{|b_p|}{a_p}$ 中的最大值，并且 $c$ 的符号与某个 $\frac{|b_i|}{a_i}=|c|$ 的 $b_i$ 的符号一致，则在 (11.) 中没有一个系数为负，但至少有一个为零，且至少有一个为正。通过从 (11.) 中去掉系数为零的项，并在仍有超过 $r+1$ 个项时重复该过程，得到：
+
+\textit{2. 如果 $\gamma$ 可以由 $\alpha_0,
+\ldots,\alpha_p$ 通过正系数（其和为 1）线性表出，那么可以从点 $\alpha$ 中选出 $n+1$ 个或少于 $n+1$ 个（如果点 $\alpha$ 属于一个 $r$-维流形，则为 $r+1$ 个或少于 $r+1$ 个）点，使得 $\gamma$ 也可以由这些点通过正系数（其和为 1）线性表出。}
+
+\textit{3. 包含各点 $\alpha_0,
+\ldots,\alpha_p$ 的最小凸点集，由所有如下形式的点 $\gamma$ 构成：}
+\begin{equation}
+ \gamma=a_0\alpha_0+
+\cdots+a_p\alpha_p
+ \qquad (a_0\geq0,
+\ldots,a_p\geq0;
+ a_0+
+\cdots+a_p=1).
+ \tag{12.}
+\end{equation}
+\textit{证明。} 以 $A$ 表示由 $p+1$ 个点 $\alpha_0,
+\ldots,\alpha_p$ 组成的系统，以 $B$ 表示所有形如 (12.) 的点 $\gamma$ 所成的系统；现在只须证明 $\overline A=B$。-- 首先设
+\[
+ \gamma=a_0\alpha_0+
+\cdots+a_p\alpha_p
+ \quad (a_0\geq0,
+\ldots,a_p\geq0;
+ a_0+
+\cdots+a_p=1),
+\]
+\[
+ \gamma'=a'_0\alpha_0+
+\cdots+a'_p\alpha_p
+ \quad (a'_0\geq0,
+\ldots,a'_p\geq0;
+ a'_0+
+\cdots+a'_p=1)
+\]
+为 $B$ 中任意两点，而 $\delta$ 是介于 $\gamma$ 与 $\gamma'$ 之间的一点。于是
+\[
+ \delta=c\gamma+c'\gamma'
+ \qquad (c\geq0,
+ c'\geq0;
+ c+c'=1)
+\]
+或者，如果设 $ca_i+c'a_i'=d_i$ $(i=0,
+\ldots,p)$，
+\[
+ \delta=d_0\alpha_0+
+\cdots+d_p\alpha_p
+ \quad (d_0\geq0,
+\ldots,d_p\geq0;
+ d_0+
+\cdots+d_p=1);
+\]
+$\delta$ 于是属于 $B$，所以 $B$ 是凸点集。在 (12.) 中令一个系数为 1、其余为 0，就可看出 $B$ 包含系统 $A$，因而也包含 $\overline A$。-- 反过来，把 $B$ 中任一点 $\gamma$ 写成 (12.) 的形式，并删去系数为零的项，便得到等式
+\[
+ \gamma=b_0\beta_0+
+\cdots+b_k\beta_k
+ \qquad (b_0>0,
+\ldots,b_k>0,
+ b_0+
+\cdots+b_k=1),
+\]
+其中各点 $\beta$ 全都属于 $A$，因而也属于 $\overline A$。令
+\[
+ b_0+
+\cdots+b_i=s_i,
+ \qquad
+ {b_0\beta_0+
+\cdots+b_i\beta_i\over b_0+
+\cdots+b_i}=\gamma_i,
+ \qquad (i=0,
+\ldots,k),
+\]
+则对于 $i=0,
+\ldots,k-1$, $0<s_i<1$, $s_k=1$, $\gamma_0=\beta_0$, $\gamma_k=\gamma$:
+\[
+ \gamma_{i+1}={s_i\over s_{i+1}}\gamma_i+{b_{i+1}\over s_{i+1}}\beta_{i+1},
+ \qquad (i=0,
+\ldots,k-1)
+\]
+因此 $\gamma_{i+1}$ 位于 $\gamma_i$ 和 $\beta_{i+1}$ 之间。由此依次推得点 $\gamma_1,
+\ldots,
+\gamma_k=\gamma$ 必须属于 $\overline A$。因此，$B$ 中每个点 $\gamma$ 也都属于 $\overline A$，从而 $B=\overline A$。
+
+凸点集 $Z$ 称为 \textit{$r$-维}，当且仅当包含 $Z$ 的最小线性流形 $\Lns Z$ 具有维数 $r$。
+
+现在设 $Z$ 为任意有限或无限点集，$r$ 为 $\overline Z$ 的维数，并用 $A$ 表示 $Z$ 的任一子系统，其中所含点数不超过 $r+1$。令 $\Gamma$ 为所有至少属于某个最小凸点集 $\overline A$ 的点所成的系统，其中 $A$ 取遍上述子系统。于是 $Z$ 包含于 $\Gamma$，而 $\Gamma$ 包含于 $\overline Z$。-- 若 $\gamma_1,\gamma_2$ 是 $\Gamma$ 中两点，则在这些系统 $A$ 中存在两个系统 $A_1,A_2$，使 $\gamma_1$ 属于 $\overline{A}_1$，$\gamma_2$ 属于 $\overline{A}_2$。令 $B$ 包含 $A_1$ 或 $A_2$ 中的所有点；它是有限的，至多有 $2r+2$ 个点。凸点集 $\overline B$ 包含 $\gamma_1$ 与 $\gamma_2$，因而也包含介于 $\gamma_1$ 与 $\gamma_2$ 之间的每一点 $\gamma$。由定理 3 和定理 2，每个这样的点 $\gamma$ 都可以用系统 $B$ 中 $r+1$ 个或少于 $r+1$ 个点的正系数线性组合表示，且系数之和为 1。由于 $B$ 是 $Z$ 的子系统，从 $B$ 中取出的每个不多于 $r+1$ 个点的系统都是一个 $A$ 型子系统，所以 $\gamma$ 属于相应的 $\overline A$，从而属于 $\Gamma$。由此可见，$\Gamma$ 是凸的；又因 $Z$ 包含于 $\Gamma$，故 $\overline Z$ 也必包含于 $\Gamma$。因此 $\Gamma=\overline Z$，并得到定理：
+
+\textit{4. 若 $Z$ 是任意有限或无限点集，$r$ 是 $\overline Z$ 的维数，那么对 $\overline Z$ 中每一点 $\xi$，都可从 $Z$ 中选出由 $r+1$ 个点（无论如何不超过 $n+1$ 个点）组成的子集 $A$，使 $\xi$ 属于 $\overline A$。}
+
+% Preserve the source slice's terminal empty paragraph for alignment checks.
+
+\subsection*{\S 11. 包含点集 $Z$ 的最小闭凸点集 $\overline Z'$。}
+
+下文要用到实函数论中关于 $n$ 个实变量的一个初等定理：\textit{若 $Z$ 是闭点集，而 $\gamma$ 不属于 $Z$，则在 $Z$ 中至少存在一点 $\zeta$，使距离 $|\zeta-\gamma|$ 取得最小值。} 若 $Z$ 还是凸的，则这样的点只能有一个。事实上，若 $Z$ 中两个不同点 $\zeta_1,\zeta_2$ 都满足
+\[ |\zeta_1-\gamma|=|\zeta_2-\gamma|=d \]
+成立，则 $\zeta_1$ 和 $\zeta_2$ 从 $\gamma$ 出发不可能位于同一方向，且有
+\[
+ d={d\over2}+{d\over2}=\left|{\zeta_1-\gamma\over2}\right|+
+ \left|{\zeta_2-\gamma\over2}\right|>
+ \left|{\zeta_1-\gamma\over2}+{\zeta_2-\gamma\over2}\right|
+ =\left|{\zeta_1+\zeta_2\over2}-\gamma\right|;
+\]
+即位于 $\zeta_1$ 和 $\zeta_2$ 之间的、因此属于 $Z$ 的点 $\tfrac12(\zeta_1+\zeta_2)$ 比 $\zeta_1,\zeta_2$ 更接近 $\gamma$。
+
+设 $Z$ 是一个凸且闭但不包含所有点的集合，$\gamma$ 是一个不属于 $Z$ 的点，$\beta$ 是 $Z$ 中最接近 $\gamma$ 的点，$d$ 是点 $\beta$ 与 $\gamma$ 的距离，$\alpha$ 是从 $\beta$ 指向 $\gamma$ 的方向，且设 $\alpha\beta=c$。则有
+\begin{equation}
+ \gamma=\beta+d\alpha,\qquad \alpha\beta=c,
+ \qquad \alpha\gamma=c+d,\qquad d>0. \tag{13.}
+\end{equation}
+满足不等式
+\begin{equation}
+ \alpha\xi\leq c \tag{14.}
+\end{equation}
+的点 $\xi$ 构成一个半空间；它包含超平面 $\Lambda$ 上满足方程 $\alpha\xi=c$ 的所有点，以及该超平面 $(-\alpha)$ 一侧的所有点。点 $\beta$ 位于 $\Lambda$ 上，点 $\gamma$ 位于 $\Lambda$ 的 $\alpha$ 一侧。设 $\zeta$ 是 $Z$ 中任意一点，$p$ 是任意一个正数 $<1$，则介于 $\beta$ 与 $\zeta$ 之间的点
+\begin{equation}
+ \eta=p\zeta+(1-p)\beta=\beta-p(\beta-\zeta) \tag{15.}
+\end{equation}
+也属于 $Z$，并且由于 $d$ 的最小性，由 (13.) 和 (15.) 可得
+\[
+\begin{split}
+ d^2\leq(\gamma-\eta)^2
+   &= (d\alpha+p(\beta-\zeta))^2  \\
+   &= d^2+p\{2d\alpha(\beta-\zeta)+p(\beta-\zeta)^2\} \\
+   &= d^2+p\{2d(c-\alpha\zeta)+p(\beta-\zeta)^2\},
+\end{split}
+\]
+因此
+\[
+ 2d(c-\alpha\zeta)+p(\beta-\zeta)^2\geq0.
+\]
+但由于正数 $p$ 可以任意小，只有当 $c-\alpha\zeta\geq0$ 时才可能成立，即 $\xi=\zeta$ 满足不等式 (14.)。由此可知，点集 $Z$ 完全属于由 (14.) 定义的半空间，且 $\Lambda$ 是 $Z$ 在方向 $\alpha$ 上的支撑超平面。由于 $\gamma$ 不属于该半空间，我们得到定理：
+
+\textit{1. 若 $Z$ 是一个凸且闭的点集，$\gamma$ 是一个不属于 $Z$ 的点，则存在一个半空间，它包含点集 $Z$，但不包含点 $\gamma$。}
+
+现在设 $Z$ 为任意点集。若 $Z$ 完全无界，则 $\overline Z'$ 也完全无界，因而不包含于任何半空间。由定理 1，$\overline Z'$ 必须包含空间中的所有点；再由 \S 9 的定理 5，$\overline Z$ 也包含所有点。若 $Z$ 不是完全无界的，则存在包含 $Z$ 的半空间。每个这样的半空间都是凸且闭的，故必包含 $\overline Z'$。反过来，若 $\xi$ 是所有这些半空间的公共点，则 $\xi$ 必须属于 $\overline Z'$；否则，由定理 1 将存在一个包含 $\overline Z'$ 而不包含 $\xi$ 的半空间。因此得到下面两个定理：
+
+\textit{2. 若点集 $Z$ 是完全无界的，则 $\overline Z'$，因此 $\overline Z$，包含空间中的所有点。}
+
+\textit{3. 若点集 $Z$ 不是完全无界的，则 $\overline Z'$ 是所有包含 $Z$ 的半空间的交集。}
+
+\textit{注。} 若我们将界和支撑超平面视为具有“方向”的平面，其法线具有特定的方向性，则最后一个结果可以表述为：$\overline Z'$ 是具有与 $Z$ 相同的界或支撑超平面的最大点集。
+
+\section*{IV. 收敛级数。}
+
+\subsection*{\S 12. 预备说明。}
+
+若撇开一个实数或复数无限序列中各元素的次序，剩下的便是一个可数数系；它还能以无穷多种别的方式排列成序列。当然须注意：只确定每个数是否出现在这里所说的可数系统中，还不足以确定该系统；还必须确定每个数出现多少次。研究数列时，应区分依赖元素次序的性质与不依赖次序、因而属于这个可数系统本身的性质。对于后一类性质，可以要求从一开始就用某种形式引入或证明它们，使其与次序无关这一点直接显现出来。
+
+定义数列的极限时，通常要提到次序。然而，数列有极限，无非是说存在一个数（即该极限），使数列中至多有限项同它的绝对差大于任意给定的正数 $p$，无论 $p$ 取得多小。因此，这一性质显然在任意重排下保持不变。Heine 把有极限的数列称为\textit{基本的}，把极限为 0 的数列特别称为\textit{初等的}；据此，我们也可把这些名称用于由数列各项构成的可数系统。
+
+在无限级数
+\begin{equation}
+ \gamma_0+\gamma_1+\cdots+\gamma_p+\cdots \tag{1.}
+\end{equation}
+的收敛性或和的一般定义中，无法避免对元素顺序的引用，这一点从条件收敛出现的证明中可以事后看出。设 $\Gamma$ 表示级数 (1.) 的元素系统，$\Sigma$ 表示数的系统
+\[
+ \sigma_p=\gamma_0+\gamma_1+\cdots+\gamma_p\qquad (p=0,1,\ldots)
+\]
+那么，关于级数 (1.) 是否收敛的问题，即序列 $\sigma_0,\sigma_1,\ldots,\sigma_p,\ldots$ 是否具有极限的问题，决定性的因素是系统 $\Sigma$ 本身，也就是说，其元素的顺序无关紧要，但系统 $\Sigma$ 本身却受 $\Gamma$ 元素顺序的限制。然而，当我们同时考虑所有与 $\Gamma$ 不同排列相对应的不同系统 $\Sigma$ 的元素时，我们将被引导到一个与顺序无关的系统。所有这些元素的共同点是，它们都是 $\Gamma$ 中有限个元素的和。这样的和，即 $\Gamma$ 中每一个有限子系统的和，我们称之为 $\Gamma$ 的 \textit{部分和}，并用 $\Gamma_*$ 表示 $\Gamma$ 的所有部分和的系统。在此，我们将空系统也视为有限子系统，相应地，我们也将数字 0 视为部分和之一。即使 $\Gamma$ 本身是一个有限系统，我们也将使用这些术语；在这种情况下，若 $\Gamma$ 的元素个数为 $k$，则 $\Gamma_*$ 由 $2^k$ 个元素组成，当然这些元素在数值上未必各不相同。
+
+可数系统 $\Gamma$ 的部分和系统 $\Gamma_*$ 在以下研究中起着重要作用，这些研究涉及所有可以将系统 $\Gamma$ 排列为级数的级数的全体。这里出现的最重要的概念是无条件可求和性、条件可求和性和和的取值域。我们称一个可数数集为 \textit{可求和的}，如果至少存在一个可以将其排列成级数的级数是收敛的。我们称一个可求和的数集为无条件或条件可求和的，视其所有由它构成的级数是否都收敛而定。我们称一个可求和数集的 \textit{和的取值域} 为所有可以表示为由该集合中所有数构成的级数的和的数的全体。
+
+\subsection*{\S 13. 无条件可求和性。}
+
+设 $C$ 是一个可数的实数、非负数系统，
+\begin{equation}
+ c_0+c_1+\cdots+c_p+\cdots \tag{2.}
+\end{equation}
+是由 $C$ 中所有元素构成的级数，并令
+\begin{equation}
+ c_0+c_1+\cdots+c_p=s_p \tag{3.}
+\end{equation}
+，则各个和 $s_p$ 都是部分和系统 $C_*$ 的元素。再取任一部分和 $t$；其中所含的 $C$ 中各元素在级数 (2.) 里都有确定的指标。由于指标只有有限多个，其中必有最大者。设 $k$ 是这个最大指标，则 $s_k$ 包含 $t$ 中的所有加数，因而 $s_k\geq t$。由此可知，全体部分和组成的系统 $C_*$ 与序列 $s_p$ 所成的部分和系统，或者都向上无界，或者具有相同的上确界。第一种情况下，$\lim_{p=\infty}s_p$ 不存在；第二种情况下，$\lim_{p=\infty}s_p$ 存在并等于该上确界。由于级数 (2.) 中元素的排列原是任意的，这就表明：
+
+\textit{可数的非负实数系统 $C$，依其部分和系统 $C_*$ 向上无界或有界，要么根本不可求和，要么无条件可求和。在后一种情况下，$C$ 的和的取值域是单个数，即 $C_*$ 的上确界。}
+
+设 $C$ 是可数实数系统，且 $C_*$ 不是绝对有界的；那么，$C$ 中的正数或负数所成的系统，其部分和必向上或向下无界。于是可用熟知的方法把 $C$ 的元素排成发散级数，所以 $C$ 不是无条件可求和的。现在设 $C_*$ 绝对有界，$s'$ 是 $C_*$ 的上确界，$s''$ 是下确界，
+\[
+ c_0+c_1+\cdots+c_p+\cdots
+\]
+是由 $C$ 的元素构成的任意级数，并仍以 $s_p$ 表示 (3.) 所定义的部分和。再把 $s'_p$ 定义为部分和 $s_p$ 中来自 $C$ 的正项之和，把 $s''_p$ 定义为其中负项之和；若没有相应的项，就把该和置为 0。于是
+\begin{align}
+ s_p&=s'_p+s''_p, \qquad (p=0,1,\ldots), \tag{4.}\\
+ 0\leq s'_0\leq s'_1\leq\cdots,\qquad
+ 0\geq s''_0\geq s''_1\geq\cdots . \tag{5.}
+\end{align}
+若 $t$ 是 $C$ 的任一部分和，则可选取 $p$，使 $t$ 的全部加数都出现在 $s_p$ 的加数中。于是 $s'_p\geq t\geq s''_p$。又因为每个 $s'_p$ 与 $s''_p$ 本身也是部分和，所以 $C_*$ 的上确界同时是所有 $s'_p$ 的上确界，$C_*$ 的下确界同时是所有 $s''_p$ 的下确界。结合 (4.) 与 (5.)，得到 $\lim s'_p=s'$、$\lim s''_p=s''$，从而 $\lim s_p=s'+s''$。
+
+\textit{实数系统 $C$ 无条件可求和的必要且充分条件，是其部分和系统 $C_*$ 绝对有界。此时，$C$ 的和的取值域由单个数构成，即 $C_*$ 的上确界与下确界之和。}
+
+我们现在考虑一个可数的复数系统 $\Gamma$，以及由 $\Gamma$ 的所有数构成的级数
+\begin{equation}
+ \gamma_0+\gamma_1+\cdots+\gamma_p+\cdots . \tag{6.}
+\end{equation}
+若 $\xi$ 是任意一个复数，则级数
+\begin{equation}
+ \gamma_0\xi+\gamma_1\xi+\cdots+\gamma_p\xi+\cdots \tag{7.}
+\end{equation}
+的元素构成实数系统 $\xi\Gamma$。当级数 (7.) 对每个 $\xi$ 都收敛时，级数 (6.) 收敛；当级数 (7.) 对每个 $\xi$ 都无条件收敛时，级数 (6.) 无条件收敛。换句话说：系统 $\Gamma$ 无条件可求和的必要且充分条件是，对每个 $\xi$，实数系统 $\xi\Gamma$ 都无条件可求和。为此，要求 $\xi\Gamma$ 的部分和系统，即 $\xi\Gamma_*$，对每个 $\xi$ 都是绝对有界的，而这是当且仅当 $\Gamma_*$ 本身是绝对有界的 (\S 6)。
+
+现在假设 $\Gamma_*$ 绝对有界。对每个 $\xi$，用 $g(\xi)$ 表示 $\xi\Gamma_*$ 的上确界，并令
+\begin{align}
+ g(\xi)-g(-\xi)&=h(\xi), \tag{8.}\\
+ h(\varepsilon_1)\varepsilon_1+\cdots+h(\varepsilon_n)\varepsilon_n&=\sigma, \tag{9.}
+\end{align}
+这样，$\sigma$ 是由系统 $\Gamma$ 本身完全确定的数。此时 $h(\xi)$ 是 $\xi\Gamma_*$ 的上确界与下确界之和；因此，无条件收敛级数 (7.) 的和为
+\begin{equation}
+ \gamma_0\xi+\gamma_1\xi+\cdots+\gamma_p\xi+\cdots=h(\xi). \tag{10.}
+\end{equation}
+由 (10.) 进一步得出
+\[
+ (\gamma_0\varepsilon_i)\varepsilon_i+(\gamma_1\varepsilon_i)\varepsilon_i+\cdots+(\gamma_p\varepsilon_i)\varepsilon_i+\cdots
+ =h(\varepsilon_i)\varepsilon_i\quad(i=1,\ldots,n),
+\]
+利用恒等式 $(\gamma\varepsilon_1)\varepsilon_1+\cdots+(\gamma\varepsilon_n)\varepsilon_n=\gamma$ 和方程 (9.)，得出
+\[
+ \gamma_0+\gamma_1+\cdots+\gamma_p+\cdots=\sigma
+\]
+并结合 (10.) 得出
+\begin{equation}
+ h(\xi)=\sigma\xi. \tag{11.}
+\end{equation}
+$\sigma$ 作为系统 $\Gamma$ 任一排列的和，具有简单的几何意义；考察包含点集 $2\Gamma_*$ 的最小凸闭点集 $2\overline{\Gamma}'_*$ 即可看出这一点。根据 \S 11 的定理 3，$2\overline{\Gamma}'_*$ 是所有包含 $2\Gamma_*$ 的半空间之交。一个半空间由所有满足不等式
+\begin{equation}
+ \delta\xi\leq c \tag{12.}
+\end{equation}
+的点 $\xi$ 构成，其中 $\delta$ 是一个方向，或任意非零复数。由于 $2\delta\Gamma_*$ 的上确界为 $2g(\delta)$，所以 (12.) 所表示的半空间当且仅当 $c\geq2g(\delta)$ 时包含点集 $2\Gamma_*$。因此，点 $\eta$ 属于集合 $2\overline{\Gamma}'_*$ 当且仅当对每个 $\delta$，
+\begin{equation}
+ \delta\eta\leq2g(\delta) \tag{13.}
+\end{equation}
+成立。设 $\eta-\sigma=\xi$，利用方程 (8.) 和 (11.)，得出
+\[
+ \delta\eta=\delta\sigma+\delta\xi=\delta\xi+h(\delta)=\delta\xi+g(\delta)-g(-\delta),
+\]
+不等式 (13.) 变为
+\begin{equation}
+ \delta\xi\leq g(\delta)+g(-\delta). \tag{14.}
+\end{equation}
+因此，点 $\eta=\sigma+\xi$ 属于集合 $2\overline{\Gamma}'_*$ 的必要且充分条件，是不等式 (14.) 对每个 $\delta$ 成立。对点 $\sigma-\xi$，只须在 (14.) 中以 $-\xi$ 代替 $\xi$；又因 $\delta$ 可任意取值，还可同时以 $-\delta$ 代替 $\delta$，于是仍得到条件 (14.)。所以，点 $\sigma+\xi$ 与 $\sigma-\xi$ 中一个属于点集 $2\overline{\Gamma}'_*$，当且仅当另一个也属于。这说明 $\sigma$ 是 $2\overline{\Gamma}'_*$ 的中心。
+
+同样，$\sigma/2$ 是 $\overline{\Gamma}'_*$ 的中心。由于 $\Gamma$ 的部分和中也包含 0，$\sigma$ 属于 $\overline{\Gamma}'_*$；作为凸点集 $2\overline{\Gamma}'_*$ 的中心，$\sigma$ 也属于该点集。$2\overline{\Gamma}'_*$ 不可能有另一个中心。因为若 $\sigma'=\sigma+\tau$ 是这样的中心，则 $2\overline{\Gamma}'_*$ 将包含所有形如 $\sigma+k\tau$ 的点，其中 $k$ 是整数，且由于凸性，也包含 $\sigma$ 和 $\sigma'$ 之间的连线上的所有点。这是不可能的，因为点集 $2\overline{\Gamma}'_*$ 是绝对有界的。因此我们得出以下结论：
+
+\textit{对于复数系统 $\Gamma$ 的无条件可求和性，必要且充分的条件是部分和系统 $\Gamma_*$ 是绝对有界的。若满足此条件，则 $\Gamma$ 的和的取值域由一个单独的数 $\sigma$ 构成。$\sigma$ 是包含系统 $2\Gamma_*$ 的最小凸且闭点集 $2\overline{\Gamma}'_*$ 的唯一中心。}\footnote{在 $n=2$ 的情况下，即对于普通的复数，$\overline{\Gamma}'_*$ 所围成的面积等于 $\Gamma$ 中所有数的绝对值之和的两倍。}
+
+\subsection*{\S 14. 可求和性与和的取值域。}
+
+关于可数集合 $\Gamma$ 的可求和性与和的取值域的问题，其完整解答如下：
+
+\textit{A) 可数系统 $\Gamma$ 可求和的必要且充分条件，是 $\Gamma$ 为初等系统且其部分和系统 $\Gamma_*$ 全向。若满足这一条件，并以 $r$ 表示 $\Gamma_*$ 的类，则点集 $2\overline{\Gamma}'_*$ 与 $\overline{\Gamma}'_*$ 同样具有中心；这些中心的全体构成一个 $r$ 维线性流形，而这个流形就是 $\Gamma$ 的和的取值域。}
+
+首先，显然可以发现，定理 A) 中关于可求和性的条件是必要的。因为如果系统 $\Gamma$ 可求和，且
+\begin{equation}
+ \gamma_0+\gamma_1+\cdots+\gamma_p+\cdots \tag{15.}
+\end{equation}
+是由 $\Gamma$ 的所有元素构成的收敛级数，那么按照已知的方式，可以得出 $\lim_{p=\infty}\gamma_p=0$，因此 $\Gamma$ 是一个初等系统 (\S 12)。此外，对于任意 $\xi$，实级数
+\begin{equation}
+ \gamma_0\xi+\gamma_1\xi+\cdots+\gamma_p\xi+\cdots \tag{16.}
+\end{equation}
+也是收敛的。如果在将级数 (16.) 分解为正部和负部时，得到一个收敛级数和一个发散级数，或者如果系统 $\xi\Gamma_*$ 在某一方向上有界而在另一方向上无界，那么这种收敛就不可能发生。若取 $\xi$ 为绝对值为 1 的数，则可以证明 $\Gamma_*$ 在方向 $\xi$ 和 $-\xi$ 上要么都有界，要么都无界。因此，$\Gamma_*$ 是一个全向的系统。
+
+现在假设 $\Gamma$ 满足上述两个必要条件，记 $r$ 为全向系统 $\Gamma_*$ 的类，记 $M$ 为使得 $\xi\Gamma_*$ 有界的数 $\xi$ 的系统。那么 $M$ 是一个维数为 $n-r$ 的模；与 $M$ 互补的模 $N$ 的维数为 $r$。
+
+若 $r=0$，则 $\Gamma_*$ 绝对有界，定理由 \S 13 已经证明。若 $r=n$，则 $\Gamma_*$ 完全无界；因此 $\overline{\Gamma}'_*$ 与 $2\overline{\Gamma}'_*$ 包含空间中的所有点。此时，每个空间点都是中心。尚需证明的命题是：
+
+\textit{B) 若 $\Gamma$ 是初等的，且 $\Gamma_*$ 完全无界，则每个数都可以表示为以 $\Gamma$ 的所有元素为项的级数之和。}
+
+现在我们假设 $0<r<n$。两个互补模 $M,N$ 仅在零点处有公共元素，且每个数 $\xi$ 都可以唯一地表示为两个数的和，其中一个属于 $M$，另一个属于 $N$。我们将这两个加数称为 $\xi$ 的 $\mu$-分量和 $\nu$-分量，并分别记为 $\xi_\mu$ 和 $\xi_\nu$，使得
+\[
+ \xi=\xi_\mu+\xi_\nu
+\]
+恒成立。对于任意数 $\xi,\eta$，还有恒等式
+\begin{equation}
+ \xi\eta=\xi_\mu\eta_\mu+\xi_\nu\eta_\nu,
+ \qquad \xi_\mu\eta=\xi_\mu\eta_\mu,
+ \qquad \xi_\nu\eta=\xi_\nu\eta_\nu. \tag{17.}
+\end{equation}
+将系统 $\Gamma$ 的一个元素 $\gamma$ 分解为其分量，
+\[
+ \gamma=\alpha+\beta\qquad(\alpha\in M,\ \beta\in N),
+\]
+并让 $\gamma$ 遍历 $\Gamma$ 中的所有数，得到两个系统 $A$ 和 $B$。对于相应的部分和系统，有
+\begin{equation}
+ \Gamma_*=A_*+B_*,\qquad A_*=\Gamma_{*\mu},
+ \qquad B_*=\Gamma_{*\nu}. \tag{18.}
+\end{equation}
+若 $\delta$ 是任意的，则根据 (17.)，
+\begin{equation}
+ \delta\Gamma_*=(\delta_\mu A_*)+(\delta_\nu B_*),
+ \qquad \delta A_*=\delta_\mu A_*,
+ \qquad \delta B_*=\delta_\nu B_* . \tag{19.}
+\end{equation}
+由一般关系 (18.) 以及 $\Gamma$ 是初等系统可知，$A$ 与 $B$ 也都是初等系统。此外，$\delta A_*$ 总是有界的，而 $\delta B_*$ 仅当 $\delta$ 属于 $M$，即 $\delta_\nu=0$ 时才有界。因此，$A_*$ 绝对有界；$A$ 无条件可求和，并且无论怎样排成级数，总有同一个和 $\sigma=\sigma_\mu$，其中 $\sigma$ 是 $2\overline{A}'_*$ 的唯一中心。记 $g(\delta)$ 为 $\delta A_*$ 的上确界，则 (19.) 表明
+\begin{equation}
+ g(\delta)=g(\delta_\mu) \tag{20.}
+\end{equation}
+且等于 $\delta_\mu\Gamma_*$ 的上确界。
+
+满足不等式 $\delta\xi\leq c$ 的点 $\xi$ 构成一个半空间。若该半空间包含点集 $2\Gamma_*$，则 $\delta$ 必须属于模 $M$，且 $c\geq2g(\delta)$。因此，若对任意 $\delta$ 都满足
+\begin{equation}
+ \delta_\mu\xi\leq2g(\delta) \tag{21.}
+\end{equation}
+则点 $\xi$ 属于 $2\overline{\Gamma}'_*$。由 $\delta_\mu\xi=\delta_\mu\xi_\mu$ 可进一步得出：$\xi$ 是 $2\overline{\Gamma}'_*$ 的点当且仅当 $\xi_\mu$ 属于该集合。若点 $\xi$ 属于 $2\overline{\Gamma}'_*$ 与模 $M$ 的交集，则该条件等价于
+\begin{equation}
+ \delta\xi\leq2g(\delta)\qquad\hbox{对每个取值 }\delta. \tag{22.}
+\end{equation}
+这也表明，$2\overline{A}'_*$ 就是 $2\overline{\Gamma}'_*$ 与 $M$ 的交集。点 $\omega$ 是 $2\overline{\Gamma}'_*$ 的中心，当且仅当 $\omega_\mu$ 是 $2\overline{A}'_*$ 的中心；因此 $\omega_\mu=\sigma$。由此可得，$2\overline{\Gamma}'_*$ 的所有中心构成 $r$ 维流形 $\sigma+N$。
+
+若将系统 $\Gamma$ 排列为级数
+\begin{equation}
+ \gamma_0+\gamma_1+\cdots+\gamma_p+\cdots \tag{23.}
+\end{equation}
+，并用 $\alpha_p,\beta_p$ 表示 $\gamma_p$ 的分量，则级数 $\alpha_0+\alpha_1+\cdots+\alpha_p+\cdots$ 收敛，其和等于 $\sigma$。因此，当级数
+\begin{equation}
+ \beta_0+\beta_1+\cdots+\beta_p+\cdots \tag{24.}
+\end{equation}
+收敛时，级数 (23.) 也收敛。该级数的项构成了属于模 $N$ 的系统 $B$。现在，模 $N$ 可以被视为一个具有 $r$ 个单位 $\varepsilon'_1,\ldots,\varepsilon'_r$ 的复数系统；只需从 $N$ 中选出一组正交方向即可。对于来自 $N$ 的任意非零数 $\delta_\nu$，系统 $\delta_\nu B_*$ 是无界的。因此，我们可以断言，系统 $B_*$ 在 $N$ 内是完全无界的。此外，由于 $B$ 是初等的，因此——假设断言 B) 正确——可以得出 $B$ 可以排列成一个收敛级数，其和在 $N$ 内可以任意指定。这样，定理 A) 就被归结为断言 B)。这个证明是这些研究中唯一较为困难的点；我们必须在它之前先陈述一系列辅助定理。
+
+\subsection*{\S 15. 证明论断 B) 的辅助定理。}
+
+\textit{1. 如果数 $\gamma$ 可以用数 $\alpha_1,\ldots,\alpha_p$ 以及介于 0 和 1 之间的系数线性表出，即存在如下等式}
+\begin{equation}
+ \gamma=a_1\alpha_1+\cdots+a_p\alpha_p
+ \qquad(0\leq a_1\leq1,\ldots,0\leq a_p\leq1), \tag{25.}
+\end{equation}
+\textit{那么在这些等式中，也存在这样的等式，其中最多有 $n$ 个系数不等于 0 或 1。}
+
+\textit{证明。} 若在 (25.) 中有超过 $n$ 个数 $\alpha$ 的系数既不等于 0 也不等于 1，则可从这些数 $\alpha$ 中选出 $n+1$ 个或少于 $n+1$ 个，使它们之间存在一个系数均不为零的线性关系。不失一般性，可假设前 $r$ 个数（$r\leq n+1$）$\alpha$ 具有这一性质，即
+\[
+ 0<a_1<1,\ldots,
+ 0<a_r<1 \qquad (1\leq r\leq n+1)
+\]
+，并且存在方程
+\begin{equation}
+ b_1\alpha_1+\cdots+b_r\alpha_r=0
+ \qquad (b_1\ne0,\ldots,b_r\ne0) \tag{26.}
+\end{equation}
+。由 (25.)、(26.) 可知，对任意 $x$，
+\begin{equation}
+ \gamma=(a_1-b_1x)\alpha_1+\cdots+(a_r-b_rx)\alpha_r
+ +a_{r+1}\alpha_{r+1}+\cdots+a_p\alpha_p. \tag{27.}
+\end{equation}
+当 $x$ 位于 $a_i/b_i$ 与 $(a_i-1)/b_i$ 之间时，系数 $a_i-b_ix$ 介于 0 和 1 之间。这两个端点都不为 0，且符号相反。把其中的正数记作 $c_i$，负数记作 $-d_i$；再分别以 $c$、$d$ 表示各 $c_i$、$d_i$ 中的最小者，并令 $x=c$ 或 $x=-d$。于是，在 (27.) 中所有系数都介于 0 和 1 之间，而数 $\alpha_1,
+\ldots,
+\alpha_r$ 的系数中至少有一个等于 0 或 1。因此，不等于 0 或 1 的系数个数必比 (25.) 中少。重复此过程，定理即得证。
+
+\textit{2. 如果在数 $\alpha_1,\ldots,\alpha_p$ 之间存在如下等式}
+\begin{equation}
+ a_1\alpha_1+\cdots+a_p\alpha_p=0, \tag{28.}
+\end{equation}
+\textit{其中 $p$ 个系数满足以下条件：1) 它们都介于 0 和 1 之间；2) 不超过 $2n$ 个系数不等于 1，那么可以从这些数中剔除一个数，使得在剩下的数之间也存在一个等式，其 $p-1$ 个系数满足同样的条件。}
+
+证明首先考虑不同于 0 和 1 的系数个数 $k$。若 $k>n$，则设
+\begin{equation}
+ \gamma=a_1\alpha_1+\cdots+a_k\alpha_k, \tag{29.}
+\end{equation}
+并利用定理 1 得到如下表示
+\begin{equation}
+ \gamma=a'_1\alpha_1+\cdots+a'_k\alpha_k \tag{30.}
+\end{equation}
+其中最多有 $n$ 个系数不等于 0 或 1。结合 (28.)，又得到一个满足同样条件的等式，且最多有 $n$ 个系数不等于 0 或 1。若其中一个系数为 0，则所求剔除已经完成。若所有系数都为正，则根据 \S 10，定理 2，可在 $\alpha$ 中找到 $n+1$ 个或更少的数，用正系数线性表出 0。于是得到如下等式
+\[
+ b_1\alpha_1+\cdots+b_r\alpha_r=0
+ \qquad(b_1>0,\ldots,b_r>0;
+ 1\leq r\leq n+1),
+\]
+结合 (28.)，对任意 $x$ 有
+\begin{equation}
+ (a_1-b_1x)\alpha_1+\cdots+(a_r-b_rx)\alpha_r
+ +a_{r+1}\alpha_{r+1}+\cdots+a_p\alpha_p=0. \tag{31.}
+\end{equation}
+若取 $x$ 为所有 $a_i/b_i$ 中的最小值，则所有系数都介于 0 和 1 之间，且至少有一个为 0。因此定理 2 得证。\footnote{若 $p\leq2n$，则这样的等式总是存在，因为 (28.) 中所有系数都为零的情况未被排除。}
+
+\textit{3. 设 $A$ 是由 $p$ 个数 $\alpha_1,
+\ldots,\alpha_p$ 组成的系统，则 $\overline A_*$ 是所有可由 $\alpha_1,
+\ldots,
+\alpha_p$ 用介于 0 和 1 之间的系数线性表出的数的集合。}\footnote{几何上：$\overline A_*$ 是一个 $p$ 维平行六面体的投影，其中 $A_*$ 的元素是顶点的投影。}
+
+证明采用对 $p$ 的归纳法。当 $p=1$ 时，$A_*$ 由 0 和 $\alpha_1$ 构成。若对 $p-1$ 个数已证，设 $B=\{\alpha_1,
+\ldots,
+\alpha_{p-1}\}$，则 $A_*$ 由 $B_*$ 与 $B_*+\alpha_p$ 中的点组成；因此，由于 $\overline A_*$ 是凸的，它包含所有点
+\[
+ c_1\alpha_1+\cdots+c_p\alpha_p,
+ \qquad 0\leq c_i\leq1.
+\]
+反向包含关系则由该系统是凸的且包含所有部分和而得。
+
+\textit{I. 设 $A$ 是一个有限或无限的复数系统，其绝对值不超过正数 $m$，则对 $\overline A_*$ 中的每个数 $\gamma$，至少存在一个 $A_*$ 中的数 $\sigma$，使得}
+\[
+ |\gamma-\sigma|\leq nm
+\]
+\textit{成立。}\footnote{还可以进一步将 $nm$ 替换为 $\frac12\sqrt n\,m$；这是使定理普遍成立的最小数。}
+
+\textit{证明。} 根据 \S 10，定理 4，可以从 $A_*$ 中找到一个由 $n+1$ 个或更少的数组成的系统，其最小凸点集包含 $\gamma$。因此，$A$ 有一个有限子系统 $B=\{\alpha_1,
+\ldots,
+\alpha_p\}$。根据定理 3 和定理 1，可以写成
+\begin{equation}
+ \gamma=c_1\alpha_1+\cdots+c_p\alpha_p,
+ \qquad 0\leq c_i\leq1, \tag{32.}
+\end{equation}
+并假设最多有 $n$ 个系数不等于 0 或 1。将系数为 0 或 1 的项与其余项分开，得到 $\gamma=\sigma+\tau$，其中 $\sigma$ 是 $A$ 的一个部分和，且 $|\tau|\leq nm$。
+
+\textit{4. 若有有限个复数，其绝对值 $\leq m$，且它们的和为 0，则这些数可以排列成 $\alpha_1,
+\ldots,
+\alpha_p$，使得}
+\begin{equation}
+ \alpha_1+\alpha_2+\cdots+\alpha_k=\sigma_k
+ \qquad(k=1,
+\ldots,p) \tag{33.}
+\end{equation}
+\textit{的绝对值均 $\leq2nm$。}
+
+再次应用定理 2 于所有系数为 1 的关系，使得数按 $\alpha_p,
+\alpha_{p-1},
+\ldots$ 的顺序被剔除。从 (33.) 中减去每次剔除后剩余的关系，最多剩下 $2n$ 个系数介于 0 和 1 之间的项，从而得出 $|\sigma_k|\leq2nm$。
+
+若有一个系统 $A$，由 $p$ 个绝对值 $\leq m$ 的数组成，且它们的和 $\sigma$ 的绝对值 $\leq qm$，其中 $q$ 是一个自然数，则添加 $q$ 次 $-\sigma/q$。根据定理 4，将扩展后的系统排列成如下序列
+\begin{equation}
+ \beta_1,
+\ldots,
+\beta_{p+q} \tag{34.}
+\end{equation}
+其部分和
+\begin{equation}
+ \beta_1+\cdots+\beta_r\qquad(r=1,
+\ldots,p+q) \tag{35.}
+\end{equation}
+的绝对值 $\leq2nm$。若再将 $q$ 个人为添加的数去掉，则得到系统 $A$ 的一个排列 $\alpha_1,
+\ldots,
+\alpha_p$，其部分和
+\begin{equation}
+ \alpha_1+\cdots+\alpha_k \qquad(k=1,
+\ldots,p) \tag{36.}
+\end{equation}
+由 (35.) 中的部分和通过省略最多 $q$ 个 $-\sigma/q$ 得到。因此，定理如下：
+
+\textit{II. 若给定有限个复数，其绝对值均 $\leq m$，且其和 $\sigma$ 的绝对值 $\leq qm$，其中 $q$ 是非负整数，则可将这些数排列为 $\alpha_1,
+\ldots,
+\alpha_p$，使所有部分和 $\sigma_k=\alpha_1+\cdots+\alpha_k$ 的绝对值均 $\leq(2n+q)m$。}\footnote{不必把 $q$ 限制为整数。}
+
+\subsection*{\S 16. 论断 B) 的证明。}
+
+根据前一节的定理 I、II，断言 B) 很容易证明。现在设 $\Gamma$ 是一个初等的可数复数系统，且 $\Gamma_*$ 完全无界。需要证明：$\Gamma$ 可以排成收敛级数，其和可任意预先指定。
+
+首先显然，删去有限多个元素后，剩余系统 $B$ 的部分和仍完全无界。因此 $\overline B_*$ 包含空间中的所有点。根据 \S 15, I，对任一点 $\sigma$，若 $g$ 是 $B$ 中各数绝对值的上确界，则存在系统 $B$ 的一个部分和 $\pi$，满足 $|\sigma-\pi|\leq ng$。还可要求这个部分和包含 $B$ 中一个预先指定的元素 $\beta$；只须把定理用于删去 $\beta$ 后的系统和点 $\sigma-\beta$。
+
+我们现在设想系统 $\Gamma$ 的任意排列
+\begin{equation}
+ \gamma_0,
+\gamma_1,
+\ldots,
+\gamma_p,
+\ldots \tag{37.}
+\end{equation}
+并由此推导出一个特定的新排列，使得该级数收敛于给定值 $\sigma$。为此，我们对部分和进行编号：将部分和 $\pi$ 的编号定义为自然数，该自然数由将每个加项 $\gamma_k$ 替换为 $2^k$ 后相加得到。每个自然数都是某个特定部分和的编号。
+
+设 $g_k$ ($k=0,1,
+\ldots$) 为数集
+\[
+ |\gamma_k|,
+ |\gamma_{k+1}|,
+\ldots,
+ |\gamma_{k+p}|,
+\ldots,
+\]
+的上确界，则有
+\begin{equation}
+ g_k>0,
+ \qquad g_k\geq g_{k+1},
+ \qquad \lim_{k=\infty}g_k=0. \tag{38.,39.}
+\end{equation}
+在包含 $\gamma_0$ 的部分和中，存在满足 $|\pi-\sigma|\leq ng_0$ 的部分和。第一个这样的部分和设为 $\pi_0$。从 $\Gamma$ 中移除 $\pi_0$ 的元素后，得到一个系统 $\Gamma_1$，其元素的绝对值 $\leq g_1$。现在从 $\Gamma_1$ 中选取第一个包含 $\Gamma_1$ 的第一个元素且满足 $|\pi_0+\pi_1-\sigma|\leq ng_1$ 的部分和 $\pi_1$；然后继续如此进行。由此得到一个部分和序列
+\[
+ \pi_0,
+ \pi_1,
+ \pi_2,
+\ldots
+\]
+使得 $\Gamma$ 的每个元素恰好出现在其中一个部分和中，并且
+\begin{equation}
+ |\pi_0+
+\pi_1+
+\cdots+
+\pi_k-
+\sigma|\leq ng_k
+ \qquad(k=0,1,
+\ldots) \tag{40.}
+\end{equation}
+成立。由
+\[
+ \pi_k=(\pi_0+
+\cdots+
+\pi_k-
+\sigma)-(
+\pi_0+
+\cdots+
+\pi_{k-1}-
+\sigma)
+\]
+可得
+\begin{equation}
+ |\pi_k|\leq n(g_k+g_{k-1})\leq2ng_{k-1}
+ \qquad(k=1,2,
+\ldots). \tag{41.}
+\end{equation}
+设 $p_k$ 为 $\pi_k$ 的加项个数。若 $k\geq1$，则由 (41.) 和 \S 15, II 可知，可以给 $\pi_k$ 的元素一个排列
+\begin{equation}
+ \gamma_{k1},\gamma_{k2},\ldots,\gamma_{kp_k} \tag{42.}
+\end{equation}
+使得
+\begin{equation}
+ |\gamma_{k1}+
+\gamma_{k2}+
+\cdots+
+\gamma_{kl}|\leq4ng_{k-1}
+ \qquad(l=1,
+\ldots,p_k) \tag{43.}
+\end{equation}
+成立。在所有可能的排列中，我们选取相对于基准排列 (37.) 按字典序最先的一个。$\pi_0$ 的元素则按它们在 (37.) 中的次序排列。这样便得到 $\Gamma$ 的一个特定排列，形成无穷级数
+\begin{equation}
+ \gamma_{01}+\cdots+\gamma_{0p_0}
+ +\gamma_{11}+\cdots+\gamma_{1p_1}+
+ \cdots+
+ \gamma_{k1}+\cdots+\gamma_{kp_k}+
+ \cdots . \tag{44.}
+\end{equation}
+设 $\sigma_{kl}$ 为该级数中包含项 $\gamma_{kl}$ 的部分和，则由 (40.) 和 (43.) 可得，对于 $k\geq1$，
+\[
+ |\sigma_{kl}-\sigma|\leq5ng_{k-1},
+\]
+由此和 (39.) 可知，级数 (44.) 收敛，其和为 $\sigma$。
+
+至此，定理 A) 已完全证明；由此可见，复数系统的和的取值域必为线性流形。要证明每个线性流形都能作为和的取值域出现，则无须上述推导：这直接由 Riemann 定理得出。设 $C$ 是一个实的可数初等系统，其部分和向上、向下均无界；$A$ 是一个无条件可求和且和为 1 的系统。对于任意流形 $\Lambda=\sigma+N$，其中 $N$ 是与 $\Lambda$ 平行的模，$\sigma$ 属于与 $N$ 互补的模，而 $N$ 有正交基 $\varepsilon'_1,
+\ldots,
+\varepsilon'_r$，可以构造出由 $A\sigma,C\varepsilon'_1,
+\ldots,C\varepsilon'_r$ 组成的系统。该系统是可求和的，其和的取值域为 $\sigma+N=\Lambda$。
+
+\begin{center}
+（待续。）
+\end{center}
+
+
+\end{document}

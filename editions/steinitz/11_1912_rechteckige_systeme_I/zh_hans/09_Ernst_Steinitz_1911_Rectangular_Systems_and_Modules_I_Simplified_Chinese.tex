@@ -1,0 +1,1082 @@
+\documentclass[11pt,a4paper,fontset=none]{ctexart}
+% Embed an explicit open CJK font; do not depend on viewer-side Adobe-GB1 maps.
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\usepackage[
+  a4paper,
+  top=27mm,
+  bottom=25mm,
+  left=24mm,
+  right=24mm,
+  headheight=15pt,
+  headsep=8mm,
+  footskip=13mm
+]{geometry}
+\usepackage{fontspec}
+\setmainfont{Latin Modern Roman}
+\usepackage{unicode-math}
+\setmathfont{Latin Modern Math}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={代数数域中的矩形系统与模。I.},
+  pdfauthor={Ernst Steinitz},
+  pdfsubject={1911 年德文论文的完整简体中文翻译},
+  pdfkeywords={Ernst Steinitz, 代数数论, 模, 矩形系统},
+  pdflang={zh-CN}
+}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize Ernst Steinitz（1911）}
+\fancyhead[R]{\footnotesize 矩形系统与模 I}
+\fancyfoot[C]{\footnotesize\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0.18em}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\allowdisplaybreaks
+\newcommand{\K}{\mathfrak K}
+\newcommand{\Kl}{\operatorname{Kl}}
+\newcommand{\Zkl}{\operatorname{Zkl}}
+\newcommand{\Kkl}{\operatorname{Kkl}}
+\newcommand{\Rg}{\operatorname{Rg}}
+\begin{document}
+% ---- input: 01_p328_340_zh_hans.tex
+% STZ-W13 简体中文忠实翻译单元 01。
+% 印刷页 328--340 = 权威 PDF 第 1--13 页。
+% 末句续至印刷页 341。
+
+% [Printed page 328]
+\section*{代数数域中的矩形系统与模。I.}
+\begin{center}
+作者\\[0.4em]
+布雷斯劳的 \emph{Ernst Steinitz}。
+\end{center}
+
+\subsection*{引言。}
+
+\textbf{1.} 以下研究以任意一个（有限）代数数域 \(\K\) 为基础。我们只考察 \(\K\) 中的数与理想；除非另有明确说明，所说的数与理想均为整数与整理想。
+
+\textbf{2.} 设给定由 \(\K\) 中整数构成的两个矩形系统 \(A=(a_{ik})\)、\(B=(b_{ik})\)，且 \(A\) 的列数等于 \(B\) 的行数，则经“乘法”得到一个新矩形 \(C=(c_{ik})\)，其中
+\[
+ c_{ik}=\sum_l a_{il}b_{lk}
+\]
+成立。\(C\) 的行数与 \(A\) 相同，列数与 \(B\) 相同。这种乘法服从结合律，但不一定服从交换律。若两个矩形 \(A,B\) 之间存在形如
+\[
+ B=PAQ,
+\]
+的关系，则称 \(B\) “可被 \(A\) 整除”。若同时 \(A\) 也可被 \(B\) 整除，则称 \(A\) 与 \(B\) “等价”。
+
+\textbf{3.} 我们研究两个系统 \(A,B\) 等价的条件，并在第二篇论文中研究更一般的、\(B\) 可被 \(A\) 整除的条件。当 \(\K\) 是有理数域时，这些问题的答案已经知道。对于任意代数数域，只要限于行列式不为零的方形系统，最终结果仍然相同；但其推导还需要自然有理域情形中所不需要的其他工具。若去掉方形系统这一限制，或者允许行列式为 \(0\) 的方形系统，结果本身也会随之改变。
+
+% [Printed page 329]
+\textbf{4.} 可除性与等价的特殊情形，是“左（或右）可除性”和“左（或右）等价”。若存在关系 \(B=PA\)（或 \(B=AQ\)），则称 \(B\) 可被 \(A\) 左（或右）整除；若每一个系统都可被另一个系统左（或右）整除，则称这两个系统左（或右）等价。
+
+\section*{§ 1.}
+\subsection*{预备说明。}
+
+\textbf{5.} 我们先汇集理想论中的一些熟知事实，同时说明以后要用的若干记号。域 \(\K\) 中所有非零理想分成有限多个类，设其数目为 \(h\)。两个理想 \(\mathfrak a,\mathfrak b\) 的乘积所属的类（\(\Kl\,\mathfrak a\cdot\mathfrak b\)），由 \(\mathfrak a\) 与 \(\mathfrak b\) 各自所属的类决定，因而称为这两个类的“乘积”；用符号表示为
+\begin{equation}
+ \Kl(\mathfrak a\mathfrak b)=\Kl(\mathfrak a)\cdot\Kl(\mathfrak b).
+\tag{1}
+\end{equation}
+这 \(h\) 个类构成一个交换群，因此两个类的商也唯一确定。这个群的单位元由“主类”表示；主类包含由 \(\K\) 中的数所表示的理想，即“主理想”。\(\K\) 中的分式理想也以使方程 (1) 在扩充后仍成立的方式归入这 \(h\) 个类。
+
+\textbf{6.} 任意 \(n\) 个整理想 \(\mathfrak a_1,\ldots,\mathfrak a_n\) 都有一个“最大公因数” \(\mathfrak t\)，每个公因子都整除它；记为
+\[
+ (\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_n).
+\]
+这里不排除零；若所有理想 \(\mathfrak a_i\) 均为 \(0\)，则也令 \(\mathfrak t=0\)。所谓 \(n\) 个数 \(a_1,\ldots,a_n\) 的最大公因子，是指这些数所表示的主理想的最大公因子 \(\mathfrak t\)。形如
+\[
+ a_1x_1+a_2x_2+\cdots+a_nx_n
+\]
+的式子恰好表示所有可被 \(\mathfrak t\) 整除的数。若 \((\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_n)=\mathfrak t\)，则理想 \(\mathfrak a_i/\mathfrak t\) 互素。从这一观察出发，可以把“最大公因子”的概念推广到分式理想。即使 \(\mathfrak a_i\) 中出现分式理想，仍存在一个确定的理想 \(\mathfrak t\)，使得 \(\mathfrak a_1/\mathfrak t,\ldots,\mathfrak a_n/\mathfrak t\) 都是整理想且互素；此时 \(\mathfrak t\) 总是分式理想。对整理想或分式理想，公式
+
+% [Printed page 330]
+\begin{equation}
+ (\mathfrak a_1\mathfrak q,\mathfrak a_2\mathfrak q,\ldots,\mathfrak a_n\mathfrak q)
+  =(\mathfrak a_1,\mathfrak a_2,\ldots,\mathfrak a_n)\mathfrak q,
+\tag{2}
+\end{equation}
+以及更一般的公式
+\begin{equation}
+\begin{aligned}
+ &(\mathfrak a_1,\ldots,\mathfrak a_m)\cdot(\mathfrak b_1,\ldots,\mathfrak b_n)\\
+ &\quad=(\mathfrak a_1\mathfrak b_1,\mathfrak a_1\mathfrak b_2,\ldots,
+ \mathfrak a_1\mathfrak b_n,\ldots,
+ \mathfrak a_m\mathfrak b_1,\ldots,\mathfrak a_m\mathfrak b_n).
+\end{aligned}
+\tag{3}
+\end{equation}
+均成立。若只考察整理想，还应注意：由无限多个理想组成的系统 \(\mathfrak S\) 也有最大公因子 \(\mathfrak t\)，而且可以从 \(\mathfrak S\) 中选出一个具有同一最大公因子 \(\mathfrak t\) 的有限子系统。若 \(\mathfrak S\) 中所有理想均为 \(0\)，则 \(\mathfrak t=0\)。否则，设 \(\mathfrak a\ne0\) 是 \(\mathfrak S\) 中的一个理想，\(\mathfrak p_1,\ldots,\mathfrak p_l\) 是 \(\mathfrak a\) 的不同素因子，并令 \(\mathfrak a_i\ (i=1,\ldots,l)\) 表示 \(\mathfrak S\) 中含有 \(\mathfrak p_i\) 的次数尽可能低的一个理想，则 \(\mathfrak t=(\mathfrak a,\mathfrak a_1,\ldots,\mathfrak a_l)\)。
+
+\textbf{7.} 设 \(\mathfrak p_1,\ldots,\mathfrak p_l\) 是 \(l\) 个不同的素理想，\(e_1,\ldots,e_l\) 是非负有理整数。选取 \(\K\) 中的 \(l\) 个整数 \(x_1,\ldots,x_l\)，使 \(x_i\) 可被 \(\mathfrak p_i^{e_i}\) 整除，但不能被 \(\mathfrak p_i^{e_i+1}\) 整除；再选取满足同余式
+\[
+ x\equiv x_i\pmod{\mathfrak p_i^{e_i+1}}
+ \qquad(i=1,\ldots,l)
+\]
+的 \(x\)，则 \(x\)，或者说由 \(x\) 表示的主理想 \(\mathfrak x\)，恰好含有每个素理想 \(\mathfrak p_i\) 共 \(e_i\) 次。再设 \(\varkappa,\varkappa'\) 是两个互逆的理想类，\(\mathfrak b\) 是 \(\varkappa'\) 中的一个理想，\(\mathfrak y\) 是一个主理想，它含有每个 \(\mathfrak p_i\)，并且对每个整除 \(\mathfrak b\) 的素理想，其所含次数与 \(\mathfrak b\) 相同。于是 \(\mathfrak y\) 具有形式 \(\mathfrak y=\mathfrak a\cdot\mathfrak b\)，其中 \(\mathfrak a\) 是类 \(\varkappa\) 中不被 \(\mathfrak p_1,\ldots,\mathfrak p_l\) 整除的一个整理想。理想 \(\mathfrak a\cdot\mathfrak x\) 同样属于类 \(\varkappa\)，并恰好含有每个素理想 \(\mathfrak p_i\) 共 \(e_i\) 次。因此，每个类中都存在以精确指定次数含有给定素理想的理想；特别地，每个类中都存在可被给定理想 \(\mathfrak a\ (\ne0)\) 整除的理想，也存在与 \(\mathfrak a\) 互素的理想。
+
+\textbf{8.} 设 \(a_1,\ldots,a_n\) 是 \(\K\) 中的整数或分数，且不全为 \(0\)，并设
+\[
+ (a_1,a_2,\ldots,a_n)=\mathfrak t,
+\]
+又令 \(c\) 表示 \(\K\) 中任意非零整数或分数。则由 \(c\) 确定的主理想 \(\mathfrak c\) 遍历主类中的每个整理想或分式理想，系统
+\[
+ a_1c,a_2c,\ldots,a_nc
+\]
+遍历每个与 \(a_1,a_2,\ldots,a_n\) 成比例的系统，而理想
+\[
+ (a_1c,a_2c,\ldots,a_nc)=\mathfrak t\mathfrak c
+\]
+遍历由 \(\mathfrak t\) 所确定的理想类中的每个整理想或分式理想。当且仅当 \(n\) 个数 \(a_1c,\ldots,a_nc\) 全部为整数时，\(\mathfrak t\mathfrak c\) 才是整理想。由于每个类中都有与给定非零理想
+
+% [Printed page 331]
+\(\mathfrak a\) 互素的理想（第 7 号），所以对每个系统 \(a_1,\ldots,a_n\)，都能给出一个与之成比例的整数系统，其元素并非全都与 \(\mathfrak a\) 有公因子。
+
+\section*{§ 2.}
+\subsection*{初等因子、行类与列类。}
+
+\textbf{9.} 若 \(A\) 是由 \(\K\) 中整数构成的矩形系统，则其所有 \(k\) 阶子式的最大公因子 \(\mathfrak d_k\) 称为“\(A\) 的第 \(k\) 个行列式因子”。对每个大于 \(A\) 的行数或列数的整数 \(k\)，令 \(\mathfrak d_k=0\)。由 Laplace 行列式定理可知，\(\mathfrak d_k\) 整除 \(\mathfrak d_{k+1}\)。若 \(\mathfrak d_{r+1}\) 是第一个为零的行列式因子，则 \(r\) 称为“矩形 \(A\) 的秩”（“\(\Rg A\)”）。整理想
+\[
+ \mathfrak e_1=\mathfrak d_1,
+ \quad \mathfrak e_2=\frac{\mathfrak d_2}{\mathfrak d_1},
+ \quad\ldots,\quad
+ \mathfrak e_r=\frac{\mathfrak d_r}{\mathfrak d_{r-1}},
+ \quad \mathfrak e_{r+1}=0,\quad \mathfrak e_{r+2}=0,\ldots
+\]
+称为“\(A\) 的初等因子”。
+
+\textbf{10.} 若 \(B\) 可被 \(A\) 整除，
+\[
+ B=PAQ,
+\]
+则由行列式的一般乘法定理立刻可知，\(B\) 的每个行列式因子都可被 \(A\) 的相应行列式因子整除。因此还有：
+
+\emph{等价的矩形系统具有相同的行列式因子，从而也具有相同的初等因子。}（第一等价条件。）
+
+\textbf{11.} 设 \(A=(a_{ik})\) 是由 \(\K\) 中整数组成的矩形系统，有 \(m\) 行、\(n\) 列，秩为 \(r\geq1\)。由 \(A\) 中可取出的所有 \(r\) 阶行列式组成矩形系统 \(A'=(a'_{ik})\)，其行数为 \(m'=\binom mr\)，列数为 \(n'=\binom nr\)，使 \(A'\) 的每一行（列）包含由 \(A\) 的某 \(r\) 个固定行（列）所取出的行列式。当 \(r=m=n\) 时，\(A'\) 只有一个元素；当 \(r=m\) 时，只有一行；当 \(r=n\) 时，只有一列。然而在所有情形中，由初等行列式理论可知，\(A'\) 的秩都等于 \(1\)。因此，\(A'\) 的各行（只要该行不全为零；不可能所有行都全为零）彼此成比例；所以由各行元素分别构成的最大公因子都属于同一个理想类 \(\varkappa\)（第 8 号）。同样，各列元素的最大公因子
+
+% [Printed page 332]
+都属于某个理想类 \(\varkappa'\)。我们称 \(\varkappa\) 和 \(\varkappa'\) 分别为 \(A\) 的“行类”和“列类”；用符号表示为
+\begin{equation}
+ \varkappa=\Zkl A,\qquad \varkappa'=\Kkl A.
+\tag{4}
+\end{equation}
+
+\textbf{12.} 设 \(a'_{pq}\) 是 \(A'\) 中任意一个非零元素，并设 \(a'_{pq}=u\cdot v\) 是 \(a'_{pq}\) 分解为 \(\K\) 中两个整数或分数的一个分解。则存在 \(m'+n'\) 个整数或分数 \(u_1,\ldots,u_{m'};v_1,\ldots,v_{n'}\)，满足
+\[
+ u_p=u,\qquad v_q=v,\qquad u_iv_k=a'_{ik}
+ \qquad(i=1,\ldots,m';\ k=1,\ldots,n')
+\]
+。\(A'\) 每一行的元素都与系统 \(v_1,\ldots,v_{n'}\) 成比例，每一列的元素都与系统 \(u_1,\ldots,u_{m'}\) 成比例。因此，若令
+\[
+ (u_1,\ldots,u_{m'})=\mathfrak u,\qquad
+ (v_1,\ldots,v_{n'})=\mathfrak v,
+\]
+则
+\begin{equation}
+ \Kl(\mathfrak u)=\varkappa',\qquad \Kl(\mathfrak v)=\varkappa.
+\tag{5}
+\end{equation}
+另一方面，
+\[
+ \mathfrak u\cdot\mathfrak v
+ =(u_1,\ldots,u_{m'})(v_1,\ldots,v_{n'})
+\]
+等于 \(m'n'\) 个数 \(u_iv_k=a'_{ik}\) 的最大公因子，也就是 \(A\) 的第 \(r\) 个行列式因子 \(\mathfrak d_r\)。由 \(\mathfrak u\cdot\mathfrak v=\mathfrak d_r\) 以及方程 (4)、(5)，得到定理：
+
+\emph{若 \(\mathfrak d_r\) 是秩为 \(r\)（\(r\geq1\)）的矩形系统 \(A\) 的第 \(r\) 个行列式因子，则}
+\[
+ \Zkl A\cdot\Kkl A=\Kl(\mathfrak d_r).
+\]
+
+\textbf{13.} 现设 \(B=(b_{ik})\) 是可被 \(A\) 左整除的矩形系统：
+\[
+ B=PA,\qquad P=(p_{ik})
+ \qquad(i=1,\ldots,l;\ k=1,\ldots,m).
+\]
+\(\Rg B\) 不可能大于 \(r\)；以下设 \(\Rg B=r\)。由 \(P\) 的所有 \(r\) 阶行列式组成一个矩形系统 \(P'=(p'_{i\lambda})\)，其行数为 \(l'=\binom lr\)，列数为 \(m'\)。矩形 \(B=PA\) 有 \(l\) 行和 \(n\) 列，分别对应于 \(P\) 的 \(l\) 行和 \(A\) 的 \(n\) 列。令 \(b'_{ik}\) 表示 \(B\) 中这样的 \(r\) 阶行列式：它的 \(r\) 行对应于 \(P\) 中出现在 \(p'_{i1},\ldots,p'_{im'}\) 里的那些行，它的 \(r\) 列对应于 \(A\) 中出现在 \(a'_{1k},\ldots,a'_{m'k}\) 里的那些列。由行列式的一般乘法定理，
+\[
+ b'_{ik}=\sum_{\lambda=1}^{m'}p'_{i\lambda}a'_{\lambda k}
+ =v_k\sum_{\lambda=1}^{m'}p'_{i\lambda}u_\lambda.
+\]
+这表明矩形 \(B'=(b'_{ik})\) 的各行都与系统 \(v_1,\ldots,v_{n'}\) 成比例。因此
+\[
+ \Zkl B=\Kl(v_1,\ldots,v_{n'})=\Kl(\mathfrak v)=\Zkl A.
+\]
+
+% [Printed page 333]
+也就是说：\emph{若矩形 \(A\) 与 \(B=PA\) 具有相同的秩，则它们具有相同的行类。}
+
+完全类似地自然还有：\emph{若矩形 \(A\) 与 \(AQ\) 具有相同的秩，则它们具有相同的列类。}
+
+\textbf{14.} 现设 \(A\) 与 \(B=PAQ\) 是秩为 \(r\geq1\) 的等价矩形系统。则它们的行列式因子相同；又因为 \(PA\) 的每个行列式因子必须可被 \(A\) 的相应行列式因子整除，并且必须整除 \(B=(PA)Q\) 的相应行列式因子，所以 \(PA\) 也与 \(A,B\) 有相同的行列式因子。令 \(\mathfrak d_r\) 为 \(A,PA,B\) 共同的第 \(r\) 个行列式因子。于是由第 13 号，
+\[
+ \Zkl A=\Zkl(PA),\qquad \Kkl(PA)=\Kkl B,
+\]
+由第 12 号，
+\[
+ \Kl(\mathfrak d_r)=\Zkl A\cdot\Kkl A
+ =\Zkl(PA)\cdot\Kkl(PA)
+ =\Zkl B\cdot\Kkl B,
+\]
+因而
+\[
+ \Zkl A=\Zkl B,\qquad \Kkl A=\Kkl B,
+\]
+所以：
+
+\emph{等价的矩形系统具有相同的行类和相同的列类。}（第二等价条件。）
+
+\section*{§ 3.}
+\subsection*{线性形式、方程与同余式。}
+
+\textbf{15.} 设给定 \(m\) 个线性形式
+\begin{equation}
+\begin{aligned}
+ y_1&=a_{11}x_1+\cdots+a_{1n}x_n,\\
+ &\ \vdots\hspace{8em}\vdots\\
+ y_m&=a_{m1}x_1+\cdots+a_{mn}x_n
+\end{aligned}
+\tag{6}
+\end{equation}
+，其系数是 \(\K\) 中的整数；令 \(\mathfrak t\) 为所有系数 \(a_{ik}\) 的最大公因子。若为未定元 \(x\) 代入 \(\K\) 中全都可被给定理想 \(\mathfrak u\) 整除的整数，则所有 \(y_i\) 都可被 \(\mathfrak t\mathfrak u\) 整除。我们现在证明：
+
+\emph{若系数系统 \(A=(a_{ik})\) 的秩 \(\geq2\)，则可为未定元 \(x\) 代入可被 \(\mathfrak u\) 整除的数，使得}
+\[
+ (y_1,y_2,\ldots,y_m)=\mathfrak t\mathfrak u
+\]
+\emph{成立。}
+
+\emph{证明。} 情形 \(\mathfrak u=0\) 没有意义，可以排除；因此 \(\mathfrak t\mathfrak u\) 只含有限多个素因子。令
+\begin{equation}
+ \mathfrak p_1,\mathfrak p_2,\ldots,\mathfrak p_l
+\tag{7}
+\end{equation}
+为 \(l\) 个不同素理想组成的系统，其中至少包括所有整除 \(\mathfrak t\mathfrak u\) 的素因子。令
+
+% [Printed page 334]
+\(\mathfrak p_i^{e_i}\)（\(i=1,\ldots,l\)）为 \(\mathfrak t\) 中所含的 \(\mathfrak p_i\) 的最高次幂，\(\mathfrak p_i^{f_i}\) 为 \(\mathfrak u\) 中所含的最高次幂。于是每个系数 \(a_{ik}\) 都可被 \(\mathfrak p_1^{e_1}\) 整除，但至少有一个系数不能被 \(\mathfrak p_1^{e_1+1}\) 整除。设 \(a_{pq}\) 正是如此，并选取 \(n\) 个数 \(\xi_{11},\xi_{12},\ldots,\xi_{1n}\)，使 \(\xi_{1q}\) 恰好含有因子 \(\mathfrak p_1\) 共 \(f_1\) 次，而其余各数 \(\xi_{1k}\) 都可被 \(\mathfrak p_1^{f_1+1}\) 整除。于是当 \(x_1=\xi_{11},\ldots,x_n=\xi_{1n}\) 时，相应的 \(y_1,\ldots,y_m\) 全都含有因子 \(\mathfrak p_1^{e_1+f_1}\)，而 \(y_p\) 不能被 \(\mathfrak p_1^{e_1+f_1+1}\) 整除；故这些值的最大公因子 \((y_1,\ldots,y_m)\) 恰好含有素因子 \(\mathfrak p_1\) 共 \(e_1+f_1\) 次。同理，对每个 \(i=1,\ldots,l\)，都可确定 \(n\) 个可被 \(\mathfrak p_i^{f_i}\) 整除的数 \(\xi_{i1},\ldots,\xi_{in}\)，使得当 \(x_1=\xi_{i1},\ldots,x_n=\xi_{in}\) 时，\((y_1,\ldots,y_m)\) 恰好含有因子 \(\mathfrak p_i\) 共 \(e_i+f_i\) 次。再确定满足同余式
+\begin{equation}
+ \xi_k\equiv\xi_{ik}\pmod{\mathfrak p_i^{f_i+1}}
+ \qquad(i=1,\ldots,l;\ k=1,\ldots,n)
+\tag{8}
+\end{equation}
+的 \(n\) 个数 \(\xi_1,\ldots,\xi_n\)，令 \(x_1=\xi_1,\ldots,x_n=\xi_n\)，并把相应的 \(y_i\) 值记为
+\begin{equation}
+ \eta_i=\sum_{k=1}^{n}a_{ik}\xi_k
+ \qquad(i=1,\ldots,m),
+\tag{9}
+\end{equation}
+则所有 \(x\) 都可被 \(\mathfrak u\) 整除，而且 \((\eta_1,\ldots,\eta_m)\) 恰好含有每个素理想 \(\mathfrak p_i\) 共 \(e_i+f_i\) 次，也就是含有它们的次数与 \(\mathfrak t\mathfrak u\) 相同。因此
+\begin{equation}
+ (\eta_1,\eta_2,\ldots,\eta_m)=\mathfrak t\mathfrak u\mathfrak r,
+\tag{10}
+\end{equation}
+其中 \(\mathfrak r\) 是一个不含 (7) 中任何素因子的整理想。
+
+现在使用系数系统 \(A=(a_{ik})\) 的秩 \(\geq2\) 这一假设。由于线性形式 \(y\) 与未定元 \(x\) 的次序都无关紧要，可以假设
+\[
+ d=a_{11}a_{22}-a_{12}a_{21}
+\]
+不为 \(0\)。还可以假设整除 \(d\) 的素因子都出现在素理想 (7) 中。由 \(d\ne0\) 又可知 \(a_{21},a_{22}\) 中至少有一个不为 \(0\)，所以在选择只受同余式 (8) 限制的数 \(\xi_k\) 时，可以使 \(\eta_2\ne0\)。以下即作此假设。除素理想 (7) 外，\(\eta_2\) 还可能含有有限多个其他素理想 \(\mathfrak q_1,\mathfrak q_2,\ldots\)。现以 \(\mu\) 表示一个可被
+\[
+ \mathfrak v=\mathfrak p_1^{f_1+1}\mathfrak p_2^{f_2+1}\cdots
+ \mathfrak p_l^{f_l+1}
+ =\mathfrak u\cdot\mathfrak p_1\mathfrak p_2\cdots\mathfrak p_l
+\]
+整除、但不被素因子 \(\mathfrak q_1,\mathfrak q_2,\ldots\) 整除的数，则 \((\mu,\eta_2)\) 与 \((\mu d,\eta_2)\) 都只含序列 (7) 中的素因子。因此可以选取一个整数 \(\alpha\)，使 \((\eta_1+\alpha\mu d,\eta_2)\) 也不含这些以外的素因子。另一方面，由 \(a_{11}a_{22}-a_{12}a_{21}=d\) 可知，方程
+
+% [Printed page 335]
+\begin{equation}
+ a_{11}\sigma+a_{12}\tau=\alpha d,\qquad
+ a_{21}\sigma+a_{22}\tau=0
+\tag{11}
+\end{equation}
+把 \(\sigma\) 与 \(\tau\) 确定为整数。现把 \(\xi_1\) 换成 \(\xi'_1=\xi_1+\sigma\mu\)，把 \(\xi_2\) 换成 \(\xi'_2=\xi_2+\tau\mu\)，则 \(\xi'_1,\xi'_2\) 与原来的 \(\xi_1,\xi_2\) 一样满足同余式 (8)。取值系统
+\[
+ x_1=\xi'_1,\quad x_2=\xi'_2,\quad x_3=\xi_3,\ldots,\quad x_n=\xi_n
+\]
+完全由可被 \(\mathfrak u\) 整除的数构成；对相应的取值系统 \(y_1,y_2,\ldots,y_m\)，如先前对 \(\eta_i\) 一样，得到形如
+\[
+ (y_1,y_2,\ldots,y_m)=\mathfrak t\mathfrak u\mathfrak r',
+\]
+的关系，其中 \(\mathfrak r'\) 不含 (7) 中的任何素因子。但由 (11)，
+\[
+ y_1=\eta_1+a_{11}\sigma\mu+a_{12}\tau\mu
+ =\eta_1+\alpha\mu d,\qquad
+ y_2=\eta_2+a_{21}\sigma\mu+a_{22}\tau\mu=\eta_2,
+\]
+而且如前所见，\((y_1,y_2)=(\eta_1+\alpha\mu d,\eta_2)\) 不含序列 (7) 之外的素因子，所以 \(\mathfrak r'=1\)，即
+\[
+ (y_1,y_2,\ldots,y_m)=\mathfrak t\mathfrak u.
+\]
+证明完毕。
+
+取 \(\mathfrak u=1\) 时，上述结论给出如下定理：只要线性形式 (6) 的系数系统秩至少为 \(2\)，就能给未定元赋值，使线性形式所取各值的最大公因子等于其系数的最大公因子。
+
+\textbf{16.} 前一号的定理有多种应用，现予推导。设有矩形
+\[
+ A=(a_{ik})\qquad(i=1,\ldots,m;\ k=1,\ldots,n)
+\]
+；设 \(m\leq n-2\)、\(\Rg A=m\)，所以 \(A\) 的第 \(m\) 个行列式因子 \(\mathfrak d\) 非零。给 \(A\) 添入由 \(n\) 个未定元 \(x_1,\ldots,x_n\) 构成的新行而扩充成矩形 \(A'\)，则 \(A'\) 的所有 \((m+1)\) 阶行列式都是未定元 \(x\) 的线性形式，其系数系统由 \(A\) 的 \(m\) 阶行列式构成，且秩至少为 \(2\)。因为若 \(\delta\) 是 \(A\) 的一个非零 \(m\) 阶行列式，则由 \(m\leq n-2\)，可以指出 \(A'\) 中两个不同的 \((m+1)\) 阶行列式 \(\delta_1,\delta_2\)，它们都以 \(\delta\) 为子式；容易看出线性形式 \(\delta_1,\delta_2\) 线性无关。因此由前一号的定理立刻得到：
+
+\emph{一个有 \(n\) 列和 \(m\leq n-2\) 行、且第 \(m\) 个行列式因子为 \(\mathfrak d\) 的矩形，可以添入一行而扩充成第 \((m+1)\) 个行列式因子为 \(\mathfrak d\cdot\mathfrak u\) 的矩形，其中新行所有元素均可被预先指定的理想 \(\mathfrak u\) 整除。}
+
+% [Printed page 336]
+若不给新行的元素施加条件，就可适当选取它们，使新矩形的第 \((m+1)\) 个行列式因子仍为 \(\mathfrak d\)。这一过程可重复进行，直至行数成为 \(n-1\)。当 \(\mathfrak d=1\) 时，再添入由 \(n\) 个未定元 \(x_1,\ldots,x_n\) 构成的第 \(n\) 行，所得线性形式的系数互素；通过适当选择 \(x\)，可使该线性形式取值 \(1\)。由此得到定理：
+
+\emph{若矩形 \(A\) 有 \(n\) 列和 \(m<n\) 行，且其 \(m\) 阶子式互素（特别地，一行元素互素的情形），则可通过添加更多行把它补成行列式为 \(1\) 的方形系统。}
+
+\textbf{17.} 设给定 \(n\) 个未定元的 \(m\) 个线性形式
+\begin{equation}
+ y_i=\sum_{k=1}^{n}a_{ik}x_k
+ \qquad(i=1,\ldots,m).
+\tag{12}
+\end{equation}
+则有定理：
+
+\emph{若线性形式 (12) 的系数系统 \((a_{ik})\) 的秩 \(\leq n-2\)，则方程}
+\[
+ y_i=0\qquad(i=1,\ldots,m)
+\]
+\emph{可由互素的数满足。}
+
+\emph{证明。} 由初等行列式理论可知，可以给出两个线性无关的解 \(\alpha_1,\ldots,\alpha_n\) 与 \(\beta_1,\ldots,\beta_n\)，其元素可用系数作有理表示；又因只涉及它们的比值，可把这些元素取为 \(\K\) 中的整数。若
+\[
+ (\alpha_1,\ldots,\alpha_n)=\mathfrak t,\qquad
+ (\beta_1,\ldots,\beta_n)=\mathfrak u,
+\]
+则可给出一个与 \(\beta_1,\ldots,\beta_n\) 成比例的系统，其最大公因子与 \(\mathfrak t\) 互素（第 8 号）。因此一开始即可假设 \(\mathfrak t\) 与 \(\mathfrak u\) 互素。于是线性形式
+\[
+ \alpha_k\xi+\beta_k\eta\qquad(k=1,\ldots,n)
+\]
+中的系数系统秩为 \(2\)，其 \(2n\) 个系数 \(\alpha_k,\beta_k\) 的最大公因子为 \(1\)。所以由第 15 号的定理，可选择 \(\xi,\eta\)，使 \(n\) 个数 \(\alpha_k\xi+\beta_k\eta\) 互素；而这些数构成方程 \(y_i=0\) 的一个解。定理得证。
+
+\textbf{18.} \emph{若线性形式 (12) 的系数系统 \((a_{ik})\) 的秩 \(\leq n-1\)，且 \(\mathfrak m\) 是非零理想，则同余式}
+\begin{equation}
+ y_i\equiv0\pmod{\mathfrak m}\qquad(i=1,\ldots,m)
+\tag{13}
+\end{equation}
+\emph{可由互素的数满足。}
+
+% [Printed page 337]
+\emph{证明。} 首先，方程
+\[
+ y_i=0\qquad(i=1,\ldots,m)
+\]
+有一个由不全为零的整数组成的解 \(\alpha_1,\ldots,\alpha_n\)，并且可以假设 \((\alpha_1,\ldots,\alpha_n)=\mathfrak t\) 与 \(\mathfrak m\) 互素；因为在所有同样满足方程的比例系统中，存在最大公因子与 \(\mathfrak m\) 互素的系统（第 8 号）。若只要求同余式 (13) 的一个解，可把各 \(\alpha\) 替换为模 \(\mathfrak m\) 与之同余的数；其最大公因子仍总与 \(\mathfrak m\) 互素。现选取一个与 \(\alpha_1\) 同余的非零数 \(\alpha'_1\)，再选取一个与 \(\alpha_2\) 同余、且不被任何整除 \(\alpha'_1\) 而不同时整除 \(\mathfrak m\) 的素因子所整除的数 \(\alpha'_2\)。于是
+\[
+ (\alpha'_1,\alpha'_2,\alpha_3,\ldots,\alpha_n)=1,
+\]
+而 \(\alpha'_1,\alpha'_2,\alpha_3,\ldots,\alpha_n\) 满足同余式 (13)。
+
+\textbf{19.} \emph{若 \(\mathfrak e_n\) 是线性形式 (12) 的系数系统 \((a_{ik})\) 的第 \(n\) 个初等因子，则同余式}
+\begin{equation}
+ y_i\equiv0\pmod{\mathfrak m}\qquad(i=1,\ldots,m)
+\tag{13}
+\end{equation}
+\emph{的每个解都由可被 \(\displaystyle\frac{\mathfrak m}{(\mathfrak m,\mathfrak e_n)}\) 整除的数构成。}
+
+\emph{证明。} 当 \(\mathfrak e_n=0\) 时，\(\mathfrak m/(\mathfrak m,\mathfrak e_n)=1\)，定理显然成立；故现假设 \(\mathfrak e_n\ne0\)，从而 \(m\geq n\)。令 \(\mathfrak d_n\) 与 \(\mathfrak d_{n-1}\) 分别为系数系统 \((a_{ik})\) 的第 \(n\) 个和第 \((n-1)\) 个行列式因子，于是
+\[
+ \mathfrak e_n=\frac{\mathfrak d_n}{\mathfrak d_{n-1}},
+\]
+再令 \(x_1=\xi_1,\ldots,x_n=\xi_n\) 是同余式 (13) 的一个解，使得
+\begin{equation}
+ \eta_i=\sum_{k=1}^{n}a_{ik}\xi_k
+ \qquad(i=1,\ldots,m)
+\tag{14}
+\end{equation}
+全都可被 \(\mathfrak m\) 整除。由这 \(m\) 个方程 (14)，可选出 \(\binom mn\) 个各含 \(n\) 个方程的系统。其中设有 \(l\) 个系统的系数行列式 \(a_{ik}\) 非零，记这些系统为 \(S_1,\ldots,S_l\)，相应的行列式为 \(d_1,\ldots,d_l\)。于是
+\[
+ (d_1,\ldots,d_l)=\mathfrak d_n;
+\]
+由 \(d_q\ (q=1,\ldots,l)\) 表示的主理想因此具有形式 \(\mathfrak u_q\mathfrak d_n\)，其中
+\begin{equation}
+ (\mathfrak u_1,\ldots,\mathfrak u_l)=1
+\tag{15}
+\end{equation}
+。从系统 \(S\) 中任取一个 \(S_q\)，从 \(\xi_1,\ldots,\xi_n\) 中任取一个 \(\xi\)。由方程系统 \(S_q\) 可得
+
+% [Printed page 338]
+\(\xi\) 的一个分式表达，其分母为 \(d_q\)，分子则是关于 \(\eta\)（这些量可被 \(\mathfrak m\) 整除）的线性形式；其系数是系数系统 \((a_{ik})\) 的 \((n-1)\) 阶行列式，因而可被 \(\mathfrak d_{n-1}\) 整除。因此，由 \(\xi\) 表示的主理想 \(\mathfrak x\) 具有形式
+\[
+ \mathfrak x
+ =\frac{\mathfrak t_q\mathfrak d_{n-1}\mathfrak m}
+ {\mathfrak u_q\mathfrak d_n}
+ =\frac{\mathfrak t_q}{\mathfrak u_q}\cdot
+ \frac{\mathfrak m}{\mathfrak e_n}.
+\]
+对应于 \(l\) 个系统 \(S_q\)，得到 \(\mathfrak x\) 的 \(l\) 个这种表示。若 \(\mathfrak t/\mathfrak u\) 是商 \(\mathfrak t_q/\mathfrak u_q\ (q=1,\ldots,l)\) 的约分形式，则 \(\mathfrak u\) 整除 \(\mathfrak u_1,\ldots,\mathfrak u_l\)，由 (15) 得 \(\mathfrak u=1\)，
+\begin{equation}
+ \mathfrak x=\mathfrak t\cdot\frac{\mathfrak m}{\mathfrak e_n}.
+\tag{16}
+\end{equation}
+再由公式 (2)，
+\[
+ \mathfrak x
+ =\left[\frac{\mathfrak t}{\mathfrak e_n}(\mathfrak m,\mathfrak e_n)\right]
+   \cdot\frac{\mathfrak m}{(\mathfrak m,\mathfrak e_n)}
+ =\left(\frac{\mathfrak t}{\mathfrak e_n}\cdot\mathfrak m,\mathfrak t\right)
+   \frac{\mathfrak m}{(\mathfrak m,\mathfrak e_n)}
+ =(\mathfrak x,\mathfrak t)\frac{\mathfrak m}{(\mathfrak m,\mathfrak e_n)}
+\]
+，或者令整理想 \((\mathfrak x,\mathfrak t)=\mathfrak f\)，则
+\[
+ \mathfrak x=\mathfrak f\cdot\frac{\mathfrak m}{(\mathfrak m,\mathfrak e_n)}.
+\]
+所以 \(\xi\) 可被 \(\mathfrak m/(\mathfrak m,\mathfrak e_n)\) 整除；证毕。
+
+\textbf{20.} \emph{齐次线性同余式}
+\[
+ y_i=\sum_{k=1}^{n}a_{ik}x_k\equiv0\pmod{\mathfrak m}
+ \qquad(i=1,\ldots,m;\ \mathfrak m\ne0)
+\]
+\emph{可由互素的数满足的充要条件，是 \(\mathfrak m\) 整除系数系统 \((a_{ik})\) 的第 \(n\) 个初等因子 \(\mathfrak e_n\)。}
+
+\emph{证明。} 条件是必要的。由前一号的定理，每个解的各元素都可被 \(\mathfrak m/(\mathfrak m,\mathfrak e_n)\) 整除；它们要互素，只有当
+\[
+ \frac{\mathfrak m}{(\mathfrak m,\mathfrak e_n)}=1,\qquad
+ (\mathfrak m,\mathfrak e_n)=\mathfrak m,
+\]
+即 \(\mathfrak m\) 是 \(\mathfrak e_n\) 的因子时才可能。对于 \(\mathfrak e_n=0\) 的情形，条件的充分性已经包含在第 18 号中。因此现在设 \(\mathfrak e_n\ne0\)，只须证明同余式
+\[
+ y_i\equiv0\pmod{\mathfrak e_n}\qquad(i=1,\ldots,m)
+\]
+可由互素的数满足；因为这组同余式也对每个整除 \(\mathfrak e_n\) 的模成立。现令
+\[
+ \mathfrak e_n=\mathfrak p_1^{r_1}\mathfrak p_2^{r_2}\cdots\mathfrak p_l^{r_l}
+\]
+
+% [Printed page 339]
+为 \(\mathfrak e_n\) 分解成不同素理想幂的分解。先证明对各幂 \(\mathfrak p_1^{r_1},\ldots,\mathfrak p_l^{r_l}\)，同余式 \(y_i\equiv0\) 都可由互素的数满足。以 \(\mathfrak p_1^{r_1}\) 为例，令 \(\mathfrak d_{n-1}\) 与 \(\mathfrak d_n\) 表示 \((a_{ik})\) 的第 \((n-1)\) 个与第 \(n\) 个行列式因子；令 \(\mathfrak p_1^{f_{n-1}}\) 与 \(\mathfrak p_1^{f_n}\) 表示 \(\mathfrak d_{n-1}\) 与 \(\mathfrak d_n\) 中所含的 \(\mathfrak p_1\) 的最高次幂，于是 \(\mathfrak e_n=\mathfrak d_n/\mathfrak d_{n-1}\)、\(r_1=f_n-f_{n-1}\)。把线性形式 \(y\) 与未定元 \(x\) 排列成使行列式
+\begin{equation}
+ \left|
+ \begin{array}{ccc}
+  a_{11}&\cdots&a_{1,n-1}\\
+  \vdots&&\vdots\\
+  a_{n-1,1}&\cdots&a_{n-1,n-1}
+ \end{array}
+ \right|
+\tag{17}
+\end{equation}
+恰好含有素因子 \(\mathfrak p_1\) 共 \(f_{n-1}\) 次。先把前 \(n-1\) 个同余式
+\[
+ y_i\equiv0\pmod{\mathfrak p_1^{r_1}}
+ \qquad(i=1,\ldots,n-1)
+\]
+解成互素的数 \(\xi_{11},\ldots,\xi_{1n}\)，这由第 18 号可行。令
+\begin{equation}
+ \sum_{k=1}^{n}a_{ik}\xi_{1k}=\eta_i
+ \qquad(i=1,\ldots,m)
+\tag{18}
+\end{equation}
+，则 \(\eta_1,\ldots,\eta_{n-1}\) 都可被 \(\mathfrak p_1^{r_1}\) 整除。令 \(\nu\) 为 \(n,n+1,\ldots,m\) 中任一个数，并令 \(\Delta\) 为行列式
+\[
+ \Delta=
+ \left|
+ \begin{array}{cccc}
+  a_{11}&\cdots&a_{1,n-1}&\eta_1\\
+  \vdots&&\vdots&\vdots\\
+  a_{n-1,1}&\cdots&a_{n-1,n-1}&\eta_{n-1}\\
+  a_{\nu1}&\cdots&a_{\nu,n-1}&\eta_\nu
+ \end{array}
+ \right|,
+\]
+则由 (18) 得
+\begin{equation}
+ \Delta=\xi_{1n}
+ \left|
+ \begin{array}{ccc}
+  a_{11}&\cdots&a_{1n}\\
+  \vdots&&\vdots\\
+  a_{n-1,1}&\cdots&a_{n-1,n}\\
+  a_{\nu1}&\cdots&a_{\nu n}
+ \end{array}
+ \right|
+ \equiv0\pmod{\mathfrak p_1^{f_n}}.
+\tag{19}
+\end{equation}
+另一方面，把 \(\Delta\) 按 \(\eta\) 展开，得到
+\begin{equation}
+ \Delta=\delta_1\eta_1+\cdots+\delta_{n-1}\eta_{n-1}+\delta_\nu\eta_\nu.
+\tag{20}
+\end{equation}
+现在
+\begin{equation}
+ \delta_1\eta_1+\cdots+\delta_{n-1}\eta_{n-1}
+ \equiv0\pmod{\mathfrak p_1^{f_n}},
+\tag{21}
+\end{equation}
+因为 \(\delta_1,\ldots,\delta_{n-1}\) 是 \((a_{ik})\) 的 \((n-1)\) 阶子式，可被 \(\mathfrak p_1^{f_{n-1}}\) 整除，而 \(\eta_1,\ldots,\eta_{n-1}\) 都含有因子 \(\mathfrak p_1^{r_1}\)。由 (19)、(20)、(21) 得
+\[
+ \delta_\nu\eta_\nu\equiv0\pmod{\mathfrak p_1^{f_n}},
+\]
+
+% [Printed page 340]
+又因 \(\delta_\nu\) 表示行列式 (17)，从而恰好含有因子 \(\mathfrak p_1\) 共 \(f_{n-1}\) 次，所以 \(\eta_\nu\) 可被 \(\mathfrak p_1^{r_1}\) 整除。此结论对 \(\nu=n,\ldots,m\) 均成立，故方程 (18) 给出同余式
+\[
+ \sum_k a_{ik}\xi_{1k}\equiv0\pmod{\mathfrak p_1^{r_1}}
+ \qquad(i=1,\ldots,m).
+\]
+同样，令 \(\xi_{q1},\ldots,\xi_{qn}\) 表示同余式
+\[
+ y_i\equiv0\pmod{\mathfrak p_q^{r_q}}
+ \qquad(q=1,\ldots,l),
+\]
+的一个互素解系统，并依同余式
+\[
+ \xi_k\equiv\xi_{qk}\pmod{\mathfrak p_q^{r_q}}
+ \qquad(k=1,\ldots,n;\ q=1,\ldots,l),
+\]
+确定 \(\xi_1,\ldots,\xi_n\)。则 \(\xi_1,\ldots,\xi_n\) 构成同余式
+\[
+ y_i\equiv0\pmod{\mathfrak e_n}
+ \qquad(i=1,\ldots,m)
+\]
+的一个解，而且 \((\xi_1,\ldots,\xi_n)\) 与 \(\mathfrak e_n\) 互素。又因可以把 \(\xi_1,\ldots,\xi_n\) 替换成模 \(\mathfrak e_n\) 与之同余的数，所以也可安排成 \((\xi_1,\ldots,\xi_n)=1\)（参见第 337 页第 7--14 行）。\footnote{这一结论假设 \(n>1\)。当 \(n=1\) 时，定理的正确性直接成立，因为此时 \(x=1\) 满足问题的条件。}
+
+\textbf{21.} \emph{方程组}
+\begin{equation}
+ \sum_{k=1}^{n}a_{ik}x_k=c_i
+ \qquad(i=1,\ldots,m)
+\tag{22}
+\end{equation}
+\emph{有整数解的充要条件，是系数系统 \(A=(a_{ik})\) 与由 \(A\) 添入 \(c_1,\ldots,c_m\) 作为最后一列所得的系统 \(A'\)，具有相同的秩 \(r\) 和相同的第 \(r\) 个行列式因子 \(\mathfrak d\)。}
+
+\emph{证明。} 若 \(\xi_1,\ldots,\xi_n\) 构成方程 (22) 的一个整数解系统，则由初等行列式理论可知，\(A'\) 中每个包含最后一列的 \(r\) 阶子式，都是关于 \(\xi\) 的线性形式，其系数为 \(A\) 的 \(r\) 阶行列式；故它可被 \(\mathfrak d\) 整除。因此，由 \(A\) 过渡到 \(A'\) 时，第 \(r\) 个行列式因子（以及每个其他行列式因子）都保持不变。类似地可见秩不会增加。所以定理的条件是必要的。
+
+现设定理的条件成立，且 \(\delta\) 是 \(A\) 的一个非零 \(r\) 阶子式。把方程和未知量排列成使
+\[
+ \left|
+ \begin{array}{ccc}
+  a_{11}&\cdots&a_{1r}\\
+  \vdots&&\vdots\\
+  a_{r1}&\cdots&a_{rr}
+ \end{array}
+ \right|=\delta
+\]
+
+% [End printed page 340; sentence continues on printed page 341.]
+
+
+% ---- input: 02_p341_354_zh_hans.tex
+% STZ-W13 简体中文忠实翻译单元 02。
+% 印刷页 341--354 = 权威 PDF 第 14--27 页。
+% 始于第 21 条从印刷页 340 延续的句子。
+% 止于论文最后一个印刷句及收尾横线。
+
+% [Printed page 341]
+成立。于是方程
+\[
+ \sum_{k=1}^{r}a_{ik}x_k=\delta c_i
+ \qquad(i=1,\ldots,r)
+\]
+有一个整数解组 \(\xi_1,\ldots,\xi_r\)。但由于 \(r\) 是整个系数系统的秩，故方程
+\[
+ \sum_{k=1}^{r}a_{ik}\xi_k=\delta c_i
+\]
+成立；或者，若令 \(\xi_{r+1}=\xi_{r+2}=\cdots=\xi_n=0\)，则方程
+\begin{equation}
+ \sum_{k=1}^{n}a_{ik}\xi_k=\delta c_i
+\tag{23}
+\end{equation}
+对 \(i=1,\ldots,m\) 成立。
+
+现在设 \(\mathfrak p_1,\mathfrak p_2,\ldots,\mathfrak p_l\) 是 \(\delta\) 中所含的素因子，\(\mathfrak p_q\) 是其中之一；设 \(\delta_q\) 是从 \(A\) 中取出的一个 \(r\) 阶子式，其中素因子 \(\mathfrak p_q\) 出现的次数与其在 \(\mathfrak d\) 中出现的次数相同；再设 \(\mathfrak d_q=\mathfrak r_q\cdot\mathfrak d\) 是由 \(\delta_q\) 表示的主理想，因而 \(\mathfrak r_q\) 不可被 \(\mathfrak p_q\) 整除；最后，设 \(\mu_q\) 是一个可被 \(\mathfrak r_q\) 整除、但不可被 \(\mathfrak p_q\) 整除的数。为使表示简明，仍假定方程与未知数已经排列成使
+\[
+ \left|
+ \begin{array}{ccc}
+  a_{11}&\cdots&a_{1r}\\
+  \vdots&&\vdots\\
+  a_{r1}&\cdots&a_{rr}
+ \end{array}
+ \right|=\delta_q
+\]
+成立，则方程
+\[
+ \sum_{k=1}^{r}a_{ik}x_k=\mu_qc_i
+ \qquad(i=1,\ldots,r)
+\]
+的解是整数；令其余未知数 \(=0\)，便得到形如
+\begin{equation}
+ \sum_{k=1}^{n}a_{ik}\xi_{qk}=\mu_qc_i
+ \qquad(i=1,\ldots,m).
+\tag{24}
+\end{equation}
+的方程。对每个素因子 \(\mathfrak p_1,\ldots,\mathfrak p_l\)，我们都能建立这样的方程。于是各数 \(\delta,\mu_1,\ldots,\mu_l\) 互素；若选定 \(\alpha,\beta_1,\ldots,\beta_l\)，使
+\begin{equation}
+ \alpha\delta+\beta_1\mu_1+\cdots+\beta_l\mu_l=1
+\tag{25}
+\end{equation}
+成立，并令
+\begin{equation}
+ \alpha\xi_k+\beta_1\xi_{1k}+\cdots+\beta_l\xi_{lk}=\bar\xi_k
+ \qquad(k=1,\ldots,n)
+\tag{26}
+\end{equation}
+
+% [Printed page 342]
+则由 (23)、(24)、(25)、(26) 得
+\begin{equation}
+ \sum_{k=1}^{n}a_{ik}\bar\xi_k=c_i
+ \qquad(i=1,\ldots,m),
+\tag{27}
+\end{equation}
+这就证明了我们的命题。
+
+\section*{§ 4.}
+\subsection*{模。}
+
+\textbf{22.} 此后，我们把“矩形的次数”理解为它的列数。特别地，即使矩形只由一行组成，也采用这一约定；该行的次数因而等于其中元素的个数。我们用小写希腊字母表示行。等式 \(\sigma=0\) 表示 \(\sigma\) 的所有元素均为零。所谓一行 \(\sigma\) 的因子，是指可整除 \(\sigma\) 的所有元素的任一理想；这些元素的最大公因子称为 \(\sigma\) 的最大因子。\(a\cdot\sigma\) 表示把 \(\sigma\) 的各元素乘以数 \(a\) 所得的行；\(\sigma+\tau,\ \sigma-\tau\)（其中 \(\sigma\) 与 \(\tau\) 是次数相同的行）表示分别逐项相加、逐项相减所得的行。——若（整数）行 \(\sigma,\sigma_1,\sigma_2,\ldots,\sigma_m\) 之间存在形如
+\[
+ \sigma=a_1\sigma_1+\cdots+a_m\sigma_m,
+\]
+的关系，其中系数 \(a_i\) 为整数，则称 \(\sigma\) “可由 \(\sigma_1,\ldots,\sigma_m\) 组合而成”。
+
+\textbf{23.} 模。——若一个由 \(n\) 次（整数）行组成的系统 \(\mathfrak S\) 具有下列性质，则称它为“\(n\) 次模”：
+
+\noindent 1) 若 \(\sigma\) 属于 \(\mathfrak S\)，则每一行 \(a\sigma\) 也属于 \(\mathfrak S\)，其中 \(a\) 表示 \(\K\) 中任意整数；
+
+\noindent 2) 若 \(\sigma\) 与 \(\tau\) 属于 \(\mathfrak S\)，则 \(\sigma+\tau\) 也属于 \(\mathfrak S\)。
+
+我们用大写德文花体字母表示模；置于下方的指标表示模的次数。行 \(\sigma=0\) 自身构成一个模，称为“零模”。
+
+若 \(\sigma-\tau\) 属于模 \(\mathfrak A_n\)，则称两行 \(\sigma,\tau\) 关于该模同余，记作
+\[
+ \sigma\equiv\tau\mathrel{\mathrm{mod.}}\mathfrak A_n,
+\]
+若 \(\mathfrak A_n\) 的所有行也都包含在 \(\mathfrak B_n\) 中，则称模 \(\mathfrak A_n\) 可被模 \(\mathfrak B_n\) 整除（\(\mathfrak B_n\) 是 \(\mathfrak A_n\) 的因子或除数，\(\mathfrak A_n\) 是 \(\mathfrak B_n\) 的倍数）。一个关于模 \(\mathfrak A_n\) 成立的同余式，也关于 \(\mathfrak A_n\) 的每个除数成立。
+
+% [Printed page 343]
+\textbf{24.} 模的秩、行列式因子、初等因子。——设给定一个模 \(\mathfrak A_n\)。考察所有由 \(\mathfrak A_n\) 中的行组成的矩形 \(A\)。若其中存在秩为 \(r\) 的矩形，而不存在秩为 \(r+1\) 的矩形，则称 \(r\) 为该模的秩（\(\mathrm{Rg.}\,\mathfrak A_n\)）。——令 \(k\) 为任一自然数。所有矩形 \(A\) 的第 \(k\) 个行列式因子有一个最大公因子 \(\mathfrak d_k\)，我们称它为 \(\mathfrak A_n\) 的第 \(k\) 个行列式因子。立即可见，\(\mathfrak d_k\) 整除 \(\mathfrak d_{k+1}\)；并且当 \(\mathrm{Rg.}\,\mathfrak A_n=r\) 时，前 \(r\) 个行列式因子 \(\ne0\)，其余均 \(=0\)。据此，我们也像上文为矩形系统所做的那样（第 9 条），定义模的“初等因子”概念。
+
+\textbf{25.} 模的基。——若 \(\sigma_1,\sigma_2,\ldots,\sigma_m\) 是 \(n\) 次行，则所有可由 \(\sigma_1,\sigma_2,\ldots,\sigma_m\) 组合而成的行显然构成一个 \(n\) 次模。反过来，也容易证明，任一模 \(\mathfrak A_n\) 的全部行都可由其中有限多行组合而成。事实上，设 \(\mathrm{Rg.}\,\mathfrak A_n=r\)，且 \(\mathfrak d_r\) 为第 \(r\) 个行列式因子。我们可以从由 \(\mathfrak A_n\) 中的行组成的各矩形 \(A\) 中，选出一个有 \(r\) 行的 \(A_0\)，使其第 \(r\) 个行列式因子 \(\mathfrak d_{0r}\) 非零。若 \(\mathfrak p_1,\ldots,\mathfrak p_l\) 是 \(\mathfrak d_{0r}\) 的不同素因子，则由模的行列式因子之定义可知，可以确定 \(l\) 个矩形 \(A_1,\ldots,A_l\)，每个均由 \(\mathfrak A_n\) 中的 \(r\) 行组成，并且 \(A_q\) 的第 \(r\) 个行列式因子 \(\mathfrak d_{qr}\) \((q=1,\ldots,l)\) 含有素因子 \(\mathfrak p_q\) 的次数，与其在 \(\mathfrak d_r\) 中所含次数相同。于是
+\[
+ (\mathfrak d_{0r},\mathfrak d_{1r},\ldots,\mathfrak d_{lr})=\mathfrak d_r,
+\]
+而由 \(A_0,A_1,\ldots,A_l\) 的 \((l+1)\cdot r\) 行组成的矩形，其第 \(r\) 个行列式因子为 \(\mathfrak d_r\)。现在设
+\[
+ A=(a_{ik})
+ \qquad(i=1,\ldots,m;\ k=1,\ldots,n)
+\]
+是任一矩形；它的各行也记作 \(\sigma_1,\ldots,\sigma_m\)，均属于模 \(\mathfrak A_n\)，且其第 \(r\) 个行列式因子为 \(\mathfrak d_r\)。在该矩形上增添 \(\mathfrak A_n\) 中任意一行 \(\sigma\)，设其元素为 \(c_1,\ldots,c_n\)，从而扩充成矩形 \(A'\)，则秩 \(r\) 和第 \(r\) 个行列式因子都不会改变。因此由第 21 条，方程
+\[
+ \sum_{i=1}^{m}a_{ik}a_i=c_k
+ \qquad(k=1,\ldots,n)
+\]
+在整数 \(a_1,\ldots,a_m\) 中可解，因而得到等式
+\[
+ \sigma=a_1\sigma_1+\cdots+a_m\sigma_m,
+\]
+
+% [Printed page 344]
+它表明模 \(\mathfrak A_n\) 的每一行都可由 \(\sigma_1,\ldots,\sigma_m\) 组合而成。
+
+于是，我们把模 \(\mathfrak A_n\) 中的任意一个行组 \(\sigma_1,\ldots,\sigma_m\)——凡该模的所有行均可由它组合而成——以及由 \(\sigma_1,\ldots,\sigma_m\) 构成的矩形 \(A\)，都称为“模 \(\mathfrak A_n\) 的基”，记作
+\[
+ \mathfrak A_n=\mathrm{Md.}\,(\sigma_1,\ldots,\sigma_m)=\mathrm{Md.}\,A.
+\]
+若不存在行数更少的另一组基，则称该基不可约。
+
+\textbf{26.} 设 \(\mathfrak A_n=\mathrm{Md.}\,A\)、\(\mathfrak B_n=\mathrm{Md.}\,B\) 是两个 \(n\) 次模。\(\mathfrak B_n\) 可被 \(\mathfrak A_n\) 整除的充要条件显然是：\(B\) 的各行可由 \(A\) 的各行组合而成；换言之，存在形如
+\[
+ B=PA
+\]
+的等式，即 \(B\) 可被 \(A\) 左整除。进一步可知，等式
+\[
+ \mathrm{Md.}\,B=\mathrm{Md.}\,A
+\]
+成立的充要条件是 \(A\) 与 \(B\) 左等价。
+
+若 \(C\) 是由 \(\mathfrak A_n\) 中的 \(k\) 行构成的矩形，则有等式 \(C=PA\)，所以 \(A\) 的第 \(k\) 个行列式因子整除 \(C\) 的第 \(k\) 个行列式因子。由此以及模的行列式因子之定义立即可知，基 \(A\) 与模 \(\mathfrak A_n\) 具有相同的行列式因子，因而也具有相同的初等因子。
+
+由于模 \(\mathfrak A_n\) 的所有基彼此等价，因而具有相同的行类和相同的列类（第 14 条），故这些概念也可转用于模 \(\mathfrak A_n\)。在这两个类中，我们取后者为主要者，并把它简称为“模的类”：\(\mathrm{Kkl.}\,\mathfrak A_n=\mathrm{Kl.}\,\mathfrak A_n\)。于是，模所分成的类数与域 \(\K\) 的理想类数相同。
+
+\textbf{27.} 设 \(A=(a_{ik})\) 是由 \(m\) 个 \(n\) 次行 \(\sigma_1,\ldots,\sigma_m\) 构成的矩形，\(\mathrm{Rg.}\,A=r\)，\(\mathrm{Md.}\,A=\mathfrak A\)，\(a_1,\ldots,a_m\) 是一组互素的数，并令
+\begin{equation}
+ a_1\sigma_1+\cdots+a_m\sigma_m=\sigma
+\tag{28}
+\end{equation}
+于是可以构造一个次数为 \(m\) 的方形系统 \(P\)，它的行列式为 \(1\)，第一行由元素 \(a_1,\ldots,a_m\) 构成（第 16 条）。与 \(P\) 互逆的系统 \(P^{-1}\) 也由整数组成；所以系统 \(B=PA\) 与 \(A=P^{-1}B\) 左等价。因此，\(B=PA\) 与 \(A\) 一样，是 \(\mathfrak A\) 的一个有 \(m\) 行的基，且 \(\sigma\) 正是该基的第一行。若能选取互素数 \(a_1,\ldots,a_m\)，使 \(\sigma=0\)，则从 \(B\) 中删去行 \(\sigma=0\)，便得到 \(\mathfrak A\) 的一个有 \(m-1\) 行的基。
+
+% [Printed page 345]
+因此在这种情形下，基 \(\sigma_1,\ldots,\sigma_m\) 是可约的。而第 17 条的命题指出，当 \(r\leq m-2\) 时，方程
+\[
+ \sum_{i=1}^{m}a_{ik}x_i=0
+ \qquad(k=1,\ldots,n)
+\]
+或者意义相同的等式
+\[
+ x_1\sigma_1+\cdots+x_m\sigma_m=0
+\]
+可由互素的数满足。因此，秩为 \(r\) 的模的一个不可约基不可能含有多于 \(r+1\) 行。它显然也不可能含有少于 \(r\) 行；所以只剩下一个问题：何时它由 \(r\) 行组成，何时由 \(r+1\) 行组成。
+
+为解决这一问题，先考察一个秩为 \(r\)、具有 \(r\) 行基 \(A\) 的（非零）模 \(\mathfrak A\)。像第 11 条那样，由 \(A\) 的 \(r\) 阶行列式组成矩形系统 \(A'\)，则它只有一行，而每一列只含一个元素。因此，每一列元素的最大公因子都是主理想；也就是说，\(\mathfrak A\) 的类（列类）是主类。反过来，考察一个秩为 \(r\) 且属于主类的模 \(\mathfrak A\)，并以 \(A=(a_{ik})\) 表示由各行 \(\sigma_1,\ldots,\sigma_r,\sigma_{r+1}\) 构成的一个基。若 \(c_1,\ldots,c_{r+1}\) 是 \(A\) 的 \(r\) 阶行列式矩形 \(A'\) 中一列不全为零的元素，则
+\begin{equation}
+ c_1\sigma_1+\cdots+c_{r+1}\sigma_{r+1}=0
+\tag{29}
+\end{equation}
+成立，并且
+\begin{equation}
+ (c_1,c_2,\ldots,c_{r+1})
+\tag{30}
+\end{equation}
+是一个主理想，可由某个整数 \(a\) 表示。各数 \(c'_k=c_k/a\) \((k=1,\ldots,r+1)\) 均为整数且互素，并且
+\[
+ c'_1\sigma_1+\cdots+c'_{r+1}\sigma_{r+1}=0.
+\]
+所以基 \(\sigma_1,\ldots,\sigma_{r+1}\) 可约，而模 \(\mathfrak A\) 具有一个由 \(r\) 行构成的基。
+
+由此得到定理：
+
+\emph{秩为 \(r\) 的模 \(\mathfrak A\) 的不可约基，当 \(\mathfrak A\) 属于主类时由 \(r\) 行组成，否则由 \(r+1\) 行组成。}
+
+% [Printed page 346]
+\section*{§ 5.}
+\subsection*{等价条件。}
+
+\textbf{28.} 在 § 2 中，我们提出了矩形系统等价的两个必要条件。现在要证明，这两个条件合在一起也足以保证等价。证明所依据的是：可以为一个模的基建立某种正规形式；这种形式虽然并非唯一确定，却由简单的特征刻画。
+
+为便于以下论述，我们把前面研究中对推导正规形式最重要的结果，以部分改变的形式再次汇集如下。
+
+设
+\[
+ A=(a_{ik})
+ \qquad(i=1,\ldots,m;\ k=1,\ldots,n)
+\]
+是一个由 \(m\) 行 \(\sigma_1,\ldots,\sigma_m\) 和 \(n\) 列构成的矩形系统；设 \(\mathrm{Md.}\,A=\mathfrak A\)，\(\mathrm{Rg.}\,A=r\geq1\)，\(\mathfrak d_r\) 为 \(A\) 的第 \(r\) 个行列式因子，\(\mathfrak e_r\) 为其第 \(r\) 个初等因子；并以 \(\sigma'\) 表示每一个形如
+\[
+ \sigma'=c_1\sigma_1+\cdots+c_m\sigma_m,
+\]
+的行，其中系数 \(c\) 受条件
+\begin{equation}
+ (c_1,\ldots,c_m)=1
+\tag{31}
+\end{equation}
+约束，除此之外任意。于是下列命题成立：
+
+\noindent a) 模 \(\mathfrak A\) 有一个基，它由任意预先指定的、形如 \(\sigma'\) 的一行及另外 \(m-1\) 行组成（第 27 条）。
+
+\noindent b) 若 \(m\geq r+1\)，且 \(\mathfrak m\) 是任意非零理想，则存在形如 \(\sigma'\) 的行，其中含有因子 \(\mathfrak m\)（第 18 条）。
+
+\noindent c) 若 \(m=r\)，则一行 \(\sigma'\) 的最大因子 \(\mathfrak t\) 是 \(\mathfrak e_r\) 的因子，并且存在使 \(\mathfrak t=\mathfrak e_r\) 的行 \(\sigma'\)（第 20 条）。
+
+\noindent d) 一个 \(n\) 次行 \(\sigma\) 属于模 \(\mathfrak A\) 的充要条件是：在 \(A\) 上增添行 \(\sigma\) 所得的矩形具有秩 \(r\)，且其第 \(r\) 个行列式因子为 \(\mathfrak d_r\)（第 21 条）。
+
+\noindent e) 由模 \(\mathfrak A\) 中各行构成的矩形 \(B\) 是 \(\mathfrak A\) 的基的充要条件是：（\(\mathrm{Rg.}\,B=r\)，并且）\(B\) 的第 \(r\) 个行列式因子等于 \(\mathfrak d_r\)（第 25 条）。
+
+\textbf{29.} 主类中的模。——设 \(\mathfrak A=\mathfrak M^{(r)}\) 是一个秩为 \(r\geq1\) 且属于主类的模，因而具有一个由 \(r\) 行组成的基 \(A=(a_{ik})\)：
+\begin{equation}
+ \sigma_1,\sigma_2,\ldots,\sigma_r
+\tag{32}
+\end{equation}
+
+% [Printed page 347]
+它具有这样的基（第 27 条）；并令 \(\mathfrak e_r\) 表示 \(\mathfrak M^{(r)}\) 的第 \(r\) 个初等因子。由上一条的命题 a) 与 c) 可知，可以选取该基，使 \(\sigma_r\) 的最大因子等于 \(\mathfrak e_r\)。现作这一假设，并令
+\[
+ \mathrm{Md.}\,(\sigma_1,\ldots,\sigma_{r-1})=\mathfrak M^{(r-1)}.
+\]
+显然，若在模 \(\mathfrak A=\mathfrak M^{(r)}\) 的基 (32) 中，以模 \(\mathfrak M^{(r-1)}\) 的任一组基替换 \(\sigma_1,\ldots,\sigma_{r-1}\)，所得仍是 \(\mathfrak A\) 的基。现以 \(\mathfrak e_{r-1}\) 表示 \(\mathfrak M^{(r-1)}\) 的第 \((r-1)\) 个初等因子；和此前一样可知，\(\mathfrak M^{(r-1)}\) 有一个由 \(r-1\) 行组成的基，其最后一行的最大因子为 \(\mathfrak e_{r-1}\)。因此，可以把基 (32) 选成使 \(\mathfrak e_r\) 与 \(\mathfrak e_{r-1}\) 分别成为 \(\sigma_r\) 与 \(\sigma_{r-1}\) 的最大因子。继续这一推理，便得到如下结果：
+
+模 \(\mathfrak A=\mathfrak M^{(r)}\) 具有一个基
+\[
+ \sigma_1,\sigma_2,\ldots,\sigma_r
+\]
+其性质为：\(\sigma_k\) 的最大因子 \(\mathfrak e_k\) \((k=1,\ldots,r)\)，等于模
+\[
+ \mathfrak M^{(k)}=\mathrm{Md.}\,(\sigma_1,\ldots,\sigma_k)
+\]
+的第 \(k\) 个初等因子。
+
+现在假定采用这样一个基。若 \(c_1,\ldots,c_k\) \((k=1,\ldots,r)\) 是互素的数，则（第 28 条 c)）
+\begin{equation}
+ \sigma'=c_1\sigma_1+\cdots+c_k\sigma_k
+\tag{33}
+\end{equation}
+的最大因子是 \(\mathfrak e_k\) 的一个因子。但若 \(k>1\)，并令 (33) 中 \(c_{k-1}=1\)，其余系数均为 \(0\)，则 \(\sigma'=\sigma_{k-1}\)，因而其最大因子为 \(\mathfrak e_{k-1}\)。所以有：
+\[
+ \mathfrak e_{k-1}\text{ 整除 }\mathfrak e_k
+ \qquad(k=2,\ldots,r).
+\]
+
+现在用 \(A_k\) 表示由各行 \(\sigma_1,\ldots,\sigma_k\) 构成的矩形，用 \(\mathfrak d_k\) 表示它的第 \(k\) 个行列式因子；若 \(k>1\)，再用 \(\mathfrak d'_{k-1}\) 表示它的第 \((k-1)\) 个行列式因子。于是
+\begin{equation}
+ \mathfrak d_1=\mathfrak e_1,
+ \qquad
+ \mathfrak d_k=\mathfrak d'_{k-1}\cdot\mathfrak e_k.
+\tag{34}
+\end{equation}
+在矩形 \(A_k\) \((k>1)\) 中，最后一行含有因子 \(\mathfrak e_k\)，而由前 \(k-1\) 行构成的 \((k-1)\) 阶行列式含有因子 \(\mathfrak d_{k-1}\)。因此 \(\mathfrak d_k\) 可被 \(\mathfrak d_{k-1}\cdot\mathfrak e_k\) 整除；从而由 (34)，\(\mathfrak d'_{k-1}\) 可被 \(\mathfrak d_{k-1}\) 整除。另一方面，\(\mathfrak d_{k-1}\) 是从 \(A_{k-1}\) 取出的 \((k-1)\) 阶行列式的最大公因子，而 \(\mathfrak d'_{k-1}\) 对包含 \(A_{k-1}\) 的矩形 \(A_k\) 具有同一意义。因此，\(\mathfrak d_{k-1}\) 必可被 \(\mathfrak d'_{k-1}\) 整除。于是
+\[
+ \mathfrak d'_{k-1}=\mathfrak d_{k-1},
+ \qquad
+ \mathfrak d_k=\mathfrak d_{k-1}\cdot\mathfrak e_k,
+\]
+
+% [Printed page 348]
+从而
+\begin{equation}
+ \mathfrak d_k=\mathfrak e_1\cdot\mathfrak e_2\cdots\mathfrak e_k
+ \qquad(k=1,\ldots,r).
+\tag{35}
+\end{equation}
+由于 \(\mathfrak e_{k-1}\) 整除 \(\mathfrak e_k\)，从序列
+\[
+ \mathfrak e_1,\mathfrak e_2,\ldots,\mathfrak e_r
+\]
+中任取 \(k\) 个因子之积，均可被 \(\mathfrak d_k\) 整除；所以从 \(A=A_r\) 取出的每个 \(k\) 阶行列式也都含有因子 \(\mathfrak d_k\)。另一方面，对于从 \(A_k\) 取出的 \(k\) 阶行列式，\(\mathfrak d_k\) 已经是最大公因子。因此，\(\mathfrak d_k\) 是矩形 \(A\)（亦即模 \(\mathfrak A\)）的第 \(k\) 个行列式因子，而 \(\mathfrak e_k\) 是其第 \(k\) 个初等因子。现在可把本节的结果概括为定理：
+
+\emph{秩为 \(r\) 且属于主类的模 \(\mathfrak A\)，有一个基 \(\sigma_1,\ldots,\sigma_r\)，使这些行的最大因子分别等于模的初等因子 \(\mathfrak e_1,\ldots,\mathfrak e_r\)。这些因子中的每一个均整除后一个。}
+
+\textbf{30.} 任意模的正规基。——现在设 \(\mathfrak A\) 是任意一个秩为 \(r\)（\(\geq1\)）的模；它的行列式因子和初等因子分别为 \(\mathfrak d_k\) 与 \(\mathfrak e_k\) \((k=1,2,\ldots)\)。\(\mathfrak A\) 有一个由 \(r+1\) 行 \(\sigma_1,\ldots,\sigma_r,\sigma_{r+1}\) 组成的基；由第 28 条 a) 与 b) 可知，可以选取该基，使 \(\sigma_{r+1}\) 的元素可被一个预先指定的非零理想 \(\mathfrak m\) 整除。我们假定 \(\sigma_{r+1}\) 含有因子 \(2\mathfrak d_r^2\)。现在用 \(A_k\) \((k=1,\ldots,r+1)\) 表示由各行 \(\sigma_1,\ldots,\sigma_k\) 构成的矩形，并用 \(\mathfrak d'_k\) 表示 \(A_k\) 的第 \(k\) 个行列式因子，则 \(\mathfrak d'_k\) 可被 \(\mathfrak d_k\) 整除；而 \(\mathfrak d_k\) 是 \(\mathfrak d'_k\) 与从 \(A_{r+1}\) 取出的那些含有 \(\sigma_{r+1}\) 元素的 \(k\) 阶行列式的最大公因子。但后者全都可被 \(2\mathfrak d_r^2\) 整除；所以（假定 \(k\leq r\)）它们所含 \(2\mathfrak d_r\) 或 \(2\mathfrak d_k\) 的每个素因子的幂次，都高于其在 \(\mathfrak d_k\) 中的幂次。因此，\(\mathfrak d'_k\) 必须恰好以与 \(\mathfrak d_k\) 相同的次数含有这些素因子。于是
+\[
+ \mathfrak d'_k=\mathfrak d_k\cdot\mathfrak q_k,
+\]
+其中 \(\mathfrak q_k\) 与 \(2\mathfrak d_r\) 互素。若 \(k<r\)，则从 \(A_{r+1}\) 取出的每个 \((k+1)\) 阶行列式，在形成时至少用到 \(A_r\) 中的 \(k\) 行。因此，所有这些行列式都含有因子 \(\mathfrak d'_k=\mathfrak d_k\cdot\mathfrak q_k\)，故该因子也必须整除 \(\mathfrak d_{k+1}\)。但 \(\mathfrak q_k\) 与 \(\mathfrak d_{k+1}\) 互素，所以 \(\mathfrak q_k=1\)。因此矩形 \(A_r\) 具有行列式因子
+\[
+ \mathfrak d_1,\ldots,\mathfrak d_{r-1},\mathfrak d_r\cdot\mathfrak q_r,
+\]
+以及初等因子
+\begin{equation}
+ \mathfrak e_1,\ldots,\mathfrak e_{r-1},\mathfrak e_r\cdot\mathfrak q_r.
+\tag{36}
+\end{equation}
+现在，\(\mathrm{Md.}\,A_r\) 是秩为 \(r\) 且有一个 \(r\) 行基的模，因而是主类中的模。由上一条的结果，
+
+% [Printed page 349]
+(36) 中的每个理想都整除后一个；又因为 \(\mathfrak q_r\) 与 \(\mathfrak e_{r-1}\) 互素，所以 \(\mathfrak e_{r-1}\) 也整除 \(\mathfrak e_r\)。而 \(\mathfrak e_1,\ldots,\mathfrak e_r\) 是任意选定的模 \(\mathfrak A\) 的初等因子，并且每个矩形都是一个模的基，该模与此矩形具有相同的初等因子。因此，一般地有如下定理：
+
+\emph{一个矩形或模的初等因子}
+\[
+ \mathfrak e_1,\mathfrak e_2,\ldots
+\]
+\emph{构成一个理想系统，其中每一个均整除后一个。}
+
+\textbf{31.} （续。）现在对上一条所考察的模的基 \(\sigma_1,\ldots,\sigma_r,\sigma_{r+1}\) 作一次变换：先用模 \(\mathrm{Md.}\,(\sigma_1,\ldots,\sigma_r)\) 的另一个由 \(r\) 行组成的基替换 \(\sigma_1,\ldots,\sigma_r\)。这个模属于主类，并具有初等因子 \(\mathfrak e_1,\ldots,\mathfrak e_{r-1},\mathfrak e_r\cdot\mathfrak q\)（其中以 \(\mathfrak q\) 代替 \(\mathfrak q_r\)），所以由第 29 条，可以选取新基的 \(r\) 行，使它们的最大因子恰好为这些初等因子。我们仍以 \(\sigma_1,\ldots,\sigma_r\) 表示这些行，以 \(A_r\) 表示由它们构成的矩形，并以 \(A_{r+1}\) 表示在 \(A_r\) 上增添 \(\sigma_{r+1}\) 作为最后一行所得的矩形，于是 \(\mathfrak A=\mathrm{Md.}\,A_{r+1}\)。若 \(\mathfrak q'\) 是一个与 \(\mathfrak q\) 属于同一类、并与 \(\mathfrak q\) 互素的理想，则存在与 \(\sigma_r\) 成比例的一行 \(\sigma'_r\)，其最大因子为 \(\mathfrak e_r\cdot\mathfrak q'\)。在 \(A_{r+1}\) 上增添行 \(\sigma'_r\)，扩充成矩形 \(A_{r+2}\)，由 \(\sigma_r\) 与 \(\sigma'_r\) 的比例关系可知
+\[
+ \mathrm{Rg.}\,A_{r+2}=\mathrm{Rg.}\,A_{r+1}=r
+\]
+又因 \(A_{r+2}\) 的 \(r+2\) 行具有因子
+\[
+ \mathfrak e_1,\ldots,\mathfrak e_{r-1},
+ \mathfrak e_r\cdot\mathfrak q,\mathfrak d_r^2,
+ \mathfrak e_r\mathfrak q'
+\]
+而其中任意 \(r\) 个因子之积都可被 \(\mathfrak e_1\cdot\mathfrak e_2\cdots\mathfrak e_r=\mathfrak d_r\) 整除，所以 \(A_{r+2}\) 与 \(A_{r+1}\) 一样，其第 \(r\) 个行列式因子为 \(\mathfrak d_r\)。于是（第 28 条 d)）行 \(\sigma'_r\) 属于模 \(\mathfrak A\)。现在考察由 \(r+1\) 行
+\[
+ \sigma_1,\sigma_2,\ldots,\sigma_r,\sigma'_r
+\]
+构成的矩形 \(A'_{r+1}\)。它的行列式分为：1) 同时含有 \(\sigma_r\) 与 \(\sigma'_r\) 的那些——它们全都为零；2) 由各行 \(\sigma_1,\ldots,\sigma_r\) 构成的那些，其最大公因子为 \(\mathfrak d_r\cdot\mathfrak q\)；3) 由各行 \(\sigma_1,\ldots,\sigma_{r-1},\sigma'_r\) 构成的那些，其最大公因子显然为 \(\mathfrak d_r\cdot\mathfrak q'\)。由此可知，矩形 \(A'_{r+1}\) 的秩为 \(r\)，且其第 \(r\) 个行列式因子等于
+\[
+ (\mathfrak d_r\cdot\mathfrak q,\mathfrak d_r\cdot\mathfrak q')
+ =\mathfrak d_r(\mathfrak q,\mathfrak q')=\mathfrak d_r
+\]
+
+% [Printed page 350]
+所以（第 28 条 e)）各行
+\[
+ \sigma_1,\sigma_2,\ldots,\sigma_r,\sigma'_r
+\]
+构成 \(\mathfrak A\) 的一个基，从而得到定理：
+
+\emph{秩为 \(r\)、初等因子为 \(\mathfrak e_1,\ldots,\mathfrak e_r\) 的每个模 \(\mathfrak A\)，都有一个由 \(r+1\) 行组成的基}
+\[
+ \sigma_1,\sigma_2,\ldots,\sigma_r,\sigma'_r
+\]
+\emph{并具有下列性质：}
+
+\emph{1) 各行 \(\sigma_1,\ldots,\sigma_{r-1}\) 的最大因子为初等因子 \(\mathfrak e_1,\ldots,\mathfrak e_{r-1}\)；}
+
+\emph{2) 两行 \(\sigma_r\) 与 \(\sigma'_r\) 成比例，且它们的 \(2n\) 个元素的最大公因子为 \(\mathfrak e_r\)。}
+
+此后我们称这样的基为“正规基”。
+
+\textbf{32.} 再设 \(\mathfrak A\) 是秩为 \(r\geq1\) 的模，\(A\) 是 \(\mathfrak A\) 的一个基，由各行 \(\sigma_1,\ldots,\sigma_r,\sigma_{r+1}\) 构成。则可给出 \(r+1\) 个不全为 \(0\) 的数 \(c_1,\ldots,c_{r+1}\)，使
+\begin{equation}
+ c_1\sigma_1+\cdots+c_{r+1}\sigma_{r+1}=0
+\tag{37}
+\end{equation}
+各数 \(c\) 的比值由此确定。构成 \(A\) 的 \(r\) 阶行列式的矩形，则其中不为零的各列与系统 \(c_1,\ldots,c_{r+1}\) 成比例；所以这些数的最大公因子
+\[
+ \mathfrak t=(c_1,\ldots,c_{r+1})
+\]
+所属的类 \(\varkappa\)，同时就是 \(\mathfrak A\) 的（列）类。若基 \(A\) 是正规的，则最后两行仍记作 \(\sigma_r,\sigma'_r\)，它们成比例，而关系式 (37) 化为简单形式
+\begin{equation}
+ c_r\sigma_r+c'_r\sigma'_r=0
+\tag{38}
+\end{equation}
+所以
+\begin{equation}
+ \mathrm{Kl.}\,\mathfrak A=\mathrm{Kl.}\,(c_r,c'_r)
+\tag{39}
+\end{equation}
+设 \(\mathfrak e_r\) 是 \(\mathfrak A\) 的第 \(r\) 个行列式因子，也就是 \(\sigma_r\) 与 \(\sigma'_r\) 的 \(2n\) 个元素的最大公因子；再设 \(\tau,\tau'\) 是两个与 \(\sigma_r\) 成比例的行，并且它们的 \(2n\) 个元素的最大公因子也 \(=\mathfrak e_r\)，则
+\begin{equation}
+ \mathrm{Md.}\,(\sigma_r,\sigma'_r)=\mathrm{Md.}\,(\tau,\tau').
+\tag{40}
+\end{equation}
+由第 28 条 d) 可得这一结论；只须注意，两边的模均为秩 \(1\)，都以 \(\mathfrak e_r\) 为第一个行列式因子，并且由 \(\sigma_r,\sigma'_r,\tau\) 构成的矩形也具有秩 \(1\)，以 \(\mathfrak e_r\) 为第一个行列式因子。由 (40) 可知，用 \(\tau,\tau'\) 替换 \(\sigma_r,\sigma'_r\)，便得到 \(\mathfrak A\) 的一个正规基。
+
+% [Printed page 351]
+若 \(\mathfrak e_r\cdot\mathfrak q\) 与 \(\mathfrak e_r\cdot\mathfrak q'\) 分别为 \(\sigma_r\) 与 \(\sigma'_r\) 的最大因子，则
+\begin{equation}
+ (\mathfrak q,\mathfrak q')=1,
+\tag{41}
+\end{equation}
+并且理想 \(\mathfrak q,\mathfrak q'\) 属于同一类 \(\lambda\)。若 \(\mathfrak c_r\) 与 \(\mathfrak c'_r\) 是分别由 \(c_r\) 与 \(c'_r\) 表示的主理想，则 \(\mathfrak e_r\cdot\mathfrak q\cdot\mathfrak c_r\) 和 \(\mathfrak e_r\cdot\mathfrak q'\cdot\mathfrak c'_r\) 分别为 \(c_r\sigma_r\) 与 \(c'_r\sigma'_r\) 的最大因子；由 (38) 得：
+\[
+ \mathfrak e_r\cdot\mathfrak q\cdot\mathfrak c_r
+ =\mathfrak e_r\cdot\mathfrak q'\cdot\mathfrak c'_r,
+ \qquad
+ \mathfrak q\cdot\mathfrak c_r=\mathfrak q'\cdot\mathfrak c'_r.
+\]
+由此及 (41) 进一步得到
+\[
+ \mathfrak c_r
+ =\mathfrak c_r\cdot(\mathfrak q,\mathfrak q')
+ =(\mathfrak q\mathfrak c_r,\mathfrak q'\mathfrak c_r)
+ =(\mathfrak q'\mathfrak c'_r,\mathfrak q'\mathfrak c_r)
+ =\mathfrak q'(\mathfrak c_r,\mathfrak c'_r),
+\]
+\[
+ \mathrm{Kl.}\,\mathfrak c_r
+ =\mathrm{Kl.}\,(\mathfrak c_r,\mathfrak c'_r)\cdot
+  \mathrm{Kl.}\,\mathfrak q'
+ =\varkappa\cdot\lambda
+\]
+而因 \(\mathfrak c_r\) 是主理想，故
+\[
+ \mathrm{Kl.}\,\mathfrak q=\lambda=\frac{1}{\varkappa},
+\]
+或者
+\begin{equation}
+ \mathrm{Kl.}\,\mathfrak A=\mathrm{Kl.}\,\frac{1}{\mathfrak q}.
+\tag{42}
+\end{equation}
+
+现在设 \(c,c'\) 是任意两个数，其最大公因子 \(\mathfrak u\) 属于类 \(\varkappa\)（即使 \(\varkappa\) 是主类，我们也假定这两个数非零），并设 \(\mathfrak c,\mathfrak c'\) 是分别由 \(c,c'\) 表示的主理想。令
+\[
+ \mathfrak t=\frac{\mathfrak c'}{\mathfrak u},
+ \qquad
+ \mathfrak t'=\frac{\mathfrak c}{\mathfrak u},
+\]
+则 \(\mathfrak t,\mathfrak t'\) 是类 \(1/\varkappa\) 中的整理想；\(\mathfrak q,\mathfrak q'\) 也属于这一类，并且 \((\mathfrak t,\mathfrak t')=1\)。因此，可以确定两个与 \(\sigma_r\) 成比例的系统 \(\tau,\tau'\)，使它们的最大因子分别为 \(\mathfrak e_r\cdot\mathfrak t,\mathfrak e_r\cdot\mathfrak t'\)。于是系统 \(c\tau\) 与 \(c'\tau'\) 都以 \(\mathfrak e_r\cdot\mathfrak c\mathfrak c'/\mathfrak u\) 为最大因子，所以二者只相差一个单位因子。由于系统 \(\tau,\tau'\) 本来就只确定到一个单位因子，可以作出选择，使 \(c\tau=-c'\tau'\)，即
+\[
+ c\tau+c'\tau'=0
+\]
+此时 \(\sigma_1,\ldots,\sigma_{r-1},\tau,\tau'\) 构成 \(\mathfrak A\) 的一个正规基。由此得到定理：
+
+\emph{若 \(\mathfrak A\) 是秩为 \(r\) 的模，\(\mathrm{Kl.}\,\mathfrak A=\varkappa\)，且 \(c,c'\) 是任意两个最大公因子属于类 \(\varkappa\) 的数，则可以确定 \(\mathfrak A\) 的一个正规基}
+\[
+ \sigma_1,\ldots,\sigma_r,\sigma'_r
+\]
+\emph{使}
+\[
+ c\sigma_r+c'\sigma'_r=0
+\]
+\emph{成立。}
+
+\textbf{33.} 等价定理。——以上结果现在直接引出下列定理的证明：
+
+% [Printed page 352]
+\emph{两个矩形系统 \(A\) 与 \(B\) 等价的充要条件是：它们的初等因子、行类和列类均相同。}\footnote{秩为 \(0\) 的矩形不属于任何行类或列类。立即可见，所有这些矩形的全部元素、初等因子和行列式因子均为零，且彼此等价。因此，下文可以不再考虑它们。}
+
+\emph{证明。} 已在第 10 条和第 14 条证明上述条件是必要的。此外可见，这些条件并不相互独立；由第 12 条可知，初等因子和列类（相应地，行类）相同的矩形，也必具有相同的行类（相应地，列类）。
+
+现设 \(A\) 与 \(B\) 是两个（次数可以相同或不同）秩为 \(r\geq1\) 的矩形，具有初等因子 \(\mathfrak e_1,\mathfrak e_2,\ldots\) 和行列式因子 \(\mathfrak d_1,\mathfrak d_2,\ldots\)，其列类为 \(\varkappa\)。须证明 \(A\) 与 \(B\) 等价。为此，选定两个最大公因子属于类 \(\varkappa\) 的非零数 \(c,c'\)（第 7 条），再选定 \(\mathfrak A=\mathrm{Md.}\,A\) 的一个正规基
+\[
+ \sigma_1,\ldots,\sigma_r,\sigma'_r
+\]
+和 \(\mathfrak B=\mathrm{Md.}\,B\) 的一个正规基
+\[
+ \tau_1,\ldots,\tau_r,\tau'_r
+\]
+使
+\begin{equation}
+ c\sigma_r+c'\sigma'_r=0,
+ \qquad
+ c\tau_r+c'\tau'_r=0
+\tag{42}
+\end{equation}
+成立（第 32 条）。设
+\[
+ \begin{aligned}
+ A'&=(a_{ik}) &&(i=1,\ldots,r+1;\ k=1,\ldots,n),\\
+ B'&=(b_{ik}) &&(i=1,\ldots,r+1;\ k=1,\ldots,n')
+ \end{aligned}
+\]
+分别为由各行 \(\sigma\) 与各行 \(\tau\) 组成的矩形。于是 \(A'\) 与 \(A\) 左等价，\(B'\) 与 \(B\) 也左等价，只须再证明 \(A'\) 与 \(B'\) 等价。在矩形 \(A'\) 上增添 \(B'\) 的一列 \(b_{1q},\ldots,b_{r+1,q}\)，扩充成矩形 \(A'_q\)，则由 (42) 可知，在 \(A'_q\) 中最后两行仍成比例。因此 \(\mathrm{Rg.}\,A'_q=r\)。再者，\(A'_q\) 的各行含有因子
+\[
+ \mathfrak e_1,\mathfrak e_2,\ldots,\mathfrak e_r,\mathfrak e_r,
+\]
+而从 \(A'_q\) 取出的所有 \(r\) 阶行列式都可被 \(\mathfrak d_r=\mathfrak e_1\cdot\mathfrak e_2\cdots\mathfrak e_r\) 整除。所以，从 \(A'\) 过渡到 \(A'_q\) 时，第 \(r\) 个行列式因子 \(\mathfrak d_r\) 也不发生改变。因此（第 21 条），方程
+
+% [Printed page 353]
+\[
+ \sum_{k=1}^{n}a_{ik}x_k=b_{iq}
+ \qquad(i=1,\ldots,r+1)
+\]
+在整数 \(p_{1q},\ldots,p_{nq}\) 中可解。这对 \(B'\) 的所有 \(n'\) 列成立，并给出 \((r+1)n'\) 个方程
+\begin{equation}
+ \sum_{k=1}^{n}a_{ik}p_{kq}=b_{iq}
+ \qquad(i=1,\ldots,r+1;\ q=1,\ldots,n').
+\tag{43}
+\end{equation}
+令
+\[
+ P=(p_{ik})
+ \qquad(i=1,\ldots,n;\ k=1,\ldots,n'),
+\]
+则方程 (43) 可合并为一个等式
+\[
+ A'P=B'
+\]
+同样可以证明存在等式
+\[
+ B'Q=A'
+\]
+所以矩形 \(A'\) 与 \(B'\) 右等价，从而我们的定理得证。
+
+\textbf{34.} 如已证明，矩形或模的初等因子
+\[
+ \mathfrak e_1,\mathfrak e_2,\ldots
+\]
+构成一个理想序列，其中每一个均整除后一个，且只有有限多个不为 \(0\)。反过来，每个具有上述性质的理想序列，都是某些模（或矩形）的初等因子系统，而且可由每一类中的模实现，因此简称为“初等因子系统”。
+
+事实上，设
+\[
+ \mathfrak e_1,\mathfrak e_2,\ldots,\mathfrak e_r
+\]
+是 \(r\) 个非零理想，每一个均为后一个的因子；\(\varkappa\) 是任一理想类；\(\mathfrak q,\mathfrak q'\) 是与 \(\varkappa\) 互逆的类中的两个理想，且 \((\mathfrak q,\mathfrak q')=1\)；并令 \(\mathfrak e_1\cdot\mathfrak e_2\cdots\mathfrak e_k=\mathfrak d_k\) \((k=1,\ldots,r)\)。若 \(n\) 是一个大于 \(r\) 的自然数，则（第 16 条）可构造一个由 \(r\) 行 \(\sigma_1,\ldots,\sigma_r\) 组成的 \(n\) 次矩形 \(A_r\)，使这些行含有因子
+\begin{equation}
+ \mathfrak e_1,\ldots,\mathfrak e_{r-1},\mathfrak e_r\cdot\mathfrak q
+\tag{44}
+\end{equation}
+并且由前 \(k\) 行构成的矩形 \(A_k\)，当 \(k<r\) 时以 \(\mathfrak d_k\) 为第 \(k\) 个行列式因子，而 \(A_r\) 的第 \(r\) 个行列式因子等于 \(\mathfrak d_r\cdot\mathfrak q\)。立即可见，(44) 中所列理想是 \(A_r\) 的初等因子，同时也是 \(A_r\) 各行的最大因子。由于 \(\mathfrak q,\mathfrak q'\) 属于同一类，故可确定与 \(\sigma_r\) 成比例的一行 \(\sigma'_r\)，其
+
+% [Printed page 354]
+最大因子为 \(\mathfrak e_r\cdot\mathfrak q'\)。由各行 \(\sigma_1,\ldots,\sigma_r,\sigma'_r\) 构成的矩形 \(A_{r+1}\) 于是具有初等因子
+\[
+ \mathfrak e_1,\ldots,\mathfrak e_r,
+\]
+而模 \(\mathfrak A=\mathrm{Md.}\,A_{r+1}\) 也同样如此。由 \(\mathfrak q,\mathfrak q'\) 属于类 \(1/\varkappa\)，根据第 32 条的结果，得到
+\[
+ \mathrm{Kl.}\,\mathfrak A=\varkappa.
+\]
+
+若要得到一个次数和秩均为 \(r\)、初等因子为 \(\mathfrak e_1,\ldots,\mathfrak e_r\) 的模，那么当然不能预先规定它的类；因为这种模的行类显然是主类，所以它的（列）类必须为 \(\mathrm{Kl.}\,\mathfrak d_r\)。但也能构造这一类的模。事实上，若（由第 16 条）构造一个由 \(r\) 个 \((r+1)\) 次行组成的矩形 \(A'\)，使这些行的因子为 \(\mathfrak e_1,\ldots,\mathfrak e_r\)，并使 \(\mathfrak d_r\) 成为第 \(r\) 个行列式因子，则 \(A'\) 具有初等因子 \(\mathfrak e_1,\ldots,\mathfrak e_r\)；交换 \(A'\) 的行与列所得的矩形 \(A\)，以及 \(r\) 次模 \(\mathfrak A=\mathrm{Md.}\,A\)，也都具有这些初等因子。
+
+\begin{center}
+\rule{6em}{0.4pt}
+\end{center}
+
+% [End printed page 354; end of article.]
+
+
+\end{document}

@@ -1,5 +1,7 @@
 # Steinitz GitHub Coverage Map
 
+**19 December 2026: the complete edition is in [editions/steinitz](../editions/steinitz/).** It holds eighteen works in German, English and Simplified Chinese, finished on 24 August 2026, with the checks each has had. The readers and sources below are the earlier June-July 2026 generation, kept for their history. Two of them were superseded for cause: the 1911 and 1912 *Rechteckige Systeme* readers below (14/13 and 22/17 pages) condensed Steinitz's text, and the edition gives both papers in full again from the scan. The 1910 *Körper* is in the edition as well.
+
 Observed 2026-08-06. This page records the Ernst Steinitz material whose bytes
 are actually present in GitHub. The current shelf contains nine bounded German
 and English working-edition pairs, two source-scan entry points, a one-page
