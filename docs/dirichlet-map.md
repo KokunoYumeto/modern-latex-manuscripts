@@ -17,7 +17,7 @@ Leopold Kronecker’s preface distinguishes the two French versions of the memoi
 | IV | The 04 directory contains the French and English [page files](../sources/dirichlet/Band_I_Paper_IV_20260921/edition/editions/). The title and blank verso are in Toronto, L0083–0084. | 63–98, text from 65. The alternative 04a and 04b texts stop at 80. |
 | V–XXXVI | French and German in the Toronto directory. Its index gives the subject, language and opening file of each paper. | 99–644, with 513 text pages and 33 blanks |
 
-**Finding a page.** In the [Volume I archive](../working-texts/dirichlet.zip), the Toronto files use the scan number. Add 20 to a printed page number. For example, p. 428 is L0448.tex. Blank pages in V–XXXVI, including p. 624, are listed in the index.
+**Finding a page.** In the [Volume I archive](../working-texts/dirichlet.zip), the Toronto files use the scan number. Add 20 to a printed page number. For example, p. 428 is L0448.tex. Blank pages in V–XXXVI, including p. 624, are listed in the index. In the Toronto directory, `proof-pages.tex` sets the ten preliminary leaves and the 513 text pages of V–XXXVI in order. Each leaf starts on a new sheet.
 
 **Reading the text.** The original-language files in Toronto are provisional AI transcriptions. The English drafts in this archive cover I–IV. Both need comparison with the printing before quotation.
 
@@ -41,6 +41,18 @@ The [source archive](../working-texts/dirichlet-II.zip) gives the printed positi
 | XXVII, Ernst Eduard Kummer’s memorial address | 309–344 | The German and English files are provisional. Compare the [36 scanned pages](../sources/dirichlet/Dirichlet_R23_CumQA_V1src_20260604/src/27/witness_scan.pdf). XXVIII begins on 345. |
 | XXXVI–XXXVIII, correspondence | 373–417 | The letters with Gauss begin on 373, those with Kronecker on 388 and the Humboldt correspondence on 412. Ernst Schering communicated the Kronecker letters. The German in XXXVII is plain text with line breaks and mathematical notation that need checking. |
 | XXXIX, XXXX and XXXXI | 418–422 | Richard Dedekind’s [note](dedekind-map.md) and Heinrich Weber’s note share p. 420. The list of translations follows on pp. 421–422. The unnumbered errata concern Volume I. |
+
+### The errata to Volume I
+
+The [errata printed after p. 422 of Volume II](https://www.e-rara.ch/i3f/v20/5613694/full/full/0/default.jpg) concern three passages in the 1889 volume. The two texts preserve their respective printings. The following comparison is an AI-produced editorial note. Scans are from [ETH-Bibliothek Zürich, Rar 1513](https://doi.org/10.3931/e-rara-17606).
+
+| Passage in Volume I | Volume I, 1889 | Errata in Volume II, 1897 |
+|---|---|---|
+| [II, p. 26](https://www.e-rara.ch/i3f/v20/5612635/full/full/0/default.jpg), seventh line from the foot | The second parenthesis is (d′ ± de′)². The right side is e²ⁿ. | The second parenthesis reads (d′e ± de′) with no square printed after it. The right side is l²ⁿ. |
+| [II, p. 27](https://www.e-rara.ch/i3f/v20/5612636/full/full/0/default.jpg), Theorem III | D′² − 5E′² = k | D′² − aE′² = k |
+| [XIX, p. 289](https://www.e-rara.ch/i3f/v20/5612898/full/full/0/default.jpg), formula (2) | The first fraction inside the bracket has denominator 2(2n − 2). | The denominator is 2(2n − 1). |
+
+On p. 26 the next displayed equation has (d′e + ide′)² and l²ⁿ, with i chosen as +1 or −1. This supports a square after the second parenthesis in a mathematical reading of the first display. The 1897 errata leave that square unprinted.
 
 ### Printed page guide
 
