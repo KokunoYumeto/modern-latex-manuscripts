@@ -2,6 +2,8 @@
 
 [Catalogue](../README.md) · [Published reader PDFs](../reader-pdfs/) · [Source collections](../sources/) · [Noether by language](noether/) · [Early drafts by author](early/)
 
+For **Dirichlet and Dedekind**, consult the printing before quoting. These bilingual working texts follow the arguments, with some freedom in English phrasing, historical spelling and the arrangement of notes. The guides in the two archives identify particular readings. For Dirichlet IV, use the [French and English page files for pp. 65–98](../sources/dirichlet/Band_I_Paper_IV_20260921/edition/editions/).
+
 The [early transcriptions](early/) include Darboux, Dirichlet, Hecke, Hensel, Hermite, Killing, Kummer, Landau, Macaulay, Minkowski, Picard, Riemann and Weber. Some overlap the selections below. The guide identifies misleading volume labels and other surviving sources.
 
 These are editable texts for readers who want to compare passages or continue an incomplete work. The reading editions are linked in the catalogue. For the fragments, follow the printed pagination unless a row specifies scan numbers. A ZIP contains the source text itself and a short guide.
