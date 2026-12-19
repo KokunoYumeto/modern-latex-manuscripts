@@ -2,7 +2,7 @@
 
 [Catalogue](../README.md) · [Published reader PDFs](../reader-pdfs/) · [Source collections](../sources/) · [Noether by language](noether/) · [Early drafts by author](early/)
 
-For **Dirichlet and Dedekind**, consult the printing before quoting. These bilingual working texts follow the arguments, with some freedom in English phrasing, historical spelling and the arrangement of notes. The guides in the two archives identify particular readings. For Dirichlet IV, use the [French and English page files for pp. 65–98](../sources/dirichlet/Band_I_Paper_IV_20260921/edition/editions/).
+**Dirichlet and Dedekind.** The working texts are suitable for following the arguments. They include paraphrases, omissions and changes to mathematical notation. Check the original printing before quoting or relying on a formula. The [Dirichlet guide](../docs/dirichlet-map.md) and [Dedekind guide](../docs/dedekind-map.md) distinguish the readings and their limits.
 
 The [early transcriptions](early/) include Darboux, Dirichlet, Hecke, Hensel, Hermite, Killing, Kummer, Landau, Macaulay, Minkowski, Picard, Riemann and Weber. Some overlap the selections below. The guide identifies misleading volume labels and other surviving sources.
 
@@ -12,6 +12,7 @@ These are editable texts for readers who want to compare passages or continue an
 |---|---|---|
 | Richard Dedekind, *Gesammelte mathematische Werke* | German and English. I, items I–X, pp. 1–100, with a second reading of pp. 1–6. III, items L–LXVII, pp. 315–504, including *Stetigkeit* and *Was sind und was sollen die Zahlen?* | [LaTeX](dedekind.zip) |
 | P. G. L. Dirichlet, *Werke* I | I, pp. 1–20, and II, pp. 23–46, are distinct French printings. III is in Latin, pp. 47–62. IV is in French, pp. 65–80, with a [separate text through p. 98](../sources/dirichlet/Band_I_Paper_IV_20260921/edition/editions/). English translations accompany all four. | [LaTeX, terms and symbols](dirichlet.zip) |
+| P. G. L. Dirichlet, *Werke* II | Working files for I–XLI, two division headings and the errata to Volume I. XXV has German OCR and an English abridgment. XXVII has a provisional German text. XXXVII uses a German text file. | [LaTeX, fragments and printed page guide](dirichlet-II.zip) |
 | Gotthold Eisenstein, *Mathematische Abhandlungen* (1847) | German. Scan pages 1–68, through printed p. 56. Gauss wrote the preface. | [LaTeX](eisenstein/abhandlungen.zip) |
 | Eisenstein, papers and correspondence | 787 page and plate files in their original languages. The 54 texts of articles, instalments and letters have an appendix of doubtful readings and possible misprints. Compare them with the print. | [Collected LaTeX](eisenstein/collection.zip) · [By printed page](eisenstein/papers.zip) |
 | Felix Klein and Robert Fricke, *Elliptische Modulfunctionen* I | German and English. Scan pages 1–42, through §8. | [LaTeX](klein-fricke.zip) |

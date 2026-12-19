@@ -2,7 +2,7 @@
 
 [Current editions by author](../README.md) · [Individual collections](../library/) · [Working texts](../working-texts/) · [Early drafts](../working-texts/early/)
 
-For the furthest surviving text, see [Noether by language](../working-texts/noether/), [Steinitz in three languages](../editions/steinitz/) and [Sylvester in Korean and Japanese](../working-texts/sylvester/). The [working collection](../working-texts/) includes Dedekind I through p. 100 and III, pp. 315–504, Dirichlet I, Papers I–IV, Eisenstein’s papers and letters, and texts of Lie and Engel.
+For the furthest surviving text, see [Noether by language](../working-texts/noether/), [Steinitz in three languages](../editions/steinitz/) and [Sylvester in Korean and Japanese](../working-texts/sylvester/). The [working collection](../working-texts/) includes Dedekind I through p. 100 and III, pp. 315–504, Dirichlet I, Papers I–IV, [Dirichlet II, items I–XLI](../working-texts/dirichlet-II.zip), Eisenstein’s papers and letters, and texts of Lie and Engel.
 
 ## Earlier holdings
 
@@ -131,7 +131,7 @@ mixed-root heading or older broad catalog prose.
 | Author | Works Or Volumes |
 |---|---|
 | Dedekind | [Exact GitHub map](dedekind-map.md): GMW I independent German/English readers through item IV / printed p.39; *Stetigkeit und irrationale Zahlen* preface and §§1–4; broad Bands I–III reader-only drafts; an embedded German/English Dedekind note; and recovery warnings for completion notes whose named artifacts are no longer tracked. |
-| Dirichlet | [Exact GitHub map](dirichlet-map.md): Band II I–XLI QA readers with XXV/XXVII repair flags; a separately source-checked Paper I; R22 tail TeX/PDF; an unsafe selected-works scaffold; and a registered 778 MB continuation packet whose ZIP payloads are not tracked here. |
+| Dirichlet | [Works and printed pages](dirichlet-map.md) · [I, Papers I–IV](../working-texts/dirichlet.zip) · [II, I–XLI and errata](../working-texts/dirichlet-II.zip). The English includes abridgments. Consult the printing for XXV and XXVII. |
 | Cayley | [Exact GitHub map](cayley-map.md): thirteen direct Volume I–XIII readers, two May source generations, a June Volume I assembly, exact reader/manifest identity conflicts, retained placeholders and omissions, and a stale Volume VIII scan locator. Inherited `Complete`, `source_checked`, and `critical` filenames remain de-promoted; no range is presently promoted as source-faithful. |
 
 ## Additional Author Cluster

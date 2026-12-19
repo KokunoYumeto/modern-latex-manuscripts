@@ -2,7 +2,7 @@
 
 [Current editions by author](../README.md) · [Individual collections](../library/) · [Working texts](../working-texts/) · [Early drafts](../working-texts/early/)
 
-For the furthest surviving text, see [Noether by language](../working-texts/noether/), [Steinitz in three languages](../editions/steinitz/) and [Sylvester in Korean and Japanese](../working-texts/sylvester/). The [working collection](../working-texts/) includes Dedekind I through p. 100 and III, pp. 315–504, Dirichlet I, Papers I–IV, Eisenstein’s papers and letters, and texts of Lie and Engel.
+For the furthest surviving text, see [Noether by language](../working-texts/noether/), [Steinitz in three languages](../editions/steinitz/) and [Sylvester in Korean and Japanese](../working-texts/sylvester/). The [working collection](../working-texts/) includes Dedekind I through p. 100 and III, pp. 315–504, Dirichlet I, Papers I–IV, [Dirichlet II, items I–XLI](../working-texts/dirichlet-II.zip), Eisenstein’s papers and letters, and texts of Lie and Engel.
 
 ## Earlier holdings
 
@@ -36,7 +36,7 @@ tree. The current exact allowed-source projection is 14,901 files /
 | Alexandre Grothendieck, Tôhoku | Three preserved text layers through the current printed-page checkpoint, exact source/evidence custody, and the visible page-119/page-121 status disagreement. | [Tôhoku map](tohoku-map.md) |
 | Heinrich Weber | Current German Volume I, unsynchronized English Volume I, exact Volume II frontier, Volume III history, high-detail evidence, and retained coverage conflicts. | [Weber map](weber-map.md) |
 | Richard Dedekind | GMW I independent German/English continuation, bounded *Stetigkeit* pair, broad reader-only Bands I–III, embedded note, and missing historical artifacts. | [Dedekind map](dedekind-map.md) |
-| P. G. Lejeune Dirichlet | Band II QA readers, source-checked Paper I, R22 tail, unsafe selected-works scaffold, partial mirrors, and absent registered continuation ZIPs. | [Dirichlet map](dirichlet-map.md) |
+| P. G. Lejeune Dirichlet | Volume I, Papers I–IV. Volume II, I–XLI, including correspondence, editorial notes and errata. Reading drafts, incomplete for XXV and XXVII. | [Dirichlet map](dirichlet-map.md) |
 | Carl Friedrich Gauss | Original-language texts and translations of the fourteen books of the *Werke*. | [Gauss, collected works](https://github.com/KokunoYumeto/gauss-collected-works) · [Earlier selection](gauss-english-german.md) |
 | Bernhard Riemann | Selected-papers and broader *Gesammelte Werke* readers, TeX/history layers, PDF/TeX identity discrepancies, and missing prior chunks/scans. | [Riemann map](riemann-map.md) |
 | Ernst Steinitz | [Eighteen works in German, English and Simplified Chinese](../editions/steinitz/), 1894–1928. | [Earlier editions](steinitz-map.md) |

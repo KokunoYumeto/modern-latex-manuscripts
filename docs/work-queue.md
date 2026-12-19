@@ -52,8 +52,8 @@ bounded starts include:
 | `gibbs-papers-v1-p3` | Gibbs, *Scientific Papers*, Vol. I, Paper 3 | Continue Paper III at printed p. 135. Check its overlap with p. 134. [Edition](https://github.com/KokunoYumeto/gibbs-scientific-papers). | [Adoption index](adopt-index.md) |
 | `dedekind-gmw-i` | Dedekind, *Gesammelte mathematische Werke*, Band I | Check the end of item X at p. 100. Continue at p. 101 with the German and English texts. [Sources](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/working-texts/dedekind.zip). | [Dedekind map](dedekind-map.md) |
 | `dedekind-stetigkeit` | Dedekind, *Stetigkeit und irrationale Zahlen* | Compare §§5–7 in the German and English texts through p. 334, especially the proper names. [Sources](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/working-texts/dedekind.zip). | [Dedekind map](dedekind-map.md) |
-| `dirichlet-werke-ii-xxv` | Dirichlet, *Werke* II, item XXV | Repair printed pp.263–302 at full formula and line level. | [Dirichlet map](dirichlet-map.md) |
-| `dirichlet-werke-ii-xxvii` | Dirichlet, *Werke* II, item XXVII | Produce a typed German source track for printed pp.309–356. | [Dirichlet map](dirichlet-map.md) |
+| `dirichlet-werke-ii-xxv` | Dirichlet, *Werke* II, item XXV | Repair printed pp. 263–301 at full formula and line level. | [Dirichlet map](dirichlet-map.md) |
+| `dirichlet-werke-ii-xxvii` | Dirichlet, *Werke* II, item XXVII | Check Kummer’s German text and its English translation on pp. 309–344. | [Dirichlet map](dirichlet-map.md) |
 | `riemann-werke-sync` | Riemann, broader *Werke* draft | Recover or produce an exact post-trim source/control package for the 511-page reader. | [Riemann map](riemann-map.md) |
 | `cayley-repair` | Cayley, *Collected Mathematical Papers* | Declare and repair one bounded page range. | [Cayley map](cayley-map.md) |
 

@@ -6,9 +6,9 @@ Zenodo record: 22873449; stable concept DOI.
 
 Public title: P. G. Lejeune Dirichlet: Werke Band II Source-Witnessed Working Drafts and English Translations
 
-The collection retains Band II Papers I–XLI working readers, source files, scans, correspondence, notices and the R23 repair queue. The 2026-09-21 edition adds complete Band I Paper IV French and English pp.65–98, copy63–64 and separate apparatus. Dirichlet is the author of the mathematics; transcription and translation are AI-assisted. Read the [whole-author map](../dirichlet-map.md) for distinctions between current readers and historical drafts.
+The [Volume II texts](../../working-texts/dirichlet-II.zip) are reading drafts. XXV includes German OCR with broken formulas and an English abridgment. XXVII has a provisional German text. The [guide to both volumes](../dirichlet-map.md) gives the printed pages and distinguishes the AI-transcribed and AI-translated drafts from the historical contributions. The inventory below describes the deposited files.
 
-**Current reading text for Paper IV:** the new 34-page French and English PDFs below supersede the partial R27/R28 readers. All seven prior files remain unchanged as collection contents and provenance. Their Public Summary describes the older edition. Band II XXV still requires complete formula-level repair and XXVII a typed German source track; this release does not certify either collected volume or constitute independent human peer review.
+**Volume I, Paper IV.** The French and English readers cover pp. 65–98, with the two opening leaves and the apparatus separate. The earlier texts cover only the first part of the paper.
 
 | Files | PDFs | ZIPs | Total MB |
 |---:|---:|---:|---:|
@@ -16,7 +16,7 @@ The collection retains Band II Papers I–XLI working readers, source files, sca
 
 ## Readers, editable sources and audit
 
-The default Zenodo preview is the complete Paper IV English reader. [Editable LaTeX and every public edition file](../../sources/dirichlet/Band_I_Paper_IV_20260921/edition/) are also available directly on GitHub. The complete archive contains current and historical source bytes, full and scoped source scans, correction snapshots, page-by-page audit evidence, manifests and build scripts. All 73 final reader pages were compiled and inspected locally; the final source pass records 21 further corrections, 93 cumulative.
+The [editable edition of IV](../../sources/dirichlet/Band_I_Paper_IV_20260921/edition/) includes the sources, readers and apparatus.
 
 | File | Size MB |
 |---|---:|

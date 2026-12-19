@@ -2,7 +2,7 @@
 
 [Current editions by author](../README.md) · [Individual collections](../library/) · [Working texts](../working-texts/) · [Early drafts](../working-texts/early/)
 
-For the furthest surviving text, see [Noether by language](../working-texts/noether/), [Steinitz in three languages](../editions/steinitz/) and [Sylvester in Korean and Japanese](../working-texts/sylvester/). The [working collection](../working-texts/) includes Dedekind I through p. 100 and III, pp. 315–504, Dirichlet I, Papers I–IV, Eisenstein’s papers and letters, and texts of Lie and Engel.
+For the furthest surviving text, see [Noether by language](../working-texts/noether/), [Steinitz in three languages](../editions/steinitz/) and [Sylvester in Korean and Japanese](../working-texts/sylvester/). The [working collection](../working-texts/) includes Dedekind I through p. 100 and III, pp. 315–504, Dirichlet I, Papers I–IV, [Dirichlet II, items I–XLI](../working-texts/dirichlet-II.zip), Eisenstein’s papers and letters, and texts of Lie and Engel.
 
 ## Earlier holdings
 
