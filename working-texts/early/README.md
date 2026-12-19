@@ -20,6 +20,8 @@ These LaTeX files preserve passages for comparison. File labels can disagree wit
 | [Bernhard Riemann](riemann.zip) | **Gesammelte mathematische Werke und wissenschaftlicher Nachlass**. Two overlapping texts with source ranges labelled 1–450 and 1–702. The title pages identify Heinrich Weber and Richard Dedekind. The longer text is a Kimi transcription draft. |
 | [Heinrich Weber](weber.zip) | **Lehrbuch der Algebra I**. Three German readings. The first groups sections 1–6 and 8. The two others have ranges labelled 1–400 and 1–686. The last is a Kimi transcription draft. Consult the bilingual edition for the three volumes. |
 
+A separate [English selection from Weber II](weber-II.zip) runs from the preface to material labelled §194. It contains abridgements. Use the complete German and English volumes linked above to identify passages.
+
 ## Other surviving texts
 
 * **Gauss and Poincaré.** The [Gauss editions](https://github.com/KokunoYumeto/gauss-collected-works) and [Poincaré, Œuvres I](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1) give the available reading texts. An earlier Gauss file has labels I–VII and XI, with the title of II under I. A mixed Poincaré file also contains later editorial writing. Neither file can establish which volumes are complete.

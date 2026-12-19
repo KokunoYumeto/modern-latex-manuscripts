@@ -10,6 +10,9 @@ Cambridge University Press, 1904. H. F. Baker edited Volume I. His concluding no
 | Korean | Papers 1–40, pp. 1–264 | The ZIP contains the Korean text, master files and figure inputs. |
 | Korean, Paper 41 | pp. 265–283 | Three drafts cover 265–270, 271–276 and 277–283. Compare the joins and formulas before continuing to Paper 42 at p. 284. |
 | Japanese, Paper 41 | pp. 265–283 | Compare the readings on pp. 266, 267, 275, 277 and 283 with the assembled Japanese text. |
+| [Japanese](japanese.zip) | Papers 3–4, 8–9, 11–13, 15, 17–21, 23–24, 26–57 and 59–67 | Papers 49–51 share a file. The volume’s source for Paper 68 also contains the editor’s note. |
+| [Simplified Chinese](simplified-chinese.zip) | Papers 3–4, 8–9, 11–13, 15, 17–21, 23–24, 26–57 and 59–68 | Use the printed page markers to place the separate passages of Paper 57. |
+| [Original English](original.zip) | Papers 61–68, pp. 609–646 | Four separate files for the end of the volume. |
 
 The later original-language, English, Simplified Chinese and Japanese volume texts all reach Paper 68. Their assembled readers contain Baker’s separately authored material. Those four books have 529, 529, 535 and 549 PDF pages respectively. The Korean text is independent of them. The Japanese fragment is a second reading of Paper 41.
 

@@ -11,14 +11,14 @@ For a local copy, use Git from the root of this repository. For example, `git su
 | Current editions | Source at this revision |
 |---|---|
 | [Adolf Kneser](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung) | [Source tree](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung/tree/cbf0c514eace4c1ddc89828892142ba4bbc2a943) |
-| [Al-Battānī](https://github.com/KokunoYumeto/al-battani) | [Source tree](https://github.com/KokunoYumeto/al-battani/tree/4d858cb8ad28f8325617d12f7a85203ff3603688) |
+| [Al-Battānī](https://github.com/KokunoYumeto/al-battani) | [Source tree](https://github.com/KokunoYumeto/al-battani/tree/a8fafd91bb98e32c818dfedea917e0315cc426a8) |
 | [Al-Khwārizmī](https://github.com/KokunoYumeto/al-khwarizmi-public) | [Source tree](https://github.com/KokunoYumeto/al-khwarizmi-public/tree/1e1127011e8166f5562162c6981d43b0a3bd1e9d) |
 | [Carl Friedrich Gauss](https://github.com/KokunoYumeto/gauss-collected-works) | [Source tree](https://github.com/KokunoYumeto/gauss-collected-works/tree/94dbe57d84fb31a3a3e5cb24d18ee12419a11661) |
 | [Chinese mathematical classics](https://github.com/KokunoYumeto/chinese-mathematical-classics) | [Source tree](https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/5a9198a4f800d127b58ef3b9ea7e5d5fea8695d8) |
 | [Federigo Enriques · Algebraic surfaces](https://github.com/KokunoYumeto/enriques-superficie-algebriche) | [Source tree](https://github.com/KokunoYumeto/enriques-superficie-algebriche/tree/3d9bb60ec38ab8058ef0b9d93faf69b289dda90d) |
 | [Federigo Enriques · Commentary](https://github.com/KokunoYumeto/enriques-superficie-algebriche-commentary) | [Source tree](https://github.com/KokunoYumeto/enriques-superficie-algebriche-commentary/tree/e5c8d234855b9f4a1f122957cf7e5c5bb9289e57) |
 | [Ferdinand Georg Frobenius](https://github.com/KokunoYumeto/frobenius-group-characters) | [Source tree](https://github.com/KokunoYumeto/frobenius-group-characters/tree/8501f56431d5a706f20c7ae1cd95fde23ef35f8a) |
-| [Heinrich Weber](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra) | [Source tree](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra/tree/576fa8beb87a5b1a9fb678d6a7a88d704469f9dd) |
+| [Heinrich Weber](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra) | [Source tree](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra/tree/0d5241fe9f21901c01f2eb262a02ceda7c5f1629) |
 | [Henri Poincaré · Œuvres I](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1) | [Source tree](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1/tree/fcaab015b102e91c6a0ac3c8dd833ba5e09836d0) |
 | [J. Willard Gibbs](https://github.com/KokunoYumeto/gibbs-scientific-papers) | [Source tree](https://github.com/KokunoYumeto/gibbs-scientific-papers/tree/336c3e046856fcaeb42259c8570fc2d0a68b6fc8) |
 | [James Clerk Maxwell](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism) | [Source tree](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism/tree/5a17721f9109e4b5d657f9d7a5d1fb200511731e) |

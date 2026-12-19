@@ -2,6 +2,8 @@
 
 [Volume I by language](../working-texts/sylvester/) · [Korean LaTeX](../working-texts/sylvester/korean.zip) · [Japanese Paper 41](../working-texts/sylvester/japanese-41.zip)
 
+The separate paper texts include [Japanese selections](../working-texts/sylvester/japanese.zip), [Simplified Chinese selections](../working-texts/sylvester/simplified-chinese.zip) and [the English texts of Papers 61–68](../working-texts/sylvester/original.zip). See the guide for the nonconsecutive paper numbers.
+
 The Korean translation extends through Paper 40, printed p. 264. Compare the three drafts of Paper 41 at 270/271 and 276/277 before proceeding to p. 284. The Japanese volume already extends through Paper 68. Compare the separate text of Paper 41 at pp. 266, 267, 275, 277 and 283.
 
 [Volume I](../reader-pdfs/sylvester/) here stops within Paper 57 at printed p. 493. The book has 68 papers and extends to p. 650. Compare the source and collected readers before assigning any new transcription. The closing editorial notes by H. F. Baker have a separate rights history.
