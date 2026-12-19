@@ -19,7 +19,9 @@ Leopold Kronecker’s preface distinguishes the two French versions of the memoi
 
 **Finding a page.** In the [Volume I archive](../working-texts/dirichlet.zip), the Toronto files use the scan number. Add 20 to a printed page number. For example, p. 428 is L0448.tex. Blank pages in V–XXXVI, including p. 624, are listed in the index.
 
-**Reading the text.** The original-language files in Toronto are provisional AI transcriptions. A dagger marks three specific doubts visible in the Toronto and Michigan copies of the 1889 edition. The portrait date could be 1853 or 1855. On p. 112 the letter after α in the exponential is unclear. On p. 366 the exponent of 2 in (6) resembles u, while the next line defines μ. Other passages still need comparison with the printing. The English drafts in this archive cover I–IV.
+**Reading the text.** The original-language files in Toronto are provisional AI transcriptions. The English drafts in this archive cover I–IV. Both need comparison with the printing before quotation.
+
+**Difficult readings.** The exponential following the Laplace formula on p. 112 has x after α, as in (4) on p. 113. The exponent of 2 in (6) on p. 366 is μ, as on p. 367. The [Zürich copy](https://doi.org/10.3931/e-rara-17606) shows the faint descending stroke. A dagger marks the date on the portrait. The last digit resembles a 3, while [Humboldt University](https://www.lautarchiv.hu-berlin.de/objekte/portraetsammlung-berliner-hochschullehrer/12530/) reads 1855 on a related lithograph.
 
 The two vocabulary tables cover terms and mathematical symbols in III and the opening of IV. Their page ranges distinguish local uses of the same symbol. The mixed [early anthology](../working-texts/early/dirichlet.zip) contains a group labelled I, pp. 201–250 whose headings disagree with the volume contents. Its label cannot establish coverage of those pages.
 
