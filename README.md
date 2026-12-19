@@ -1,18 +1,21 @@
-# Modern LaTeX Editions of Mathematics Manuscripts
+# Mathematical manuscripts in LaTeX
 
-Historical mathematics transcribed into modern LaTeX and translated into other languages, with reader PDFs and editable sources. The larger editions have their own repositories, listed below; this repository holds the overview, the smaller editions and earlier work.
+[Authors and works](#authors-and-works) · [Grothendieck and the French school](#grothendieck-and-the-french-school) · [Older collections](#older-collections) · [Working texts](working-texts/) · [Sources](#source-files)
 
-## Status
+Open a title for its editions, credits and source files. The language links in the tables open PDFs. **Working texts** include partial translations, alternative readings and sections that are available only in LaTeX. Their guides give page ranges and identify gaps.
 
-This collection is a work in progress. Its transcriptions and translations are AI-produced, except where an edition credits human work. When the project started, AI tools could not yet do this work reliably, and much of what is here comes from experiments in finding a method that works; those results are rough. The tools have become more reliable since.
+Most transcriptions and translations are AI-produced. The edition notes distinguish inherited translations and editorial contributions. Check important arguments and formulas against the original printing, especially where a text is abridged or a symbol is unclear.
 
-Some editions are in a readable state, but even the readable ones very likely contain errors, or at least inelegancies, and only some of them are of decent quality. Many are still worth reading, especially translations that exist nowhere else. Apart from a few tentative exceptions, none of it is at the level of a human mathematician's work. Read with discretion, and check important statements and formulas against the original.
+## Emmy Noether
 
-## Editions
+[Read in any language](https://kokunoyumeto.github.io/emmy-noether/) · [German PDF](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-de-2026-10-26/01-noether-de-base.pdf) · [English PDF](https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/01-noether-en-base.pdf) · [Tiếng Việt PDF](https://github.com/KokunoYumeto/emmy-noether-vi/releases/download/noether-vi-2026-12-17/01-noether-vi-base.pdf) · [All PDFs and LaTeX](editions/noether/)
 
-### Emmy Noether, mathematical works
+The collection covers Papers 1–43, the 1929/30 lectures written up by Max Deuring, Heinrich Kapferer’s paper and the supplement with Noether, the bibliography and associated lists. Each of the 13 editions has a base text and a text with emendations. Some translations condense passages or lose notes. See the [differences by paper](https://github.com/KokunoYumeto/emmy-noether#known-differences-between-editions).
 
-Papers 1–43, the 1929/30 lectures written up by M. Deuring, and the Kapferer–Noether work. The German text is checked page by page against the printed originals; the full editions present two readings, the text as printed and the text with the printed misprints corrected. Overview of all languages: [kokunoyumeto.github.io/emmy-noether](https://kokunoyumeto.github.io/emmy-noether/).
+The [working texts](working-texts/noether/) include nine translations for comparison, Vietnamese in 257 units, and partial Arabic, Persian, Indonesian and Turkish translations. Paper 36 survives separately in Indonesian and Turkish.
+
+<details>
+<summary>Noether by language and script</summary>
 
 | Language | Edition |
 |---|---|
@@ -29,44 +32,18 @@ Papers 1–43, the 1929/30 lectures written up by M. Deuring, and the Kapferer�
 | Chinese (traditional characters) | [this repository, release noether-zh-Hant-2026-11-15-r2](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/tag/noether-zh-Hant-2026-11-15-r2) |
 | Vietnamese | [emmy-noether-vi](https://github.com/KokunoYumeto/emmy-noether-vi) |
 
-Partial translations include [Arabic](editions/noether/2026-10-24/ar/README.md), [Persian](editions/noether/2026-10-24/fa/README.md), [Indonesian](editions/noether/2026-10-24/id/README.md), [Turkish](editions/noether/2026-10-24/tr/README.md).
+Partial texts in their original folders include [Arabic](editions/noether/2026-10-24/ar/README.md), [Persian](editions/noether/2026-10-24/fa/README.md), [Indonesian](editions/noether/2026-10-24/id/README.md), [Turkish](editions/noether/2026-10-24/tr/README.md).
 
-### Alexander Grothendieck and the French school: EGA, FGA, SGA, *Pursuing Stacks*, the manuscripts
+</details>
 
-Index of all the EGA, FGA and SGA editions and translations: [ega-fga-sga](https://github.com/KokunoYumeto/ega-fga-sga). Many of the texts below can also be read online, one page per section with searchable statements: [kokunoyumeto.github.io/ega-fga-sga](https://kokunoyumeto.github.io/ega-fga-sga/).
+## Carl Friedrich Gauss
 
-| Work | Editions |
-|---|---|
-| *Éléments de géométrie algébrique* (with J. Dieudonné), Chapters 0–IV | French, as printed and corrected: [ega-fr](https://github.com/KokunoYumeto/ega-fr) · English: [ega-en](https://github.com/KokunoYumeto/ega-en) · Korean: [ega-ko](https://github.com/KokunoYumeto/ega-ko) · Chinese: [ega-zh-hans-cn](https://github.com/KokunoYumeto/ega-zh-hans-cn) · Spanish, Brazilian Portuguese, Vietnamese (partial): [ega-fga-es](https://github.com/KokunoYumeto/ega-fga-es), [ega-fga-sga-pt-br](https://github.com/KokunoYumeto/ega-fga-sga-pt-br), [ega-fga-sga-vi](https://github.com/KokunoYumeto/ega-fga-sga-vi) |
-| *Fondements de la géométrie algébrique* | French: [fga-fr](https://github.com/KokunoYumeto/fga-fr) · English, with Tim Hosgood's translation: [fga-en](https://github.com/KokunoYumeto/fga-en) · Korean: [fga-ko](https://github.com/KokunoYumeto/fga-ko) · Chinese: [fga-zh-hans-cn](https://github.com/KokunoYumeto/fga-zh-hans-cn) · Spanish, Brazilian Portuguese, Vietnamese: the same three repositories as EGA |
-| *Séminaire de géométrie algébrique*, SGA 1–7 and SGA 4½ | English: [sga-en](https://github.com/KokunoYumeto/sga-en) · Spanish: [sga-es](https://github.com/KokunoYumeto/sga-es) · French, checked page by page against the printed volumes, with reading books of SGA 4½, 5, 6 and 7 (diplomatic, corrected with apparatus, reading text): [sga-fr](https://github.com/KokunoYumeto/sga-fr) · earlier French readers: [reader-pdfs/sga](reader-pdfs/sga/) |
-| Grothendieck's manuscripts in the Montpellier archive | French and English, set as books by the parts of his programme (*Esquisse d'un programme*, Books I–VI, the workshop), each as a reading edition and a full edition with every deletion, insertion and marginal note: [grothendieck-montpellier-archive](https://github.com/KokunoYumeto/grothendieck-montpellier-archive). The scans are the Université de Montpellier's ([grothendieck.umontpellier.fr](https://grothendieck.umontpellier.fr/archives-grothendieck/)) and are not copied there. |
-| *La Longue Marche à travers la théorie de Galois* (1981) | Diplomatic French transcription of the manuscript (Montpellier cotes 140-1 to 140-4), reading texts in French and English, corrected texts with apparatus: [grothendieck-longue-marche](https://github.com/KokunoYumeto/grothendieck-longue-marche) |
-| *Les Dérivateurs* (1990–1991) | Grothendieck's text as read in the edition of M. Künzer, J. Malgoire and G. Maltsiniotis ([webusers.imj-prg.fr/~georges.maltsiniotis/groth/Derivateurs.html](https://webusers.imj-prg.fr/~georges.maltsiniotis/groth/Derivateurs.html)), in LaTeX, with an English translation and a critical companion; the editors' own notes are not reproduced, so read them in their edition: [grothendieck-derivateurs](https://github.com/KokunoYumeto/grothendieck-derivateurs) |
-| *Pursuing Stacks*, first episode | Japanese: [pursuing-stacks-first-episode-ja](https://github.com/KokunoYumeto/pursuing-stacks-first-episode-ja) · Korean: [pursuing-stacks-first-episode-ko-kr](https://github.com/KokunoYumeto/pursuing-stacks-first-episode-ko-kr) · Chinese: [pursuing-stacks-zh-hans-cn](https://github.com/KokunoYumeto/pursuing-stacks-zh-hans-cn) |
+[Read the Werke by volume](https://kokunoyumeto.github.io/gauss-collected-works/) · [Original-language texts and translations](https://github.com/KokunoYumeto/gauss-collected-works) · [Translation sources](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/translations)
 
-Papers of the French school, each in its own repository:
+The twelve volumes are bound as fourteen books. All fourteen have original-language and English readers. Twelve have modern German readers. The essays in X.2 and XI.2 are already in German. The collected translations below cover a selection. Use the individual books for the wider collection.
 
-- Grothendieck, *Sur quelques points d'algèbre homologique* (Tôhoku, 1957): French as printed, corrected French, English: [grothendieck-tohoku](https://github.com/KokunoYumeto/grothendieck-tohoku)
-- Serre, *Faisceaux algébriques cohérents* (FAC, 1955) and *Géométrie algébrique et géométrie analytique* (GAGA, 1956): French as printed, corrected French, English: [serre-fac](https://github.com/KokunoYumeto/serre-fac), [serre-gaga](https://github.com/KokunoYumeto/serre-gaga)
-- Verdier, *Des catégories dérivées des catégories abéliennes* (Astérisque 239, 1996, edited and annotated by G. Maltsiniotis, with a preface by L. Illusie): French, English, Chinese (simplified) and Japanese: [verdier-categories-derivees](https://github.com/KokunoYumeto/verdier-categories-derivees)
-- Deligne, *Théorie de Hodge* I–III and *La conjecture de Weil* I–II: French as printed, corrected French, English, with correction lists: [pierre-deligne](https://github.com/KokunoYumeto/pierre-deligne)
-- Illusie, *Complexe cotangent et déformations* I–II (1971, 1972): corrected French, English, diplomatic French: [illusie-cotangent-complex-editions](https://github.com/KokunoYumeto/illusie-cotangent-complex-editions)
-
-The earlier versions of the Tôhoku paper, Verdier's thesis, FAC and GAGA remain in this repository: [sources/tohoku](sources/tohoku/), [sources/verdier](sources/verdier/), [sources/fac](sources/fac/), [sources/serre](sources/serre/).
-
-### Federigo Enriques, *Le superficie algebriche* (1949)
-
-[Italian and English, as printed and corrected](https://github.com/KokunoYumeto/enriques-superficie-algebriche). The scan lacks printed pages 284–285.
-
-### Évariste Galois, *Œuvres mathématiques* (1897)
-
-- French: [transcription of the 1897 edition](https://github.com/KokunoYumeto/evariste-galois-fr/blob/main/source/diplomatic/GAL1897_1897_SOURCE_FAITHFUL_CANDIDATE_P13R_AUDIT_BUILD.pdf) · [the same followed by GPT critical notes](https://github.com/KokunoYumeto/evariste-galois-fr/blob/main/reader/00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf) · repository [evariste-galois-fr](https://github.com/KokunoYumeto/evariste-galois-fr)
-- English: [translation of the 1897 edition](https://github.com/KokunoYumeto/evariste-galois-en/blob/main/reader/00_GALOIS_1897_EN_SOURCE_FAITHFUL_READER.pdf) · [the same translation with GPT critical notes](https://github.com/KokunoYumeto/evariste-galois-en/blob/main/reader/01_GALOIS_1897_EN_GPT_ANNOTATED_READER.pdf) · repository [evariste-galois-en](https://github.com/KokunoYumeto/evariste-galois-en)
-
-### Carl Friedrich Gauss, collected works
-
-The [collected works](https://github.com/KokunoYumeto/gauss-collected-works) include sources for all fourteen books of the *Werke*. The volume list gives the extent of each PDF and identifies texts by other authors. [Read online](https://kokunoyumeto.github.io/gauss-collected-works/) · [LaTeX sources](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/translations)
+<details>
+<summary>Collected translations, Volume IX credits and earlier editions</summary>
 
 For the translations, start with the [English collection](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-english-german-2026-11-11g/Gauss_Collected_English.pdf) or the [German collection](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-english-german-2026-11-11g/Gauss_Werke_Deutsch.pdf). The [individual volumes](https://github.com/KokunoYumeto/gauss-collected-works/releases/tag/gauss-translations-2026-12-15) include the full translations of Volume V and the readers for X.1 to XII. The German essay volumes X.2 and XI.2 have English translations.
 
@@ -80,83 +57,110 @@ For Volume IX, open the `volume_IX/english` or `volume_IX/german` directory and 
 
 [Previous cumulative edition](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/tag/gauss-english-german-2026-11-11b) · [Earlier edition, 11 November 2026 (11a)](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/tag/gauss-english-german-2026-11-11a) · [Earlier English and German edition](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/tag/gauss-english-german-2026-11-11)
 
-### Heinrich Weber, *Lehrbuch der Algebra* I–III (1895–1908)
+</details>
 
-The German text and an English translation of all three volumes, with the printed tables of contents: [weber-lehrbuch-der-algebra](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra).
-
-### al-Khwārizmī
-
-For the algebra, geography, Latin arithmetic, astronomical tables and Jewish calendar, see [al-khwarizmi-public](https://github.com/KokunoYumeto/al-khwarizmi-public).
-
-### Chinese mathematical classics
-
-The *Nine Chapters* with Liu Hui's commentary, the *Ceyuan haijing*, the *Shushu jiuzhang* and the *Sunzi suanjing*: punctuated Chinese text and a complete English translation, unit by unit: [chinese-mathematical-classics](https://github.com/KokunoYumeto/chinese-mathematical-classics).
-
-### Yoshio Mikami, *The Development of Mathematics in China and Japan* (1913)
-
-The English text and Japanese translation with figures are in [mikami-development-of-mathematics-in-china-and-japan](https://github.com/KokunoYumeto/mikami-development-of-mathematics-in-china-and-japan).
-
-### al-Battānī, the *Zīj* (Nallino, 1899–1907)
-
-The Arabic text and tables, Nallino's Latin translation and apparatus, and an English translation of the canons and tables: [al-battani](https://github.com/KokunoYumeto/al-battani).
-
-### Ernst Steinitz
+## Ernst Steinitz
 
 [Eighteen works in German, English and Simplified Chinese](editions/steinitz/) · [Earlier German and English readers](reader-pdfs/steinitz/)
 
 The collection spans the 1894 dissertation, the 1910 field theory, the three papers on conditionally convergent series and the two papers of 1927–28 on isoperimetric problems. For *Algebraische Theorie der Körper* see [German](editions/steinitz/10_1910_koerper/de/08_Ernst_Steinitz_1910_Algebraische_Theorie_der_Koerper_German.pdf) · [English](editions/steinitz/10_1910_koerper/en/08_Ernst_Steinitz_1910_Algebraic_Theory_of_Fields_English.pdf) · [Simplified Chinese](editions/steinitz/10_1910_koerper/zh_hans/08_Ernst_Steinitz_1910_Algebraic_Theory_of_Fields_Simplified_Chinese.pdf). The German and English LaTeX files use a typeset PDF for §§1–22.
 
-### J. J. Sylvester, *Collected Mathematical Papers*, Volume I
+[Editable working sections](working-texts/steinitz/fields.zip) include another German text through §24 and German and English passages for comparison. Seven other publications are identified in the [scope of the collection](editions/steinitz/).
 
-Through page 493 of the book: [reader-pdfs/sylvester](reader-pdfs/sylvester/).
+## Authors and works
 
-### I. M. Gelfand's seminar
+| Author and source files | Work and extent | Read or download |
+| --- | --- | --- |
+| [al-Battānī](https://github.com/KokunoYumeto/al-battani) | *Zīj*, ed. C. A. Nallino. Arabic text and tables, Latin translation and apparatus, English canons and tables. | [Latin](https://github.com/KokunoYumeto/al-battani/blob/main/S16/assembly/AB01_Latin_Nallino_edition.pdf) · [All texts](https://github.com/KokunoYumeto/al-battani) |
+| [al-Khwārizmī](https://github.com/KokunoYumeto/al-khwarizmi-public) | Algebra, geography, Latin arithmetic, astronomical tables and the Jewish calendar. Arabic and Latin witnesses with translations and editorial material. | [By work](https://github.com/KokunoYumeto/al-khwarizmi-public) |
+| [Luigi Bianchi](https://github.com/KokunoYumeto/bianchi-lezioni) | *Geometria differenziale* I (1902). | [Italian](https://github.com/KokunoYumeto/bianchi-lezioni/blob/main/geometria-differenziale/pdf/Bianchi_Geometria_differenziale_I_Italiano.pdf) · [English](https://github.com/KokunoYumeto/bianchi-lezioni/blob/main/geometria-differenziale/pdf/Bianchi_Differential_Geometry_I_English.pdf) · [Chinese](https://github.com/KokunoYumeto/bianchi-lezioni/blob/main/geometria-differenziale/pdf/Bianchi_Differential_Geometry_I_Chinese.pdf) |
+| [Bianchi](https://github.com/KokunoYumeto/bianchi-lezioni) | *Gruppi continui* (1903), printed pp. 1–116. | [Italian](https://github.com/KokunoYumeto/bianchi-lezioni/blob/main/gruppi-continui/pdf/Bianchi_Gruppi_continui_Italiano_pp001-116.pdf) · [English](https://github.com/KokunoYumeto/bianchi-lezioni/blob/main/gruppi-continui/pdf/Bianchi_Continuous_Groups_English_pp001-116.pdf) |
+| [Arthur Cayley](sources/classical/) | *Collected Mathematical Papers* I–XIII. The drafts contain unreliable passages. | [Working PDFs](reader-pdfs/classical/) |
+| [Chinese mathematical classics](https://github.com/KokunoYumeto/chinese-mathematical-classics) | Chinese with English translation. The *Nine Chapters* include Liu Hui’s commentary. | [Nine Chapters](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/jiuzhang-suanshu-zh-en.pdf) · [Sea Mirror](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/ceyuan-haijing-zh-en.pdf) · [Nine Sections](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/shushu-jiuzhang-zh-en.pdf) · [Sunzi](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/sunzi-suanjing-zh-en.pdf) |
+| [Richard Dedekind](sources/dedekind/) | *Werke* I, items I–X, pp. 1–100, and III, L–LXVII, pp. 315–504. German and English. | [I–IV PDFs](reader-pdfs/dedekind/) · [Wider LaTeX selection](working-texts/dedekind.zip) |
+| [P. G. L. Dirichlet](sources/dirichlet/) | *Werke* II, I–XLI. Volume I, II–IV, including two texts of IV. Original languages and English. | [PDFs](reader-pdfs/dirichlet/) · [I, II–IV in LaTeX](working-texts/dirichlet.zip) |
+| [Gotthold Eisenstein](working-texts/) | Papers, instalments and correspondence in their original languages. The *Abhandlungen* (1847) reach printed p. 56. | [Article texts](working-texts/eisenstein/papers.zip) · [1847 volume](working-texts/eisenstein/abhandlungen.zip) |
+| [Federigo Enriques](https://github.com/KokunoYumeto/enriques-superficie-algebriche) | *Le superficie algebriche* (1949), as printed and with corrections. The scan lacks pp. 284–285. | [Italian](https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-16/enriques_superficie_algebriche.pdf) · [English](https://github.com/KokunoYumeto/enriques-superficie-algebriche/releases/download/edizione-2026-12-16/enriques_superficie_algebriche_EN.pdf) · [Commentary](https://github.com/KokunoYumeto/enriques-superficie-algebriche-commentary) |
+| [F. G. Frobenius](https://github.com/KokunoYumeto/frobenius-group-characters) | Ten papers on group characters and representations (1896–1903). | [German](https://github.com/KokunoYumeto/frobenius-group-characters/blob/main/pdf/Frobenius_Group_Characters_German.pdf) · [English](https://github.com/KokunoYumeto/frobenius-group-characters/blob/main/pdf/Frobenius_Group_Characters_English.pdf) |
+| [Évariste Galois](https://github.com/KokunoYumeto/evariste-galois-fr) · [English edition](https://github.com/KokunoYumeto/evariste-galois-en) | *Œuvres mathématiques* (1897), with separate annotated readers. | [French](https://github.com/KokunoYumeto/evariste-galois-fr/blob/main/source/diplomatic/GAL1897_1897_SOURCE_FAITHFUL_CANDIDATE_P13R_AUDIT_BUILD.pdf) · [With notes](https://github.com/KokunoYumeto/evariste-galois-fr/blob/main/reader/00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf) · [English](https://github.com/KokunoYumeto/evariste-galois-en/blob/main/reader/00_GALOIS_1897_EN_SOURCE_FAITHFUL_READER.pdf) · [With notes](https://github.com/KokunoYumeto/evariste-galois-en/blob/main/reader/01_GALOIS_1897_EN_GPT_ANNOTATED_READER.pdf) |
+| [I. M. Gelfand](https://github.com/KokunoYumeto/gelfand-seminar-russian-diplomatic) | Seminar notebooks. Russian transcription, comparison pages and working reading editions. | [Scan and text](https://github.com/KokunoYumeto/gelfand-seminar-russian-diplomatic/releases/download/audit-a3-2026-11-11-frames0001-1527-r1/gelfand-scan-transcription-combined.pdf) |
+| [J. Willard Gibbs](https://github.com/KokunoYumeto/gibbs-scientific-papers) | *Scientific Papers* I, printed pp. 1–134. The third paper continues beyond this selection. | [Graphical Methods](https://github.com/KokunoYumeto/gibbs-scientific-papers/blob/main/pdf/Gibbs_Scientific_Papers_Vol1_I_Graphical_Methods.pdf) · [Representation](https://github.com/KokunoYumeto/gibbs-scientific-papers/blob/main/pdf/Gibbs_Scientific_Papers_Vol1_II_Geometrical_Representation.pdf) · [Equilibrium](https://github.com/KokunoYumeto/gibbs-scientific-papers/blob/main/pdf/Gibbs_Scientific_Papers_Vol1_III_Equilibrium_of_Heterogeneous_Substances_pp055-134.pdf) |
+| [Paul Gordan](https://github.com/KokunoYumeto/paul-gordan) | Dissertation, theta functions, Abelian functions with Alfred Clebsch, *Formensystem* and the two volumes of *Invariantentheorie*. | [Six books and papers](#gordan-and-weber) |
+| [Felix Klein and Robert Fricke](working-texts/) | *Elliptische Modulfunctionen* I. German and English, scan pp. 1–42 through §8. | [LaTeX](working-texts/klein-fricke.zip) |
+| [Adolf Kneser](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung) | *Lehrbuch der Variationsrechnung* (1900). | [German](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung/blob/main/pdf/Kneser_Lehrbuch_der_Variationsrechnung_German.pdf) · [English](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung/blob/main/pdf/Kneser_Lehrbuch_der_Variationsrechnung_English.pdf) · [Chinese](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung/blob/main/pdf/Kneser_Lehrbuch_der_Variationsrechnung_Chinese.pdf) |
+| [Leopold Kronecker](working-texts/) | *Grundzüge einer arithmetischen Theorie der algebraischen Grössen*. German and English, scan pp. 5–41. | [LaTeX](working-texts/kronecker.zip) |
+| [Sophus Lie and Friedrich Engel](working-texts/) | *Theorie der Transformationsgruppen*. Early German drafts for I–III. Separate page transcriptions, glossary and English extracts for II. | [I–III](working-texts/lie-engel/volumes.zip) · [II by page](working-texts/lie-engel/volume-II.zip) |
+| [James Clerk Maxwell](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism) | *A Treatise on Electricity and Magnetism* I (1873). The gap between the extracts is pp. 80–110. | [1–79](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism/blob/main/pdf/Maxwell_Treatise_Vol1_pp001-079.pdf) · [111–267](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism/blob/main/pdf/Maxwell_Treatise_Vol1_pp111-267.pdf) |
+| [Yoshio Mikami](https://github.com/KokunoYumeto/mikami-development-of-mathematics-in-china-and-japan) | *The Development of Mathematics in China and Japan* (1913), with figures. | [English](https://github.com/KokunoYumeto/mikami-development-of-mathematics-in-china-and-japan/blob/main/mikami1913_en.pdf) · [Japanese](https://github.com/KokunoYumeto/mikami-development-of-mathematics-in-china-and-japan/blob/main/mikami1913_en-notes.pdf) |
+| [Émile Picard](working-texts/) | *Traité d’analyse* I. French and English through printed p. 87. | [LaTeX](working-texts/picard.zip) |
+| [Henri Poincaré](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1) | *Œuvres* I (1928), opening through the memoir on curves defined by a differential equation, without Chapters XV–XVI. | [French](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1/blob/main/pdf/Poincare_Oeuvres_I_French.pdf) · [English](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1/blob/main/pdf/Poincare_Oeuvres_I_English.pdf) |
+| [Bernhard Riemann](sources/riemann/) | *Gesammelte Werke*, draft and selected papers. | [PDFs](reader-pdfs/riemann/) |
+| [Seki Takakazu](working-texts/) | *Hatsubi sanpō*. Bilingual text through image 7, readings through image 17. | [TeX and tables](working-texts/seki.zip) |
+| [J. J. Sylvester](working-texts/sylvester/) | *Collected Mathematical Papers* I. The earlier PDF reaches p. 493. Korean through p. 264 with drafts to p. 283. Japanese Paper 41 has a separate reading. | [PDF](reader-pdfs/sylvester/) · [Korean](working-texts/sylvester/korean.zip) · [Japanese](working-texts/sylvester/japanese-41.zip) |
+| [Heinrich Weber](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra) | *Lehrbuch der Algebra* I–III (1895–1908). German and English with printed contents. | [All volumes](#gordan-and-weber) |
 
-A Russian transcription of the handwritten seminar notes with comparison PDFs; the Russian and English reading editions are in progress: [gelfand-seminar-russian-diplomatic](https://github.com/KokunoYumeto/gelfand-seminar-russian-diplomatic).
+### Gordan and Weber
 
-### Luigi Bianchi, *Lezioni*
+<details>
+<summary>German and Latin texts, English translations and apparatus</summary>
 
-Volume I of the *Lezioni di geometria differenziale* (1902) in Italian, English and Chinese, and pages 1–116 of the *Lezioni sulla teoria dei gruppi continui finiti di trasformazioni* (1903) in Italian and English: [bianchi-lezioni](https://github.com/KokunoYumeto/bianchi-lezioni).
+| Work | Original | English | Apparatus |
+| --- | --- | --- | --- |
+| Gordan, *De linea geodetica* | [Latin](https://github.com/KokunoYumeto/paul-gordan/blob/main/de-linea-geodetica/pdf/Gordan_De_linea_geodetica_Latin.pdf) | [English](https://github.com/KokunoYumeto/paul-gordan/blob/main/de-linea-geodetica/pdf/Gordan_De_linea_geodetica_English.pdf) | [Notes](https://github.com/KokunoYumeto/paul-gordan/blob/main/de-linea-geodetica/pdf/Gordan_De_linea_geodetica_Apparatus.pdf) |
+| Gordan, *Thetafunctionen* | [German](https://github.com/KokunoYumeto/paul-gordan/blob/main/thetafunctionen/pdf/Gordan_Thetafunctionen_German.pdf) | [English](https://github.com/KokunoYumeto/paul-gordan/blob/main/thetafunctionen/pdf/Gordan_Thetafunctionen_English.pdf) | [Notes](https://github.com/KokunoYumeto/paul-gordan/blob/main/thetafunctionen/pdf/Gordan_Thetafunctionen_Apparatus.pdf) |
+| Clebsch and Gordan, *Theorie der Abelschen Functionen* | [German](https://github.com/KokunoYumeto/paul-gordan/blob/main/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German.pdf) | [English](https://github.com/KokunoYumeto/paul-gordan/blob/main/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_English.pdf) |  |
+| Gordan, *Formensystem* | [German](https://github.com/KokunoYumeto/paul-gordan/blob/main/formensystem/pdf/Gordan_Formensystem_German.pdf) | [English](https://github.com/KokunoYumeto/paul-gordan/blob/main/formensystem/pdf/Gordan_Formensystem_English.pdf) |  |
+| Gordan, *Invariantentheorie* I, determinants | [German](https://github.com/KokunoYumeto/paul-gordan/blob/main/vorlesungen/pdf/Gordan_Vorlesungen_Band_I_German.pdf) | [English](https://github.com/KokunoYumeto/paul-gordan/blob/main/vorlesungen/pdf/Gordan_Vorlesungen_Band_I_English.pdf) |  |
+| Gordan, *Invariantentheorie* II, binary forms | [German](https://github.com/KokunoYumeto/paul-gordan/blob/main/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German.pdf) | [English](https://github.com/KokunoYumeto/paul-gordan/blob/main/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_English.pdf) |  |
+| Weber, *Algebra* I | [German](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra/blob/main/pdf/Weber_Lehrbuch_der_Algebra_Band_I_German.pdf) | [English](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra/blob/main/pdf/Weber_Lehrbuch_der_Algebra_Band_I_English.pdf) |  |
+| Weber, *Algebra* II | [German](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra/blob/main/pdf/Weber_Lehrbuch_der_Algebra_Band_II_German.pdf) | [English](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra/blob/main/pdf/Weber_Lehrbuch_der_Algebra_Band_II_English.pdf) |  |
+| Weber, *Algebra* III | [German](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra/blob/main/pdf/Weber_Lehrbuch_der_Algebra_Band_III_German.pdf) | [English](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra/blob/main/pdf/Weber_Lehrbuch_der_Algebra_Band_III_English.pdf) |  |
 
-### G. Frobenius, papers on group characters (1896–1903)
+Georg Kerschensteiner edited Gordan’s lectures. Maxim Leyenson contributed the contents for Volume III of Weber’s *Algebra*.
 
-Ten papers, German text and English translation: [frobenius-group-characters](https://github.com/KokunoYumeto/frobenius-group-characters).
+</details>
 
-### J. Willard Gibbs, *Scientific Papers*, Volume I
+## Grothendieck and the French school
 
-Printed pages 1–134: [gibbs-scientific-papers](https://github.com/KokunoYumeto/gibbs-scientific-papers).
+The [online edition](https://kokunoyumeto.github.io/ega-fga-sga/) has searchable statements and section links. For the scope of each language and the current PDFs, see [ega-fga-sga](https://github.com/KokunoYumeto/ega-fga-sga).
 
-### Paul Gordan
+| Work | Editions |
+|---|---|
+| *Éléments de géométrie algébrique* (with J. Dieudonné), Chapters 0–IV | French, as printed and corrected: [ega-fr](https://github.com/KokunoYumeto/ega-fr) · English: [ega-en](https://github.com/KokunoYumeto/ega-en) · Korean: [ega-ko](https://github.com/KokunoYumeto/ega-ko) · Chinese: [ega-zh-hans-cn](https://github.com/KokunoYumeto/ega-zh-hans-cn) · Spanish, Brazilian Portuguese, Vietnamese (partial): [ega-fga-es](https://github.com/KokunoYumeto/ega-fga-es), [ega-fga-sga-pt-br](https://github.com/KokunoYumeto/ega-fga-sga-pt-br), [ega-fga-sga-vi](https://github.com/KokunoYumeto/ega-fga-sga-vi) |
+| *Fondements de la géométrie algébrique* | French: [fga-fr](https://github.com/KokunoYumeto/fga-fr) · English, with Tim Hosgood's translation: [fga-en](https://github.com/KokunoYumeto/fga-en) · Korean: [fga-ko](https://github.com/KokunoYumeto/fga-ko) · Chinese: [fga-zh-hans-cn](https://github.com/KokunoYumeto/fga-zh-hans-cn) · Spanish, Brazilian Portuguese, Vietnamese: the same three repositories as EGA |
+| *Séminaire de géométrie algébrique*, SGA 1–7 and SGA 4½ | English: [sga-en](https://github.com/KokunoYumeto/sga-en) · Spanish: [sga-es](https://github.com/KokunoYumeto/sga-es) · French, with reading books of SGA 4½, 5, 6 and 7 (diplomatic, corrected with apparatus, reading text): [sga-fr](https://github.com/KokunoYumeto/sga-fr) · earlier French readers: [reader-pdfs/sga](reader-pdfs/sga/) |
+| Grothendieck's manuscripts in the Montpellier archive | French and English, set as books by the parts of his programme (*Esquisse d'un programme*, Books I–VI, the workshop), each as a reading edition and a full edition with every deletion, insertion and marginal note: [grothendieck-montpellier-archive](https://github.com/KokunoYumeto/grothendieck-montpellier-archive). The scans are the Université de Montpellier's ([grothendieck.umontpellier.fr](https://grothendieck.umontpellier.fr/archives-grothendieck/)) and are not copied there. |
+| *La Longue Marche à travers la théorie de Galois* (1981) | Diplomatic French transcription of the manuscript (Montpellier cotes 140-1 to 140-4), reading texts in French and English, corrected texts with apparatus: [grothendieck-longue-marche](https://github.com/KokunoYumeto/grothendieck-longue-marche) |
+| *Les Dérivateurs* (1990–1991) | Grothendieck's text as read in the edition of M. Künzer, J. Malgoire and G. Maltsiniotis ([webusers.imj-prg.fr/~georges.maltsiniotis/groth/Derivateurs.html](https://webusers.imj-prg.fr/~georges.maltsiniotis/groth/Derivateurs.html)), in LaTeX, with an English translation and a critical companion; the editors' own notes are not reproduced, so read them in their edition: [grothendieck-derivateurs](https://github.com/KokunoYumeto/grothendieck-derivateurs) |
+| *Pursuing Stacks*, first episode | Japanese: [pursuing-stacks-first-episode-ja](https://github.com/KokunoYumeto/pursuing-stacks-first-episode-ja) · Korean: [pursuing-stacks-first-episode-ko-kr](https://github.com/KokunoYumeto/pursuing-stacks-first-episode-ko-kr) · Chinese: [pursuing-stacks-zh-hans-cn](https://github.com/KokunoYumeto/pursuing-stacks-zh-hans-cn) |
 
-*De linea geodetica*, the *Thetafunctionen* paper, the *Theorie der Abelschen Functionen* (with A. Clebsch) and the *Formensystem* in the original language and English, and both volumes of the *Vorlesungen über Invariantentheorie* in German and English: [paul-gordan](https://github.com/KokunoYumeto/paul-gordan).
+The earlier English EGA material draws on [Ryan Keleti and the community translators](https://github.com/ryankeleti/ega). Consult the individual edition credits for the text used in each version. The English FGA text shares wording with [Tim Hosgood’s translation](https://github.com/thosgood/fga/tree/9976dd5f8e2ddcb388f0a07f3aa334f120d1019f). [Source material for La Longue Marche](https://github.com/KokunoYumeto/grothendieck-longue-marche-data) is held separately.
 
-### Adolf Kneser, *Lehrbuch der Variationsrechnung* (1900)
+### Papers and monographs
 
-The German text, an English and a Chinese translation: [kneser-lehrbuch-der-variationsrechnung](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung).
+- Grothendieck, *Sur quelques points d'algèbre homologique* (Tôhoku, 1957): French as printed, corrected French and English · [grothendieck-tohoku](https://github.com/KokunoYumeto/grothendieck-tohoku)
+- Serre, *Faisceaux algébriques cohérents* (FAC, 1955) and *Géométrie algébrique et géométrie analytique* (GAGA, 1956): French as printed, corrected French and English · [serre-fac](https://github.com/KokunoYumeto/serre-fac), [serre-gaga](https://github.com/KokunoYumeto/serre-gaga)
+- Verdier, *Des catégories dérivées des catégories abéliennes* (Astérisque 239, 1996, edited and annotated by G. Maltsiniotis, with a preface by L. Illusie): French, English, Chinese (simplified) and Japanese: [verdier-categories-derivees](https://github.com/KokunoYumeto/verdier-categories-derivees)
+- Deligne, *Théorie de Hodge* I–III and *La conjecture de Weil* I–II: French as printed, corrected French, English, with correction lists: [pierre-deligne](https://github.com/KokunoYumeto/pierre-deligne)
+- Illusie, *Complexe cotangent et déformations* I–II (1971, 1972): corrected French, English, diplomatic French: [illusie-cotangent-complex-editions](https://github.com/KokunoYumeto/illusie-cotangent-complex-editions)
 
-### James Clerk Maxwell, *A Treatise on Electricity and Magnetism*, Volume I (1873)
+The earlier versions of the Tôhoku paper, Verdier's thesis, FAC and GAGA remain in this repository: [sources/tohoku](sources/tohoku/), [sources/verdier](sources/verdier/), [sources/fac](sources/fac/), [sources/serre](sources/serre/).
 
-Printed pages 1–79 and 111–267: [maxwell-treatise-electricity-magnetism](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism).
+## Older collections
 
-### Henri Poincaré, *Œuvres*, Tome I (1928)
+The [editable early texts](working-texts/early/) include Darboux, Dirichlet, Hecke, Hensel, Hermite, Killing, Kummer, Landau, Macaulay, Minkowski, Picard, Riemann and Weber. The guide gives the surviving excerpts and flags conflicting volume numbers.
 
-French text and English translation, from the beginning through the memoir on curves defined by a differential equation (without its Chapters XV–XVI): [poincare-oeuvres-tome-1](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1).
+| Selection | Contents |
+|---|---|
+| [Shorter collections](reader-pdfs/author-cluster/) | Minkowski, Hecke, Landau, Hensel, Hausdorff, Killing and an earlier Steinitz reader. The original editions of several drafts are uncertain. |
+| [Chinese, Indian and Arabic texts](reader-pdfs/non-european/) | Earlier translations and source texts including Yang Hui, Bhāskara II, Brahmagupta, al-Kāshī, al-Ṭūsī and ʿUmar Khayyām. Some drafts have unreliable passages. See the [work list](docs/non-european-map.md). |
+| [Ukrainian applied mathematics](reader-pdfs/ukrainian-applied-math/) | Radio, control of wave equations, sensor fusion, odometry and related engineering texts. [Scope and sources](docs/ukrainian-map.md). |
 
-### Earlier and partial work in this repository
+## Source files
 
-- Dedekind, *Gesammelte mathematische Werke* I, items I–IV, German and English: [reader-pdfs/dedekind](reader-pdfs/dedekind/)
-- Dirichlet, *Werke* II, papers I–XLI, and *Werke* I, paper IV, in the original languages and English: [reader-pdfs/dirichlet](reader-pdfs/dirichlet/)
-- Riemann, *Gesammelte Werke* (draft) and selected papers: [reader-pdfs/riemann](reader-pdfs/riemann/)
-- One work each by Minkowski, Hecke, Landau, Hensel, Hausdorff, Killing and Steinitz: [reader-pdfs/author-cluster](reader-pdfs/author-cluster/)
-- Earlier readers of Chinese, Indian and Arabic texts: [reader-pdfs/non-european](reader-pdfs/non-european/)
-- Cayley, *Collected Mathematical Papers*, drafts that do not follow the source faithfully: [reader-pdfs/classical](reader-pdfs/classical/)
-- Ukrainian translations of applied mathematics and engineering texts: [reader-pdfs/ukrainian-applied-math](reader-pdfs/ukrainian-applied-math/)
+The [library](library/) connects the individual author and language repositories. The [working texts](working-texts/) are stored here. The [reader folders](reader-pdfs/README.md) and [older source folders](sources/README.md) retain earlier editions.
 
-## Contributing
-
-To report an error, open an issue that names the work, the page and the correction; see [CONTRIBUTING.md](CONTRIBUTING.md). Works open for continuation or checking are listed on the [adoption board](docs/adopt.md).
-
-Finding things in this repository: [reader-pdfs](reader-pdfs/README.md) (reader PDFs by author), [sources](sources/README.md) (LaTeX sources and scans), [editions/noether](editions/noether/) (Noether's German text and the editions kept here), [coverage maps by author](docs/github-maps.md).
+For a correction, name the work, language and page and give the printed reading in an [issue](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues). See [contributing](CONTRIBUTING.md), the [coverage maps](docs/github-maps.md) and [works open for comparison](docs/adopt.md).
 
 ## Related collections
 
@@ -166,7 +170,7 @@ Finding things in this repository: [reader-pdfs](reader-pdfs/README.md) (reader 
 
 ## Rights
 
-Many of the source texts here are in the public domain; others are not. The rights in the works of Grothendieck, Serre, Verdier, Deligne, Illusie and the other authors still under copyright belong to their authors or the authors' representatives or heirs, and each edition's repository states the status of its work. Our transcriptions, translations, corrections and typesetting were produced by AI. They have no human author and, in our understanding, are not protected by copyright; where any right of ours exists nonetheless, it is dedicated to the public domain under CC0 1.0 ([LICENSE](LICENSE)), as are the project-created metadata, manifests, scripts and notes unless a file or its upstream source says otherwise. For a work still under copyright, all of this work reproduces or translates the original work, so nothing here licenses or authorizes any reproduction, translation or other use of that work. Source scans and imported upstream projects keep their own status, credit and licences. These editions are published for educational, non-profit purposes; if you hold rights in a work here and object to its publication, please open a GitHub issue and we will take it down.
+Many of the source texts here are in the public domain; others are not. The rights in the works of Grothendieck, Serre, Verdier, Deligne, Illusie and the other authors still under copyright belong to their authors or the authors' representatives or heirs, and each edition's repository states the status of its work. The AI-produced contributions are dedicated, to the extent that the project holds any rights in them, to the public domain under CC0 1.0 ([LICENSE](LICENSE)), as are the project-created metadata, manifests, scripts and notes unless a file or its upstream source says otherwise. For a work still under copyright, all of this work reproduces or translates the original work, so nothing here licenses or authorizes any reproduction, translation or other use of that work. Source scans and imported upstream projects keep their own status, credit and licences. These editions are published for educational, non-profit purposes; if you hold rights in a work here and object to its publication, please open a GitHub issue and we will take it down.
 
 ---
 

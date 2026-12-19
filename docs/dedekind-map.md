@@ -1,5 +1,11 @@
 # Dedekind GitHub Coverage Map
 
+[German and English sources](../working-texts/dedekind.zip) include Volume I, items I–X, pp. 1–100, and Volume III, L–LXVII, pp. 315–504. This includes both *Stetigkeit* and *Was sind und was sollen die Zahlen?* Compare p. 100 before continuing at p. 101. Check the readings on pp. 328–334 in the existing texts.
+
+## Earlier selections
+
+The coverage and continuation points below refer only to the smaller selections listed here.
+
 Observed 2026-08-05. This page records the Richard Dedekind material whose
 bytes are actually present in GitHub. It distinguishes current direct readers,
 source-bearing partial work, broad reader-only drafts, a cross-author item, and
@@ -10,7 +16,7 @@ editions, peer review, or mathematical certification. German and English are
 independent reading surfaces; neither language is proof that the other has
 received the same later corrections.
 
-## Start Here
+### Start Here
 
 | Work/layer | Independent readers | Exact represented state |
 |---|---|---|
@@ -19,7 +25,7 @@ received the same later corrections.
 | GMW Bands I–III broad working readers | [Band I, 312 pages](<../reader-pdfs/classical/Dedekind - Gesammelte Mathematische Werke, Band I.pdf>) · [Band II, 304 pages](<../reader-pdfs/classical/Dedekind - Gesammelte Mathematische Werke, Band II.pdf>) · [Band III, 354 pages](<../reader-pdfs/classical/Dedekind - Gesammelte Mathematische Werke, Band III.pdf>) | Preserved reader-only modern-LaTeX drafts. No matching source/status tree for these three PDFs is included in the audited Dedekind selection, so filenames and page counts do not prove source-critical completion. |
 | “Remark on Dirichlet's Works, vol. I, p.348, line 7” | [English, 2 pages](../sources/dirichlet/Dirichlet_R22_XXXVII_XLI_20260604/new/en/pdf/39_dedekind_note_en.pdf) · [German, 2 pages](../sources/dirichlet/Dirichlet_R22_XXXVII_XLI_20260604/new/orig/pdf/39_dedekind_note_de.pdf) | A Dedekind-authored note preserved inside the Dirichlet corpus, with independent TeX and PDF in both languages. |
 
-## Current GMW I Continuation Surface
+### GMW I through item IV
 
 The [current status](../sources/dedekind/DR16_V1_II_IV_p27_39/00_status/status.md)
 states that the cumulative readers contain item I, structurally checked over
@@ -40,7 +46,7 @@ auf einen reellen Primzahl-Modulus,” at printed p.40. Do not restart item I:
 the older item-I paths are gone, but the current cumulative and status retain
 that represented range.
 
-## *Stetigkeit und irrationale Zahlen*
+### *Stetigkeit und irrationale Zahlen*
 
 The [audit note](../sources/classical/dedekind-dirichlet-current-starts/dedekind-stetigkeit-segment/new-work-and-witnesses/audit/DEDK_ROUND01_AUDIT.md)
 defines a bounded source-checked segment: title, dedication, contents fragment,
@@ -58,7 +64,7 @@ The manifest uses earlier package-relative directory names
 (`cumulative_current` and `new_work_this_round`); use the links on this page for
 the actual current GitHub paths.
 
-## Broad Bands I–III Readers
+### Broad Bands I–III Readers
 
 GitHub also preserves three large compiled readers under `reader-pdfs/classical`.
 They are useful for reading and recovery, but this repository selection exposes
@@ -67,7 +73,7 @@ source-check control for those exact three PDF bytes. Treat them as broad
 working drafts and use the smaller source-bearing checkpoints above when an
 exact continuation or correction must be justified.
 
-## Historical Completion Notes That Need Artifact Recovery
+### Historical Completion Notes That Need Artifact Recovery
 
 Three narrative manifests survive as evidence of earlier work:
 
@@ -86,7 +92,7 @@ available. Locate and restore the exact old artifacts before fronting them;
 do not spend another translation pass merely because the direct paths are
 missing from today's tree.
 
-## Exact Content Inventory
+### Exact Content Inventory
 
 The audited GitHub-native selection contains 37 files / 14,578,425 bytes.
 Canonical tree SHA-256:
@@ -98,7 +104,7 @@ Dirichlet tree, and the three historical completion notes. See
 [`20260805_ded_map.json`](../manifests/github-custody/20260805_ded_map.json)
 for selection-level counts and hashes.
 
-## Continue Without Duplicating Work
+### Earlier reading notes
 
 1. GMW I: continue at item V / printed p.40; retain items I–IV as the current cumulative base.
 2. *Stetigkeit*: finish §§5–7, checking the two flagged proper-name readings against the included source slice.

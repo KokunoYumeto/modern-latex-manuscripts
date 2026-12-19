@@ -1,5 +1,11 @@
 # Noether Translation Coverage
 
+[Translations and source fragments](../working-texts/noether/) · [Published readers](../editions/noether/)
+
+The working editions contain alternative readings of the English, French, Spanish, Russian, Ukrainian, Japanese, Simplified Chinese, Traditional Chinese and Cyrillic Interslavic texts. See the [paper list and differences](../working-texts/noether/README.md) before comparing a passage. Keep the published base text separate.
+
+Indonesian extends through unit 7 of Paper 19, with Paper 36 separately. Turkish has units 1–8, 11 and 15 of Paper 19 and units 1–2 of Paper 20, as well as Paper 36. Vietnamese has 257 separate units and two 436-page readers. The opening Arabic and Persian texts and their later excerpts complement the published partial versions of Paper 9.
+
 [Noether collections](https://github.com/KokunoYumeto/emmy-noether) · [Tiếng Việt, 436 pp.](https://github.com/KokunoYumeto/emmy-noether-vi/releases/download/noether-vi-2026-12-17/01-noether-vi-base.pdf) · [Vietnamese sources and both readers](https://github.com/KokunoYumeto/emmy-noether-vi/releases/tag/noether-vi-2026-12-17)
 
 The German reader and each collection have separate base and emended texts. The page counts refer to the PDF readers. The [catalogue](https://github.com/KokunoYumeto/emmy-noether#known-differences-between-editions) identifies differences from the German, including abridgments.
@@ -20,7 +26,7 @@ The German reader and each collection have separate base and emended texts. The 
 | Japanese | [422 pp.](https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/01-noether-ja-base.pdf) | [427 pp.](https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/04-noether-ja-emendations.pdf) |
 | Vietnamese | [436 pp.](https://github.com/KokunoYumeto/emmy-noether-vi/releases/download/noether-vi-2026-12-17/01-noether-vi-base.pdf) | [436 pp.](https://github.com/KokunoYumeto/emmy-noether-vi/releases/download/noether-vi-2026-12-17/04-noether-vi-emendations.pdf) |
 
-[Arabic, Persian, Indonesian and Turkish](https://github.com/KokunoYumeto/emmy-noether#partial-translations) have partial texts. Arabic and Persian cover Works 1–8 and 50 of the 197 segments of Work 9. The Korean collection includes Paper 9. The three-page Vietnamese file below covers only Paper 1.
+[Arabic, Persian, Indonesian and Turkish](https://github.com/KokunoYumeto/emmy-noether#partial-translations) have partial texts. Arabic and Persian cover Works 1–8 and 50 of the 197 segments of Work 9. The Korean collection includes Paper 9. The separate three-page Vietnamese extract contains only Paper 1.
 
 ## Historical files in this repository
 

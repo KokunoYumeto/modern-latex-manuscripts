@@ -1,5 +1,9 @@
 # Dirichlet GitHub Coverage Map
 
+[Volume I, Papers II–IV](../working-texts/dirichlet.zip) includes the French text of II, the Latin of III, the two French portions of IV through p. 80 and the corresponding English translations. Use the September text of IV as a separate witness. [Printed readers](../reader-pdfs/dirichlet/) include Volume II, I–XLI.
+
+## Earlier selections
+
 Updated 2026-09-21 for Paper IV; historical custody inventory below remains dated 2026-08-05. This page records the P. G. Lejeune Dirichlet material
 whose bytes are actually present in GitHub. It separates the current Band II
 QA readers, their predecessor/tail source, a stricter source-checked Paper I,
@@ -11,7 +15,7 @@ editions, peer review, or mathematical certification. Original-language and
 English files are independent surfaces; neither implies that the other has
 received the same corrections.
 
-## Start Here
+### Start Here
 
 | Work/layer | Independent readers | Exact represented state |
 |---|---|---|
@@ -20,7 +24,7 @@ received the same corrections.
 | R22 Band II predecessor and tail source | [Original languages, 279 pages](../sources/dirichlet/Dirichlet_R22_XXXVII_XLI_20260604/cum/pdf/dirichlet_b2_I-XLI_orig.pdf) · [English, 216 pages](../sources/dirichlet/Dirichlet_R22_XXXVII_XLI_20260604/cum/pdf/dirichlet_b2_I-XLI_en.pdf) | Earlier cumulative before the QA status sheet. The tracked root directly preserves TeX/PDF for items XXXVII–XLI and the Band I errata, plus indexes and locator text. |
 | Selected-works scaffold | [241-page reader](<../reader-pdfs/classical/Dirichlet - Selected Works.pdf>) | Retained for recovery and comparison only. The source audit identifies omissions, construction artifacts, modern insertions, and mathematically material Paper-I errors. Do not front it as source truth. |
 
-## Complete Band I Paper IV — 21 September 2026
+### Complete Band I Paper IV — 21 September 2026
 
 The [complete edition](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/sources/dirichlet/Band_I_Paper_IV_20260921) contains all 34 author pages 65–98 of *Recherches sur les diviseurs premiers d’une classe de formules du quatrième degré*, following the attached 1889 witness. Copy leaves 63–64 are separately preserved; Paper V is excluded.
 
@@ -28,7 +32,7 @@ The [complete edition](https://github.com/KokunoYumeto/modern-latex-manuscripts/
 
 The AI-assisted final source pass re-read the inherited R27/R28 region as well as the continuation, yielding 21 further corrections and 93 cumulative ledger rows. Printed anomalies remain literal, including b on p. 89; editorial inference is confined to the apparatus. All 73 final reader pages were independently compiled and reviewed locally. No independent human peer review or whole-volume certification is claimed. R27/R28 remain provenance rather than the current reading text. Existing Band II warnings below remain open.
 
-## Current Band II QA Surface
+### Current Band II QA Surface
 
 The two direct Band II readers are byte-identical to the cumulative PDFs in the
 [R23 QA root](../sources/dirichlet/Dirichlet_R23_CumQA_V1src_20260604/).
@@ -53,7 +57,7 @@ cumulative as final.
 R23 also stages a 21-page source witness for **Volume I Paper I**. It does not
 claim a completed Volume I transcription or translation.
 
-## Source-Checked Band II Paper I
+### Source-Checked Band II Paper I
 
 The [source-completeness audit](../sources/classical/dedekind-dirichlet-current-starts/dirichlet-stability/new-work-and-witnesses/audit/DIRICHLET_SOURCE_COMPLETENESS_AUDIT_20260601.md)
 documents why the selected-works reader cannot be trusted as a source. It
@@ -66,7 +70,7 @@ The old Paper-I status says Paper II is next. That cursor predates the later
 Band II I–XLI cumulative and must not trigger a blind restart. Continue by
 repairing the exact R23 defects or by recovering the later source packet first.
 
-## R22 Tail And Cross-Author Material
+### R22 Tail And Cross-Author Material
 
 The [R22 status](../sources/dirichlet/Dirichlet_R22_XXXVII_XLI_20260604/README.md)
 adds items XXXVII–XLI and the Band I errata after the prior I–XXXVI cumulative.
@@ -77,7 +81,7 @@ list, and the errata, each with original-language and English TeX/PDF.
 The Dedekind-authored note is also cataloged on the [Dedekind map](dedekind-map.md).
 That is one shared work with two catalog routes, not duplicate content.
 
-## Partial Mirrors And Newline Normalization
+### Partial Mirrors And Newline Normalization
 
 The checked-in R22 and R23 roots are partial mirrors of their original package
 manifests:
@@ -95,7 +99,7 @@ This is not evidence of mathematical mutation, but it means the package
 manifests must not be presented as complete inventories of the GitHub folders.
 The GitHub-native tree hashes below bind the bytes actually tracked.
 
-## Registered Continuation Packet, Payload Absent
+### Registered Continuation Packet, Payload Absent
 
 The [v3 continuation registry](../manifests/source-intake/20260701_dirichlet_pro_continuation_packet_v3.md)
 and [machine record](../manifests/source-intake/20260701_dirichlet_pro_continuation_packet_v3.json)
@@ -111,7 +115,7 @@ historical locator, not current public custody proof. Recover and hash-replay
 the exact registered ZIPs before assuming their internal sources are available
 or beginning duplicate reconstruction.
 
-## Historical Notes With Missing Named Paths
+### Historical Notes With Missing Named Paths
 
 Three older notes remain useful provenance but point to paths no longer
 tracked: [Band II I–XII](../manifests/dirichlet_band_ii_status_20260602.md),
@@ -120,7 +124,7 @@ and [Dedekind/Dirichlet notices LII–LIX](../manifests/dedekind_dirichlet_prefa
 The current QA readers subsume the Band II ranges as reading surfaces, but not
 all old per-item source bytes. The LII–LIX artifacts require recovery.
 
-## Exact Content Inventory
+### Exact Content Inventory
 
 The historical 2026-08-05 GitHub-native selection, excluding the 2026-09-21 Paper IV addition, contains 81 files / 74,831,618 bytes.
 Canonical tree SHA-256:
@@ -131,7 +135,7 @@ five direct readers, and five historical/source-intake controls. See
 [`20260805_dir_map.json`](../manifests/github-custody/20260805_dir_map.json)
 for selection-level counts, hashes, and mirror diagnostics.
 
-## Continue Without Duplicating Work
+### Earlier reading notes
 
 1. Repair Band II XXV at full formula and line level using the retained witness.
 2. Produce a typed German source track for Band II XXVII; keep its facsimile and rejected draft as history.

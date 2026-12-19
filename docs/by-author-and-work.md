@@ -1,5 +1,11 @@
 # By Author And Work
 
+[Current editions by author](../README.md) · [Individual collections](../library/) · [Working texts](../working-texts/) · [Early drafts](../working-texts/early/)
+
+For the furthest surviving text, see [Noether by language](../working-texts/noether/), [Steinitz in three languages](../editions/steinitz/) and [Sylvester in Korean and Japanese](../working-texts/sylvester/). The [working collection](../working-texts/) includes Dedekind I through p. 100 and III, pp. 315–504, Dirichlet I, Papers II–IV, Eisenstein’s papers and letters, and texts of Lie and Engel.
+
+## Earlier holdings
+
 This is a curated index of the main public reading surfaces. It is not a replacement for the full [public file catalog](public-file-catalog.md); it is the shorter human map for deciding what to open first.
 
 To browse preserved GitHub trees directly, use the [source-shelf index](../sources/README.md). A shelf is custody, not automatically the current or highest-quality edition; follow its linked status map before continuing work.

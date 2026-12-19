@@ -1,5 +1,7 @@
 # Emmy Noether
 
+[Texts for comparison and exact coverage](../../working-texts/noether/)
+
 [Noether collections](https://github.com/KokunoYumeto/emmy-noether) · [Tiếng Việt, 436 pp.](https://github.com/KokunoYumeto/emmy-noether-vi/releases/download/noether-vi-2026-12-17/01-noether-vi-base.pdf) · [Vietnamese sources and both readers](https://github.com/KokunoYumeto/emmy-noether-vi/releases/tag/noether-vi-2026-12-17)
 
 ## Historical record
@@ -25,6 +27,16 @@ The producer-supplied receipt records current same-concept version 21792832 with
 Corrections, source comparisons, LaTeX fixes, and translation improvements can be suggested through GitHub issues or pull requests: <https://github.com/KokunoYumeto/modern-latex-manuscripts>.
 
 ## GitHub Source Checkpoints
+
+[Working LaTeX texts](../../working-texts/noether/) · [Published readers and source editions](../../editions/noether/)
+
+The working archive has separate copies of the emended English, French, Spanish, Russian, Ukrainian, Japanese, Simplified Chinese, Traditional Chinese and Cyrillic Interslavic texts. The alternatives in six of those folders differ. Their base texts and PDFs remain the published editions. The bibliography is included in the 257 Vietnamese units.
+
+- Compare Spanish and both Chinese texts at Paper 31 §§4–6, Japanese at Papers 40–41, Russian and Ukrainian at Papers 41–43. Check notes elsewhere against the German, including English Papers 2, 4, 5, 13 and 40 and French Papers 24, 30 and 31.
+- For Arabic and Persian, keep the 50 translated segments of Paper 9 and the separate drafts of Papers 1–8. The later excerpts are discontinuous.
+- For Indonesian and Turkish, keep Paper 36 alongside the separate units. Indonesian has the first seven units of Paper 19, Turkish the first eight, 11 and 15 and the opening two units of Paper 20.
+
+### Earlier source editions
 
 - [Current German authority v010](../../sources/noether/de-v010/README.md): the exact 2,153,554-byte TeX and 466-page PDF are fronted with all six candidate sources, all three build histories, ten pointer generations, 104 unit controls, every current ledger/receipt/schema, primary correction evidence, and retained failure/recovery history—201 exact control files and 37,023,697 bytes. It is the **current project German authority**, not a critical edition, human certification, or mathematical peer review.
 - [Current Simplified-Chinese cumulative R4](../../sources/noether/zh-r4/return.json): all 1,433 sealed files and 560,779,963 bytes are preserved byte-for-byte, including the editable reader, 424-page PDF, extracted text, fonts, build/validation controls, failed-probe history, and full supplied visual evidence. The [direct reader](../../reader-pdfs/noether/zh-r4.pdf) is an exact mirror. R4 adds the documented P10/P38 terminology repairs, complete Post44 recovery, and three primary-page-supported Post44 repairs. Two later distinct-calendar-day certification checks remain pending; the scope is PRC-oriented `zh-Hans-CN`, not `zh-Hans-SG`, generic Hant, or TW/HK/MO localization. The [R4 custody manifest](../../manifests/github-custody/20260807_zh_r4.json) and [1,434-row index](../../manifests/github-custody/20260807_zh_r4.csv) bind the complete GitHub projection.

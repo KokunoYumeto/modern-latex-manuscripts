@@ -1,12 +1,14 @@
 # Work Queue
 
+The [working texts](../working-texts/) give the extent of the surviving sources, including the German and English Dedekind items, Korean Sylvester through Paper 41, the Japanese alternative for that paper, German Lie–Engel drafts, Eisenstein’s articles and the [Noether translations](../working-texts/noether/). For a continuation, compare the last printed passage with these texts first. Coverage in the older descriptions below refers to the linked folders.
+
 The [adoption board](adopt.md) is the current operational queue. Its
 [complete index](adopt-index.md) lists every Board ID, author, work, language,
 coverage class, readiness state, owner, allowed workflow, and continuation
 cursor. This page is a short human entry point, not a second source of truth.
 
-At the current board generation there are 67 bounded rows: 6 current, 56 ready
-for adoption, and 5 future/source-discovery scopes. An unclaimed row is open for
+At the current board generation there are 67 bounded rows: 6 current, 58 ready
+for adoption, and 3 future/source-discovery scopes. An unclaimed row is open for
 independent adoption. A current row may still welcome declared parallel review.
 Neither state implies scholarly certification.
 
@@ -48,8 +50,8 @@ bounded starts include:
 |---|---|---|---|
 | `maxwell-treatise-v1` | Maxwell, *A Treatise on Electricity and Magnetism*, Vol. I | Supply printed pp. 80–110 between the two existing portions, then continue at p. 268. [Edition](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism). | [Adoption index](adopt-index.md) |
 | `gibbs-papers-v1-p3` | Gibbs, *Scientific Papers*, Vol. I, Paper 3 | Continue Paper III at printed p. 135. Check its overlap with p. 134. [Edition](https://github.com/KokunoYumeto/gibbs-scientific-papers). | [Adoption index](adopt-index.md) |
-| `dedekind-gmw-i` | Dedekind, *Gesammelte mathematische Werke*, Band I | Continue with item V at printed p.40. | [Dedekind map](dedekind-map.md) |
-| `dedekind-stetigkeit` | Dedekind, *Stetigkeit und irrationale Zahlen* | Continue section 5 after printed p.328. | [Dedekind map](dedekind-map.md) |
+| `dedekind-gmw-i` | Dedekind, *Gesammelte mathematische Werke*, Band I | Check the end of item X at p. 100. Continue at p. 101 with the German and English texts. [Sources](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/working-texts/dedekind.zip). | [Dedekind map](dedekind-map.md) |
+| `dedekind-stetigkeit` | Dedekind, *Stetigkeit und irrationale Zahlen* | Compare §§5–7 in the German and English texts through p. 334, especially the proper names. [Sources](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/working-texts/dedekind.zip). | [Dedekind map](dedekind-map.md) |
 | `dirichlet-werke-ii-xxv` | Dirichlet, *Werke* II, item XXV | Repair printed pp.263–302 at full formula and line level. | [Dirichlet map](dirichlet-map.md) |
 | `dirichlet-werke-ii-xxvii` | Dirichlet, *Werke* II, item XXVII | Produce a typed German source track for printed pp.309–356. | [Dirichlet map](dirichlet-map.md) |
 | `riemann-werke-sync` | Riemann, broader *Werke* draft | Recover or produce an exact post-trim source/control package for the 511-page reader. | [Riemann map](riemann-map.md) |

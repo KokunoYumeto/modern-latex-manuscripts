@@ -25,6 +25,8 @@ Eighteen works published between 1894 and 1928, with the AI-transcribed German t
 
 ## Reading the editions
 
+[Earlier working sources for the 1910 field theory](../../working-texts/steinitz/fields.zip) include German text through §24 and German and English section files. In the German text, compare §§13–14 and 17–19 with the print before using them to replace the embedded pages. The English section files have gaps there.
+
 In *Algebraische Theorie der Körper* the text runs through §24 in each language. The German and English files include the typeset §§1–22 as PDFs and set §§23–24 from editable LaTeX. The Chinese source uses LaTeX throughout. Figures in the four illustrated works are cropped from the printed editions.
 
 Two passages call for particular care. In the 1897 paper, p. 294, the print distinguishes Greek ν and Fraktur 𝔟 where the readers have v and b. In *Stetigkeit und Differentialquotient*, pp. 62–63, compare the wording, the product in (5), the left side of (9) and the repeated number (14) with the print.

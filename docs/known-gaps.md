@@ -1,5 +1,7 @@
 # Known Gaps
 
+The [working texts](../working-texts/) give the extent of the surviving sources, including the German and English Dedekind items, Korean Sylvester through Paper 41, the Japanese alternative for that paper, German Lie–Engel drafts, Eisenstein’s articles and the [Noether translations](../working-texts/noether/). For a continuation, compare the last printed passage with these texts first. Coverage in the older descriptions below refers to the linked folders.
+
 This page records the main incompleteness that a reader or contributor should know about before treating the archive as finished. The records are useful now, but they are working editions and translation drafts.
 
 ## Global

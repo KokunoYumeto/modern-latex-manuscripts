@@ -1,5 +1,7 @@
 # Ernst Steinitz
 
+[Field theory in editable sections and an earlier German draft](../../working-texts/steinitz/fields.zip)
+
 [Eighteen works in German, English and Simplified Chinese](../../editions/steinitz/). The record below describes an earlier selection.
 
 Zenodo record: 20822189; concept DOI: 10.5281/zenodo.20616988

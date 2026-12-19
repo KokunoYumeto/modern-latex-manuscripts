@@ -1,5 +1,11 @@
 # Browse Index
 
+[Current editions by author](../README.md) · [Individual collections](../library/) · [Working texts](../working-texts/) · [Early drafts](../working-texts/early/)
+
+For the furthest surviving text, see [Noether by language](../working-texts/noether/), [Steinitz in three languages](../editions/steinitz/) and [Sylvester in Korean and Japanese](../working-texts/sylvester/). The [working collection](../working-texts/) includes Dedekind I through p. 100 and III, pp. 315–504, Dirichlet I, Papers II–IV, Eisenstein’s papers and letters, and texts of Lie and Engel.
+
+## Earlier holdings
+
 This page is the human entry point for the archive. Use it when you want to find the right record before opening the full file catalog.
 
 ## Fast Paths

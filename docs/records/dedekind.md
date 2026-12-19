@@ -1,5 +1,7 @@
 # Richard Dedekind
 
+[German and English LaTeX for Volume I, items I–X, and Volume III, items L–LXVII](../../working-texts/dedekind.zip)
+
 Zenodo record: 20586067; concept DOI: 10.5281/zenodo.20520669
 
 Public title: Richard Dedekind: Source-Witnessed Working Drafts and English Translations

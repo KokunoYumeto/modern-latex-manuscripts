@@ -1,5 +1,11 @@
 # GitHub Coverage Maps
 
+[Current editions by author](../README.md) · [Individual collections](../library/) · [Working texts](../working-texts/) · [Early drafts](../working-texts/early/)
+
+For the furthest surviving text, see [Noether by language](../working-texts/noether/), [Steinitz in three languages](../editions/steinitz/) and [Sylvester in Korean and Japanese](../working-texts/sylvester/). The [working collection](../working-texts/) includes Dedekind I through p. 100 and III, pp. 315–504, Dirichlet I, Papers II–IV, Eisenstein’s papers and letters, and texts of Lie and Engel.
+
+## Earlier holdings
+
 Use this page before starting or restarting a translation. It routes to the
 seventeen in-scope author, work, series, and mixed-shelf maps. A missing
 cumulative reader, an unchecked label, or an old directory name does not prove

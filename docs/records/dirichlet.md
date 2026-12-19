@@ -1,5 +1,7 @@
 # P. G. Lejeune Dirichlet
 
+[Original languages and English for Volume I, Papers II–IV](../../working-texts/dirichlet.zip)
+
 Zenodo record: 22873449; stable concept DOI.
 
 Public title: P. G. Lejeune Dirichlet: Werke Band II Source-Witnessed Working Drafts and English Translations

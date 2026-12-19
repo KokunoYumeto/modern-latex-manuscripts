@@ -1,5 +1,7 @@
 # Ernst Steinitz · Editions and earlier readers
 
+The [working texts of the 1910 field theory](../working-texts/steinitz/fields.zip) contain a separate German draft through §24. Check its readings of §§13–14 and 17–19 against the print. The corresponding gaps in the English section files remain open.
+
 [Eighteen works in German, English and Simplified Chinese](../editions/steinitz/), including the two parts of *Rechteckige Systeme* and the 1910 *Algebraische Theorie der Körper*. The table below describes the earlier German and English readers. The two early *Rechteckige Systeme* readers condense the text.
 
 ## German and English readers of June and July 2026

@@ -1,5 +1,7 @@
 # James Joseph Sylvester
 
+[Korean Papers 1–41 and Japanese Paper 41](../../working-texts/sylvester/) · [Volume I reader to p. 493](../../reader-pdfs/sylvester/)
+
 Zenodo record: 20649689; concept DOI: 10.5281/zenodo.20520692
 
 Public title: James Joseph Sylvester: Collected Mathematical Papers, Source-Witnessed Modern LaTeX Working Drafts
