@@ -1,6 +1,6 @@
 # P. G. Lejeune Dirichlet
 
-[Volume I, Papers I–IV in the original languages and English, with terms and symbols for III and IV](../../working-texts/dirichlet.zip)
+[Volume I working texts](../../working-texts/dirichlet.zip) include the preliminary matter, Papers I–XXXVI in the original languages, English drafts for I–IV and terminology for III and IV. Leopold Kronecker edited the 1889 volume and wrote the preface. The [Toronto copy](https://archive.org/details/werkehrsgaufvera01lejeuoft) supplies the page texts for V–XXXVI. The transcriptions and English translations are AI-produced.
 
 Zenodo record: 22873449; stable concept DOI.
 

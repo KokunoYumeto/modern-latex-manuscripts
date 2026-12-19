@@ -10,10 +10,16 @@ Leopold Kronecker’s preface distinguishes the two French versions of the memoi
 
 | Paper | Original and translation | Printed pages |
 |---|---|---|
+| Front matter | Portrait lettering, general and volume titles, Kronecker’s preface, contents and first division heading. The portrait is visible in the scan. | Toronto leaves 8, 10–11 and 13–19 |
 | I | French and English in the 01 directory. The [Zürich copy](https://doi.org/10.3931/e-rara-17606) and [Toronto copy](https://archive.org/details/werkehrsgaufvera01lejeuoft) supply the French readings. | 1–20, with a blank verso at 2 |
-| II | French and English in 02_crelle. | Text on 23–46, after the title at 21 and blank verso at 22 |
+| II | French and English in 02_crelle. The title and blank verso are in Toronto, L0041–0042. | 21–46, text from 23 |
 | III | Latin and English in 03_forms. | 47–62 |
-| IV | French and English in the [page files](../sources/dirichlet/Band_I_Paper_IV_20260921/edition/editions/). The 04a and 04b texts offer a second reading of the opening. | 65–98, with the opening leaves at 63–64 separate. The second reading stops at 80. |
+| IV | The 04 directory contains the French and English [page files](../sources/dirichlet/Band_I_Paper_IV_20260921/edition/editions/). The title and blank verso are in Toronto, L0083–0084. | 63–98, text from 65. The alternative 04a and 04b texts stop at 80. |
+| V–XXXVI | French and German in the Toronto directory. Its index gives the subject, language and opening file of each paper. | 99–644, with 513 text pages and 33 blanks |
+
+**Finding a page.** In the [Volume I archive](../working-texts/dirichlet.zip), the Toronto files use the scan number. Add 20 to a printed page number. For example, p. 428 is L0448.tex. Blank pages in V–XXXVI, including p. 624, are listed in the index.
+
+**Reading the text.** The original-language files in Toronto are provisional AI transcriptions. A dagger marks three specific doubts visible in the Toronto and Michigan copies of the 1889 edition. The portrait date could be 1853 or 1855. On p. 112 the letter after α in the exponential is unclear. On p. 366 the exponent of 2 in (6) resembles u, while the next line defines μ. Other passages still need comparison with the printing. The English drafts in this archive cover I–IV.
 
 The two vocabulary tables cover terms and mathematical symbols in III and the opening of IV. Their page ranges distinguish local uses of the same symbol. The mixed [early anthology](../working-texts/early/dirichlet.zip) contains a group labelled I, pp. 201–250 whose headings disagree with the volume contents. Its label cannot establish coverage of those pages.
 
