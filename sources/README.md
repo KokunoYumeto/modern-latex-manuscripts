@@ -1,5 +1,7 @@
 # GitHub Source Shelves
 
+The [trilingual Steinitz edition](../editions/steinitz/) includes the LaTeX files with each work. This directory also preserves the earlier sources.
+
 This is the shortest route from the repository front page to the source trees
 that this GitHub-maintenance task is allowed to catalog. It lists preserved
 working editions, translation drafts, evidence, and historical generations;

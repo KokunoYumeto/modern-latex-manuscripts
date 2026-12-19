@@ -12,23 +12,24 @@ Some editions are in a readable state, but even the readable ones very likely co
 
 ### Emmy Noether, mathematical works
 
-Papers 1–43, the 1929/30 lectures written up by M. Deuring, and the Kapferer–Noether work. The German text is checked page by page against the printed originals; every edition comes in two readings, the text as printed and the text with the printed misprints corrected. Overview of all languages: [kokunoyumeto.github.io/emmy-noether](https://kokunoyumeto.github.io/emmy-noether/).
+Papers 1–43, the 1929/30 lectures written up by M. Deuring, and the Kapferer–Noether work. The German text is checked page by page against the printed originals; the full editions present two readings, the text as printed and the text with the printed misprints corrected. Overview of all languages: [kokunoyumeto.github.io/emmy-noether](https://kokunoyumeto.github.io/emmy-noether/).
 
 | Language | Edition |
 |---|---|
 | German | [this repository, release noether-de-2026-10-26](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/tag/noether-de-2026-10-26) |
 | English | [emmy-noether-en](https://github.com/KokunoYumeto/emmy-noether-en) |
 | French | [emmy-noether-fr](https://github.com/KokunoYumeto/emmy-noether-fr) |
-| Spanish | [this repository, release noether-es-2026-10-27-r2](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/tag/noether-es-2026-10-27-r2) |
+| Spanish | [this repository, release noether-es-2026-11-15-r2](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/tag/noether-es-2026-11-15-r2) |
 | Russian | [emmy-noether-ru](https://github.com/KokunoYumeto/emmy-noether-ru) |
 | Ukrainian | [emmy-noether-uk](https://github.com/KokunoYumeto/emmy-noether-uk) |
 | Interslavic (Latin and Cyrillic script) | [emmy-noether-isv](https://github.com/KokunoYumeto/emmy-noether-isv) (with a [dictionary of its mathematical terms](https://kokunoyumeto.github.io/emmy-noether-isv/04_NOETHER_INTERSLAVIC_DICTIONARY.pdf)) |
 | Japanese | [emmy-noether-ja](https://github.com/KokunoYumeto/emmy-noether-ja) |
 | Korean | [emmy-noether-ko](https://github.com/KokunoYumeto/emmy-noether-ko) |
 | Chinese (simplified) | [emmy-noether-zh-hans](https://github.com/KokunoYumeto/emmy-noether-zh-hans) |
-| Chinese (traditional characters) | [this repository, release noether-zh-Hant-2026-10-27-r2](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/tag/noether-zh-Hant-2026-10-27-r2) |
+| Chinese (traditional characters) | [this repository, release noether-zh-Hant-2026-11-15-r2](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/tag/noether-zh-Hant-2026-11-15-r2) |
+| Vietnamese | [emmy-noether-vi](https://github.com/KokunoYumeto/emmy-noether-vi) |
 
-Partial translations: [Arabic](editions/noether/2026-10-24/ar/README.md), [Persian](editions/noether/2026-10-24/fa/README.md), [Indonesian](editions/noether/2026-10-24/id/README.md), [Turkish](editions/noether/2026-10-24/tr/README.md), [Vietnamese](editions/noether/2026-10-24/vi/README.md).
+Partial translations include [Arabic](editions/noether/2026-10-24/ar/README.md), [Persian](editions/noether/2026-10-24/fa/README.md), [Indonesian](editions/noether/2026-10-24/id/README.md), [Turkish](editions/noether/2026-10-24/tr/README.md).
 
 ### Alexander Grothendieck and the French school: EGA, FGA, SGA, *Pursuing Stacks*, the manuscripts
 
@@ -54,6 +55,10 @@ Papers of the French school, each in its own repository:
 
 The earlier versions of the Tôhoku paper, Verdier's thesis, FAC and GAGA remain in this repository: [sources/tohoku](sources/tohoku/), [sources/verdier](sources/verdier/), [sources/fac](sources/fac/), [sources/serre](sources/serre/).
 
+### Federigo Enriques, *Le superficie algebriche* (1949)
+
+[Italian and English, as printed and corrected](https://github.com/KokunoYumeto/enriques-superficie-algebriche). The scan lacks printed pages 284–285.
+
 ### Évariste Galois, *Œuvres mathématiques* (1897)
 
 - French: [transcription of the 1897 edition](https://github.com/KokunoYumeto/evariste-galois-fr/blob/main/source/diplomatic/GAL1897_1897_SOURCE_FAITHFUL_CANDIDATE_P13R_AUDIT_BUILD.pdf) · [the same followed by GPT critical notes](https://github.com/KokunoYumeto/evariste-galois-fr/blob/main/reader/00_GALOIS_1897_FR_CURRENT_LINKED_READER.pdf) · repository [evariste-galois-fr](https://github.com/KokunoYumeto/evariste-galois-fr)
@@ -61,23 +66,11 @@ The earlier versions of the Tôhoku paper, Verdier's thesis, FAC and GAGA remain
 
 ### Carl Friedrich Gauss, collected works
 
-The original-language *Werke*, Volumes I–VIII (Volume V in selected works, Volume VII to Article 130), are available in the [Gauss collected works repository](https://github.com/KokunoYumeto/gauss-collected-works). Its English and modern German translations cover complete Volumes I, VIII and IX and works from Volumes II–VI.
+The [collected works](https://github.com/KokunoYumeto/gauss-collected-works) include sources for all fourteen books of the *Werke*. The volume list gives the extent of each PDF and identifies texts by other authors. [Read online](https://kokunoyumeto.github.io/gauss-collected-works/) · [LaTeX sources](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/translations)
 
-On [Hexagon](https://hexagonmath.org), one deposit per volume, each the original text with its English and modern German translations in one PDF:
+For the translations, start with the [English collection](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-english-german-2026-11-11g/Gauss_Collected_English.pdf) or the [German collection](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-english-german-2026-11-11g/Gauss_Werke_Deutsch.pdf). The [individual volumes](https://github.com/KokunoYumeto/gauss-collected-works/releases/tag/gauss-translations-2026-12-15) include the full translations of Volume V and the readers for X.1 to XII. The German essay volumes X.2 and XI.2 have English translations.
 
-| Volume | Deposit |
-|---|---|
-| I (1863): *Disquisitiones Arithmeticae* | [hexagon:2612.00714](https://hexagonmath.org/2612.00714) |
-| II (1876): higher arithmetic | [hexagon:2612.00729](https://hexagonmath.org/2612.00729) |
-| IV (1873): probability and geometry | [hexagon:2612.00742](https://hexagonmath.org/2612.00742) |
-| VIII (1900): supplements to Volumes I–IV | [hexagon:2612.00743](https://hexagonmath.org/2612.00743) |
-| IX (1903): geodesy, continuation of Volume IV | [hexagon:2612.00744](https://hexagonmath.org/2612.00744) |
-
-Read the [English collection, 4997 pages](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/gauss-english-german-2026-11-11g/Gauss_Collected_English.pdf) or [German collection, 5144 pages](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/gauss-english-german-2026-11-11g/Gauss_Werke_Deutsch.pdf). The [editable sources](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/gauss-english-german-2026-11-11g/Gauss_English_German_Collected_LaTeX.zip) and [translation scope and scholarly credits](docs/gauss-english-german.md) accompany these readers.
-
-Volume VIII (1900) · English [432 pages](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/gauss-english-german-2026-11-11g/Gauss_Werke_VIII_English.pdf) · Modern German [443 pages](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/gauss-english-german-2026-11-11g/Gauss_Werke_VIII_Deutsch.pdf)
-
-Volume IX (1903) · English [548 pages](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/gauss-english-german-2026-11-11g/Gauss_Werke_IX_English.pdf) · Modern German [549 pages](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/gauss-english-german-2026-11-11g/Gauss_Werke_IX_Deutsch.pdf) · [Volume IX editable sources](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/gauss-english-german-2026-11-11g/sources/gauss/english-german-2026-10-22/volume_IX/) · [English LaTeX](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/gauss-english-german-2026-11-11g/sources/gauss/english-german-2026-10-22/volume_IX/english/) · [Modern German LaTeX](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/gauss-english-german-2026-11-11g/sources/gauss/english-german-2026-10-22/volume_IX/german/)
+The [separate editions on Hexagon](https://github.com/KokunoYumeto/gauss-collected-works#on-hexagon) omit some later contributions. The [translation guide](docs/gauss-english-german.md) documents the earlier selection.
 
 **Volume IX — Geodesy. Continuation of Volume IV (1903).** The English and modern German readers contain the entire historical volume, pp. 1–528, with its preliminaries, Hanover foldout map, final blank leaf, and publisher’s advertisement. It covers the Göttingen–Altona latitude determination, the geodesic line and conformal mapping, network adjustment, the Oldenburg and Hanover surveys, height measurement, the heliotrope, and observation errors. L. Krüger prepared the 1903 volume with A. Börsch’s assistance, M. Brendel directed the general editorial work, and F. Klein signed the closing remarks. H. C. Schumacher’s introduction, Hartmann’s credit in the station observations, and the quotation from Goldschmidt retain their attribution. Lieutenant J. Gauss devised the Hanover map. Both editions were AI-translated and typeset by OpenAI GPT-6.1 Sol (Ultra), with editable LaTeX text, formulas, tables, and diagrams. [1903 edition at the Göttinger Digitalisierungszentrum](https://gdz.sub.uni-goettingen.de/id/PPN23601515X) · [Hanover foldout at SUB Göttingen](https://webdoc.sub.gwdg.de/ebook/e/2005/gausscd/html/kapitel_landv_karte.htm)
 
@@ -93,7 +86,7 @@ The German text and an English translation of all three volumes, with the printe
 
 ### al-Khwārizmī
 
-The algebra (Cairo 1939), the geography (Mžik 1926) and the Latin arithmetic, each in its own language with notes on the errors of the printed editions: [al-khwarizmi-public](https://github.com/KokunoYumeto/al-khwarizmi-public).
+For the algebra, geography, Latin arithmetic, astronomical tables and Jewish calendar, see [al-khwarizmi-public](https://github.com/KokunoYumeto/al-khwarizmi-public).
 
 ### Chinese mathematical classics
 
@@ -101,7 +94,7 @@ The *Nine Chapters* with Liu Hui's commentary, the *Ceyuan haijing*, the *Shushu
 
 ### Yoshio Mikami, *The Development of Mathematics in China and Japan* (1913)
 
-The complete text with the figures: [mikami-development-of-mathematics-in-china-and-japan](https://github.com/KokunoYumeto/mikami-development-of-mathematics-in-china-and-japan).
+The English text and Japanese translation with figures are in [mikami-development-of-mathematics-in-china-and-japan](https://github.com/KokunoYumeto/mikami-development-of-mathematics-in-china-and-japan).
 
 ### al-Battānī, the *Zīj* (Nallino, 1899–1907)
 
@@ -109,16 +102,9 @@ The Arabic text and tables, Nallino's Latin translation and apparatus, and an En
 
 ### Ernst Steinitz
 
-German text and English translation of nine of his papers: [reader-pdfs/steinitz](reader-pdfs/steinitz/).
+[Eighteen works in German, English and Simplified Chinese](editions/steinitz/) · [Earlier German and English readers](reader-pdfs/steinitz/)
 
-- *Ueber die Construction der Configurationen n₃* (dissertation, Breslau 1894)
-- *Ueber die Unmöglichkeit, gewisse Configurationen n₃ in einem Zuge zu durchlaufen* (Monatshefte für Mathematik 8, 1897)
-- *Zur Theorie der Moduln* (Mathematische Annalen 52, 1899)
-- *Stetigkeit und Differentialquotient* (Mathematische Annalen 52, 1899)
-- *Zur Theorie der Abelschen Gruppen* (Jahresbericht der DMV 9, 1901)
-- *Über ein merkwürdiges Polyeder von einseitiger Gesamtfläche* (Journal für die reine und angewandte Mathematik 130, 1905)
-- *Algebraische Theorie der Körper* (Journal für die reine und angewandte Mathematik 137, 1910), §§1–24
-- *Rechteckige Systeme und Moduln in algebraischen Zahlkörpern* I and II (Mathematische Annalen 71 and 72, 1912)
+The collection spans the 1894 dissertation, the 1910 field theory, the three papers on conditionally convergent series and the two papers of 1927–28 on isoperimetric problems. For *Algebraische Theorie der Körper* see [German](editions/steinitz/10_1910_koerper/de/08_Ernst_Steinitz_1910_Algebraische_Theorie_der_Koerper_German.pdf) · [English](editions/steinitz/10_1910_koerper/en/08_Ernst_Steinitz_1910_Algebraic_Theory_of_Fields_English.pdf) · [Simplified Chinese](editions/steinitz/10_1910_koerper/zh_hans/08_Ernst_Steinitz_1910_Algebraic_Theory_of_Fields_Simplified_Chinese.pdf). The German and English LaTeX files use a typeset PDF for §§1–22.
 
 ### J. J. Sylvester, *Collected Mathematical Papers*, Volume I
 
@@ -142,7 +128,7 @@ Printed pages 1–134: [gibbs-scientific-papers](https://github.com/KokunoYumeto
 
 ### Paul Gordan
 
-*De linea geodetica*, the *Thetafunctionen* paper, the *Theorie der Abelschen Functionen* (with A. Clebsch) and the *Formensystem* in the original language and English, and the German text of the *Vorlesungen über Invariantentheorie*: [paul-gordan](https://github.com/KokunoYumeto/paul-gordan).
+*De linea geodetica*, the *Thetafunctionen* paper, the *Theorie der Abelschen Functionen* (with A. Clebsch) and the *Formensystem* in the original language and English, and both volumes of the *Vorlesungen über Invariantentheorie* in German and English: [paul-gordan](https://github.com/KokunoYumeto/paul-gordan).
 
 ### Adolf Kneser, *Lehrbuch der Variationsrechnung* (1900)
 

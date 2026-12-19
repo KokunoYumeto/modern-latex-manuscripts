@@ -1,5 +1,7 @@
 # Ernst Steinitz
 
+[Eighteen works in German, English and Simplified Chinese](../../editions/steinitz/). The record below describes an earlier selection.
+
 Zenodo record: 20822189; concept DOI: 10.5281/zenodo.20616988
 
 Public title: Ernst Steinitz: Modern LaTeX Source Transcriptions and English Translation Working Packets

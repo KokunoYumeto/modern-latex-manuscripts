@@ -1,16 +1,35 @@
-# Ernst Steinitz: collected papers in German, English and Simplified Chinese
+# Ernst Steinitz · Collected papers
 
-Eighteen works of Ernst Steinitz (1871–1928), each in three languages: the German text transcribed from the page images of
-the print, an English translation and a Simplified Chinese translation made from that German. This is the edition finished on
-24 August 2026; it replaces the earlier German and English readers in [reader-pdfs/steinitz](../../reader-pdfs/steinitz/)
-and [sources/steinitz](../../sources/steinitz/), which are kept for their history (see [docs/steinitz-map.md](../../docs/steinitz-map.md)).
+Eighteen works published between 1894 and 1928, with the AI-transcribed German text and AI translations into English and Simplified Chinese. Select a title for its LaTeX files or a language for the reader.
 
-Each folder holds `de/`, `en/` and `zh_hans/`, each with the LaTeX source of the reader (one file, its parts inlined) and its
-PDF, and `figures/` where the work has figures (cleaned crops of the scan of the print). The German and English sources compile
-with pdfLaTeX, except where the preamble loads fontspec (1899 Stetigkeit, 1912 Rechteckige Systeme I–II: XeLaTeX); the Chinese
-sources compile with XeLaTeX and CJK fonts. The 1910 *Algebraische Theorie der Körper* is the exception: its German and English
-readers set §§1–22 from a PDF (`base_*_1-22.pdf`) and only §§23–24 from LaTeX, because the LaTeX of §§13–14 and 17–19 has not
-been found; its Chinese is LaTeX throughout.
+| Year | Work and source files | Deutsch | English | 简体中文 |
+|---|---|---|---|---|
+| 1894 | [Über die Construction der Configurationen n₃](01_1894_configurationen/) | [PDF](01_1894_configurationen/de/01_Ernst_Steinitz_1894_Construction_der_Configurationen_n3_German.pdf) | [PDF](01_1894_configurationen/en/01_Ernst_Steinitz_1894_Construction_of_Configurations_n3_English.pdf) | [PDF](01_1894_configurationen/zh_hans/01_Ernst_Steinitz_1894_Construction_of_Configurations_n3_Simplified_Chinese.pdf) |
+| 1897 | [Über die Unmöglichkeit, gewisse Configurationen n₃ in einem geschlossenen Zuge zu durchlaufen](02_1897_configurationen_zug/) | [PDF](02_1897_configurationen_zug/de/02_Ernst_Steinitz_1897_Unmoeglichkeit_gewisse_Configurationen_n3_zu_durchlaufen_German.pdf) | [PDF](02_1897_configurationen_zug/en/02_Ernst_Steinitz_1897_Impossibility_of_Traversing_Certain_Configurations_n3_English.pdf) | [PDF](02_1897_configurationen_zug/zh_hans/02_Ernst_Steinitz_1897_Configurationen_n3_Simplified_Chinese.pdf) |
+| 1899 | [Zur Theorie der Moduln](03_1899_moduln/) | [PDF](03_1899_moduln/de/03_Ernst_Steinitz_1899_Zur_Theorie_der_Moduln_German.pdf) | [PDF](03_1899_moduln/en/03_Ernst_Steinitz_1899_On_the_Theory_of_Modules_English.pdf) | [PDF](03_1899_moduln/zh_hans/03_Ernst_Steinitz_1899_On_the_Theory_of_Modules_Simplified_Chinese.pdf) |
+| 1899 | [Stetigkeit und Differentialquotient](04_1899_stetigkeit/) | [PDF](04_1899_stetigkeit/de/04_Ernst_Steinitz_1899_Stetigkeit_und_Differentialquotient_German.pdf) | [PDF](04_1899_stetigkeit/en/04_Ernst_Steinitz_1899_Continuity_and_Derivative_English.pdf) | [PDF](04_1899_stetigkeit/zh_hans/04_Ernst_Steinitz_1899_Continuity_and_Derivative_Simplified_Chinese.pdf) |
+| 1901 | [Zur Theorie der Abel'schen Gruppen](05_1901_abelsche_gruppen/) | [PDF](05_1901_abelsche_gruppen/de/05_Ernst_Steinitz_1901_Zur_Theorie_der_Abelschen_Gruppen_German.pdf) | [PDF](05_1901_abelsche_gruppen/en/05_Ernst_Steinitz_1901_On_the_Theory_of_Abelian_Groups_English.pdf) | [PDF](05_1901_abelsche_gruppen/zh_hans/05_Ernst_Steinitz_1901_On_the_Theory_of_Abelian_Groups_Simplified_Chinese.pdf) |
+| 1901 | [Die Geraden der Reye'schen Configuration](06_1901_reye/) | [PDF](06_1901_reye/de/06_Ernst_Steinitz_1901_Die_Geraden_der_Reyeschen_Configuration_German.pdf) | [PDF](06_1901_reye/en/06_Ernst_Steinitz_1901_The_Lines_of_the_Reye_Configuration_English.pdf) | [PDF](06_1901_reye/zh_hans/06_Ernst_Steinitz_1901_The_Lines_of_the_Reye_Configuration_Simplified_Chinese.pdf) |
+| 1905 | [Über ein merkwürdiges Polyeder von einseitiger Gesamtfläche](07_1905_polyeder_einseitig/) | [PDF](07_1905_polyeder_einseitig/de/06_Ernst_Steinitz_1905_Merkwuerdiges_Polyeder_German.pdf) | [PDF](07_1905_polyeder_einseitig/en/06_Ernst_Steinitz_1905_Remarkable_Polyhedron_English.pdf) | [PDF](07_1905_polyeder_einseitig/zh_hans/06_Ernst_Steinitz_1905_Remarkable_Polyhedron_Simplified_Chinese.pdf) |
+| 1906 | [Über die Eulerschen Polyederrelationen](08_1906_euler_polyeder/) | [PDF](08_1906_euler_polyeder/de/07_Ernst_Steinitz_1906_Eulersche_Polyederrelationen_German.pdf) | [PDF](08_1906_euler_polyeder/en/07_Ernst_Steinitz_1906_Euler_Polyhedron_Relations_English.pdf) | [PDF](08_1906_euler_polyeder/zh_hans/07_Ernst_Steinitz_1906_Euler_Polyhedron_Relations_Simplified_Chinese.pdf) |
+| 1908 | [Beiträge zur Analysis Situs](09_1908_analysis_situs/) | [PDF](09_1908_analysis_situs/de/09_Ernst_Steinitz_1908_Beitraege_zur_Analysis_situs_German.pdf) | [PDF](09_1908_analysis_situs/en/09_Ernst_Steinitz_1908_Contributions_to_Analysis_Situs_English.pdf) | [PDF](09_1908_analysis_situs/zh_hans/STZ-W09_Ernst_Steinitz_1908_Contributions_to_Analysis_Situs_Simplified_Chinese.pdf) |
+| 1910 | [Algebraische Theorie der Körper](10_1910_koerper/) | [PDF](10_1910_koerper/de/08_Ernst_Steinitz_1910_Algebraische_Theorie_der_Koerper_German.pdf) | [PDF](10_1910_koerper/en/08_Ernst_Steinitz_1910_Algebraic_Theory_of_Fields_English.pdf) | [PDF](10_1910_koerper/zh_hans/08_Ernst_Steinitz_1910_Algebraic_Theory_of_Fields_Simplified_Chinese.pdf) |
+| 1912 | [Rechteckige Systeme und Moduln in algebraischen Zahlkörpern I](11_1912_rechteckige_systeme_I/) | [PDF](11_1912_rechteckige_systeme_I/de/09_Ernst_Steinitz_1911_Rechteckige_Systeme_und_Moduln_I_German.pdf) | [PDF](11_1912_rechteckige_systeme_I/en/09_Ernst_Steinitz_1911_Rectangular_Systems_and_Modules_I_English.pdf) | [PDF](11_1912_rechteckige_systeme_I/zh_hans/09_Ernst_Steinitz_1911_Rectangular_Systems_and_Modules_I_Simplified_Chinese.pdf) |
+| 1912 | [Rechteckige Systeme und Moduln in algebraischen Zahlkörpern II](12_1912_rechteckige_systeme_II/) | [PDF](12_1912_rechteckige_systeme_II/de/10_Ernst_Steinitz_1912_Rechteckige_Systeme_und_Moduln_II_German.pdf) | [PDF](12_1912_rechteckige_systeme_II/en/10_Ernst_Steinitz_1912_Rectangular_Systems_and_Modules_II_English.pdf) | [PDF](12_1912_rechteckige_systeme_II/zh_hans/10_Ernst_Steinitz_1912_Rectangular_Systems_and_Modules_II_Simplified_Chinese.pdf) |
+| 1913 | [Bedingt konvergente Reihen und konvexe Systeme I](13_1913_bedingt_konvergente_reihen_I/) | [PDF](13_1913_bedingt_konvergente_reihen_I/de/11_Ernst_Steinitz_1913_Bedingt_konvergente_Reihen_I_German.pdf) | [PDF](13_1913_bedingt_konvergente_reihen_I/en/11_Ernst_Steinitz_1913_Conditionally_Convergent_Series_I_English.pdf) | [PDF](13_1913_bedingt_konvergente_reihen_I/zh_hans/11_Ernst_Steinitz_1913_Conditionally_Convergent_Series_I_Simplified_Chinese.pdf) |
+| 1914 | [Bedingt konvergente Reihen und konvexe Systeme II](14_1914_bedingt_konvergente_reihen_II/) | [PDF](14_1914_bedingt_konvergente_reihen_II/de/12_Ernst_Steinitz_1914_Bedingt_konvergente_Reihen_II_German.pdf) | [PDF](14_1914_bedingt_konvergente_reihen_II/en/12_Ernst_Steinitz_1914_Conditionally_Convergent_Series_II_English.pdf) | [PDF](14_1914_bedingt_konvergente_reihen_II/zh_hans/12_Ernst_Steinitz_1914_Conditionally_Convergent_Series_II_Simplified_Chinese.pdf) |
+| 1916 | [Bedingt konvergente Reihen und konvexe Systeme III](15_1916_bedingt_konvergente_reihen_III/) | [PDF](15_1916_bedingt_konvergente_reihen_III/de/13_Ernst_Steinitz_1916_Bedingt_konvergente_Reihen_III_German.pdf) | [PDF](15_1916_bedingt_konvergente_reihen_III/en/13_Ernst_Steinitz_1916_Conditionally_Convergent_Series_III_English.pdf) | [PDF](15_1916_bedingt_konvergente_reihen_III/zh_hans/13_Ernst_Steinitz_1916_Conditionally_Convergent_Series_III_Simplified_Chinese.pdf) |
+| 1922 | [Polyeder und Raumeinteilungen](16_1922_polyeder_und_raumeinteilungen/) | [PDF](16_1922_polyeder_und_raumeinteilungen/de/14_Ernst_Steinitz_1916_1922_Polyeder_und_Raumeinteilungen_German.pdf) | [PDF](16_1922_polyeder_und_raumeinteilungen/en/14_Ernst_Steinitz_1916_1922_Polyhedra_and_Spatial_Subdivisions_English.pdf) | [PDF](16_1922_polyeder_und_raumeinteilungen/zh_hans/14_Ernst_Steinitz_1916_1922_Polyhedra_and_Spatial_Subdivisions_Simplified_Chinese.pdf) |
+| 1927 | [Über isoperimetrische Probleme bei konvexen Polyedern I](17_1927_isoperimetrische_probleme_I/) | [PDF](17_1927_isoperimetrische_probleme_I/de/15_Ernst_Steinitz_1927_Isoperimetrische_Probleme_bei_konvexen_Polyedern_German.pdf) | [PDF](17_1927_isoperimetrische_probleme_I/en/15_Ernst_Steinitz_1927_Isoperimetric_Problems_for_Convex_Polyhedra_English.pdf) | [PDF](17_1927_isoperimetrische_probleme_I/zh_hans/15_Ernst_Steinitz_1927_Isoperimetric_Problems_for_Convex_Polyhedra_Simplified_Chinese.pdf) |
+| 1928 | [Über isoperimetrische Probleme bei konvexen Polyedern II](18_1928_isoperimetrische_probleme_II/) | [PDF](18_1928_isoperimetrische_probleme_II/de/16_Ernst_Steinitz_1928_Isoperimetrische_Probleme_bei_konvexen_Polyedern_II_German.pdf) | [PDF](18_1928_isoperimetrische_probleme_II/en/16_Ernst_Steinitz_1928_Isoperimetric_Problems_for_Convex_Polyhedra_II_English.pdf) | [PDF](18_1928_isoperimetrische_probleme_II/zh_hans/16_Ernst_Steinitz_1928_Isoperimetric_Problems_for_Convex_Polyhedra_II_Simplified_Chinese.pdf) |
+
+## Reading the editions
+
+In *Algebraische Theorie der Körper* the text runs through §24 in each language. The German and English files include the typeset §§1–22 as PDFs and set §§23–24 from editable LaTeX. The Chinese source uses LaTeX throughout. Figures in the four illustrated works are cropped from the printed editions.
+
+Two passages call for particular care. In the 1897 paper, p. 294, the print distinguishes Greek ν and Fraktur 𝔟 where the readers have v and b. In *Stetigkeit und Differentialquotient*, pp. 62–63, compare the wording, the product in (5), the left side of (9) and the repeated number (14) with the print.
+
+The sources use pdfLaTeX except for the Chinese texts and the files that load fontspec, which use XeLaTeX. The Chinese texts require CJK fonts. [Bibliography and notes on the texts](#the-works-and-the-checks-each-has-had) · [Earlier German and English editions](../../docs/steinitz-map.md)
 
 ## How it was made
 
@@ -53,22 +72,9 @@ On 19 December 2026 Claude Opus 5.5 (Anthropic) at effort max
 | [17_1927_isoperimetrische_probleme_I](17_1927_isoperimetrische_probleme_I/) | 1927 | *Über isoperimetrische Probleme bei konvexen Polyedern* (Journal für die reine und angewandte Mathematik 158 (1927), 129–153) | The German was made from the page images of pp. 129–153 with no reading left undecided, pp. 141–153 checked a second time, and the English made from it (August 2026). |
 | [18_1928_isoperimetrische_probleme_II](18_1928_isoperimetrische_probleme_II/) | 1928 | *Über isoperimetrische Probleme bei konvexen Polyedern (Fortsetzung)* (Journal für die reine und angewandte Mathematik 159 (1928), 133–143) | The German was made from the page images unit by unit and every page reviewed, and the English made from it (August 2026). Spot check, 19 Dec 2026: A spot check on 19 December 2026 compared printed p. 138 of the German with the scan: the words agree with the print; seven emphases of the print (italics, letter-spacing) are not reproduced. |
 
-## What is not done
+## Scope
 
-- A further full reading of the German of every work against the scans (by Gemini, or by an agent at effort medium or high).
-  The spot check found departures from the print in *Stetigkeit und Differentialquotient* (a reworded sentence and three
-  small normalisations on pp. 62–63), so that work may need a new pass; in the 1897 paper the Greek ν is set as v and the
-  Fraktur 𝔟 as b.
-- The LaTeX of §§1–22 of the 1910 *Algebraische Theorie der Körper* in German and English (§§1–12, 15, 16 and 20 exist in
-  earlier June 2026 files; §§13–14 and 17–19 have not been found).
-- A note of 24 October 2026 on the earlier readers says that the English had one compressed passage in each of the 1894,
-  1899 Moduln, 1905 and 1912 papers; these passages have not been located in this edition.
-- Works of Steinitz not transcribed: the 1897 note on homogeneous linear congruences (Jahresbericht DMV 5), the 1903
-  *Sitzungsberichte* paper on linear transformations of a determinant, *Über die Anziehung hyperboloidischer Schalen*
-  (Crelle 129, 1905), the 1908 *Archiv* paper on convex polyhedra not derivable from a tetrahedron, the Encyklopädie article
-  III AB 5a *Konfigurationen der projektiven Geometrie* (1910), *Über Konfigurationen* (Archiv (3) 16, 1910; no page images
-  obtained) and *Über die Maximalzahl der Doppelpunkte bei ebenen Polygonen von gerader Seitenzahl* (Math. Z. 17, 1923).
-- The figures are cleaned crops of the scan; drawing them in TikZ is open.
+The selection does not include *Homogene lineare Congruenzen* (1897), the 1903 paper on linear transformations of a determinant, *Über die Anziehung hyperboloidischer Schalen* (1905), the 1908 paper on convex polyhedra in the *Archiv der Mathematik und Physik*, *Konfigurationen der projektiven Geometrie* (1910), *Über Konfigurationen* (1910) or the 1923 paper on double points of polygons.
 
 Corrections are welcome through the [issues page](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues).
 

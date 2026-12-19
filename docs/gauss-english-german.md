@@ -1,5 +1,7 @@
 # Gauss: English and German translations
 
+For the current readers and sources, see the [Gauss, collected works](https://github.com/KokunoYumeto/gauss-collected-works). This guide describes the earlier selection.
+
 **Read the [English collection, 4997 pages](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/gauss-english-german-2026-11-11g/Gauss_Collected_English.pdf) or the [German collection, 5144 pages](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/gauss-english-german-2026-11-11g/Gauss_Werke_Deutsch.pdf).**
 
 [Download the complete editable LaTeX package](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/gauss-english-german-2026-11-11g/Gauss_English_German_Collected_LaTeX.zip) · [Browse the source tree](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/gauss-english-german-2026-11-11g/sources/gauss/english-german-2026-10-22/) · [Individual volume readers](https://github.com/KokunoYumeto/gauss-collected-works/releases/tag/gauss-english-german-2026-11-11g)

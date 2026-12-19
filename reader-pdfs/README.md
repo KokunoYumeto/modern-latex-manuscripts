@@ -1,5 +1,7 @@
 # GitHub Reader Shelves
 
+For Ernst Steinitz, see the [trilingual edition](../editions/steinitz/). The table below describes the files in this directory.
+
 This is the direct landing for the reader-facing roots that this
 GitHub-maintenance task is allowed to catalog. Open the linked coverage map
 before treating a filename as current, complete, source-faithful, independently
