@@ -47,6 +47,12 @@ Current consolidated record: <DOI 10.5281/zenodo.20410957>
 
 ## Weber and Noether
 
+[Noether collections](https://github.com/KokunoYumeto/emmy-noether) · [Tiếng Việt, 436 pp.](https://github.com/KokunoYumeto/emmy-noether-vi/releases/download/noether-vi-2026-12-17/01-noether-vi-base.pdf) · [Vietnamese sources and both readers](https://github.com/KokunoYumeto/emmy-noether-vi/releases/tag/noether-vi-2026-12-17)
+
+[Weber](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra) has readers in both languages for all three volumes.
+
+### Earlier holdings
+
 Weber: <DOI 10.5281/zenodo.20412153>
 
 Noether: <DOI 10.5281/zenodo.20412587>
@@ -97,6 +103,10 @@ Current record: <DOI 10.5281/zenodo.20414787>
 
 ## Bianchi
 
+[Bianchi](https://github.com/KokunoYumeto/bianchi-lezioni) has Volume I of the differential geometry lectures in Italian, English and Chinese. The separate group theory text runs through printed p. 116.
+
+### Earlier holdings
+
 Current dedicated record: <DOI 10.5281/zenodo.20615814>
 
 - Bianchi Vol. I is now split into its own reader-facing record, with Italian source transcription, corrected English translation working edition, source scan witness, and TeX/auditfix ZIP through source pdfpages 001-543.
@@ -106,6 +116,10 @@ Current dedicated record: <DOI 10.5281/zenodo.20615814>
 - A2, `Lezioni sulla teoria dei gruppi continui finiti di trasformazioni`, now has an Italian/English compact/core working start through source p0001-p0135, about 18.47 percent of the 731-page source. It retains earlier p0105 and repair packets as provenance/backstop layers; p0136 is the next source-continuation handoff. A2 is not complete, and TeX build success is not glyph-level certification.
 
 ## Gordan / Clebsch-Gordan
+
+[Gordan](https://github.com/KokunoYumeto/paul-gordan) has both volumes of the invariant theory lectures in German and English. The first volume marks 38 uncertain readings.
+
+### Earlier holdings
 
 Current dedicated record: <DOI 10.5281/zenodo.20616260>; latest version DOI <DOI 10.5281/zenodo.20822196>.
 

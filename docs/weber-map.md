@@ -1,5 +1,11 @@
 # Weber GitHub Coverage Map
 
+[The German and English editions](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra) contain all three volumes. The section numbers below describe a historical selection.
+
+## Historical files in this repository
+
+Page limits and continuation instructions in this section refer only to the archived files.
+
 Observed 2026-08-05. This page records the Weber material actually present in
 GitHub so that readers and continuation tasks do not infer coverage from an
 older catalog sentence or from filenames such as `complete`, `cert`, or
@@ -10,7 +16,7 @@ peer review, or mathematical certification. English and German readers are
 independent surfaces; an English reader is not silently synchronized merely
 because a later German repair exists.
 
-## Start Here
+### Start Here
 
 | Volume/layer | Best direct GitHub file | Exact represented state |
 |---|---|---|
@@ -21,7 +27,7 @@ because a later German repair exists.
 | Volume III German | [251-page repaired cumulative](../sources/weber/Weber_Cumulative_ThreeVolumes_Batch84_Vol1_RecursiveAudit_p7_p14_20260604/02_cumulative_work/volume_3/german/pdf/weber_volume3_current_repaired_cumulative_german_source.pdf) and [TeX](../sources/weber/Weber_Cumulative_ThreeVolumes_Batch84_Vol1_RecursiveAudit_p7_p14_20260604/02_cumulative_work/volume_3/german/tex/weber_volume3_current_repaired_cumulative_german_source.tex) | Preserved Batch84 working cumulative. No read control establishes whole-volume completion or a continuation cursor. |
 | Volume III English | [245-page repaired cumulative](../sources/weber/Weber_Cumulative_ThreeVolumes_Batch84_Vol1_RecursiveAudit_p7_p14_20260604/02_cumulative_work/volume_3/english/pdf/weber_volume3_current_repaired_cumulative_english_translation.pdf) and [TeX](../sources/weber/Weber_Cumulative_ThreeVolumes_Batch84_Vol1_RecursiveAudit_p7_p14_20260604/02_cumulative_work/volume_3/english/tex/weber_volume3_current_repaired_cumulative_english_translation.tex) | Preserved Batch84 working translation; not claimed synchronized with later German work. |
 
-## Current Volume I German Surface
+### Volume I German extract
 
 The [current package](../sources/weber/weber-volume1-german-complete-working-source-repair-20260731/)
 contains 26 files / 11,500,208 bytes. Its own status and validation establish:
@@ -37,7 +43,7 @@ This root supersedes the direct p.88 German reader as the current Volume I
 German reading surface. It does not supersede or synchronize the older English
 Volume I, Volume II, or Volume III readers.
 
-## Preserved Volume I Predecessors And Audit History
+### Preserved Volume I Predecessors And Audit History
 
 ### p.1–88 German gap-pass
 
@@ -61,7 +67,7 @@ historical cursor as the paragraph beginning `Sind alpha,beta,gamma,delta jetzt
 Zahlen`. The cursor belongs to this older recursive-audit generation; it does
 not override the current strict cold cursor at printed p.125.
 
-## High-Detail Visual Evidence
+### High-Detail Visual Evidence
 
 The [high-detail crop root](../sources/weber/weber-vol1-high-detail-audit-crops-20260723/)
 is a manifest/control mirror, not an image payload in GitHub. Its README and
@@ -75,7 +81,7 @@ recovered images deliberately retain `volume_known_page_unresolved`; this map
 does not invent coordinates. These are visual/provenance witnesses, not edition
 or translation certification.
 
-## Coverage Conflict To Preserve
+### Coverage Conflict To Preserve
 
 Some older broad catalog prose says Volume II reaches Section 176. No tracked
 reader or TeX file in `sources/weber` exposes that range. The exact direct files
@@ -84,7 +90,7 @@ Section-176 object. GitHub coverage is therefore reported as Sections 1–143
 until an exact later checkpoint is supplied. The older statement remains
 historical evidence, not proof of bytes in this shelf.
 
-## Exact Content Inventory
+### Exact Content Inventory
 
 The audited GitHub-native selection contains 110 files / 51,862,550 bytes.
 Canonical tree SHA-256:
@@ -96,7 +102,7 @@ root but is outside this GitHub-content digest. See
 [`20260805_web_map.json`](../manifests/github-custody/20260805_web_map.json)
 for selection-level counts and hashes.
 
-## Continue Without Duplicating Work
+### Continue Without Duplicating Work
 
 1. German Volume I: continue the strict cold pass at printed p.125; do not restart the completed working body.
 2. English Volume I: reconcile against later German repairs before claiming synchronization.

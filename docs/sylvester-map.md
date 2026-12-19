@@ -1,5 +1,11 @@
 # Sylvester GitHub Coverage Map
 
+[Volume I](../reader-pdfs/sylvester/) here stops within Paper 57 at printed p. 493. The book has 68 papers and extends to p. 650. Compare the source and collected readers before assigning any new transcription. The closing editorial notes by H. F. Baker have a separate rights history.
+
+## Historical files in this repository
+
+Page limits and continuation instructions in this section refer only to the archived files.
+
 Observed 2026-08-06. This page records the James Joseph Sylvester material
 whose bytes are actually present in GitHub. The current reading surface is a
 source-page-marked working edition of *The Collected Mathematical Papers*,
@@ -12,7 +18,7 @@ retained as provenance claims; the maintenance pass independently checked file
 identities, manifests, TeX marker ranges, PDF structure, and repository
 relationships only.
 
-## Start Here
+### Start Here
 
 Open the [current 500-page reader](<../reader-pdfs/sylvester/Sylvester - Collected Mathematical Papers, Volume I - Source-Checked Edition through Book Page 493.pdf>).
 Its PDF pages are typeset-output pages, while the edition's margin markers and
@@ -34,7 +40,7 @@ Use the [current TeX](../sources/sylvester/sylv_b26/cum/tex/Vol1_pp001_493.tex),
 and [page manifest](../sources/sylvester/sylv_b26/cum/src_manifest.csv) for
 checking and continuation.
 
-## Preserved Generations
+### Preserved Generations
 
 | Generation | Mathematical range | Current GitHub files | Exact state |
 |---|---|---|---|
@@ -48,7 +54,7 @@ typeset generations; neither PDF page count is a claim about printed book-page
 count. All nine tracked PDFs opened in the read-only structural pass, totaling
 2,890 PDF page slots including duplicate copies, with no parser warning.
 
-## Page And Marker Replay
+### Page And Marker Replay
 
 The cumulative TeX has 494 `\sourcepage{...}` occurrences representing all
 493 integers from 1 through 493. Page 39 occurs twice: one marker begins Paper
@@ -70,7 +76,7 @@ the tracked GitHub tree: this selection contains zero image files and no
 images, but a filename or count in a control is not custody of the eighteen
 individual PNG bytes.
 
-## Corrections And Producer QA Claims
+### Corrections And Producer QA Claims
 
 The [status](../sources/sylvester/sylv_b26/STATUS.md) and
 [producer audit](../sources/sylvester/sylv_b26/qa/audit_001_493.json) record two
@@ -87,7 +93,7 @@ renders and the `verify` surface named by the status are not tracked, and
 maintenance did not rerun or promote those checks to independent visual or
 source certification.
 
-## Exact Content Inventory
+### Exact Content Inventory
 
 The bounded GitHub-native selection contains 21 files / 78,215,696 bytes:
 
@@ -107,7 +113,7 @@ See
 for selection-level digests, all PDF identities, manifest replay, marker
 counts, missing-witness state, and the exact maintenance boundary.
 
-## Continue Without Duplicating Work
+### Continue Without Duplicating Work
 
 1. Continue Art.42 at book p.494 against the retained source scan; do not restart pp.1–493.
 2. Preserve the pp.1–475 generation and both documented corrections as revision history.

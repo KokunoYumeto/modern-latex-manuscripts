@@ -1,12 +1,32 @@
 # Noether Translation Coverage
 
-## Check This Before Translating
+[Noether collections](https://github.com/KokunoYumeto/emmy-noether) · [Tiếng Việt, 436 pp.](https://github.com/KokunoYumeto/emmy-noether-vi/releases/download/noether-vi-2026-12-17/01-noether-vi-base.pdf) · [Vietnamese sources and both readers](https://github.com/KokunoYumeto/emmy-noether-vi/releases/tag/noether-vi-2026-12-17)
 
-**Do not start a Noether translation from scratch until you have checked this page.** A missing cumulative reader, a pending review, or an old-looking directory name does not mean that the translation is absent. Review and correct the existing bytes first. Continue a partial translation at its stated cursor.
+The German reader and each collection have separate base and emended texts. The page counts refer to the PDF readers. The [catalogue](https://github.com/KokunoYumeto/emmy-noether#known-differences-between-editions) identifies differences from the German, including abridgments.
 
-This is the current human-readable coverage map for the Noether material already preserved in this GitHub repository as of 2026-08-07. “Complete” means complete only for the named paper or declared corpus scope. It does not mean native review, peer review, proof checking, or a critical edition.
+| Edition | Base text | With emendations |
+|---|---:|---:|
+| German (source text) | [458 pp.](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-de-2026-10-26/01-noether-de-base.pdf) | [458 pp.](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-de-2026-10-26/04-noether-de-emendations.pdf) |
+| English | [463 pp.](https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/01-noether-en-base.pdf) | [468 pp.](https://github.com/KokunoYumeto/emmy-noether-en/releases/download/noether-en-2026-11-15-r2/04-noether-en-emendations.pdf) |
+| French | [496 pp.](https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/01-noether-fr-texte-base.pdf) | [501 pp.](https://github.com/KokunoYumeto/emmy-noether-fr/releases/download/noether-fr-2026-11-15-r2/04-noether-fr-emendations.pdf) |
+| Korean | [518 pp.](https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/01-noether-ko-base.pdf) | [524 pp.](https://github.com/KokunoYumeto/emmy-noether-ko/releases/download/noether-ko-2026-11-15-r2/04-noether-ko-emendations.pdf) |
+| Chinese, Simplified | [426 pp.](https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/01-noether-zh-Hans-base.pdf) | [431 pp.](https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/04-noether-zh-Hans-emendations.pdf) |
+| Chinese, Traditional characters | [426 pp.](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/01-noether-zh-Hant-base.pdf) | [431 pp.](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-zh-Hant-2026-11-15-r2/04-noether-zh-Hant-emendations.pdf) |
+| Spanish | [478 pp.](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-es-2026-11-15-r2/01-noether-es-base.pdf) | [483 pp.](https://github.com/KokunoYumeto/modern-latex-manuscripts/releases/download/noether-es-2026-11-15-r2/04-noether-es-emendations.pdf) |
+| Russian | [523 pp.](https://github.com/KokunoYumeto/emmy-noether-ru/releases/download/noether-ru-2026-11-15-r2/01-noether-ru-base.pdf) | [528 pp.](https://github.com/KokunoYumeto/emmy-noether-ru/releases/download/noether-ru-2026-11-15-r2/04-noether-ru-emendations.pdf) |
+| Ukrainian | [502 pp.](https://github.com/KokunoYumeto/emmy-noether-uk/releases/download/noether-uk-2026-11-15-r2/01-noether-uk-base.pdf) | [508 pp.](https://github.com/KokunoYumeto/emmy-noether-uk/releases/download/noether-uk-2026-11-15-r2/04-noether-uk-emendations.pdf) |
+| Interslavic, Latin script | [483 pp.](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/01-noether-isv-Latn-base.pdf) | [488 pp.](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/04-noether-isv-Latn-emendations.pdf) |
+| Interslavic, Cyrillic script | [502 pp.](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/01-noether-isv-Cyrl-base.pdf) | [507 pp.](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/04-noether-isv-Cyrl-emendations.pdf) |
+| Japanese | [422 pp.](https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/01-noether-ja-base.pdf) | [427 pp.](https://github.com/KokunoYumeto/emmy-noether-ja/releases/download/noether-ja-2026-11-15-r2/04-noether-ja-emendations.pdf) |
+| Vietnamese | [436 pp.](https://github.com/KokunoYumeto/emmy-noether-vi/releases/download/noether-vi-2026-12-17/01-noether-vi-base.pdf) | [436 pp.](https://github.com/KokunoYumeto/emmy-noether-vi/releases/download/noether-vi-2026-12-17/04-noether-vi-emendations.pdf) |
 
-## Corpus-Wide Readers
+[Arabic, Persian, Indonesian and Turkish](https://github.com/KokunoYumeto/emmy-noether#partial-translations) have partial texts. Arabic and Persian cover Works 1–8 and 50 of the 197 segments of Work 9. The Korean collection includes Paper 9. The three-page Vietnamese file below covers only Paper 1.
+
+## Historical files in this repository
+
+Page limits and continuation instructions in this section refer only to the archived files.
+
+### Corpus-Wide Readers
 
 | Language | Existing coverage | Current GitHub surface | State |
 |---|---|---|---|
@@ -40,7 +60,7 @@ The [R5 custody manifest](../manifests/github-custody/20260807_zh_r5.json) and
 pending-review successor, its direct reader mirror, and its external replay.
 They preserve R5 for checking without promoting it over R4.
 
-## German Authority And Head History
+### German Authority And Head History
 
 Use [`de-v010`](../sources/noether/de-v010/README.md) as the current project
 German authority. The seven earlier roots below are immutable source-control
@@ -64,7 +84,7 @@ editions, author-wide source-faithfulness certification, mathematical peer
 review, or publication-grade proofreading. Later current authority does not
 erase the earlier correction and adverse-history evidence.
 
-## English Paper 4
+### English Paper 4
 
 Eight bounded English checkpoints together cover the Introduction/Postscript
 and Sections 1–9. They are separate source-audited section readers, not one
@@ -99,7 +119,7 @@ translations. Section-level coverage does not establish a critical edition,
 proof verification, native/human certification, accessibility conformance, or
 whole-corpus synchronization.
 
-## Korean
+### Korean
 
 The current August producer snapshots below remain explicitly **UNCHECKED, uncompiled, unrendered, unassembled, unreviewed, and uncertified** unless a linked README says otherwise. Those labels are reasons to review the existing translation, not reasons to regenerate it.
 
@@ -152,11 +172,11 @@ Every row remains **UNCHECKED, source-unchecked, formula-unchecked,
 Korean-unreviewed, uncompiled, unrendered, visually uninspected, unassembled,
 unapproved, and uncertified** as stated in its own README. The cumulative
 `ko-corpus-v1` Paper 9 body advances beyond this chain through old-authority
-line 7328; the live continuation cursor remains current-authority line 7330.
+line 7328; line 7330 is the boundary of this archived extract.
 The separate Paper 4 tranche directories are history beneath
 `ko-p04-20260804`.
 
-## Chinese
+### Chinese
 
 `zh-Hans-CN` means PRC-oriented Simplified Chinese. `zh-Hant-controlled` is a controlled generic Traditional-script adaptation, not a Taiwan, Hong Kong, Macao, or other regional localization.
 
@@ -209,7 +229,7 @@ as the current reader until an independent accept-or-correct return exists.
 | Paper 42 | Complete Hans and controlled-Hant producer translations; editable TeX and five-page PDFs | [Exact 24-file producer snapshot](../sources/noether/zh-p42-v1/STATUS.md), [Hans PDF](../sources/noether/zh-p42-v1/zh-Hans-CN/Noether_Paper42_Chinese_CurrentAuthority_zh-Hans-CN_v001.pdf), and [controlled-Hant PDF](../sources/noether/zh-p42-v1/zh-Hant-controlled/Noether_Paper42_Chinese_CurrentAuthority_zh-Hant-controlled_v001.pdf); mechanically compiled with evidence-CSV formatting history retained, producer visual inspection and independent checking pending |
 | Paper 43 | Complete standalone Hans and controlled-Hant producer translations; editable TeX and seventeen-page PDFs | [Exact 37-file producer snapshot](../sources/noether/zh-p43-v1/STATUS.md), [Hans PDF](../sources/noether/zh-p43-v1/zh-Hans-CN/Noether_Paper43_Chinese_CurrentAuthority_zh-Hans-CN_v001.pdf), and [controlled-Hant PDF](../sources/noether/zh-p43-v1/zh-Hant-controlled/Noether_Paper43_Chinese_CurrentAuthority_zh-Hant-controlled_v001.pdf); Post44/Post45/bibliography excluded, failed delimiter attempts retained in the build report, producer visual inspection and independent checking pending |
 
-## Japanese
+### Japanese
 
 | Work | Exact existing coverage | Current path / state |
 |---|---|---|
@@ -220,7 +240,7 @@ as the current reader until an independent accept-or-correct return exists.
 | Paper 28 | Complete short notice | [Four-language CJK Paper 28](../sources/noether/papers03-27-29-english-cjk-20260718/paper28_cjk/README.md) |
 | Paper 36 | Complete paper-level working translation | [R823 CJK components](../sources/noether/r823-synchronized-components-20260718/00_README.md) |
 
-## Other Language Coverage
+### Other Language Coverage
 
 | Language | Existing coverage | Current path / continuation |
 |---|---|---|
@@ -231,7 +251,7 @@ as the current reader until an independent accept-or-correct return exists.
 | Ukrainian | The complete current v038 corpus is listed above; these earlier bounded Paper 6, Paper 4, and Paper 37 generations remain provenance | [Paper 6 tranche](../sources/noether/multilingual-paper06-slavic-tranche001-20260716/README.md), [repair survivors](../sources/noether/slavic-source-repair-survivors-20260730/) |
 | Vietnamese | Complete Paper 1 producer translation; editable TeX and three-page PDF | [Producer handoff](../sources/noether/vi-p01-v1/handoff.md), [direct PDF](../sources/noether/vi-p01-v1/out/p01.pdf), and [editable TeX](../sources/noether/vi-p01-v1/p01.tex); mechanically built and producer-viewed, with all independent checking pending |
 
-## Preserved Aggregate And Evidence History
+### Preserved Aggregate And Evidence History
 
 These shelves were already on GitHub but were not linked from this map. They
 are listed here so an unlinked historical package cannot be mistaken for
@@ -318,11 +338,3 @@ top-level route closure is recorded in the
 [Noether route manifest](../manifests/github-custody/20260806_noether_routes.json),
 generated by the bounded
 [`check-noether-routes.ps1`](../scripts/check-noether-routes.ps1) Git-tree audit.
-
-## How To Continue Without Duplicating Work
-
-1. If the row says **complete**, open the linked TeX and logs and submit corrections to that edition. Do not create a new translation unless the user explicitly asks for an independent retranslation.
-2. If the row gives a **continuation cursor**, continue from that cursor. Preserve the earlier units byte-for-byte unless a correction is separately identified.
-3. If the row says **unchecked** or **recheck pending**, check the existing target. That state is not evidence that no translation exists.
-4. Inspect the [Noether record catalog](records/noether.md) for immutable predecessor and adverse generations. Historical checkpoints are evidence, not separate unfinished translation assignments.
-5. When a new checkpoint lands, update this map in the same GitHub commit as the archive intake so coverage cannot silently become stale again.

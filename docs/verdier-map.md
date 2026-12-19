@@ -1,12 +1,12 @@
 # Verdier Thesis Coverage
 
-## Check Before Duplicating
+[The four readers and LaTeX sources](https://github.com/KokunoYumeto/verdier-categories-derivees) cover the 1996 volume in French, English, Simplified Chinese and Japanese. The printed thesis itself is unfinished. Pages 2–9 are the scope of the earlier extracts below.
 
-This repository preserves the current Jean-Louis Verdier thesis checkpoint
-for *Des catégories dérivées des catégories abéliennes*. Continue it at the
-stated cursor rather than retranscribing the admitted pages.
+## Historical files in this repository
 
-## Independent Editions
+Page limits and continuation instructions in this section refer only to the archived files.
+
+### Independent Editions
 
 - [English reader](../sources/verdier/r1/english.pdf)
 - [Diplomatic French reader](../sources/verdier/r1/french.pdf)
@@ -22,14 +22,14 @@ stated cursor rather than retranscribing the admitted pages.
 rejected presentation history, but the independent English and French files
 above are the GitHub reading surfaces.
 
-## Exact Scope
+### Exact Scope
 
 Physical authority pages 2–9 cover the title and classification,
 portrait-caption and blank-page topology, Luc Illusie's preface, and Georges
 Maltsiniotis's editor's note. Continue at physical page 10. The authority has
 270 pages, and neither the thesis body nor the whole publication is complete.
 
-## Custody
+### Custody
 
 The exact submitted checkpoint is 24 files / 80,666,472 bytes, tree SHA-256
 `234C2152E8A45C434F9528B56E6E1586446745C4B763631C5B828B7B3430122E`.

@@ -43,13 +43,13 @@ scope. It does not replace `coverage_state`, the map, or source evidence:
 
 | Class | Rows | Meaning |
 |---|---:|---|
-| **complete** | 16 | The declared bounded target scope is stored terminally; pending review or an UNCHECKED label does not change storage coverage. |
-| **active** | 2 | Substantive current bytes form a maintained moving generation or frontier, without a stable terminal claim. |
-| **partial** | 16 | One coherent bounded subset exists and an identifiable layer or continuation remains. |
-| **scattered** | 6 | Substantive bytes exist across uneven, heterogeneous, or conflicting surfaces without one honest common frontier. |
-| **weak** | 21 | A nominal target surface exists, but its source, custody, control, assembly, or provenance binding has a material defect or absence. |
-| **source-only** | 14 | Source-intake or editable target-source bytes exist without a matching promoted direct reader for the row. |
-| **unworked** | 3 | No exact work bytes are yet bound for the row; architecture or a named gap alone is not production. |
+| **complete** | 24 | The declared bounded target scope is stored terminally; pending review or an UNCHECKED label does not change storage coverage. |
+| **active** | 1 | Substantive current bytes form a maintained moving generation or frontier, without a stable terminal claim. |
+| **partial** | 11 | One coherent bounded subset exists and an identifiable layer or continuation remains. |
+| **scattered** | 3 | Substantive bytes exist across uneven, heterogeneous, or conflicting surfaces without one honest common frontier. |
+| **weak** | 14 | A nominal target surface exists, but its source, custody, control, assembly, or provenance binding has a material defect or absence. |
+| **source-only** | 12 | Source-intake or editable target-source bytes exist without a matching promoted direct reader for the row. |
+| **unworked** | 2 | No exact work bytes are yet bound for the row; architecture or a named gap alone is not production. |
 
 These classes describe the exact board row, not an author's entire corpus and
 not mathematical quality. `unworked` must never be inferred from one empty
@@ -99,11 +99,11 @@ outputs, and no composed build or modified edition.
 
 | Board ID | Scope | Maintained as | Existing surface | Parallel contribution |
 |---|---|---|---|---|
-| `noether-de-auth` | Emmy Noether canonical German project authority | Kokuno Yumeto project authority lane | [Noether map](noether-map.md) | Return an exact authority correction or accepted cross-language finding; do not fork away from the correction history. |
+| `noether-de-auth` | Emmy Noether, German (source text) | Kokuno Yumeto project authority lane | [Noether map](noether-map.md) | Compare a reading with the original print and distinguish the base text from the emended text. [Edition](https://github.com/KokunoYumeto/emmy-noether#german-source-text). |
 | `fga-foundements` | FGA separate French and English editions | Kokuno Yumeto project coordination | [FGA map](fga-map.md) | Check one Exposé, Commentaires range, erratum, or graph residual without creating a bilingual front reader. |
-| `verdier-thesis` | Verdier thesis front matter, physical pages 2-9 | Kokuno Yumeto project coordination | [Verdier map](verdier-map.md) | Continue at physical page 10 or independently check the admitted range. |
-| `tohoku-paper` | Grothendieck's Tôhoku paper checkpoint | Kokuno Yumeto project coordination | [Tôhoku map](tohoku-map.md) | Reconcile the historical p.119 versus p.119-121 cursor controls before any continuation. |
-| `weber-algebra` | Heinrich Weber, *Lehrbuch der Algebra* | Kokuno Yumeto project lanes | [Weber map](weber-map.md) | Name the volume and language: German Volume I cold re-verification continues at p.125; English Volume I requires repair reconciliation; Volume II requires immutable binding of the reported public §176 bytes before continuing after §176 at source p.643; Volume III has no proved cursor. |
+| `verdier-thesis` | Jean-Louis Verdier, Des catégories dérivées des catégories abéliennes | Kokuno Yumeto project coordination | [Verdier map](verdier-map.md) | Compare the 1996 volume with the four readers. Preserve the author’s unfinished ending. [Edition](https://github.com/KokunoYumeto/verdier-categories-derivees). |
+| `tohoku-paper` | Alexander Grothendieck, Sur quelques points d’algèbre homologique | Kokuno Yumeto project coordination | [Tôhoku map](tohoku-map.md) | Review the two French texts and English translation on printed pp. 119–221. [Edition](https://github.com/KokunoYumeto/grothendieck-tohoku). |
+| `weber-algebra` | Heinrich Weber, Algebra, Volumes I–III | Kokuno Yumeto project lanes | [Weber map](weber-map.md) | Review the published German and English readers against the print, specifying volume and page. For the archived extracts, choose the volume and language explicitly. The German Volume I review reaches printed p.125. Compare the English Volume I files separately. The Volume II records refer to Section 143 and Section 176, and to source p.643. [Edition](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra). |
 | `stacks-commons-layer` | Independently governed Stacks-derived Commons reference layer | Mathematics Commons | [Commons Stacks architecture and intake](stacks.md) | Coordinate one Commons namespace writer; validate one exact unregistered candidate; independently verify its Git identity and review scope; then separately approve registration before binding any composition executor or output. |
 
 The maintainer label describes current coordination, not ownership of the
@@ -127,27 +127,27 @@ overlap and do not convert the archive bytes into a claimant's property.
 
 | Board ID | Priority | Author/work | Readiness | Bounded start |
 |---|---|---|---|---|
-| `noether-en` | High | Emmy Noether, full represented R823 English corpus | Review-ready | Reconcile the eight Paper 4 checkpoints through authority line 4498 against the 459-page reader; return exact integrated/no-change/discrepancy evidence. Start at the [Noether map](noether-map.md). |
-| `noether-es` | High | Emmy Noether, complete represented Spanish R823 corpus | Review-ready | Review the existing 473-page, 81-unit working corpus against source, or propagate a later accepted German correction. Do not retranslate it. |
-| `noether-fr` | High | Emmy Noether, complete represented French R823 corpus | Review-ready | Review the existing 494-page, 81-unit working corpus against source, or propagate a later accepted German correction. Do not retranslate it. |
-| `noether-ru` | High | Emmy Noether, complete Russian v038 corpus | Review-ready | Review the terminal 609-page Russian surface or propagate the next verified German correction. |
-| `noether-uk` | High | Emmy Noether, complete Ukrainian v038 corpus | Review-ready | Review the terminal 588-page Ukrainian surface or propagate the next verified German correction. |
-| `noether-isv` | High | Emmy Noether, complete Interslavic v038 corpus | Review-ready | Review the terminal Latin target and deterministic Cyrillic projection; do not treat the scripts as independent translation witnesses. |
-| `noether-ko-corpus-v1-assembly` | High | Emmy Noether, Korean cumulative corpus v1 assembly | Review-ready | Replay the 65-page assembly and its 19 complete papers plus partial Paper 9 against `coverage.csv`; route Paper 9 continuation to its separate row. |
-| `noether-ko-review` | High | Emmy Noether, 22 complete Korean paper bodies | Review-ready | Review the existing heterogeneous UNCHECKED paper generations; Paper 9 continuation is a separate row. |
-| `noether-ko-p09` | High | Emmy Noether, Korean Paper 9 | Exact cursor | Continue at current-authority line 7330, preserving T01-T07 and the documented authority-coordinate shift. |
-| `noether-zh-r4-current` | High | Emmy Noether, current sealed Simplified-Chinese R4 cumulative | Review-ready | Review the current 424-page R4 surface against the bound authority; keep the frozen R5 successor separate until an exact acceptance receipt. |
-| `noether-zh-r5` | High | Emmy Noether, full Simplified-Chinese R5 successor | Review-ready | Replay and inspect the frozen 424-page R5, including seven returned repairs and Paper 45; accepted R4 remains current until an exact acceptance receipt. |
-| `noether-zh-hant` | High | Emmy Noether, Controlled-Hant paper editions | Review-ready | Review the mapped paper-level editions, starting with corrected P35 and P39 v3; no regional localization or cumulative reader is asserted. |
-| `noether-ja` | High | Emmy Noether, Japanese Papers 21, 23, 24, 26, 28, and 36 | Review-ready | Review the six existing complete paper editions; do not infer missing-paper assignments from absence. |
-| `noether-ar-p06` | High | Emmy Noether, Arabic Paper 6 opening | Exact cursor | Preserve S0002/S0004/S0005 and continue at `P06-S0006`. |
-| `noether-fa-p06` | High | Emmy Noether, Iranian Persian Paper 6 opening | Exact cursor | Preserve S0002/S0004/S0005 and continue independently at `P06-S0006`; do not derive Persian mechanically from Arabic. |
-| `noether-id-p36` | High | Emmy Noether, complete Indonesian Paper 36 notice | Review-ready | Review the existing five-segment, one-page notice against source; do not retranslate it. |
-| `noether-vi-p01` | High | Emmy Noether, complete Vietnamese Paper 1 | Review-ready | Review the existing producer-complete TeX/PDF for source, language, formula, and visual correctness. |
-| `sylvester-v1` | High | James Joseph Sylvester, collected papers Volume I | Exact cursor | Continue at book p.494 from the [Sylvester map](sylvester-map.md). |
-| `gordan-invariantentheorie-v1` | High | Paul Gordan, *Vorlesungen über Invariantentheorie* I | Exact cursor | Continue after source p.28; retain the article-corpus register. See [known gaps](known-gaps.md#gordan--clebsch-gordan). |
-| `maxwell-treatise-v1` | High | James Clerk Maxwell, *Treatise on Electricity and Magnetism* I | Exact cursor | Bind the external record-20821947 p.1–79 publication snapshot as catalog evidence, then continue at printed p.80 / IA leaf 118. See the [work queue](work-queue.md#highest-value-typesetting-and-source-check-work). |
-| `gibbs-papers-v1-p3` | High | J. Willard Gibbs, *Scientific Papers* I, Paper 3 | Exact cursor | Bind the external record-20821820 Paper-3 pp.55–134 snapshot as catalog evidence, then continue at printed p.135. See the [work queue](work-queue.md#highest-value-typesetting-and-source-check-work). |
+| `noether-en` | High | Emmy Noether, English | Review-ready | Check Paper 4 against the German and the earlier English extracts. [Edition](https://github.com/KokunoYumeto/emmy-noether#read-or-download-an-edition). |
+| `noether-es` | High | Emmy Noether, Spanish | Review-ready | Compare Paper 31, especially §§4–6 and §8.2, and the three footnotes in Paper 2 with the German. [Edition](https://github.com/KokunoYumeto/emmy-noether#read-or-download-an-edition). |
+| `noether-fr` | High | Emmy Noether, French | Review-ready | Check Papers 24, 30, 31 and 34 against the German. [Edition](https://github.com/KokunoYumeto/emmy-noether#read-or-download-an-edition). |
+| `noether-ru` | High | Emmy Noether, Russian | Review-ready | Collate the abridged text of Papers 41–43 and the Paper 2 notes with the German. [Edition](https://github.com/KokunoYumeto/emmy-noether#read-or-download-an-edition). |
+| `noether-uk` | High | Emmy Noether, Ukrainian | Review-ready | Collate Papers 41–43 and the Paper 2 notes with the German, including the omitted text. [Edition](https://github.com/KokunoYumeto/emmy-noether#read-or-download-an-edition). |
+| `noether-isv` | High | Emmy Noether, Interslavic, both scripts | Review-ready | Collate the abridgments in Papers 41–43 in both scripts. Check the transliteration separately. [Edition](https://github.com/KokunoYumeto/emmy-noether#read-or-download-an-edition). |
+| `noether-ko-corpus-v1-assembly` | High | Emmy Noether, Korean · collection | Review-ready | Compare the 19 papers of the earlier selection with the Korean collection and its notes. [Edition](https://github.com/KokunoYumeto/emmy-noether#read-or-download-an-edition). |
+| `noether-ko-review` | High | Emmy Noether, Korean · Paper 2 | Review-ready | Check the displays in the note to Paper 2 against the German. [Edition](https://github.com/KokunoYumeto/emmy-noether#read-or-download-an-edition). |
+| `noether-ko-p09` | High | Emmy Noether, Korean · Paper 9 | Review-ready | Review Paper 9 in the Korean collection, including the boundary of the earlier extract. [Edition](https://github.com/KokunoYumeto/emmy-noether#read-or-download-an-edition). |
+| `noether-zh-r4-current` | High | Emmy Noether, Chinese, Simplified · Paper 31 | Review-ready | Compare Paper 31 §§4–6 with the German, preserving the earlier R4 for comparison. [Edition](https://github.com/KokunoYumeto/emmy-noether#read-or-download-an-edition). |
+| `noether-zh-r5` | High | Emmy Noether, Chinese, Simplified · Papers 24–45 | Review-ready | Check Paper 45 and the readings in Papers 24, 32, 34, 35, 38 and 40 against the German. [Edition](https://github.com/KokunoYumeto/emmy-noether#read-or-download-an-edition). |
+| `noether-zh-hant` | High | Emmy Noether, Chinese, Traditional characters | Review-ready | Compare the Traditional and Simplified Chinese readers, including the mathematics in Papers 35 and 39. [Edition](https://github.com/KokunoYumeto/emmy-noether#read-or-download-an-edition). |
+| `noether-ja` | High | Emmy Noether, Japanese | Review-ready | Compare Papers 40 and 41 in full and the affected parts of 30, 35 and 42 with the German. [Edition](https://github.com/KokunoYumeto/emmy-noether#read-or-download-an-edition). |
+| `noether-ar-p06` | High | Emmy Noether, Arabic | Continuation-ready | Check the end of the Arabic text of Work 9 after 50 of 197 segments, then translate the remainder from German. [Edition](https://github.com/KokunoYumeto/emmy-noether#partial-translations). |
+| `noether-fa-p06` | High | Emmy Noether, Persian | Continuation-ready | Check the end of the Persian text of Work 9 after 50 of 197 segments, then translate the remainder from German. [Edition](https://github.com/KokunoYumeto/emmy-noether#partial-translations). |
+| `noether-id-p36` | High | Emmy Noether, Indonesian | Review-ready | Check Paper 36 and preserve the opening of Paper 6 as a separate partial text. [Edition](https://github.com/KokunoYumeto/emmy-noether#partial-translations). |
+| `noether-vi-p01` | High | Emmy Noether, Vietnamese | Review-ready | Review Paper 1 in the two Vietnamese readers and compare the mathematics with the German. [Edition](https://github.com/KokunoYumeto/emmy-noether#read-or-download-an-edition). |
+| `sylvester-v1` | High | James Joseph Sylvester, Collected Mathematical Papers, Volume I | Review-ready | Compare the extract through p. 493 with the volume through p. 650. Check the source files and rights in Baker’s notes before extending the public edition. [Edition](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/reader-pdfs/sylvester). |
+| `gordan-invariantentheorie-v1` | High | Paul Gordan, Invariant theory, Volume I | Review-ready | Check the 38 uncertain readings against a clearer copy of Volume I. Both languages extend beyond p. 28. [Edition](https://github.com/KokunoYumeto/paul-gordan). |
+| `maxwell-treatise-v1` | High | James Clerk Maxwell, A Treatise on Electricity and Magnetism, Volume I | Exact-cursor | Supply printed pp. 80–110 between the two existing portions, then continue at p. 268. [Edition](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism). |
+| `gibbs-papers-v1-p3` | High | J. Willard Gibbs, The Scientific Papers, Volume I, Paper III | Exact-cursor | Continue Paper III at printed p. 135. Check its overlap with p. 134. [Edition](https://github.com/KokunoYumeto/gibbs-scientific-papers). |
 | `dedekind-gmw-i` | High | Richard Dedekind, *Gesammelte Mathematische Werke* I | Exact cursor | Continue with item V at printed p.40; items I–IV through p.39 are already bound as the cumulative base. Start at the [Dedekind map](dedekind-map.md). |
 | `dedekind-stetigkeit` | High | Richard Dedekind, *Stetigkeit und irrationale Zahlen* | Exact cursor | Continue §5 after printed p.328 and finish §§5–7 through p.334/335, retaining the source-checked preface and §§1–4. Start at the [Dedekind map](dedekind-map.md). |
 | `dedekind-gmw-broad-readers` | Medium | Richard Dedekind, broad GMW I-III readers | Review-ready | Build an exact per-band register, recover matching source/status closure where possible, and compare one bounded range; do not infer source fidelity from page counts. |
@@ -195,7 +195,7 @@ does not exist.
 | `landau-elementary-review` | Medium | Edmund Landau, *Elementary Number Theory* | [243-page English body](<../reader-pdfs/author-cluster/02 Reader PDF - Landau - Elementary Number Theory.pdf>) | Recover title/translator/publisher and exact source closure without recreating the reader. |
 | `hensel-zahlentheorie-review` | Medium | Kurt Hensel, *Zahlentheorie* | [251-page German reader](<../reader-pdfs/author-cluster/04 Reader PDF - Hensel - Zahlentheorie.pdf>) | Recover exact source/editable closure and compare one bounded range. |
 | `hausdorff-set-theory-review` | Medium | Felix Hausdorff, *Set Theory* | [413-page English edition](<../reader-pdfs/author-cluster/06 Reader PDF - Hausdorff - Set Theory.pdf>) | Recover the source/translation closure while keeping it distinct from the German composite. |
-| `bianchi-vol1-a2` | Medium | Luigi Bianchi, Volume I / A2 through p.0135 | [Exact work-queue description](work-queue.md#highest-value-typesetting-and-source-check-work) | Audit formulas, references, terminology, index entries, and difficult glyphs against the current compact baseline. |
+| `bianchi-vol1-a2` | Medium | Luigi Bianchi, Lezioni di geometria differenziale, Volume I | Review-ready | Compare Volume I in Italian, English and Chinese with the print, beginning with notation and index entries. [Edition](https://github.com/KokunoYumeto/bianchi-lezioni). |
 | `frobenius-ra05-audit` | Medium | Ferdinand Georg Frobenius, RA05 baseline | [Exact work-queue description](work-queue.md#highest-value-typesetting-and-source-check-work) | Declare one work/range and perform a targeted source/formula/table/notation comparison. |
 
 ## Future / Source Discovery First
@@ -203,7 +203,7 @@ does not exist.
 | Board ID | Priority | Author/work | Why it is not yet adoption-ready | First useful result |
 |---|---|---|---|---|
 | `lie-foundations` | High | Sophus Lie, selected foundational works | No verified author/work source shelf or continuation cursor is currently bound by this board. | A bibliographic work register plus exact public source identities and one bounded pilot proposal. |
-| `galois-oeuvres` | Medium | Évariste Galois, *Oeuvres* and manuscripts | Source-intake packets are noted, but no promoted transcription or translation is bound as current. | Reconcile the printed and manuscript witnesses into a small, exact first-work intake. |
+| `galois-oeuvres` | Medium | Evariste Galois, Œuvres (1897) and the separate manuscript edition | Source-discovery-first | Establish the relation between the two portrait images on PDF pages 19 and 21. Treat Tannery’s 1908 volume separately. [Edition](https://github.com/KokunoYumeto/evariste-galois-fr). |
 | `eisenstein-abhandlungen` | Medium | Gotthold Eisenstein, *Mathematische Abhandlungen* | Source-intake packets exist without a promoted reader. | Select one work, bind the best source witness, and produce a reproducible page map. |
 | `steiner-werke` | Medium | Jakob Steiner, *Gesammelte Werke* | Volume-source intake exists without a promoted transcription or translation. | Bind Volume I/II witnesses and select one bounded paper or range. |
 | `takagi-source-intake` | Medium | Teiji Takagi, Journal of the College of Science volumes 19, 41, and 44 | A source-hunt ledger exists, but current routes are low-resolution aids or explicitly provisional. | Locate and bind exact BHL/Internet Archive JP2 source identities before choosing a bounded work. |

@@ -23,11 +23,11 @@ Before beginning work:
 
 | Board ID | Author / work | Current public starting point | Useful parallel contribution |
 |---|---|---|---|
-| `noether-de-auth` | Emmy Noether — canonical German authority | [Noether map](noether-map.md) | Verify one exact correction or cross-language finding against its authority coordinate. |
+| `noether-de-auth` | Emmy Noether — canonical German authority | [Noether map](noether-map.md) | Compare a reading with the original print and distinguish the base text from the emended text. [Edition](https://github.com/KokunoYumeto/emmy-noether#german-source-text). |
 | `fga-foundements` | Grothendieck and collaborators — FGA | [FGA map](fga-map.md) | Review one Exposé, *Commentaires* range, erratum, or graph residual. |
-| `verdier-thesis` | Jean-Louis Verdier — thesis | [Verdier map](verdier-map.md) | Review admitted pp.2–9 or continue from physical p.10. |
-| `tohoku-paper` | Alexander Grothendieck — Tôhoku paper | [Tôhoku map](tohoku-map.md) | Reconcile the preserved p.119 versus pp.119–121 cursor evidence. |
-| `weber-algebra` | Heinrich Weber — *Lehrbuch der Algebra* | [Weber map](weber-map.md) | Reconcile the Volume II §143 GitHub frontier with the separately reported §176 generation before continuing at source p.643. |
+| `verdier-thesis` | Jean-Louis Verdier — thesis | [Verdier map](verdier-map.md) | Compare the 1996 volume with the four readers. Preserve the author’s unfinished ending. [Edition](https://github.com/KokunoYumeto/verdier-categories-derivees). |
+| `tohoku-paper` | Alexander Grothendieck — Tôhoku paper | [Tôhoku map](tohoku-map.md) | Review the two French texts and English translation on printed pp. 119–221. [Edition](https://github.com/KokunoYumeto/grothendieck-tohoku). |
+| `weber-algebra` | Heinrich Weber — *Lehrbuch der Algebra* | [Weber map](weber-map.md) | Review the published German and English readers against the print, specifying volume and page. For the archived extracts, choose the volume and language explicitly. The German Volume I review reaches printed p.125. Compare the English Volume I files separately. The Volume II records refer to Section 143 and Section 176, and to source p.643. [Edition](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra). |
 | `stacks-commons-layer` | Stacks Project / Mathematics Commons overlay | [Stacks architecture](stacks.md) | Propose the first provenance-complete Commons overlay entry in a declared namespace. |
 
 ## High-Value Ready Work
@@ -35,14 +35,9 @@ Before beginning work:
 The complete list is in the [adoption index](adopt-index.md). Especially useful
 bounded starts include:
 
-- Review existing complete Noether English, Spanish, French, Russian,
-  Ukrainian, Interslavic, Korean, Chinese, Japanese, Indonesian, or Vietnamese
-  work instead of retranslating it. Use the exact language/work row in the
-  [Noether map](noether-map.md).
-- Continue Korean Noether Paper 9 at authority line 7330
-  (`noether-ko-p09`).
-- Continue Arabic or Iranian Persian Noether Paper 6 at `P06-S0006`
-  (`noether-ar-p06`, `noether-fa-p06`).
+- Review the [Noether collections](noether-map.md), including the two 436-page Vietnamese readers. Check Korean Paper 9 in the collection.
+- Arabic and Persian each cover Works 1–8 and 50 of 197 segments of Work 9. Use the individual text in each language to locate the first untranslated segment.
+
 - Review or repair exact Dedekind, Dirichlet, Riemann, Cayley, Hecke, Killing,
   Maxwell, Gibbs, Sylvester, Gordan, and non-European work rows from their
   linked maps.
@@ -51,8 +46,8 @@ bounded starts include:
 
 | Board ID | Work | Exact next step | Map |
 |---|---|---|---|
-| `maxwell-treatise-v1` | Maxwell, *A Treatise on Electricity and Magnetism*, Vol. I | Continue at printed p.80 / IA leaf 118. | [Adoption index](adopt-index.md) |
-| `gibbs-papers-v1-p3` | Gibbs, *Scientific Papers*, Vol. I, Paper 3 | Continue at printed p.135. | [Adoption index](adopt-index.md) |
+| `maxwell-treatise-v1` | Maxwell, *A Treatise on Electricity and Magnetism*, Vol. I | Supply printed pp. 80–110 between the two existing portions, then continue at p. 268. [Edition](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism). | [Adoption index](adopt-index.md) |
+| `gibbs-papers-v1-p3` | Gibbs, *Scientific Papers*, Vol. I, Paper 3 | Continue Paper III at printed p. 135. Check its overlap with p. 134. [Edition](https://github.com/KokunoYumeto/gibbs-scientific-papers). | [Adoption index](adopt-index.md) |
 | `dedekind-gmw-i` | Dedekind, *Gesammelte mathematische Werke*, Band I | Continue with item V at printed p.40. | [Dedekind map](dedekind-map.md) |
 | `dedekind-stetigkeit` | Dedekind, *Stetigkeit und irrationale Zahlen* | Continue section 5 after printed p.328. | [Dedekind map](dedekind-map.md) |
 | `dirichlet-werke-ii-xxv` | Dirichlet, *Werke* II, item XXV | Repair printed pp.263–302 at full formula and line level. | [Dirichlet map](dirichlet-map.md) |

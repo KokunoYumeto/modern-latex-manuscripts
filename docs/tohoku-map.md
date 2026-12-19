@@ -1,12 +1,12 @@
 # Tôhoku Coverage
 
-## Check Before Duplicating
+[The French transcription, corrected French text and English translation](https://github.com/KokunoYumeto/grothendieck-tohoku) cover printed pp. 119–221. The early extracts below preserve the opening pages.
 
-The archive already preserves Grothendieck's *Sur quelques points d'algèbre
-homologique* through the current printed-page checkpoint. Continue the
-existing three text layers instead of restarting them.
+## Historical files in this repository
 
-## Current Exact Snapshot
+Page limits and continuation instructions in this section refer only to the archived files.
+
+### Opening extract
 
 - [Producer README](../sources/tohoku/r1/README.md)
 - [Status](../sources/tohoku/r1/status.md)
@@ -22,7 +22,7 @@ and `handoff.md` still describe the older page-119 checkpoint with page 120
 next. That disagreement is visible audit history; it has not been silently
 rewritten. Reconcile it before assigning continuation work.
 
-## Presentation
+### Presentation
 
 The direct `p119.pdf`, `p120.pdf`, and `p121.pdf` files are inherited bilingual
 page checkpoints. They are preserved but not fronted as current readers under
@@ -30,7 +30,7 @@ the independent-edition rule. `source.zip` retains distinct diplomatic French,
 corrected French, and source-aligned English layers. A later producer
 checkpoint should supply independent French and English readers.
 
-## Custody
+### Custody
 
 The exact submitted checkpoint is 20 files / 52,509,994 bytes, tree SHA-256
 `E07FFDDF9316BA2C2FA106E41FD95A93816C6F0C65052DAB27F4B63CD1FD8D38`.
