@@ -1,5 +1,13 @@
 # Gauss
 
+[Current readers and LaTeX](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/translations) · [Read online](https://kokunoyumeto.github.io/gauss-collected-works/) · [Original-language editions](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language)
+
+The twelve volumes are bound as fourteen books. All fourteen have original-language and English readers. Twelve have modern German readers. The essays in X.2 and XI.2 are already in German. The [original-language guide](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language) pairs 8,970 PDF pages with their sources and the Göttingen scans. The [English and German collections](https://github.com/KokunoYumeto/gauss-collected-works#english-and-german-translations) cover I–VI, VIII and IX. The [translation guide](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/translations) lists each individual reader and its source.
+
+## Historical deposit
+
+The following file list describes the earlier deposit. Its counts and filenames belong to that deposit.
+
 Zenodo record: 20674086; concept DOI: 10.5281/zenodo.20410934
 
 Public title: Carl Friedrich Gauss: Werke and Individual Papers (Modern LaTeX Working Drafts)

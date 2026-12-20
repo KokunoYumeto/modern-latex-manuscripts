@@ -40,12 +40,14 @@ Partial texts in their original folders include [Arabic](editions/noether/2026-1
 
 [Read the Werke by volume](https://kokunoyumeto.github.io/gauss-collected-works/) · [Original-language texts and translations](https://github.com/KokunoYumeto/gauss-collected-works) · [Translation sources](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/translations)
 
-The twelve volumes are bound as fourteen books. All fourteen have original-language and English readers. Twelve have modern German readers. The essays in X.2 and XI.2 are already in German. The collected translations below cover a selection. Use the individual books for the wider collection.
+The twelve volumes are bound as fourteen books. All fourteen have original-language and English readers. Twelve have modern German readers. The essays in X.2 and XI.2 are already in German. The [original-language guide](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/original-language) pairs 8,970 PDF pages with their sources and the Göttingen scans. The [English and German collections](https://github.com/KokunoYumeto/gauss-collected-works#english-and-german-translations) cover I–VI, VIII and IX. The [translation guide](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/translations) lists each individual reader and its source.
+
+The printed diary in X.1 runs through entry 146. The reproduction of the manuscript is transcribed in part. In VII the original-language PDF contains both Pallas fragments numbered [11]. The English and German PDFs contain only the first. [Both translations of the second fragment](https://github.com/KokunoYumeto/gauss-collected-works/tree/main/translations/volume_VII) are available in LaTeX.
 
 <details>
 <summary>Collected translations, Volume IX credits and earlier editions</summary>
 
-For the translations, start with the [English collection](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-english-german-2026-11-11g/Gauss_Collected_English.pdf) or the [German collection](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-english-german-2026-11-11g/Gauss_Werke_Deutsch.pdf). The [individual volumes](https://github.com/KokunoYumeto/gauss-collected-works/releases/tag/gauss-translations-2026-12-15) include the full translations of Volume V and the readers for X.1 to XII. The German essay volumes X.2 and XI.2 have English translations.
+For the translations, start with the [English collection](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-english-german-2026-11-11g/Gauss_Collected_English.pdf) or the [German collection](https://github.com/KokunoYumeto/gauss-collected-works/releases/download/gauss-english-german-2026-11-11g/Gauss_Werke_Deutsch.pdf). The [individual volumes](https://github.com/KokunoYumeto/gauss-collected-works/releases/tag/gauss-translations-2026-12-15) include Volume V with the notices on Göttingen leaves 292–350 and the readers for X.1 to XII. The German essay volumes X.2 and XI.2 have English translations.
 
 The [separate editions on Hexagon](https://github.com/KokunoYumeto/gauss-collected-works#on-hexagon) omit some later contributions. The [translation guide](docs/gauss-english-german.md) documents the earlier selection.
 
