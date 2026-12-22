@@ -1,32 +1,51 @@
-# Richard Dedekind, *Stetigkeit und irrationale Zahlen* (1872) and *Was sind und was sollen die Zahlen?* (1888)
+# Richard Dedekind, *Stetigkeit und irrationale Zahlen* (1872) and *Was sind und was sollen die Zahlen?* (1888), with a lecture, posthumous pieces and letters
 
-The two works in which Dedekind founds arithmetic, whole, in German and in English.
+The two works in which Dedekind founds arithmetic, whole, and what he said and wrote about them elsewhere, in German and in English.
 
-**Reader, 22 December 2026:** [PDF](reader/Dedekind_Stetigkeit_1872_Zahlen_1888_German_English_Reader.pdf) (103 pages) · [LaTeX source](reader/source/)
+**Reader, 22 December 2026:** [PDF](reader/Dedekind_Stetigkeit_1872_Zahlen_1888_German_English_Reader.pdf) (155 pages) · [LaTeX source](reader/source/)
 
-- *Stetigkeit und irrationale Zahlen* defines the real numbers by cuts in the system of the rational numbers. *Was sind und was sollen die Zahlen?* derives the natural numbers, complete induction, definition by induction and the number of the elements of a finite system from the concepts of system and mapping.
-- The title pages, the dedications, the tables of contents and all three prefaces of the second work (1888, 1893, 1911) are included.
-- The German text has the spelling, the punctuation and the notation of the first printings. The numbers in the margin are their page numbers.
-- The English is a new translation, made from this German text.
-- In the second work the references to the 172 articles are links. The letters at the head of a page lead to the same place in the other language.
-- The appendix has a glossary of 62 terms with works in English that use them, a guide to the notation and a list of the misprints of the print.
+The two works, after the first printings:
+
+- *Stetigkeit und irrationale Zahlen* defines the real numbers by cuts in the system of the rational numbers.
+- *Was sind und was sollen die Zahlen?* derives the natural numbers, complete induction, definition by induction and the number of the elements of a finite system from the concepts of system and mapping. All three prefaces (1888, 1893, 1911) are included.
+
+From volume III of the *Gesammelte mathematische Werke* (1932):
+
+- the habilitation lecture of 30 June 1854, on the extension of concepts such as product and power to new numbers (LX)
+- a proof of the equivalence theorem for sets, dated 11 July 1887 (LXII)
+- the second definition of the finite, of 9 March 1889, which does without the natural numbers (LXIII)
+- letters to Rudolf Lipschitz, 1876, on the theory of ideals and on the question whether Euclid already had the real numbers (LXV)
+- letters to Heinrich Weber, 1876 to 1888, on the teaching of arithmetic, on algebraic functions and on why a cardinal number is not a class (LXVI)
+- Emmy Noether's notes on these pieces and on the second work
+
+How to use the reader:
+
+- The numbers in the margin are the page numbers of the prints. They and the letters at the head of a page lead to the same place in the other language.
+- In the second work and in the second definition of the finite the references to numbered articles are links.
+- The appendix has a glossary of 84 terms with works in English that use them, a guide to the notation and a list of the misprints of the prints.
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 
+## What is left out
+
+Two recollections of Felix Bernstein (pp. 449 and 481 of the *Werke*) are still protected in the European Union, since he died in 1956. A few lines of our own say what is in them. The unsigned note of the editors on the first work (p. 334) is left out too, and its content is given in the credits of the reader.
+
 ## How it was made
 
-OpenAI GPT-5.5 Pro in ChatGPT, at reasoning effort ultra, transcribed the German text from the collected works in June 2026. OpenAI Codex with GPT-6.3 Astra at reasoning effort max corrected 17 formulas in December 2026.
+OpenAI GPT-5.5 Pro in ChatGPT, at reasoning effort ultra, transcribed the German text from the collected works in June 2026. In December 2026 OpenAI Codex with GPT-6.3 Astra at reasoning effort max corrected 17 formulas in the first work and the letters to Weber.
 
-On 22 December 2026 Claude Opus 5.6 (Anthropic) at effort max read the German text page by page against the first printings, corrected it, restored their spelling, punctuation and emphasis, and compared it by program with the printings of 1892, 1893 and 1918. It then translated both works into English, read the translation against the German sentence by sentence, and made the glossary, the guide to the notation, the list of misprints and the reader. The [record of the proofreading](proofreading/) lists what was corrected.
+On 22 December 2026 Claude Opus 5.6 (Anthropic) at effort max read the German text page by page against the prints, corrected it and restored their spelling, punctuation and emphasis. It then translated all of it into English, read the translation against the German sentence by sentence, and made the glossary, the guide to the notation, the list of misprints and the reader. The [record of the proofreading](proofreading/) lists what was corrected.
 
-Scans in the Internet Archive: [1872](https://archive.org/details/rcin.org.pl.WA35_13029_4795_Stetigkeit_2281), [1888](https://archive.org/details/rcin.org.pl.WA35_13030_4797_Was-sind_5138) and the [collected works](https://archive.org/details/rcin.org.pl.WA35_176312_15883-3_Art6_142188), from the Institute of Mathematics of the Polish Academy of Sciences in Warsaw ([RCIN](https://rcin.org.pl)); [1892](https://archive.org/details/stetigkeitundir00dedegoog) and [1893](https://archive.org/details/wassindundwasso00dedegoog), digitized by Google; [1918](https://archive.org/details/WasSindUndWasSollenDieZahlen), from the University Library in Bonn.
+Scans in the Internet Archive, from the Institute of Mathematics of the Polish Academy of Sciences in Warsaw ([RCIN](https://rcin.org.pl)): [1872](https://archive.org/details/rcin.org.pl.WA35_13029_4795_Stetigkeit_2281), [1888](https://archive.org/details/rcin.org.pl.WA35_13030_4797_Was-sind_5138), and the collected works for the [second work](https://archive.org/details/rcin.org.pl.WA35_176312_15883-3_Art6_142188), the [lecture](https://archive.org/details/rcin.org.pl.WA35_176321_15883-3_Art15_142310), the pieces of [1887](https://archive.org/details/rcin.org.pl.WA35_176323_15883-3_Art17_142326) and [1889](https://archive.org/details/rcin.org.pl.WA35_176324_15883-3_Art18_142327) and the letters to [Lipschitz](https://archive.org/details/rcin.org.pl.WA35_176327_15883-3_Art20_142332) and [Weber](https://archive.org/details/rcin.org.pl.WA35_176329_15883-3_Art21_142334). Also [1892](https://archive.org/details/stetigkeitundir00dedegoog) and [1893](https://archive.org/details/wassindundwasso00dedegoog), digitized by Google, and [1918](https://archive.org/details/WasSindUndWasSollenDieZahlen), from the University Library in Bonn.
 
 Errors may remain. Corrections are welcome through the [issues page](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues).
 
 ## More of Dedekind
 
-The notes that the editors added to these works in 1932, Dedekind's letters on the subject and the first papers of the collected works are [working texts](../../working-texts/dedekind.zip) in German and English. The [guide to Dedekind](../../docs/dedekind-map.md) lists everything that is here.
+The first papers of the collected works, the prefaces and notices on Dirichlet, the group studies, the letter to Minkowski and the paper on hydrodynamics are [working texts](../../working-texts/dedekind.zip) in German and English. The [guide to Dedekind](../../docs/dedekind-map.md) lists everything that is here.
 
 ## Rights
 
-Dedekind died in 1916. Both works and the three prefaces are in the public domain in the European Union and in the United States. The project dedicates its rights in the AI-produced transcription, translation, corrections and typesetting to the public domain under CC0 1.0. The edition is published for educational, non-profit purposes. If you hold rights in this work and object to its publication here, please open an issue and we will take it down.
+The rights in the original works belong to their authors or the authors' representatives or heirs. Dedekind died in 1916, Lipschitz, whose letters he quotes, in 1903, and Noether in 1935, so their texts are in the public domain in the European Union. The two works and the three prefaces are in the public domain in the United States too. The pieces first published in 1932 can still be protected there.
+
+Our transcription, translation, corrections and typesetting were produced by AI. Where any right of ours exists in them, it is dedicated to the public domain under CC0 1.0. That does not license the use of an original work that is still protected. The edition is published for educational, non-profit purposes. If you hold rights in this work and object to its publication here, please open an issue and we will take it down.

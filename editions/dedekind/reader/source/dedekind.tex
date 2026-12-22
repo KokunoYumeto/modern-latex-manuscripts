@@ -77,3 +77,45 @@
 % ---- misprints: \Mis{mark}{series}{page}{print}{read}{note}
 \newcommand{\Mis}[6]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.6pt\small\AtKey{sic-#1}\parbox[t]{.13\linewidth}{\sffamily\Go{de-f-#2-#3}{\csname Bk@#2\endcsname, p.~#3}}\parbox[t]{.26\linewidth}{\raggedright\strut #4\strut}\hspace{.01\linewidth}\parbox[t]{.26\linewidth}{\raggedright\strut #5\strut}\hfill\parbox[t]{.31\linewidth}{\raggedright\footnotesize\strut #6\strut}\vskip 2.6pt\end{minipage}\par\nointerlineskip\Rule}
 \makeatother
+% Commands of the third part, the pieces from the collected works III (1932): titles, letters, notes of the editor, the figure.
+\makeatletter
+\csdef{Bk@N}{Werke III}
+% \WTitle{number in the collected works}{lines above the title}{title}{lines below}
+\newcommand{\WTitle}[4]{\par\nobreak\vskip 13pt\begingroup\centering\interlinepenalty=10000\color{Ink}{\large\NF@use #1\par}\nobreak
+ \if\relax\detokenize{#2}\relax\else\vskip 4pt{\small #2\par}\fi\nobreak\vskip 4pt{\fontsize{15.5}{19.5}\selectfont #3\par}\nobreak
+ \if\relax\detokenize{#4}\relax\else\vskip 4pt{\small #4\par}\fi\endgroup\nobreak\vskip 11pt\nobreak\@afterindentfalse\@afterheading}
+% \LDate{place and day of a letter}
+\newcommand{\LDate}[1]{\par\addvspace{15pt plus 3pt minus 2pt}\Needspace{5\baselineskip}\noindent\hspace*{\fill}\NF@use{\color{Ink}#1}\hspace*{12mm}\par\nobreak\vskip 4pt\nobreak\@afterindentfalse\@afterheading}
+% \Lead{Satz.}: the opening word of a theorem without a number. \NArt{number}{Satz:} opens an article of the second definition (1889), \NR{number} leads to it
+\newcommand{\Lead}[1]{\noindent{\bfseries\color{Ink}#1}\enspace\ignorespaces}
+\newcommand{\NArt}[2]{\AtKey{\Here-nart-#1}{\bfseries\color{Ink}#1.}\enspace\if\relax\detokenize{#2}\relax\else#2\@ifnextchar\Fn{}{\enspace}\fi}
+\newcommand{\NR}[1]{\Go{\Here-nart-#1}{#1}}
+% \It{I.}{text}: a statement with its number in front
+\newcommand{\It}[2]{\par\addvspace{3pt}\begingroup\leftskip=3.1em\parindent=0pt\leavevmode\llap{\hbox to 2.2em{#1\hfil}}\ignorespaces#2\par\endgroup\addvspace{3pt}}
+% \Pg{series}{page}: a reference to a page of one of the prints
+\newcommand{\Pg}[2]{\Go{\Here-f-#1-#2}{#2}}
+% \Quoted{text}: a quotation that is set in
+\newcommand{\Quoted}[1]{\par\addvspace{5pt}\begingroup\leftskip=3.1em\rightskip=3.1em plus 1fil\parindent=0pt\itshape#1\par\endgroup\addvspace{5pt}\noindent\ignorespaces}
+% rows of dots stand for text that the editors left out
+\newcommand{\DotRow}{\par\addvspace{7pt}\noindent\hbox to\linewidth{\hspace*{3em}\leaders\hbox to 1.1em{\hss.\hss}\hfil\hspace*{3em}}\par\addvspace{7pt}}
+\newcommand{\LongDots}{\leavevmode\hbox to 5.2em{\leaders\hbox to .62em{\hss.\hss}\hfil}\allowbreak}
+\newcommand{\ShortRule}{\par\addvspace{8pt}\noindent\hbox to\linewidth{\hfil{\color{Hairline}\vrule height .5pt width 26mm}\hfil}\par\addvspace{8pt}}
+% notes of the editor: \EdHead{heading}, and between \EdStart and \EdEnd in small type
+\newcommand{\EdHead}[1]{\par\addvspace{20pt plus 3pt minus 3pt}\Needspace{7\baselineskip}\begingroup\centering\interlinepenalty=10000\color{Ink}{\large\NF@use #1\par}\endgroup\nobreak\vskip 7pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\EdStart}{\begingroup\small\ignorespaces}
+\newcommand{\EdEnd}{\par\endgroup}
+% \Ours{text}: words of this edition
+\newcommand{\Ours}[1]{{\sffamily\footnotesize\color{Sea}[#1]}}
+% the figure of p. 455: the images of a, b, c under the mapping, and the two orders of the points
+\newcommand{\TwoCircles}{\par\addvspace{8pt}\begingroup\centering\begin{tikzpicture}[x=13.5mm,y=13.5mm,line width=.5pt]
+ \draw (0,0) circle (1); \draw[->] (35:1.24) arc (35:60:1.24); \node at (27:1.26) {$\varphi$};
+ \foreach \A/\T in {90/c,107/c',205/b,222/b',-35/a,-12/a'} {\draw (\A:.95)--(\A:1.05); \node at (\A:1.2) {$\T$};}
+ \begin{scope}[shift={(2.6,-.93)}]\draw (0,0) circle (1); \draw[->] (35:1.24) arc (35:60:1.24); \node at (27:1.26) {$\varphi$};
+ \foreach \A/\T in {90/b,107/b',205/c,225/c',-32/a,-12/a'} {\draw (\A:.95)--(\A:1.05); \node at (\A:1.2) {$\T$};}\end{scope}
+\end{tikzpicture}\par\endgroup\addvspace{8pt}}
+% ---- in the list of misprints III stands for volume III of the collected works
+\csdef{Bs@S}{1872}\csdef{Bs@W}{1888}\csdef{Bs@N}{III}
+\renewcommand{\Mis}[6]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.6pt\small\AtKey{sic-#1}\parbox[t]{.13\linewidth}{\sffamily\Go{de-f-#2-#3}{\csname Bs@#2\endcsname, p.~#3}}\parbox[t]{.26\linewidth}{\raggedright\strut #4\strut}\hspace{.01\linewidth}\parbox[t]{.26\linewidth}{\raggedright\strut #5\strut}\hfill\parbox[t]{.31\linewidth}{\raggedright\footnotesize\strut #6\strut}\vskip 2.6pt\end{minipage}\par\nointerlineskip\Rule}
+% ---- a page of the print begins: the titles of this part wait too
+\def\NF@go{\ifnum0\ifx\NF@next\PTitle1\fi\ifx\NF@next\ParTitle1\fi\ifx\NF@next\BookTitle1\fi\ifx\NF@next\Dedication1\fi\ifx\NF@next\TocHead1\fi\ifx\NF@next\WTitle1\fi\ifx\NF@next\LDate1\fi\ifx\NF@next\EdHead1\fi>0 \global\let\NF@wait\NF@later\else\leavevmode\NF@do\fi}
+\makeatother
