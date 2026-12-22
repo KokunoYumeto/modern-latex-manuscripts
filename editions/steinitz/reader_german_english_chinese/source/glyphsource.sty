@@ -1,0 +1,97 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{glyphsource}[2026/12/22 Characters outside pdfLaTeX's fonts, drawn from outlines in the source]
+% The outlines of the characters are part of the LaTeX source (files *-glyphs.tex). Each character is set as a small
+% form that shows one glyph as text, with its Unicode value, so the page can be searched and copied.
+\newbox\GS@box
+\newif\ifGS@keepspaces
+% face, part, font name, box, ascender, descender, widths that are not a full em
+\newcommand\GlyphSourceBegin[7]{\gdef\GS@name{#1}\gdef\GS@part{#2}\gdef\GS@ps{#3}\gdef\GS@bbox{#4}\gdef\GS@asc{#5}\gdef\GS@desc{#6}\gdef\GS@w{#7}\gdef\GS@data{}}
+\newcommand\GlyphSourceData[1]{\g@addto@macro\GS@data{#1}}
+\newcommand\GlyphSourceMap[1]{%
+  \immediate\pdfobj stream{#1}\xdef\GS@tou{\the\pdflastobj}}
+\newcommand\GlyphSourceEnd{%
+  \begingroup\pdfcompresslevel=0
+  \immediate\pdfobj stream attr{/Subtype /CIDFontType0C /Filter [/ASCIIHexDecode /FlateDecode]}{\GS@data>}\xdef\GS@file{\the\pdflastobj}\endgroup
+  \immediate\pdfobj{<< /Type /FontDescriptor /FontName /\GS@ps\space /Flags 4 /FontBBox [\GS@bbox] /ItalicAngle 0 /Ascent \GS@asc\space /Descent \GS@desc\space /CapHeight 730 /StemV 90 /FontFile3 \GS@file\space 0 R >>}\xdef\GS@fd{\the\pdflastobj}%
+  \immediate\pdfobj{<< /Type /Font /Subtype /CIDFontType0 /BaseFont /\GS@ps\space /CIDSystemInfo << /Registry (Adobe) /Ordering (Identity) /Supplement 0 >> /FontDescriptor \GS@fd\space 0 R /DW 1000 \ifx\GS@w\@empty\else/W [\GS@w]\fi >>}\xdef\GS@cid{\the\pdflastobj}%
+  \immediate\pdfobj{<< /Type /Font /Subtype /Type0 /BaseFont /\GS@ps-Identity-H /Encoding /Identity-H /DescendantFonts [\GS@cid\space 0 R] /ToUnicode \GS@tou\space 0 R >>}%
+  \expandafter\xdef\csname GS@font@\GS@name @\GS@part\endcsname{\the\pdflastobj}\global\let\GS@data\@empty}
+% \GC{Unicode}{glyph}{width}: one character of the face being read
+\newcommand\GC[3]{\expandafter\xdef\csname GS@g@\GS@name @#1\endcsname{{#2}{#3}{\GS@part}}%
+  \ifcsname GS@decl@#1\endcsname\else\expandafter\global\expandafter\let\csname GS@decl@#1\endcsname\@empty\DeclareUnicodeCharacter{#1}{\GS@char{#1}}\fi}
+% \GW: the same for a sign that other languages set from their own fonts
+\newcommand\GW[3]{\expandafter\xdef\csname GS@g@\GS@name @#1\endcsname{{#2}{#3}{\GS@part}}}
+% \GlyphFace{SC}: the face of the running text. Bold, emphasized and sans serif text are taken from the faces SCB, SCI and SCS where they
+% hold the character; otherwise bold is drawn with a thin stroke and the others in the running face.
+\newcommand\GlyphFace[1]{\def\GS@face{#1}}
+\newcommand\GS@char{\protect\GS@@char}
+\DeclareRobustCommand\GS@@char[1]{\ifmmode\text{\GS@set{#1}}\else\GS@set{#1}\fi}
+\def\GS@bold{b}\def\GS@boldx{bx}
+\def\GS@italic{it}\def\GS@slanted{sl}\def\GS@sans{lmss}
+\newif\ifGS@stroke
+\newcommand\GS@try[2]{\ifcsname GS@g@\GS@face#1@#2\endcsname\edef\GS@use{\GS@face#1}\GS@strokefalse\fi}
+% one form per character and face, made when first needed at the size of the running text (\GS@base); at other sizes it is scaled
+\newdimen\GS@base \GS@base=10.95pt
+\newcommand\GS@set[1]{\leavevmode\edef\GS@use{\GS@face}\GS@strokefalse
+  \ifx\f@family\GS@sans\GS@try S{#1}\fi
+  \ifx\f@shape\GS@italic\GS@try I{#1}\else\ifx\f@shape\GS@slanted\GS@try I{#1}\fi\fi
+  \ifx\f@series\GS@boldx\GS@stroketrue\GS@try B{#1}\else\ifx\f@series\GS@bold\GS@stroketrue\GS@try B{#1}\fi\fi
+  \edef\GS@key{GS@f@\GS@use @\ifGS@stroke b\fi @#1}%
+  \ifcsname\GS@key\endcsname\else\GS@make{#1}\fi
+  \GS@before{#1}\csname\GS@key\endcsname\GS@after{#1}}
+\newcommand\GS@make[1]{%
+  \ifcsname GS@g@\GS@use @#1\endcsname\expandafter\expandafter\expandafter\GS@make@\csname GS@g@\GS@use @#1\endcsname\else\GS@none{#1}\fi}
+\newcommand\GS@none[1]{\PackageError{glyphsource}{Character U+#1 is not in face \GS@use}{}\expandafter\gdef\csname\GS@key\endcsname{?}}
+\newdimen\GS@size
+\newcommand\GS@make@[3]{\begingroup
+  \GS@size=.99626\GS@base % size in PDF units
+  \setbox\GS@box\hbox{\vrule\@width\z@\@height.86\GS@base\@depth.14\GS@base
+    \pdfliteral{BT \ifGS@stroke 2 Tr .32 w \fi /G \strip@pt\GS@size\space Tf <#1> Tj ET}}%
+  \wd\GS@box=\dimexpr\GS@base*#2/1000\relax
+  \immediate\pdfxform resources{/Font << /G \csname GS@font@\GS@use @#3\endcsname\space 0 R >>}\GS@box
+  \expandafter\xdef\csname\GS@key\endcsname{\noexpand\GS@put{\the\pdflastxform}{#2}}\endgroup}
+% \GS@put{form}{width in thousandths of an em}
+\newcommand\GS@put[2]{\ifdim\f@size\p@=\GS@base\pdfrefxform#1\relax\else
+  \hbox to\dimexpr\f@size\p@*#2/1000\relax{\vrule\@width\z@\@height.86\dimexpr\f@size\p@\relax\@depth.14\dimexpr\f@size\p@\relax
+    \edef\GS@s{\strip@pt\dimexpr\f@size\p@*\number\p@/\number\GS@base\relax}%
+    \pdfliteral{q \GS@s\space 0 0 \GS@s\space 0 0 cm}\rlap{\smash{\pdfrefxform#1}}\pdfliteral{Q}\hss}\fi}
+% line breaking: no break before closing marks, none after opening marks
+\newcommand\GS@class[1]{\ifcsname GS@c@#1\endcsname\csname GS@c@#1\endcsname\else0\fi}
+\def\GS@decl#1#2{\@for\GS@x:=#2\do{\expandafter\gdef\csname GS@c@\GS@x\endcsname{#1}}}
+\GS@decl1{3001,3002,FF0C,FF0E,FF1A,FF1B,FF1F,FF01,FF09,300D,300F,201D,2019,3011,3015,3009,300B,FF3D,FF5D,30FC,30FB,3005,30C3,3063,30E3,30E5,30E7,3083,3085,3087}
+\GS@decl2{201C,2018,FF08,300C,300E,3010,3014,3008,300A,FF3B,FF5B}
+\newskip\GS@glue
+\def\GS@last{0}
+% signs of full width with an empty half: two in a row are set closer, and so is one before a closing one
+\def\GS@half#1#2{\@for\GS@x:=#2\do{\expandafter\gdef\csname GS@h@\GS@x\endcsname{#1}}}
+\GS@half1{3001,3002,FF0C,FF1A,FF1B,FF09,300D,300F,3011,3015,3009,300B,201D,2019}
+\GS@half2{FF08,300C,300E,3010,3014,3008,300A,201C,2018}
+\newcommand\GS@setglue{\GS@glue=0pt plus .0501em minus .0101em\relax}
+\newcommand\GS@before[1]{\GS@setglue
+  \ifnum\GS@class{#1}=1 \ifdim\lastskip=\z@\ifdim\gluestretch\lastskip>\z@\unskip\nobreak\hskip\GS@glue\fi\fi\fi
+  % after Latin text or a formula a word space becomes the quarter space of the script
+  \ifGS@keepspaces\else\ifdim\lastskip>.28em \ifdim\lastskip<.45em \unskip\hskip.22em plus .1em minus .06em\relax\fi\fi\fi
+  \ifcsname GS@h@#1\endcsname\ifdim\lastskip=\z@\ifdim\gluestretch\lastskip>\z@\GS@close{\csname GS@h@#1\endcsname}\fi\fi\fi}
+% 1 after 1 and 2 after 2 (and 2 after 1): half an em is taken out between them
+\newcommand\GS@close[1]{\ifnum\GS@last=0 \else\ifnum\GS@last=2 \ifnum#1=2 \kern-.5em \fi\else\kern-.5em \fi\fi}
+\newcommand\GS@after[1]{\xdef\GS@last{\ifcsname GS@h@#1\endcsname\csname GS@h@#1\endcsname\else0\fi}%
+  \ifnum\GS@class{#1}=2 \nobreak\hskip\GS@glue\else\hskip\GS@glue\fi\ifGS@keepspaces\else\expandafter\GS@peek\fi}
+% a space or line end between two characters of the script is dropped; towards Latin text or mathematics it becomes a quarter space
+\newcommand\GS@peek{\futurelet\GS@next\GS@look}
+\newcommand\GS@look{\ifx\GS@next\@sptoken\expandafter\GS@eat\fi}
+\@ifdefinable\GS@eat{}
+\begingroup\lccode`\~=`\ \lowercase{\endgroup\def\GS@spacetoken{ }}
+\expandafter\def\expandafter\GS@eat\GS@spacetoken{\futurelet\GS@next\GS@look@}
+% the first bytes E3 to E9 and EF begin the characters of the scripts concerned
+\def\GS@do#1{\begingroup\lccode`\~="#1\lowercase{\endgroup\let\GS@tmp=~}\expandafter\let\csname GS@lead#1\endcsname\GS@tmp}
+\GS@do{E3}\GS@do{E4}\GS@do{E5}\GS@do{E6}\GS@do{E7}\GS@do{E8}\GS@do{E9}\GS@do{EF}
+\newif\ifGS@script
+\newcommand\GS@look@{\GS@scriptfalse
+  \@for\GS@x:=E3,E4,E5,E6,E7,E8,E9,EF\do{\expandafter\ifx\csname GS@lead\GS@x\endcsname\GS@next\GS@scripttrue\fi}%
+  \ifGS@script\else\ifx\GS@next\par\else\unskip\hskip.22em plus .1em minus .06em\relax\fi\fi}
+\newcommand\KeepSpaces{\GS@keepspacestrue}
+% Chinese: quotation marks, the long dash and the dots from the face of the text
+\newcommand\WideSigns{\@namedef{u8:\detokenize{“}}{\GS@char{201C}}\@namedef{u8:\detokenize{”}}{\GS@char{201D}}%
+  \@namedef{u8:\detokenize{‘}}{\GS@char{2018}}\@namedef{u8:\detokenize{’}}{\GS@char{2019}}\@namedef{u8:\detokenize{—}}{\GS@char{2014}}}
+
+\endinput

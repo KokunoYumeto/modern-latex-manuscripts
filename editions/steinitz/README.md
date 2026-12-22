@@ -2,7 +2,7 @@
 
 Eighteen works published between 1894 and 1928, with the AI-transcribed German text and AI translations into English and Simplified Chinese. Select a title for its LaTeX files or a language for the reader.
 
-**German–English reader, 22 December 2026:** [PDF](reader_german_english/Steinitz_Mathematical_Papers_German_English_Reader.pdf) (855 pages) · [LaTeX source](reader_german_english/source/). All eighteen papers in one volume, with linked contents and page numbers, a glossary with references, a guide to the notation, a list of the misprints of the original printings, and the figures redrawn in TikZ. The German was read whole against the prints and the English whole against the German ([record of the proofreading](proofreading/README.md)). **The texts of this reader supersede the German and English files in the table below**, which are the versions of August 2026. The Chinese texts still follow the German of August 2026. Their revision comes next.
+**Reader in German, English and Chinese, 22 December 2026:** [PDF](reader_german_english_chinese/Steinitz_Mathematical_Papers_German_English_Chinese_Reader.pdf) (1,198 pages) · [LaTeX source](reader_german_english_chinese/source/). All eighteen papers in one volume, with linked contents and page numbers, the figures redrawn in TikZ, a German–English and a German–Chinese glossary with references, guides to the notation, a list of persons, and a list of the misprints of the original printings. The German was read whole against the prints, the English and the Chinese whole against the German ([record of the proofreading](proofreading/README.md)). The Chinese is translated anew from the corrected German. **The texts of this reader supersede the files in the table below**, which are the versions of August 2026, and the [German–English reader](reader_german_english/) of the same day.
 
 | Year | Work and source files | Deutsch | English | 简体中文 |
 |---|---|---|---|---|
@@ -29,9 +29,9 @@ Eighteen works published between 1894 and 1928, with the AI-transcribed German t
 
 In *Algebraische Theorie der Körper* the text runs through §24 in each language. The German and English files include the typeset §§1–22 as PDFs and set §§23–24 from editable LaTeX. The Chinese source uses LaTeX throughout. Figures in the four illustrated works are cropped from the printed editions.
 
-The passages of the 1897 paper (p. 294) and of *Stetigkeit und Differentialquotient* (pp. 62–63) that earlier notes marked as doubtful are corrected in the [German–English reader](reader_german_english/). The single files below still have the earlier readings.
+The passages of the 1897 paper (p. 294) and of *Stetigkeit und Differentialquotient* (pp. 62–63) that earlier notes marked as doubtful are corrected in the [reader](reader_german_english_chinese/). The single files below still have the earlier readings.
 
-The sources use pdfLaTeX except for the Chinese texts and the files that load fontspec, which use XeLaTeX. The Chinese texts require CJK fonts. [Bibliography and notes on the texts](#the-works-and-the-checks-each-has-had) · [Earlier German and English editions](../../docs/steinitz-map.md)
+The readers compile with pdfLaTeX, the Chinese included: the shapes of the characters (Noto Serif CJK, SIL Open Font License 1.1) stand in the source. The single files below use pdfLaTeX except for the Chinese texts and the files that load fontspec, which use XeLaTeX. Their Chinese requires CJK fonts. [Bibliography and notes on the texts](#the-works-and-the-checks-each-has-had) · [Earlier German and English editions](../../docs/steinitz-map.md)
 
 ## How it was made
 
@@ -53,11 +53,13 @@ On 19 December 2026 Claude Opus 5.5 (Anthropic) at effort max
 
 On 21 and 22 December 2026 Claude Opus 5.6 (Anthropic) at effort max read the German of all eighteen papers against the prints
 and the English against the German, restored passages that the earlier texts had shortened or reworded, translated anew what had
-been condensed, redrew the figures, and made the German–English reader with its glossary, notation guide and list of misprints.
+been condensed, redrew the figures, translated the
+corrected German anew into Chinese, and made the readers with their glossaries, notation guides and list of misprints. Two further
+runs of Claude Opus 5.6 at effort high read the whole Chinese against the German.
 
 ## The works, and the checks each has had
 
-The table gives the checks of the single files up to 19 December 2026. The later reading of the German and English texts is recorded in [proofreading](proofreading/README.md).
+The table gives the checks of the single files up to 19 December 2026. The later reading of the texts is recorded in [proofreading](proofreading/README.md).
 
 | Folder | Year | Work | Checks (August 2026 unless dated otherwise) |
 |---|---|---|---|

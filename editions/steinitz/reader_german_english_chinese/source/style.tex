@@ -1,0 +1,139 @@
+% Reader navigation, common to both texts.
+\usepackage{bookmark}
+\usepackage{etoolbox}
+\definecolor{Ink}{HTML}{182D3E}
+\definecolor{Sea}{HTML}{185966}
+\definecolor{Ochre}{HTML}{88471F}
+\definecolor{Hairline}{HTML}{A8BCC0}
+\hypersetup{pdflinkmargin=0pt,pdftitle={Ernst Steinitz, Mathematical Papers, 1894–1928. Original texts with AI translations into English and Chinese},
+pdfsubject={Eighteen papers in German with translations into English and Chinese. Generated under the coordination of Floris Alderliefste.},
+pdfauthor={Ernst Steinitz},pdfdisplaydoctitle=true,pdfstartview=FitH,linkcolor=Sea,urlcolor=Sea}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\renewcommand*{\HyperDestNameFilter}[1]{Steinitz-1894-1928-#1}
+\makeatletter
+% The rotated panels each fill one page. Give them whole-page destinations.
+\newcommand{\PanelTarget}[1]{\pdfdest name {Steinitz-1894-1928-#1} fit\relax\zref@labelbyprops{#1}{abspage}}
+\newcommand{\AtKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}\zref@labelbyprops{#1}{abspage}}
+\newcommand{\PageFor}[1]{\zref@extractdefault{#1}{abspage}{--}}
+\makeatother
+\makeatletter
+\newcounter{PrintedNote}
+\newcommand{\RecordNote}{\stepcounter{PrintedNote}\begingroup
+ \edef\NoteKey{\Here-note-\number\inputlineno-\arabic{PrintedNote}}%
+ \zref@labelbyprops{\NoteKey}{abspage}\endgroup}
+\newcounter{PrintedMark}
+\newcommand{\RecordCall}{\stepcounter{PrintedMark}\begingroup
+ \edef\CallKey{\Here-call-\number\inputlineno-\arabic{PrintedMark}}%
+ \zref@labelbyprops{\CallKey}{abspage}\endgroup}
+\AtBeginDocument{%
+ \pretocmd{\@makefntext}{\noindent\RecordNote}{}{}%
+ \apptocmd{\@footnotemark}{\RecordCall}{}{}}
+\interfootnotelinepenalty=1800
+\makeatother
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=Steinitz-1894-1928-#1,level=#2]{#3}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
+\newcommand{\Banner}[2]{\par\noindent\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\noindent #2\par}\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\Subhead}[1]{\par\addvspace{12pt}\needspace{5\baselineskip}\noindent{\large\bfseries\color{Ink}#1}\par\nobreak\smallskip}
+\newcommand{\PairNo}[1]{\Go{de-#1}{\PageFor{de-#1}}\enspace\textcolor{Hairline}{/}\enspace\Go{en-#1}{\PageFor{en-#1}}}
+\newmarks\PaperMarks
+\newcommand{\TopID}{\firstmarks\PaperMarks}
+% ---- the languages. \Language{code}{its name}{letters shown in the header}{hyphenation pattern}{fonts and script}{words}
+\newcommand{\Here}{de}
+\newcommand{\Other}{en}
+\newcommand{\HereName}{German}
+\newcommand{\OtherName}{English}
+\newcommand{\Languages}{de,en}
+\newcommand{\Language}[6]{\csdef{L@#1@name}{#2}\csdef{L@#1@code}{#3}\csdef{L@#1@pattern}{#4}\csdef{L@#1@setup}{#5}\csdef{L@#1@words}{#6}}
+\newcommand{\Words}[5]{\def\WContents{#1}\def\WGlossary{#2}\def\WNotation{#3}\def\WPaper{#4}\def\WOriginal{#5}}
+\newcommand{\WContents}{Contents}\newcommand{\WGlossary}{Glossary}\newcommand{\WNotation}{Notation}\newcommand{\WPaper}{PAPER}\newcommand{\WOriginal}{German}
+\newcommand{\ListKey}{list-1}\newcommand{\GlossaryKey}{glossary}\newcommand{\SymbolsKey}{symbols}
+\makeatletter
+\newcommand{\LangCodes}{\@for\LC:=\Languages\do{%
+ \ifnum\pdfstrcmp{\LC}{\Here}=0 {\bfseries\csname L@\LC @code\endcsname}\else\Go{\LC-\Current}{\csname L@\LC @code\endcsname}\fi\hskip.5em\relax}\unskip}
+\newcommand{\EnterLanguage}[1]{\renewcommand{\Here}{#1}\renewcommand{\Other}{de}%
+ \edef\HereName{\noexpand\csname L@#1@name\noexpand\endcsname}\expandafter\let\expandafter\HereCode\csname L@#1@code\endcsname
+ \renewcommand{\ListKey}{#1-list}\renewcommand{\GlossaryKey}{#1-glossary}\renewcommand{\SymbolsKey}{#1-symbols}%
+ \csname L@#1@setup\endcsname\csname L@#1@words\endcsname\renewcommand{\OtherName}{\WOriginal}}
+\newcommand{\ReadHeader}{%
+ \begingroup\normalfont\sffamily\footnotesize\color{Ink}%
+ \edef\Current{\TopID}%
+ \vbox{\hbox to\textwidth{\Go{cover}{\bfseries Ernst Steinitz}\quad\HereName\enspace\textcolor{Hairline}{/}\enspace\Current%
+ \hfil\Go{\ListKey}{\WContents}\quad\Go{\GlossaryKey}{\WGlossary}\quad\Go{\SymbolsKey}{\WNotation}\qquad\LangCodes}\kern4pt\Rule}\endgroup}
+\newcommand{\GuideHeader}{\vbox{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\Go{cover}{\bfseries Ernst Steinitz}\quad
+ \ifnum\pdfstrcmp{\Here}{zh}=0 \HereName\else Editorial appendix\fi\hfil
+ \Go{\ListKey}{\WContents}\quad\Go{\GlossaryKey}{\WGlossary}\quad\ifnum\pdfstrcmp{\Here}{zh}=0 \Go{zh-names}{\WPersons}\quad\fi\Go{\SymbolsKey}{\WNotation}%
+ \ifnum\pdfstrcmp{\Here}{zh}=0 \else\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}\fi}\kern4pt\Rule}}
+\def\ps@reading{\def\@oddhead{\ReadHeader}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+\def\ps@guide{\def\@oddhead{\GuideHeader}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+% contents in front: every paper in every language
+\newlength{\PageCol}\setlength{\PageCol}{12.5mm}\newlength{\TitleCol}
+\AtBeginDocument{\setlength{\TitleCol}{\dimexpr\linewidth-17mm\relax}\@for\LC:=\Languages\do{\addtolength{\TitleCol}{-\PageCol}}}
+\newcommand{\THead}{\noindent\hbox to\linewidth{\sffamily\footnotesize\bfseries\color{Ink}\hfil\@for\LC:=\Languages\do{\makebox[\PageCol][r]{\csname L@\LC @code\endcsname}}}\par\vskip 6pt\Rule}
+\newcommand{\TRow}[4]{\par\vfil
+\noindent\hbox to\linewidth{\vtop{\hsize=14mm\raggedright\sffamily\color{Ochre}\bfseries #1\par\vskip 1pt{\normalfont\sffamily\footnotesize\color{Ink}#2\par}}%
+\parbox[t]{\TitleCol}{\raggedright\Go{de-#1}{\strut#3}\par\vskip 1pt\Go{en-#1}{\itshape\strut#4}}%
+\hfil\@for\LC:=\Languages\do{\makebox[\PageCol][r]{\sffamily\small\Go{\LC-#1}{\PageFor{\LC-#1}}}}}\par\vfil\Rule}
+\makeatother
+\newcommand{\ContentsFoot}{\vskip 12pt\par\noindent{\sffamily\small\Go{cover}{Title}\hfill\Go{list-1}{1–9}\qquad\Go{list-2}{10–18}\hfill\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}\hfill\thepage}\par}
+% contents, glossary, works cited and notation guide of a language's own part
+\newcommand{\LHead}{\noindent{\sffamily\footnotesize\bfseries\color{Ink}\hfill\makebox[.109\linewidth][r]{\HereCode}\makebox[.109\linewidth][r]{DE}}\par\vskip 6pt\Rule}
+\newcommand{\LRow}[4]{\par\vfil
+\noindent\hbox to\linewidth{\vtop{\hsize=.099\linewidth\raggedright\sffamily\color{Ochre}\bfseries #1\par\vskip 1pt{\normalfont\sffamily\footnotesize\color{Ink}#2\par}}%
+\parbox[t]{.678\linewidth}{\raggedright\Go{\Here-#1}{\strut#3}\par\vskip 1pt\Go{de-#1}{\itshape\strut#4}}%
+\hfill\makebox[.109\linewidth][r]{\sffamily\bfseries\Go{\Here-#1}{\PageFor{\Here-#1}}}\makebox[.109\linewidth][r]{\sffamily\Go{de-#1}{\PageFor{de-#1}}}}\par\vfil\Rule}
+\newcommand{\GloHead}[5]{\noindent{\footnotesize\sffamily\bfseries\color{Ochre}\makebox[.05\linewidth][l]{}\makebox[.28\linewidth][l]{#1}\makebox[.24\linewidth][l]{#2}\makebox[.055\linewidth][r]{#3}\makebox[.055\linewidth][r]{#4}\hfill\makebox[.30\linewidth][l]{#5}}\par\smallskip\Rule}
+\newcommand{\GloRow}[4]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.2pt\footnotesize
+ \AtKey{\Here-g-#1}\makebox[.05\linewidth][l]{\sffamily\color{Ochre}#1}%
+ \parbox[t]{.275\linewidth}{\raggedright\Go{de-example-#1}{\strut #2}}\hspace{.005\linewidth}%
+ \parbox[t]{.235\linewidth}{\raggedright\Go{\Here-example-#1}{\strut #3}}\hspace{.005\linewidth}%
+ \makebox[.055\linewidth][r]{\sffamily\Go{de-example-#1}{\PageFor{de-example-#1}}}%
+ \makebox[.055\linewidth][r]{\sffamily\Go{\Here-example-#1}{\PageFor{\Here-example-#1}}}\hfill
+ \parbox[t]{.30\linewidth}{\raggedright\scriptsize\strut #4\strut}\vskip 2.2pt\end{minipage}\par\nointerlineskip\Rule}
+\newcommand{\GloRef}[2]{\Go{\Here-w-#1}{#2}}
+\newcommand{\GloWork}[3]{\par\addvspace{3.2pt}\noindent\hangindent=1.2em\hangafter=1 {\small\AtKey{\Here-w-#1}#2\enspace\href{#3}{\sffamily\footnotesize [Online]}\par}}
+\newcommand{\ZhSymbol}[4]{\par\addvspace{8pt}\noindent\begin{minipage}{\linewidth}\small\raggedright
+ {\normalsize\color{Ink}#3}\hfill{\sffamily\footnotesize \WPaper\ #1\quad\Go{de-f-#1-#2}{DE\ #2}\quad\Go{\Here-f-#1-#2}{\csname L@\Here @code\endcsname\ #2}}\par\vskip 2pt #4\par\vskip 5pt\Rule\end{minipage}\par}
+\newcommand{\PaperStart}[3]{%
+ \par\addvspace{21pt plus 2pt minus 3pt}\Needspace{13\baselineskip}%
+ \marks\PaperMarks{#1}\nobreak
+ \Drop{\Here-#1}{1}{#1. #3}\nobreak
+ \noindent\hbox to\linewidth{\sffamily\small\color{Ochre}\bfseries
+ \WPaper\enspace #1\quad\textcolor{Hairline}{/}\quad #2\hfil
+ \normalfont\small\sffamily\Go{\Other-#1}{\OtherName\enspace\PageFor{\Other-#1}\enspace\(\rightarrow\)}}\par\nobreak
+ \vskip 4pt\Rule\nobreak\ignorespaces}
+\makeatletter
+\newcommand{\PlacePrint}[5]{\csgappto{StzSide@#4}{\put(192mm,\dimexpr#5sp-\paperheight\relax){%
+ \makebox[13mm][l]{\normalfont\sffamily\footnotesize\Go{#1-f-#2-#3}{#3}}}}}
+\AddToHook{shipout/foreground}{\csname StzSide@\number\c@page\endcsname}
+\newcommand{\NFolio}[2]{\AtKey{\Here-f-#1-#2}\pdfsavepos
+ \begingroup\edef\X{\endgroup\noexpand\write\noexpand\@auxout{\string\PlacePrint{\Other}{#1}{#2}{\noexpand\number\noexpand\c@page}{\noexpand\number\noexpand\pdflastypos}}}\X}
+\makeatother
+\newcommand{\Historic}[2]{\Go{\Here-s-#1}{#2}}
+\newcommand{\HistoryTarget}[1]{\leavevmode\AtKey{\Here-s-#1}}
+\newcommand{\Example}[1]{\AtKey{\Here-example-#1}}
+\setlength\parindent{1.35em}
+\setlength\emergencystretch{3em}
+\setlength{\skip\footins}{12pt plus 3pt minus 3pt}
+\widowpenalty=3000 \clubpenalty=3000 \displaywidowpenalty=3000
+\brokenpenalty=2500
+\raggedbottom
+\pagestyle{empty}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{Ink}\filcenter}{}{0pt}{}
+\titlespacing*{\section}{0pt}{16pt plus 3pt minus 2pt}{8pt plus 1pt}
+\titleformat{\subsection}{\normalfont\bfseries\color{Ink}\filcenter}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{12pt plus 2pt minus 2pt}{6pt plus 1pt}
+\titleformat{\paragraph}[runin]{\normalfont\bfseries\color{Ink}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{10pt plus 2pt}{.7em}
+\newcommand{\PaperTitle}[1]{\par\nobreak\vskip 16pt{\centering\LARGE\color{Ink}\interlinepenalty=10000 #1\par}\nobreak\vskip 7pt\nobreak}
+\newcommand{\SourceLine}[1]{{\centering\sffamily\footnotesize\color{Sea}#1\par}\nobreak\vskip 5pt\nobreak}
+\input{macros}
+\Language{de}{German}{DE}{ngerman}{}{\Words{Contents}{Glossary}{Notation}{ARBEIT}{English}}
+\Language{en}{English}{EN}{english}{}{\Words{Contents}{Glossary}{Notation}{PAPER}{German}}
+\input{languages}
