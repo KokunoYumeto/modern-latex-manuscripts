@@ -63,9 +63,9 @@ For Volume IX, open the `volume_IX/english` or `volume_IX/german` directory and 
 
 ## Ernst Steinitz
 
-[Eighteen works in German, English and Simplified Chinese](editions/steinitz/) · [Earlier German and English readers](reader-pdfs/steinitz/)
+**[Eighteen papers in one reader, in German, English and Chinese](editions/steinitz/reader_german_english_chinese/Steinitz_Mathematical_Papers_German_English_Chinese_Reader.pdf)** (1,198 pages, 22 December 2026) · [LaTeX source](editions/steinitz/reader_german_english_chinese/source/) · [All files and the record of the proofreading](editions/steinitz/) · [Earlier German and English readers](reader-pdfs/steinitz/)
 
-The collection spans the 1894 dissertation, the 1910 field theory, the three papers on conditionally convergent series and the two papers of 1927–28 on isoperimetric problems. For *Algebraische Theorie der Körper* see [German](editions/steinitz/10_1910_koerper/de/08_Ernst_Steinitz_1910_Algebraische_Theorie_der_Koerper_German.pdf) · [English](editions/steinitz/10_1910_koerper/en/08_Ernst_Steinitz_1910_Algebraic_Theory_of_Fields_English.pdf) · [Simplified Chinese](editions/steinitz/10_1910_koerper/zh_hans/08_Ernst_Steinitz_1910_Algebraic_Theory_of_Fields_Simplified_Chinese.pdf). The German and English LaTeX files use a typeset PDF for §§1–22.
+The collection spans the 1894 dissertation, the 1910 field theory, the article on polyhedra from the *Encyklopädie der mathematischen Wissenschaften*, the three papers on conditionally convergent series and the two papers of 1927–28 on isoperimetric problems. In the reader, *Algebraische Theorie der Körper* begins on PDF page 117 in German, 539 in English and 928 in Chinese. The single files of August 2026 remain in the [folder of the edition](editions/steinitz/).
 
 [Editable working sections](working-texts/steinitz/fields.zip) include another German text through §24 and German and English passages for comparison. Seven other publications are identified in the [scope of the collection](editions/steinitz/).
 
