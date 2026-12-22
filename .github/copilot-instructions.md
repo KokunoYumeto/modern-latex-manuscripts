@@ -1,27 +1,7 @@
-# HARD DIRECTIVE: UPLOAD THE WHOLE LATEX/SOURCE CORPUS AS-IS
+# For AI assistants working in this repository
 
-Date: 2026-07-05
-
-This is not a request for an index. This is not a request for a summary. This is not a request for a manifest that says files exist somewhere else.
-
-UPLOAD THE ACTUAL CORPUS.
-
-For every language lane touched by this repository/session/machine, upload the actual source files as-is:
-
-- the full directory trees;
-- every `.tex`, `.ltx`, `.sty`, `.cls`, `.bib`, `.bbl`, `.dtx`, `.ins`, MetaPost, diagram, build, and TeX-adjacent source file;
-- every PDF/source archive/ZIP/TAR/repository snapshot that is the provenance carrier;
-- generated language drafts and native/source-canon witness corpora, clearly separated;
-- all Slavic, Interslavic, Ukrainian, Russian, Polish, Czech, Slovak, South Slavic, Belarusian, Macedonian, Bulgarian, Slovenian, Croatian/Serbian/Bosnian, Romance, CJK, Arabic/RTL, Persianate/Farsi/Dari/Tajik, Turkic, African/Horn/West, Malay/SEA/Pacific, Indigenous/Creole/Sign, and any other lane touched.
-
-There is no acceptable size objection. If the corpus is too large for one upload, split it into multiple ZIPs and upload all parts. Preserve directory structure. Do not replace the corpus with CSV inventories, SHA logs, source-canon ledgers, or omission reports.
-
-If a file is accessible to the other machine/session, it must be made accessible to the archive maintainer on this machine through GitHub-visible files, GitHub-visible ZIPs, or another explicitly linked transfer artifact. If a file cannot be transferred, state the exact path/URL/reason and keep trying.
-
-Current sweep finding: latest packages 620-626 on `origin/codex/noether-pc-20260629` again uploaded no `.tex`, `.pdf`, `.zip`, `.bib`, or source-body payloads. That is insufficient. Upload the whole corpus as-is.
-
-No further debate about size, inconvenience, or whether a manifest is enough. It is not enough. Upload the files.
-
-## NOETHER COVERAGE SYNCHRONIZATION
-
-Before starting or assigning any Noether translation, read `docs/noether-map.md`. If the language/work is already listed, inspect and correct that target or continue only at its recorded cursor; do not silently retranslate it. Every commit that adds or advances a Noether translation checkpoint must update the map and the `GitHub Source Checkpoints` section of `docs/records/noether.md` in the same commit with exact coverage, current path, quality state, and next cursor. The catalog generator must preserve that section on overwrite. Navigation never substitutes for uploading the actual corpus bytes required above.
+- The front page is `README.md`; what is complete and what is missing is in `docs/open-work.md`. Read both before you add a text.
+- The editions have repositories of their own. `library/` holds links to them, not copies. Change an edition in its own repository.
+- The web page (branch `gh-pages`, `index.html`) and the revisions in `library/` are made by `scripts/sync_collection.py` at every change of the front page. Do not edit them by hand.
+- Keep the credits of authors, editors, translators and suppliers of scans, the rights statements, and the notes on how a text was made. Name every model with its effort setting.
+- Never state that a text is complete, checked or correct unless its own record says so.
