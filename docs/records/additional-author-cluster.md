@@ -24,11 +24,11 @@ Corrections, source comparisons, LaTeX fixes, and translation improvements can b
 |---:|---|
 | 1.7218 | [00 Reader PDF - Minkowski - Gesammelte Abhandlungen Volume II - Selected Papers.pdf](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/HEAD/reader-pdfs/author-cluster/00%20Reader%20PDF%20-%20Minkowski%20-%20Gesammelte%20Abhandlungen%20Volume%20II%20-%20Selected%20Papers.pdf) |
 | 1.1760 | [01 Reader PDF - Hecke - Vorlesungen ueber die Theorie der algebraischen Zahlen.pdf](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/HEAD/reader-pdfs/author-cluster/01%20Reader%20PDF%20-%20Hecke%20-%20Vorlesungen%20ueber%20die%20Theorie%20der%20algebraischen%20Zahlen.pdf) |
-| 1.2384 | [02 Reader PDF - Landau - Elementary Number Theory.pdf](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/HEAD/reader-pdfs/author-cluster/02%20Reader%20PDF%20-%20Landau%20-%20Elementary%20Number%20Theory.pdf) |
+| 1.2384 | 02 Reader PDF - Landau - Elementary Number Theory.pdf (removed 22 Dec 2026: a modern translation that is not ours to publish) |
 | 0.4828 | [03 Reader PDF - Steinitz - Algebraische Theorie der Koerper.pdf](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/HEAD/reader-pdfs/author-cluster/03%20Reader%20PDF%20-%20Steinitz%20-%20Algebraische%20Theorie%20der%20Koerper.pdf) |
 | 1.3360 | [04 Reader PDF - Hensel - Zahlentheorie.pdf](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/HEAD/reader-pdfs/author-cluster/04%20Reader%20PDF%20-%20Hensel%20-%20Zahlentheorie.pdf) |
 | 0.8881 | 05 Reader PDF - Oka - Analytic Functions of Several Variables I-X.pdf |
-| 1.6622 | [06 Reader PDF - Hausdorff - Set Theory.pdf](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/HEAD/reader-pdfs/author-cluster/06%20Reader%20PDF%20-%20Hausdorff%20-%20Set%20Theory.pdf) |
+| 1.6622 | 06 Reader PDF - Hausdorff - Set Theory.pdf (removed 22 Dec 2026: a modern translation that is not ours to publish) |
 | 2.2522 | 07 Reader PDF - Grassmann - Ausdehnungslehre and Related Works.pdf |
 | 3.7181 | 08 Reader PDF - Hausdorff - Mengenlehre and Descriptive Set Theory Writings.pdf |
 | 0.1077 | [09 Reader PDF - Killing - Transformationsgruppen.pdf](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/HEAD/reader-pdfs/author-cluster/09%20Reader%20PDF%20-%20Killing%20-%20Transformationsgruppen.pdf) |

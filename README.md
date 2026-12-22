@@ -154,7 +154,7 @@ The [editable early texts](working-texts/early/) include Darboux, Dirichlet, Hec
 
 | Selection | Contents |
 |---|---|
-| [Shorter collections](reader-pdfs/author-cluster/) | Minkowski, Hecke, Landau, Hensel, Hausdorff, Killing and an earlier Steinitz reader. The original editions of several drafts are uncertain. |
+| [Shorter collections](reader-pdfs/author-cluster/) | Minkowski, Hecke, Hensel, Killing and an earlier Steinitz reader. The original editions of several drafts are uncertain. |
 | [Chinese, Indian and Arabic texts](reader-pdfs/non-european/) | Earlier translations and source texts including Yang Hui, Bhāskara II, Brahmagupta, al-Kāshī, al-Ṭūsī and ʿUmar Khayyām. Some drafts have unreliable passages. See the [work list](docs/non-european-map.md). |
 | [Ukrainian applied mathematics](reader-pdfs/ukrainian-applied-math/) | Radio, control of wave equations, sensor fusion, odometry and related engineering texts. [Scope and sources](docs/ukrainian-map.md). |
 

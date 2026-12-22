@@ -143,11 +143,11 @@ gaps: [additional-author map](cluster-map.md).
 |---|---|
 | Hermann Minkowski | 333-page German Volume II selected-paper assembly; whole-volume completeness is unproved. |
 | Erich Hecke | 184-page German working assembly with internal numbering resets and publisher ads on PDF pages 181–184. |
-| Edmund Landau | 243-page English body-only *Elementary Number Theory* reader; title/translator front matter is absent. |
+| Edmund Landau | The English *Elementary Number Theory* reader was removed 22 Dec 2026: it is a modern translation that is not ours to publish. The German texts are among the [early texts](../working-texts/early/). |
 | Ernst Steinitz | 73-page legacy German mixed-shelf reader; use the dedicated [Steinitz map](steinitz-map.md) for the current 87-page German sections 1–24 surface. |
 | Kurt Hensel | 251-page German *Zahlentheorie* reader ending with the printed errata surface. |
 | Kiyoshi Oka | 141-page English translation collection of Memoirs I–X. |
-| Felix Hausdorff | Distinct 413-page English *Set Theory* and 675-page German *Mengenlehre*/descriptive-set/topology readers. |
+| Felix Hausdorff | The English *Set Theory* reader (a modern translation) was removed 22 Dec 2026 and the German composite on 24 Oct 2026; neither is ours to publish. |
 | Hermann Grassmann | 613-page English translation anthology containing the 1844 work, *Geometric Analysis*, and selected papers. |
 | Wilhelm Killing | 12-page German `Zweiter Theil` only; not a complete transformation-groups corpus. |
 
@@ -189,11 +189,10 @@ Record: Additional author cluster
 |---|---|
 | Minkowski | Gesammelte Abhandlungen Volume II selected papers. |
 | Hecke | Vorlesungen ueber die Theorie der algebraischen Zahlen. |
-| Landau | Elementary number theory. |
+| Landau | Number theory, German texts among the early texts. |
 | Steinitz | Backstop copies remain distinct; use the [Steinitz GitHub map](steinitz-map.md) for the exact current reader/source custody and gaps. |
 | Hensel | Zahlentheorie. |
 | Oka | Analytic functions of several variables I-X. |
-| Hausdorff | Set theory; Mengenlehre and descriptive set theory writings. |
 | Grassmann | Ausdehnungslehre and related works. |
 | Killing | Transformationsgruppen. |
 | Bianchi | Backstop/routed copies for the now-dedicated Bianchi record; prefer the standalone Bianchi record for current readers and the latest A2 p0135 compact/core package. |

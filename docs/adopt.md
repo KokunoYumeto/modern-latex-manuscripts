@@ -194,9 +194,7 @@ does not exist.
 
 | Board ID | Priority | Author/work | Current GitHub surface | Bounded start |
 |---|---|---|---|---|
-| `landau-elementary-review` | Medium | Edmund Landau, *Elementary Number Theory* | [243-page English body](<../reader-pdfs/author-cluster/02 Reader PDF - Landau - Elementary Number Theory.pdf>) | Recover title/translator/publisher and exact source closure without recreating the reader. |
 | `hensel-zahlentheorie-review` | Medium | Kurt Hensel, *Zahlentheorie* | [251-page German reader](<../reader-pdfs/author-cluster/04 Reader PDF - Hensel - Zahlentheorie.pdf>) | Recover exact source/editable closure and compare one bounded range. |
-| `hausdorff-set-theory-review` | Medium | Felix Hausdorff, *Set Theory* | [413-page English edition](<../reader-pdfs/author-cluster/06 Reader PDF - Hausdorff - Set Theory.pdf>) | Recover the source/translation closure while keeping it distinct from the German composite. |
 | `bianchi-vol1-a2` | Medium | Luigi Bianchi, Lezioni di geometria differenziale, Volume I | Review-ready | Compare Volume I in Italian, English and Chinese with the print, beginning with notation and index entries. [Edition](https://github.com/KokunoYumeto/bianchi-lezioni). |
 | `frobenius-ra05-audit` | Medium | Ferdinand Georg Frobenius, RA05 baseline | [Exact work-queue description](work-queue.md#highest-value-typesetting-and-source-check-work) | Declare one work/range and perform a targeted source/formula/table/notation comparison. |
 

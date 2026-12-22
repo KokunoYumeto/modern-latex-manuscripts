@@ -35,11 +35,11 @@ bytes before recreating work.
 |---|---|---|
 | Hermann Minkowski, *Gesammelte Abhandlungen*, Volume II selections | [333-page reader](<../reader-pdfs/author-cluster/00 Reader PDF - Minkowski - Gesammelte Abhandlungen Volume II - Selected Papers.pdf>) | German selected-paper assembly beginning with paper XIX and continuing through geometry, physics, the *Raum und Zeit* address, a Dirichlet address, and a subject index. The current bytes do not prove complete Volume II coverage. |
 | Erich Hecke, *Vorlesungen ueber die Theorie der algebraischen Zahlen* | [184-page reader](<../reader-pdfs/author-cluster/01 Reader PDF - Hecke - Vorlesungen ueber die Theorie der algebraischen Zahlen.pdf>) | German working assembly. It contains chapter and page-number resets, a second contents surface at PDF page 127, and publisher-catalog prose on PDF pages 181-184. Internal links resolve, but the assembly needs source-level completeness review. |
-| Edmund Landau, *Elementary Number Theory* | [243-page reader](<../reader-pdfs/author-cluster/02 Reader PDF - Landau - Elementary Number Theory.pdf>) | English mathematical body. It begins at `Part I` / printed page 13 and has no direct title, translator, or publisher front matter. The old triage note calls it the Goodman translation, but that attribution is not embedded as PDF metadata or backed by a tracked source packet here. |
+| Edmund Landau, *Elementary Number Theory* | 243-page reader, removed 22 Dec 2026 | A modern English translation by Jacob E. Goodman, with exercises by Paul T. Bateman and Eugene E. Kohlbecker. The translation is not ours to publish. |
 | Ernst Steinitz, *Algebraische Theorie der Koerper* | [73-page legacy reader](<../reader-pdfs/author-cluster/03 Reader PDF - Steinitz - Algebraische Theorie der Koerper.pdf>) | German mixed-shelf generation. It is a distinct byte and layout identity from the current [87-page dedicated German sections 1-24 reader](<../reader-pdfs/steinitz/11 Ernst Steinitz - 1910 Algebraic Theory of Fields Sections 1-24 - German.pdf>). Use the [Steinitz map](steinitz-map.md) for current work; preserve this file as history. |
 | Kurt Hensel, *Zahlentheorie* | [251-page reader](<../reader-pdfs/author-cluster/04 Reader PDF - Hensel - Zahlentheorie.pdf>) | German reader beginning with the 1913 title page and ending with the printed errata surface. No editable or source closure is tracked in this shelf. |
 | Kiyoshi Oka, analytic functions of several variables, Memoirs I-X | 141-page reader, removed 24 Oct 2026 | English translation collection. The ten memoir sequence is visible from Memoir I at PDF page 1 through Memoir X at page 112, followed by bibliography and an added-in-print note. No work-level source or translation provenance packet is tracked here. |
-| Felix Hausdorff, *Set Theory* | [413-page reader](<../reader-pdfs/author-cluster/06 Reader PDF - Hausdorff - Set Theory.pdf>) | English reading edition. It is a distinct language and container surface from the German Hausdorff collection below. |
+| Felix Hausdorff, *Set Theory* | 413-page reader, removed 22 Dec 2026 | A modern English translation by John R. Aumann and others. The translation is not ours to publish. |
 | Hermann Grassmann, *Ausdehnungslehre* and related works | 613-page reader, removed 24 Oct 2026 | English translation anthology containing the 1844 work, *Geometric Analysis*, and selected mathematical and physical papers. Its first page reproduces a German title; that does not make the whole reader a German edition. |
 | Felix Hausdorff, *Mengenlehre* and descriptive-set/topology writings | 675-page reader, removed 24 Oct 2026 | German composite reader: 1927/1935 *Mengenlehre* surfaces followed by descriptive-set, topology, and Nachlass material. It is not a byte duplicate of the English *Set Theory* reader and has no tracked editable/source closure here. |
 | Wilhelm Killing, transformation groups | [12-page reader](<../reader-pdfs/author-cluster/09 Reader PDF - Killing - Transformationsgruppen.pdf>) | German `Zweiter Theil` only: *Die Zusammensetzung der stetigen endlichen Transformationsgruppen*. The generic filename must not be read as a complete multi-part Killing corpus. |
@@ -117,13 +117,12 @@ The canonical stream uses ordinal repository-relative path order and one
 
 ## Continue Without Losing Or Duplicating Work
 
-1. Use the seven PDFs still on the shelf as the current reader bytes; do not
-   regenerate Landau, Hausdorff, or the other represented scopes merely because
-   editable source is absent.
+1. Use the five PDFs still on the shelf as the current reader bytes; do not
+   regenerate the represented scopes merely because editable source is absent.
 2. Recover exact TeX/source/package bytes from hash-backed producer custody.
    Do not invent the missing source archive from the inherited README.
-3. Treat the Hecke assembly, the limited Killing second part, the Minkowski
-   selection, and the Hausdorff *Set Theory* reader according to the caveats above.
+3. Treat the Hecke assembly, the limited Killing second part and the Minkowski
+   selection according to the caveats above.
 4. Route Steinitz work through the dedicated current map; keep the 73-page
    mixed-shelf file as preserved history.
 5. Add any newly recovered author packet under a short, author-owned root with
