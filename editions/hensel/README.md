@@ -1,0 +1,26 @@
+# Kurt Hensel, *Zahlentheorie* (1913), in German and English
+
+Kurt Hensel (1861–1941) introduced the p-adic numbers in 1897. His *Zahlentheorie* (Berlin and Leipzig, G. J. Göschen, 1913) builds the elementary theory of numbers on them: congruences, roots of unity, primitive roots, quadratic congruences, the law of quadratic reciprocity, and quadratic forms with Hilbert’s symbol, up to the genera of binary forms. This folder has the whole book in German and in an English translation made by AI.
+
+**Reader, 22 December 2026:** [PDF](reader/Hensel_Zahlentheorie_1913_German_English_Reader.pdf) (437 pages) · [LaTeX source](reader/source/)
+
+- The letters at the top of a page lead to the same chapter in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language.
+- References to pages, the author’s table of contents and the index are links. The English index is arranged by the English words.
+- The German keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 118 with the reading that is meant. The English has the corrected reading.
+- An appendix gives a German–English glossary with the works the English terms are taken from, and a guide to Hensel’s notation.
+
+To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
+
+## How it was made
+
+The German text goes back to the LaTeX transcription that Andrew D. Hwang, R. Stefan, Joshua Hutchinson and the Online Distributed Proofreading Team made for [Project Gutenberg](https://www.gutenberg.org/ebooks/38986) in 2012, from page images of the Cornell University Library. For this edition the whole of it was compared with a [scan of the print](https://archive.org/details/zahlentheorie00hens), page by page: 122 errors were corrected, and 24 signs that the volunteers had added on purpose and marked (multiplication dots and brackets) were taken out again, because the German text follows the print.
+
+OpenAI GPT-6.2 Sol at reasoning effort max translated the book in December 2026. On 22 December 2026 Claude Opus 5.6 (Anthropic) at effort high compared the German with the print, page by page, and the English with the German, sentence by sentence. Claude Opus 5.6 at effort max judged the findings, corrected both texts, translated the index, compiled the glossary, the notation guide and the list of misprints, and set the reader. The [record of the proofreading](proofreading/) has the tables.
+
+Errors may remain. Corrections are welcome through the [issues page](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues).
+
+An [earlier AI text of the book](../../reader-pdfs/author-cluster/) stays in this repository. The reader above replaces it.
+
+## Rights
+
+Hensel died in 1941 and the book appeared in 1913. It is in the public domain in the European Union and in the United States, and so is the transcription of Project Gutenberg. The project dedicates its rights in the AI-produced translation, corrections and typesetting to the public domain under CC0 1.0. The edition is published for educational, non-profit purposes. If you hold rights in this work and object to its publication here, please open an issue and we will take it down.
