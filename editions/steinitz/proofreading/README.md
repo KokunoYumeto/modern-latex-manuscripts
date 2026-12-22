@@ -10,6 +10,6 @@ The numbers of the papers are those of the folders 01 to 18.
 Files:
 
 - [changes_german_english.tsv](changes_german_english.tsv): 4260 rows, the changes made to the German and English texts of August 2026.
-- [changes_chinese.tsv](changes_chinese.tsv): 22 rows, the changes made to the new Chinese after the reading against the German. «5» stands for the fifth formula of the paragraph.
+- [changes_chinese.tsv](changes_chinese.tsv): 23 rows, the changes made to the new Chinese after the reading against the German. «5» stands for the fifth formula of the paragraph.
 - [misprints_of_the_prints.tsv](misprints_of_the_prints.tsv): 225 misprints of the original printings. They stay in the text, are marked there with a small circle, and are listed in the appendix of the reader.
 - [open_places.tsv](open_places.tsv): 2 places where the scan is cut and the reading comes from the context.
