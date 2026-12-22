@@ -13,7 +13,7 @@ To set the reader, run pdfLaTeX on `main.tex` in the source folder until the ref
 
 ## How it was made
 
-The German text goes back to the LaTeX transcription that Quikquak, Joshua Hutchinson and the Online Distributed Proofreading Team made for [Project Gutenberg](https://www.gutenberg.org/ebooks/33317) in 2010, from page images of the Cornell University Library. For this edition the whole of it was compared with a [scan of the print](https://archive.org/details/abrisseinertheor00schouoft), page by page, and 49 errors were corrected.
+The German text goes back to the LaTeX transcription that Quikquak, Joshua Hutchinson and the Online Distributed Proofreading Team made for [Project Gutenberg](https://www.gutenberg.org/ebooks/33317) in 2010, from page images of the Cornell University Library. For this edition the whole of it was compared with a [scan of the print](https://archive.org/details/abrisseinertheor00schouoft), page by page: 41 errors were corrected, and 8 changes that the volunteers had made on purpose and noted in their file were taken back.
 
 OpenAI GPT-6.2 Sol at reasoning effort max translated the book in December 2026. On 22 December 2026 Claude Opus 5.6 (Anthropic) at effort high compared the German with the print, page by page, judged the findings on the scan, and compared the English with the German, sentence by sentence. Claude Opus 5.6 at effort max looked at the doubtful places and corrected both texts. The printed glossary, the notation guide, the titles of the sections and the reader were made by Claude Opus 5.6 at effort high. The [record of the proofreading](proofreading/) has the tables.
 
