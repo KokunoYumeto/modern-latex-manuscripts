@@ -2,6 +2,8 @@
 
 Eighteen works published between 1894 and 1928, with the AI-transcribed German text and AI translations into English and Simplified Chinese. Select a title for its LaTeX files or a language for the reader.
 
+**German–English reader, 22 December 2026:** [PDF](reader_german_english/Steinitz_Mathematical_Papers_German_English_Reader.pdf) (855 pages) · [LaTeX source](reader_german_english/source/). All eighteen papers in one volume, with linked contents and page numbers, a glossary with references, a guide to the notation, a list of the misprints of the original printings, and the figures redrawn in TikZ. The German was read whole against the prints and the English whole against the German ([record of the proofreading](proofreading/README.md)). **The texts of this reader supersede the German and English files in the table below**, which are the versions of August 2026. The Chinese texts still follow the German of August 2026. Their revision comes next.
+
 | Year | Work and source files | Deutsch | English | 简体中文 |
 |---|---|---|---|---|
 | 1894 | [Über die Construction der Configurationen n₃](01_1894_configurationen/) | [PDF](01_1894_configurationen/de/01_Ernst_Steinitz_1894_Construction_der_Configurationen_n3_German.pdf) | [PDF](01_1894_configurationen/en/01_Ernst_Steinitz_1894_Construction_of_Configurations_n3_English.pdf) | [PDF](01_1894_configurationen/zh_hans/01_Ernst_Steinitz_1894_Construction_of_Configurations_n3_Simplified_Chinese.pdf) |
@@ -25,11 +27,9 @@ Eighteen works published between 1894 and 1928, with the AI-transcribed German t
 
 ## Reading the editions
 
-[Earlier working sources for the 1910 field theory](../../working-texts/steinitz/fields.zip) include German text through §24 and German and English section files. In the German text, compare §§13–14 and 17–19 with the print before using them to replace the embedded pages. The English section files have gaps there.
-
 In *Algebraische Theorie der Körper* the text runs through §24 in each language. The German and English files include the typeset §§1–22 as PDFs and set §§23–24 from editable LaTeX. The Chinese source uses LaTeX throughout. Figures in the four illustrated works are cropped from the printed editions.
 
-Two passages call for particular care. In the 1897 paper, p. 294, the print distinguishes Greek ν and Fraktur 𝔟 where the readers have v and b. In *Stetigkeit und Differentialquotient*, pp. 62–63, compare the wording, the product in (5), the left side of (9) and the repeated number (14) with the print.
+The passages of the 1897 paper (p. 294) and of *Stetigkeit und Differentialquotient* (pp. 62–63) that earlier notes marked as doubtful are corrected in the [German–English reader](reader_german_english/). The single files below still have the earlier readings.
 
 The sources use pdfLaTeX except for the Chinese texts and the files that load fontspec, which use XeLaTeX. The Chinese texts require CJK fonts. [Bibliography and notes on the texts](#the-works-and-the-checks-each-has-had) · [Earlier German and English editions](../../docs/steinitz-map.md)
 
@@ -51,7 +51,13 @@ On 19 December 2026 Claude Opus 5.5 (Anthropic) at effort max
   *Stetigkeit und Differentialquotient*, p. 127 of the Reye paper (German and English), p. 40 of the *Beiträge zur Analysis
   situs* and p. 138 of the 1928 paper, each against the scan. What it found is in the table.
 
+On 21 and 22 December 2026 Claude Opus 5.6 (Anthropic) at effort max read the German of all eighteen papers against the prints
+and the English against the German, restored passages that the earlier texts had shortened or reworded, translated anew what had
+been condensed, redrew the figures, and made the German–English reader with its glossary, notation guide and list of misprints.
+
 ## The works, and the checks each has had
+
+The table gives the checks of the single files up to 19 December 2026. The later reading of the German and English texts is recorded in [proofreading](proofreading/README.md).
 
 | Folder | Year | Work | Checks (August 2026 unless dated otherwise) |
 |---|---|---|---|

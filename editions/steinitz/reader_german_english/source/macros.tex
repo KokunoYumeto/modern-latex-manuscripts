@@ -1,0 +1,39 @@
+% Commands of the eighteen texts.
+\providecommand{\Alpha}{\mathrm{A}}\providecommand{\Beta}{\mathrm{B}}\providecommand{\Epsilon}{\mathrm{E}}\providecommand{\Kappa}{\mathrm{K}}\providecommand{\Rho}{\mathrm{P}}
+\let\leq\leqq\let\le\leqq\let\geq\geqq\let\ge\geqq
+\let\epsilon\varepsilon\let\phi\varphi\let\rho\varrho
+\renewcommand{\pmod}[1]{\;(\mathrm{mod.}\;#1)}
+\newcommand{\Cf}{\ensuremath{\mathrm{Cf.}}}\newcommand{\Cff}{\ensuremath{\mathrm{Cff.}}}\newcommand{\BCf}{\ensuremath{\overline{\mathrm{Cf.}}}}
+\newcommand{\Col}[3]{\begin{smallmatrix}#1\\#2\\#3\end{smallmatrix}}
+\newcommand{\BR}[2]{\left.\begin{smallmatrix}#1\\#2\end{smallmatrix}\right\}}
+\newcommand{\BL}[2]{\left\{\begin{smallmatrix}#1\\#2\end{smallmatrix}\right.}
+\newcommand{\Sperr}[1]{\textls[150]{#1}}
+\newcommand{\Zwei}{\raisebox{-1.25ex}[0pt][0pt]{\(\left\{\vphantom{\begin{matrix}X\\X\end{matrix}}\right.\)}}
+\newcommand{\worksection}[1]{\section*{§ #1.}}
+\newcommand{\Li}[2]{\par\noindent\hangindent=2.6em\hangafter=1\makebox[2.6em][l]{#1}\ignorespaces#2\par}
+\newcommand{\STZtoc}[2]{\par\noindent\hangindent=3em\hangafter=1\makebox[3em][l]{\bfseries #1.}#2\par}
+\newcommand{\Fn}[2]{\begingroup\renewcommand{\thefootnote}{#1}\footnote{#2}\addtocounter{footnote}{-1}\endgroup}
+\newcommand{\SicMark}[1]{\hyperlink{sic-#1}{\textcolor{Ochre}{\raisebox{.75ex}{\scalebox{.62}{\(\circ\)}}}}}
+\DeclareRobustCommand{\Sic}[1]{\ifmmode\mathclose{}\hbox{\SicMark{#1}}\else\SicMark{#1}\fi}
+% figures: figures.tex holds the drawings, the caption ("Fig. k.", in papers 17 and 18 "Figur k.") is set here
+\makeatletter
+\def\Fig@no#1-#2\relax{#2}\def\Fig@pap#1-#2\relax{#1}
+\newcommand{\FigWord}[1]{\ifnum\Fig@pap#1\relax>16 \iflanguage{ngerman}{Figur}{Figure}\else Fig.\fi}
+\newcommand{\Fig}[2][]{\begin{tabular}[b]{@{}c@{}}\@nameuse{Fig@#2}\\[6pt]{\small\FigWord{#2}~\Fig@no#2\relax.#1}\end{tabular}}
+\makeatother
+% words inside a drawing: German, translation
+\newcommand{\FigText}[2]{\iflanguage{ngerman}{#1}{#2}}
+\tikzset{stz/.style={line cap=round,line join=round,line width=.55pt,every node/.style={inner sep=1.2pt,font=\small}},
+  strong/.style={line width=.9pt},fine/.style={line width=.35pt},broken/.style={dash pattern=on 3.2pt off 2.2pt},
+  dots/.style={line width=.75pt,dash pattern=on 0pt off 2.3pt},dashdot/.style={dash pattern=on 5pt off 1.8pt on .8pt off 1.8pt}}
+\allowdisplaybreaks
+
+% centred heading inside a paper, kept with the text that follows
+\makeatletter
+\newcommand{\MidHead}[1]{\par\if@nobreak\else\addvspace{12pt plus 2pt minus 2pt}\needspace{5\baselineskip}\fi{\centering\bfseries #1\par}\nobreak\vskip 7pt plus 1pt minus 1pt\nobreak\@afterindenttrue\@afterheading}
+\makeatother
+
+% list of contents of a paper: \TocR{§ 1.}{title}{page}, \TocH{heading}
+\newcommand{\TocR}[3]{\par{\parindent=0pt\leftskip=4.4em\rightskip=3.4em plus 3em\parfillskip=-3.4em\relax\leavevmode\hskip-3em\makebox[3em][l]{#1}#2\nobreak\hfill\makebox[2.4em][r]{#3}\par}}
+\newcommand{\TocH}[1]{\par\addvspace{3pt}{\parindent=0pt\leftskip=0pt #1\par}\nobreak}
+\input{figures}
