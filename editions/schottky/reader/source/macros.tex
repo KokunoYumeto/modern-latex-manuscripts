@@ -1,0 +1,35 @@
+% macros.tex: the commands of this book. They go back to the LaTeX text of Project Gutenberg (eBook 33317: Quikquak, Joshua Hutchinson and the Online Distributed
+% Proofreading Team) and are set here for this layout.
+\newunicodechar{–}{--}
+\newunicodechar{—}{---}
+\newunicodechar{…}{\ldots}
+\newunicodechar{±}{\ensuremath{\pm}}
+\newunicodechar{×}{\ensuremath{\times}}
+\let\epsilon\varepsilon \let\phi\varphi \let\kappa\varkappa \let\rho\varrho
+\newcommand{\Abbr}[2]{\ifnum\pdfstrcmp{\Here}{en}=0 #2\else #1\fi}
+% spaced letters stand in this book for names of persons only
+\newcommand{\so}[1]{#1}
+\DeclareMathOperator{\ldot}{.}
+% two points in the middle of the line; a line may end after them, not between them
+\newcommand{\dcdot}{\mathinner{\cdot\cdot}\penalty700 }
+\newcommand{\dldot}{\ldot\ldot\,}
+% integrals between two points of the curve: the limits do not take width on the left
+\newcommand{\Int}[2]{\int\limits_{\makebox[1pt][l]{$\scriptstyle #1$}}^{\makebox[1pt][l]{$\scriptstyle #2$}}}
+% the place of a formula, for the links: \FA{page of the print-number}
+\newcommand{\FA}[1]{\AtKey{\Here-f-#1}}
+% the same in a line of a display with several numbers (set twice by amsmath, the first time only to measure)
+\makeatletter\newcommand{\FArow}[1]{\ifmeasuring@\else\FA{#1}\fi}\makeatother
+\newcommand{\FR}[2]{\Go{\Here-f-#1}{#2}}
+% Schottky's sum: the sign S with the indices to be interchanged below it
+\newcommand{\SumS}[1]{\mathop{S}\limits_{#1}}
+% many fractions stand in the lines of the text: a little more room between such lines
+\AtBeginDocument{\setlength{\lineskip}{2.4pt}\setlength{\lineskiplimit}{1.6pt}}
+% no space after the text of a note; the contents turn the page before § 7 of the second part
+\let\NoteText\footnotetext \renewcommand{\footnotetext}[1]{\NoteText{#1}\ignorespaces}
+\AtBeginDocument{\let\RowOfSection\SRow \renewcommand{\SRow}[4]{\ifnum\pdfstrcmp{#1}{2-7}=0 \newpage\fi\RowOfSection{#1}{#2}{#3}{#4}}}
+% title page of the print
+\newcommand{\TitleOfPrint}[8]{\par\vskip 26pt{\centering\color{Ink}{\large #1\par}\vskip 9pt{\small #2\par}\vskip 9pt{\LARGE #3\par}\vskip 10pt{\large #4\par}\vskip 13pt{\small #5\par}\vskip 10pt{\large #6\par}\vskip 3pt{\footnotesize #7\par}\vskip 17pt{\small #8\par}}\vskip 24pt}
+% the author's list of errata
+\newcommand{\ErrLine}[2]{\par\vskip 3pt\noindent\hangindent=4.2em\hangafter=1\makebox[4.2em][l]{\Go{\Here-p-#1}{\Abbr{S.}{P.}~#1}}#2\par}
+% the old spelling with th: the German patterns would divide Wert-hsystem
+\babelhyphenation[ngerman]{Werth Werthe Werthen Werthes Werth-system Werth-systems Werth-systeme Werth-systemen Werth-systemes Null-werthe Theil Theile Theils Thei-ler Thei-lers theil-bar Pe-ri-oden-sys-tem Pe-ri-oden-sys-tems Pe-ri-oden-sys-teme noth-wen-dig noth-wen-dige}

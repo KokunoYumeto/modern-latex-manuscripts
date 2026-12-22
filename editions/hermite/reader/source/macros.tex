@@ -1,0 +1,36 @@
+% macros.tex: the commands of this book. They go back to the LaTeX text of Project Gutenberg (eBook 25227: K. F. Greiner, Joshua Hutchinson and the Online
+% Distributed Proofreading Team) and are set here for this layout.
+\newcommand{\Abbr}[2]{\ifnum\pdfstrcmp{\Here}{en}=0 #2\else #1\fi}
+\DeclareMathOperator{\sn}{sn}
+\DeclareMathOperator{\cn}{cn}
+\DeclareMathOperator{\dn}{dn}
+\DeclareMathOperator{\am}{am}
+\DeclareMathOperator{\Al}{Al}
+\DeclareMathOperator{\arctang}{arc\,tang}
+% the full stop that the print uses as a sign of multiplication
+\newcommand{\cntrdot}{\mathbin{.}}
+% rows of dots for formulas that are left out
+\newcommand{\dotfillalign}{\multispan{2}{\dotfill}}
+\newcommand{\dotfillalignat}{\multispan{4}{\dotfill}}
+\newcommand{\dotfillgather}{\makebox[15em]{\dotfill}}
+% 1o, 2o, 3o (primo, secundo, tertio) in front of cases
+\AtBeginDocument{\def\primo{1\textsuperscript{o}}\def\secundo{2\textsuperscript{o}}\def\tertio{3\textsuperscript{o}}}
+% the title page, the dedication, the last line of the print
+\newcommand{\TitleOfPrint}[9]{\par\vskip 20pt{\centering\color{Ink}{\large #1\par}\vskip 5pt{\small #2\par}\vskip 5pt{\LARGE #3\par}\vskip 12pt{\large #4\par}\vskip 18pt{\small #5\par}\vskip 2pt{\small #6\par\footnotesize #7\par #8\par}\vskip 6pt{\small #9\par}}\vskip 20pt}
+\newcommand{\Dedication}[1]{{\centering\large #1\par}\vskip 4pt}
+\newcommand{\LastLine}[1]{\par\vskip 14pt{\centering\small #1\par}}
+% ---- a section of the book: the numeral in the middle, on the right the link to the same section in the other language. The parts of the reader are the sections; the
+% opening of a part (style.tex) is kept for the title and the introduction
+\let\OpenFirst\PaperStart
+\makeatletter
+\renewcommand{\PaperStart}[2]{\ifnum#1=1 \OpenFirst{#1}{#2}\else
+ \par\addvspace{19pt plus 4pt minus 2pt}\needspace{6\baselineskip}\marks\PaperMarks{#1}\nobreak\gdef\SectionNumber{#1}\Drop{\Here-#1}{1}{#2}\nobreak\ignorespaces\fi}
+\newcommand{\SectionHead}[1]{\noindent\hbox to\linewidth{\hbox to 0pt{\color{Ink}\normalfont\large\bfseries\hbox to\linewidth{\hfil#1\hfil}\hss}\hfil{\small\sffamily\Go{\Other-\SectionNumber}{\OtherName\enspace\PageFor{\Other-\SectionNumber}\enspace\(\rightarrow\)}}}\par\nobreak\vskip 7pt\nobreak\@afterindentfalse\@afterheading}
+\makeatother
+% a display is broken at the end of a page only when there is no better place
+\allowdisplaybreaks[3]
+\interfootnotelinepenalty=300
+% the last page of the contents is not stretched
+\let\ContentsFootOfStyle\ContentsFoot
+\renewcommand{\ContentsFoot}{\ContentsFootOfStyle\vfill}
+\renewcommand{\thefootnote}{(\arabic{footnote})}      % the print marks its notes (1), (2); the brackets keep a mark behind a number apart from an exponent

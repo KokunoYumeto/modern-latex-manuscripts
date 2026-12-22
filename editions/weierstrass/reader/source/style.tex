@@ -1,0 +1,121 @@
+% style.tex: page layout, navigation and appendix, common to the volumes of this series. The names of the book stand in book.tex.
+\usepackage{bookmark}
+\usepackage{etoolbox}
+\usepackage{multicol}
+\definecolor{Ink}{HTML}{182D3E}
+\definecolor{Sea}{HTML}{185966}
+\definecolor{Ochre}{HTML}{88471F}
+\definecolor{Hairline}{HTML}{A8BCC0}
+\input{book}
+\hypersetup{pdflinkmargin=0pt,pdftitle={\PdfTitle},pdfsubject={\PdfSubject},pdfauthor={\BookAuthor},pdfdisplaydoctitle=true,pdfstartview=FitH,linkcolor=Sea,urlcolor=Sea}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\renewcommand*{\HyperDestNameFilter}[1]{\DestPrefix#1}
+\makeatletter
+\newcommand{\AtKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}\zref@labelbyprops{#1}{abspage}}
+\newcommand{\PageFor}[1]{\zref@extractdefault{#1}{abspage}{--}}
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=\DestPrefix#1,level=#2]{#3}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
+\newcommand{\Banner}[2]{\par\noindent\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\noindent #2\par}\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\Subhead}[1]{\par\addvspace{12pt}\needspace{5\baselineskip}\noindent{\large\bfseries\color{Ink}#1}\par\nobreak\smallskip}
+\interfootnotelinepenalty=1800
+% ---- the two languages: \Here is the language of the part that is being set, \Other the one that the links lead to
+\newcommand{\Here}{\OrigCode}\newcommand{\Other}{en}
+\newcommand{\HereName}{\OrigName}\newcommand{\OtherName}{English}
+\newcommand{\EnterOriginal}{\edef\Here{\OrigCode}\def\Other{en}\let\HereName\OrigName\def\OtherName{English}\expandafter\selectlanguage\expandafter{\OrigBabel}}
+\newcommand{\EnterEnglish}{\def\Here{en}\edef\Other{\OrigCode}\def\HereName{English}\let\OtherName\OrigName\selectlanguage{english}}
+\newmarks\PaperMarks
+\newcommand{\TopID}{\firstmarks\PaperMarks}
+\newcommand{\Code}[1]{\uppercase\expandafter{#1}}
+\newcommand{\LangCodes}{\ifnum\pdfstrcmp{\Here}{en}=0 \Go{\OrigCode-\Current}{\Code\OrigCode}\hskip.5em{\bfseries EN}\else{\bfseries\Code\OrigCode}\hskip.5em\Go{en-\Current}{EN}\fi}
+% names of the parts of the book in the header: \UnitName{language}{number}{name}
+\newcommand{\UnitName}[3]{\@namedef{U@#1@#2}{#3}}
+\newcommand{\UName}[1]{\@nameuse{U@\Here @#1}}
+\newcommand{\ReadHeader}{%
+ \begingroup\normalfont\sffamily\footnotesize\color{Ink}\edef\Current{\TopID}%
+ \vbox{\hbox to\textwidth{\Go{cover}{\bfseries \BookAuthor}\quad\HereName\enspace\textcolor{Hairline}{/}\enspace\ifx\Current\@empty\else\UName{\Current}\fi
+ \hfil\Go{list-1}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\qquad\LangCodes}\kern4pt\Rule}\endgroup}
+\newcommand{\GuideHeader}{\vbox{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\Go{cover}{\bfseries \BookAuthor}\quad Editorial appendix\hfil
+ \Go{list-1}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}}\kern4pt\Rule}}
+\def\ps@reading{\def\@oddhead{\ReadHeader}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+\def\ps@guide{\def\@oddhead{\GuideHeader}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+% ---- contents in front: \URow{number}{label}{pages of the print}{title}{title in English}, \SRow{key}{label}{title}{title in English}
+\newlength{\PageCol}\setlength{\PageCol}{12.5mm}\newlength{\TitleCol}
+\AtBeginDocument{\setlength{\TitleCol}{\dimexpr\linewidth-20mm-2\PageCol\relax}}
+\newcommand{\PagePair}[1]{\makebox[\PageCol][r]{\sffamily\small\Go{\OrigCode-#1}{\PageFor{\OrigCode-#1}}}\makebox[\PageCol][r]{\sffamily\small\Go{en-#1}{\PageFor{en-#1}}}}
+\newcommand{\THead}{\noindent\hbox to\linewidth{\sffamily\footnotesize\bfseries\color{Ink}\hfil\makebox[\PageCol][r]{\Code\OrigCode}\makebox[\PageCol][r]{EN}}\par\vskip 6pt\Rule}
+\newcommand{\URow}[5]{\par\vfil
+\noindent\hbox to\linewidth{\vtop{\hsize=19mm\raggedright\noindent\sffamily\color{Ochre}\bfseries \if\relax\detokenize{#2}\relax\else\strut#2\par\vskip 1pt\fi{\normalfont\sffamily\footnotesize\color{Ink}\strut#3\par}}%
+\parbox[t]{\TitleCol}{\raggedright\Go{\OrigCode-#1}{\foreignlanguage{\OrigBabel}{\strut#4}}\par\vskip 1pt\Go{en-#1}{\itshape\strut#5\strut}}%
+\hfil\PagePair{#1}}\par\vfil\Rule}
+\newcommand{\SRow}[4]{\par\vfil
+\noindent\hbox to\linewidth{\vtop{\hsize=19mm\raggedright\noindent\sffamily\small\color{Ink}\strut\enspace#2\par}%
+\parbox[t]{\TitleCol}{\small\raggedright\Go{\OrigCode-s-#1}{\foreignlanguage{\OrigBabel}{\strut#3}}\par\Go{en-s-#1}{\itshape\strut#4\strut}}%
+\hfil\PagePair{s-#1}}\par\vfil\Rule}
+\newcommand{\ContentsFoot}{\vskip 12pt\par\noindent{\sffamily\small\Go{cover}{Title}\hfill\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}\hfill\thepage}\par}
+% ---- opening of a part: \PaperStart{number}{name for the bookmark}
+\newcommand{\PaperStart}[2]{%
+ \ifnum#1=1 \else\par\addvspace{24pt plus 2pt minus 3pt}\Needspace{17\baselineskip}\fi
+ \marks\PaperMarks{#1}\nobreak
+ \Drop{\Here-#1}{1}{#2}\nobreak
+ \noindent\hbox to\linewidth{\sffamily\small\color{Ochre}\bfseries \UName{#1}\hfil
+ \normalfont\small\sffamily\Go{\Other-#1}{\OtherName\enspace\PageFor{\Other-#1}\enspace\(\rightarrow\)}}\par\nobreak
+ \vskip 4pt\Rule\nobreak\ignorespaces}
+\newif\ifAfterTitle
+\newcommand{\PartTitle}[2]{\par\nobreak\vskip 14pt{\centering\normalfont\large\color{Ink}#1\par}\nobreak
+ \if\relax\detokenize{#2}\relax\else\vskip 7pt\nobreak{\centering\LARGE\color{Ink}\interlinepenalty=10000 #2\par}\nobreak\fi\vskip 7pt\nobreak\global\AfterTitletrue}
+% sections: \Sect{key}{number}{title}{bookmark}
+\newcommand{\Sect}[4]{\par\ifAfterTitle\global\AfterTitlefalse\nobreak\vskip 11pt\nobreak\else\addvspace{17pt plus 3pt minus 2pt}\needspace{5\baselineskip}\fi
+ {\centering\AtKey{\Here-s-#1}\bookmark[dest=\DestPrefix\Here-s-#1,level=2]{#4}\normalfont\large\bfseries\color{Ink}\interlinepenalty=10000 #2\if\relax\detokenize{#3}\relax\else\par\nobreak\vskip 2pt \normalsize #3\fi\par}\nobreak\vskip 6pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\SmallHead}[1]{\par\addvspace{11pt plus 2pt}\needspace{4\baselineskip}{\centering\normalfont\bfseries\color{Ink}#1\par}\nobreak\vskip 4pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\HEAD}[1]{\par\addvspace{16pt plus 3pt}\needspace{5\baselineskip}{\centering\normalfont\Large\color{Ink}#1\par}\nobreak\vskip 8pt\nobreak\@afterindentfalse\@afterheading}
+% the author's own table of contents: \TocH{chapter}{title}{pages of the print}{first page}, \TocE{key}{number}{title}{page of the print}
+\newcommand{\TocLine}[4]{\par{\noindent\hangindent=#1\hangafter=1\rightskip=4.2em plus 1fil\parfillskip=-\rightskip\relax#2#3\nobreak\enspace\leaders\hbox to .6em{\hss.\hss}\hfill\nobreak\makebox[4em][r]{#4}\par}}
+\newcommand{\TocH}[5]{\par\addvspace{12pt}\needspace{4\baselineskip}{\centering\normalfont\small\color{Ink}\textls[80]{#2}\par}\nobreak\vskip 2pt\nobreak{\bfseries\TocLine{1.4em}{}{\Go{\Here-#1}{#3}}{\Go{\Here-p-#5}{#4}}}\nobreak\vskip 2pt\nobreak}
+\newcommand{\TocE}[4]{\TocLine{4.2em}{\hskip1.4em\makebox[2.8em][l]{\Go{\Here-s-#1}{#2}}}{#3}{\Go{\Here-p-#4}{#4}}}
+% ---- pages of the print: the number stands in the margin and leads to the same page in the other language
+\newcommand{\PlacePrint}[4]{\csgappto{Side@#3}{\put(192mm,\dimexpr#4sp-\paperheight\relax){%
+ \makebox[13mm][l]{\normalfont\sffamily\footnotesize\Go{#1-p-#2}{#2}}}}}
+\AddToHook{shipout/foreground}{\csname Side@\number\c@page\endcsname}
+\newcommand{\Pg}[1]{\AtKey{\Here-p-#1}\pdfsavepos
+ \begingroup\edef\X{\endgroup\noexpand\write\noexpand\@auxout{\string\PlacePrint{\Other}{#1}{\noexpand\number\noexpand\c@page}{\noexpand\number\noexpand\pdflastypos}}}\X\ignorespaces}
+\newcommand{\Example}[1]{\AtKey{\Here-example-#1}}
+% misprints of the print: a small circle that leads to the list. \Mis{mark}{page}{print}{read}{note}
+\newcommand{\Sic}[1]{\hyperlink{sic-#1}{\textcolor{Ochre}{\raisebox{.72ex}{\scalebox{.62}{$\circ$}}}}}
+\newcommand{\Mis}[5]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.5pt\small\AtKey{sic-#1}\parbox[t]{.085\linewidth}{\sffamily\Go{\OrigCode-p-#2}{p.~#2}}\parbox[t]{.30\linewidth}{\raggedright\strut #3\strut}\hspace{.01\linewidth}\parbox[t]{.30\linewidth}{\raggedright\strut #4\strut}\hfill\parbox[t]{.29\linewidth}{\raggedright\footnotesize\strut #5\strut}\vskip 2.5pt\end{minipage}\par\nointerlineskip\Rule}
+\newcommand{\MisHead}{\noindent{\small\sffamily\bfseries\color{Ochre}\makebox[.085\linewidth][l]{Page}\makebox[.31\linewidth][l]{Print}\makebox[.30\linewidth][l]{Read}\hfill\makebox[.29\linewidth][l]{Note}}\par\smallskip\Rule}
+% ---- appendix: glossary, notation, works cited
+\newcommand{\TermHeading}{\noindent{\small\sffamily\bfseries\color{Ochre}%
+\makebox[.056\linewidth][l]{No.}\makebox[.378\linewidth][l]{\OrigName\ term}English\hfill
+\makebox[.082\linewidth][r]{\OrigName}\makebox[.091\linewidth][r]{English}}\par\smallskip\Rule}
+\newcommand{\TermRow}[4]{\par\nointerlineskip\noindent\begin{minipage}{\linewidth}
+\vspace*{3.2pt}%
+\noindent\AtKey{g-#1}\makebox[.056\linewidth][l]{\textcolor{Ochre}{\sffamily\small #1}}%
+\parbox[t]{.362\linewidth}{\raggedright\foreignlanguage{\OrigBabel}{\Go{\OrigCode-example-#1}{\bfseries\strut#2}}}%
+\hspace{.016\linewidth}\parbox[t]{.376\linewidth}{\raggedright\Go{en-example-#1}{\itshape\strut#3}}%
+\hfill\makebox[.082\linewidth][r]{\sffamily\Go{\OrigCode-example-#1}{\PageFor{\OrigCode-example-#1}}}%
+\makebox[.091\linewidth][r]{\sffamily\Go{en-example-#1}{\PageFor{en-example-#1}}}\par
+\vskip 1pt
+\begingroup\raggedright\leftskip=.056\linewidth\small\color{Ink}\noindent #4\strut\par\endgroup
+\vskip 3pt\Rule\end{minipage}\par\penalty0}
+\newcommand{\GRef}[3]{\par\addvspace{5pt}\noindent\begin{minipage}{\linewidth}
+\raggedright\small\AtKey{ref-#1}\makebox[.067\linewidth][l]{\sffamily\bfseries\color{Ochre}[#1]}%
+\parbox[t]{.926\linewidth}{\raggedright\strut#2\par\vskip 2pt{\sffamily\footnotesize\raggedright Entries\enspace #3\strut\par}}\par\vskip 5pt\Rule\end{minipage}\par}
+\newcommand{\Sym}[3]{\par\addvspace{8pt}\noindent\begin{minipage}{\linewidth}\raggedright
+ \noindent{\color{Ink}\large #2}\hfill{\sffamily\small p.~#1\quad\Go{\OrigCode-p-#1}{\OrigName}\quad\Go{en-p-#1}{English}}\par\smallskip #3\par\vskip 6pt\Rule\end{minipage}\par}
+\newcommand{\Edited}[1]{\par\addvspace{8pt}\noindent{\sffamily\footnotesize\color{Sea}#1}\par}
+\makeatother
+\setlength\parindent{1.35em}
+\setlength\emergencystretch{3em}
+\setlength{\skip\footins}{12pt plus 3pt minus 3pt}
+\widowpenalty=3000 \clubpenalty=3000 \displaywidowpenalty=3000
+\brokenpenalty=2500
+\allowdisplaybreaks
+\raggedbottom
+\pagestyle{empty}
+\input{macros}

@@ -1,0 +1,108 @@
+% macros.tex: the commands of this book. They go back to the LaTeX text of Project Gutenberg (eBook 29781: Joshua Hutchinson, Andrew D. Hwang and the Online Distributed
+% Proofreading Team) and are set here for this layout.
+\usepackage{tikz}
+\usetikzlibrary{babel}
+% the French shorthands are switched off while the drawings below are read
+\edef\RestoreMarks{\catcode`;=\the\catcode`;\catcode`:=\the\catcode`:\catcode`!=\the\catcode`!\relax}\catcode`;=12 \catcode`:=12 \catcode`!=12
+\newunicodechar{–}{--}
+\newunicodechar{—}{---}
+\newunicodechar{…}{\ldots}
+\newcommand{\Abbr}[2]{\ifnum\pdfstrcmp{\Here}{en}=0 #2\else #1\fi}
+% ---- references: formulas, articles, pages, figures
+\newcommand{\EqnTag}[3]{\tag*{\AtKey{\Here-eq-#1.#2.#3}\ensuremath{\mathrm{(#3)}}}}
+\newcommand{\EqnTagX}[2]{\tag*{\AtKey{\Here-eq-#1}\ensuremath{\mathrm{#2}}}}
+\newcommand{\Eref}[3]{\Go{\Here-eq-#1.#2.#3}{\textup{(#3)}}}
+\newcommand{\Eqr}[2]{\Go{\Here-eq-#1}{\textup{#2}}}
+\newcommand{\Sref}[1]{\Go{\Here-n-#1}{\textup{#1}}}
+\newcommand{\Pgref}[2]{\Go{\Here-p-#2}{#1~\textup{#2}}}
+\DeclareRobustCommand{\ArtNo}{\textup{\Abbr{n\textsuperscript{o}}{No.}}~}
+\DeclareRobustCommand{\ArtNos}{\textup{\Abbr{n\textsuperscript{os}}{Nos.}}~}
+\AtBeginDocument{\let\no\ArtNo\let\nos\ArtNos}
+\newcommand{\Ordinal}[1]{\textup{#1\textsuperscript{o}}}
+\AtBeginDocument{\def\primo{\Ordinal{1}}\def\secundo{\Ordinal{2}}\def\tertio{\Ordinal{3}}\def\ieme{\textsuperscript{e}}\def\bsc#1{\textsc{#1}}}
+% articles: \Paragraph[marks of the print page]{number}
+\newcommand{\Paragraph}[2][]{\par\addvspace{10pt plus 3pt minus 1pt}\ArtNumber#2\relax{#1}}
+\def\ArtNumber#1.\relax#2{\leavevmode\AtKey{\Here-n-#1}#2\textbf{#1.}\enspace\ignorespaces}
+% theorems are printed in italics, without a heading
+\newcommand{\Theorem}[2]{\par\addvspace{6pt plus 2pt}{\itshape#2}}
+\newcommand{\CQFD}{{\small\Abbr{C.~Q.~F.~D.}{Q.~E.~D.}}}
+\newcommand{\DateLine}[1]{\par\smallskip\noindent\hspace*{2.7em}{\small#1}\par}
+% ---- formulas
+\let\phi\varphi
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Pow}[2]{{#1}^{#2}}
+\newcommand{\Powfr}[2]{{#1}^{#2}}
+% small fractions: of the ordinary size in a display, small in the lines of the text and in exponents
+\newcommand{\smfrac}[2]{\mathchoice{\dfrac{#1}{#2}}{\tfrac{#1}{#2}}{\tfrac{#1}{#2}}{\tfrac{#1}{#2}}}
+\newcommand{\fnfrac}[2]{\smfrac{#1}{#2}}
+\newcommand{\dint}{\int}
+\newcommand{\Abs}[1]{{\left\lvert#1\right\rvert}}
+\newcommand{\Segment}[2]{#1\;\rule[0.5ex]{18pt}{0.5pt}\;#2}
+\newcommand{\arc}{\operatorname{arc}}
+\newcommand{\tang}{\operatorname{\Abbr{tang}{tan}}}
+\newcommand{\fsec}{\operatorname{\Abbr{s\acute{e}c}{sec}}}
+\newcommand{\cosec}{\operatorname{\Abbr{cos\acute{e}c}{cosec}}}
+% Cauchy's sign for the sum of residues, drawn after p. 30 of the print; the unit is 1/27 pt, the origin lies on the line
+\newcommand{\ResidueGlyph}{\begin{tikzpicture}[x=.037pt,y=.037pt,baseline=0pt]
+ \useasboundingbox (0,-190) rectangle (285,222);
+ \fill (238,166) .. controls (232,196) and (205,220) .. (167,220) .. controls (118,220) and (97,178) .. (97,122) .. controls (97,78) and (108,44) .. (104,14) .. controls (102,2) and (94,-8) .. (84,-15)
+  .. controls (30,-34) and (0,-68) .. (0,-108) .. controls (0,-158) and (42,-187) .. (98,-187) .. controls (180,-187) and (252,-146) .. (282,-84) .. controls (284,-79) and (270,-73) .. (267,-79)
+  .. controls (238,-128) and (178,-159) .. (118,-159) .. controls (66,-159) and (36,-134) .. (36,-98) .. controls (36,-62) and (64,-34) .. (104,-16) .. controls (128,-6) and (138,12) .. (138,40)
+  .. controls (138,72) and (124,104) .. (124,146) .. controls (124,186) and (138,208) .. (165,208) .. controls (184,208) and (196,196) .. (201,176) -- cycle;
+ \fill (219,165) ellipse [x radius=19,y radius=17,rotate=-20];
+\end{tikzpicture}}
+\newcommand{\residuesum}{\mathop{\hbox{\ResidueGlyph}}\nolimits}
+% ---- the four figures, drawn after the print
+\newcommand{\Figure}[2]{\par\addvspace{8pt}\needspace{12\baselineskip}\begin{center}\AtKey{\Here-fig-#1}\textup{Fig.~#1.}\par\nobreak\vskip 5pt\csname Fig#1\endcsname\end{center}}
+\tikzset{fig/.style={y=-.1mm,x=.1mm,line width=.55pt,line cap=round,line join=round,every node/.style={inner sep=1.5pt}},
+ pt/.style={circle,fill,inner sep=0pt,minimum size=2.4pt},dashy/.style={dash pattern=on 3pt off 2.2pt,line width=.45pt}}
+\expandafter\def\csname Fig1\endcsname{\begin{tikzpicture}[fig]
+ \begin{scope}
+  \clip (471,223) .. controls (530,205) and (650,200) .. (817,284) -- (816,473) .. controls (740,560) and (545,660) .. (426,622) -- (428,470) .. controls (452,462) and (469,440) .. (469,418) -- cycle;
+  \foreach \k in {-455,-441,...,400} \draw[line width=.25pt] (426+\k,190) -- ++(470,470);
+ \end{scope}
+ \draw (471,223) .. controls (530,205) and (650,200) .. (817,284) .. controls (850,308) and (868,342) .. (868,378) .. controls (868,415) and (848,446) .. (816,473)
+  .. controls (740,560) and (545,660) .. (426,622) .. controls (388,612) and (363,585) .. (363,550) .. controls (363,510) and (393,483) .. (428,470) .. controls (452,462) and (469,440) .. (469,418)
+  .. controls (469,395) and (445,383) .. (378,360) .. controls (364,350) and (356,333) .. (356,315) .. controls (356,296) and (364,280) .. (377,268) .. controls (400,246) and (432,233) .. (471,223);
+ \draw (471,223)--(469,418) (377,268)--(378,360) (428,470)--(426,622) (817,284)--(816,473);
+ \draw[dashy] (377,268)--(592,268) (428,471)--(816,471);
+ \foreach \x/\y in {471/223,377/268,378/360,469/418,428/470,426/622,816/473,817/284,592/268,546/471} \node[pt] at (\x,\y) {};
+ \node[anchor=south east] at (474,221) {$C'$}; \node[anchor=south east] at (376,268) {$D$}; \node[anchor=north east] at (378,360) {$D'$}; \node[anchor=east] at (426,462) {$A$};
+ \node[anchor=north] at (416,626) {$A'$}; \node[anchor=north west] at (817,470) {$B$}; \node[anchor=south west] at (817,284) {$B'$};
+ \node[anchor=west,fill=white,inner sep=.8pt] at (476,416) {$C$}; \node[anchor=west,fill=white,inner sep=.8pt] at (603,268) {$P_1$}; \node[anchor=north,fill=white,inner sep=.8pt] at (546,482) {$P_0$}; \node[fill=white,inner sep=.8pt] at (670,390) {$T_0$};
+\end{tikzpicture}}
+\expandafter\def\csname Fig2\endcsname{\begin{tikzpicture}[fig]
+ \draw (1393,314) -- (1393,209) -- (2056,209) -- (2056,507) -- (1393,507) -- (1393,398) (1393,314) arc[start angle=90,end angle=-90,x radius=42,y radius=-42];
+ \draw[dashy] (1575,209) -- (1575,314) arc[start angle=90,end angle=270,x radius=42,y radius=-42] -- (1575,507);
+ \foreach \x in {1393,1435,1575,1758,1940,2056} \node[pt] at (\x,356) {};
+ \node[anchor=east] at (1391,209) {$b'$}; \node[anchor=east] at (1391,306) {$a'$}; \node[anchor=east] at (1391,404) {$a''$}; \node[anchor=east] at (1391,500) {$b''$};
+ \node[anchor=west] at (1424,306) {$c'$}; \node[anchor=west] at (1424,404) {$c''$}; \node[anchor=west] at (1440,356) {$\alpha$}; \node[anchor=west] at (1580,356) {$m$}; \node[anchor=west] at (1945,356) {$n$}; \node[anchor=west] at (2061,356) {$\beta$};
+\end{tikzpicture}}
+\expandafter\def\csname Fig3\endcsname{\begin{tikzpicture}[fig]
+ \draw (150,1222) -- (835,1222) (387,1222) arc[start angle=180,end angle=0,x radius=68,y radius=-68];
+ \draw[dashy] (387,1222) arc[start angle=180,end angle=360,x radius=68,y radius=-68];
+ \node[pt] at (150,1222) {}; \node[pt] at (455,1222) {};
+ \node[anchor=north] at (150,1226) {$O$}; \node[anchor=north east] at (386,1224) {$a$}; \node[anchor=north] at (452,1226) {$-ix'$}; \node[anchor=north west] at (524,1224) {$c$}; \node[anchor=north] at (795,1226) {$(\infty)$};
+ \node[anchor=south] at (455,1154) {$b_1$}; \node[anchor=north] at (455,1290) {$b_2$};
+\end{tikzpicture}}
+\expandafter\def\csname Fig4\endcsname{\begin{tikzpicture}[fig]
+ \draw (0,0) -- (510,0) (0,0) -- (-19.2:495);
+ \draw (130,0) arc[start angle=0,end angle=19.2,x radius=130,y radius=-130] (394,0) arc[start angle=0,end angle=19.2,x radius=394,y radius=-394];
+ \draw[line width=.4pt] (50,0) arc[start angle=0,end angle=19.2,x radius=50,y radius=-50];
+ \foreach \p in {(130,0),(394,0),(-19.2:130),(-19.2:394)} \node[pt] at \p {};
+ \node[anchor=north] at (0,3) {$O$}; \node[anchor=north] at (132,5) {$a$}; \node[anchor=north] at (394,5) {$A$}; \node[anchor=south east] at (-19.2:134) {$b$}; \node[anchor=south east] at (-19.2:394) {$B$}; \node[anchor=west] at (-19.2:500) {$D_\psi$};
+ \node[inner sep=0pt] at (-9:85) {$\scriptstyle\psi$};
+\end{tikzpicture}}
+\RestoreMarks
+% ---- title page and the short list of chapters on p. VII
+\newcommand{\TitleOfPrint}[9]{\par\vskip 22pt{\centering\color{Ink}{\small #1\par}\vskip 3pt{\small #2\par}\vskip 14pt{\LARGE #3\par}\vskip 6pt{\large #4\par}\vskip 14pt{\small #5\par}\vskip 4pt{\large #6\par}\vskip 3pt{\small #7\par}\vskip 16pt{\small #8\par #9\par}}\vskip 20pt}
+\newcommand{\ShortLine}[4]{\TocLine{6.6em}{\makebox[6.6em][l]{\Go{\Here-#1}{#2}}}{#3}{\Go{\Here-p-#4}{#4}}\vskip 3pt}
+\newcommand{\TocNote}[3]{\TocLine{4.2em}{\hskip4.2em}{\Go{\Here-s-#1}{#2}}{\Go{\Here-p-#3}{#3}}}
+\newcommand{\NoteAfterDisplay}[1]{\par\nobreak\footnotetext{#1}}
+% note marks in brackets, as in the print, so that they are not read as exponents
+\makeatletter
+\renewcommand{\@makefnmark}{\hbox{\,\normalfont\upshape\textsuperscript{(\@thefnmark)}}}
+\AtBeginDocument{\renewcommand{\@makefntext}[1]{\parindent1em\noindent\hspace*{.9em}\@makefnmark\hskip.35em#1}}
+\makeatother
+% a display is divided between two pages only where nothing else is possible
+\allowdisplaybreaks[2]
