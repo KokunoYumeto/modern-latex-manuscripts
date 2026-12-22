@@ -10,7 +10,7 @@ For a local copy, use Git from the root of this repository. For example, `git su
 
 | Current editions | Source at this revision |
 |---|---|
-| [Adolf Kneser](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung) | [Source tree](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung/tree/cbf0c514eace4c1ddc89828892142ba4bbc2a943) |
+| [Adolf Kneser](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung) | [Source tree](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung/tree/d6072148584d0c56832767bfcef723caafc0e659) |
 | [Al-Battānī](https://github.com/KokunoYumeto/al-battani) | [Source tree](https://github.com/KokunoYumeto/al-battani/tree/a8fafd91bb98e32c818dfedea917e0315cc426a8) |
 | [Al-Khwārizmī](https://github.com/KokunoYumeto/al-khwarizmi-public) | [Source tree](https://github.com/KokunoYumeto/al-khwarizmi-public/tree/1e1127011e8166f5562162c6981d43b0a3bd1e9d) |
 | [Carl Friedrich Gauss](https://github.com/KokunoYumeto/gauss-collected-works) | [Source tree](https://github.com/KokunoYumeto/gauss-collected-works/tree/94dbe57d84fb31a3a3e5cb24d18ee12419a11661) |
