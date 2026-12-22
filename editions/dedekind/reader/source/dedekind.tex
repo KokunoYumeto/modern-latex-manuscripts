@@ -1,0 +1,79 @@
+% Commands of this book: signs of the formulas, articles, titles, contents, notes, marks of misprints.
+\makeatletter
+% ---- formulas. Bold Fraktur for the signs M and G of the second work, as in the print
+\DeclareMathAlphabet{\mathbffrak}{U}{euf}{b}{n}
+\newcommand{\Mf}{\mathbffrak{M}\mskip1.5mu}
+\newcommand{\Gf}{\mathbffrak{G}\mskip1.5mu}
+% Dedekind's sign for "is part of", a small open 3, and its mirror image. When the text is copied, they come out as the modern signs of inclusion
+\newcommand{\DSign}[2]{\pdfliteral page{/Span<</ActualText<FEFF#1>>>BDC}#2\pdfliteral page{EMC}}
+\newcommand{\PartGlyph}{\scalebox{.74}[1.06]{\usefont{T1}{lmss}{m}{n}3}}
+\newcommand{\partof}{\mathrel{\DSign{2286}{\raisebox{-.035em}{\PartGlyph}}}}
+\newcommand{\wholeof}{\mathrel{\DSign{2287}{\raisebox{-.035em}{\reflectbox{\PartGlyph}}}}}
+% ---- setting of the text and of the formulas
+
+\AtBeginDocument{\predisplaypenalty=1000\binoppenalty=10000\relpenalty=2500}
+\setlength{\jot}{4pt}
+\AtBeginDocument{\lineskiplimit=.6pt\lineskip=2.5pt}
+\AtBeginDocument{\abovedisplayskip=7pt plus 3pt minus 4pt\belowdisplayskip=7pt plus 3pt minus 4pt\abovedisplayshortskip=3pt plus 3pt\belowdisplayshortskip=5pt plus 3pt minus 2pt}
+% ---- parts of the book: \UnitName{language}{number}{short name for the header}
+\newcommand{\UnitName}[3]{\@namedef{U@#1@#2}{#3}}
+\newcommand{\UName}[1]{\@nameuse{U@\Here @#1}}
+\newcommand{\PaperStart}[4]{% number, level of the bookmark, title, 1 for a new page
+ \par\ifnum#4=1 \clearpage\else\addvspace{26pt plus 3pt minus 3pt}\Needspace{13\baselineskip}\fi
+ \marks\PaperMarks{#1}\nobreak
+ \Drop{\Here-#1}{#2}{#3}\nobreak
+ \noindent\hbox to\linewidth{\sffamily\small\color{Ochre}\bfseries \UName{#1}\hfil
+ \normalfont\small\sffamily\Go{\Other-#1}{\OtherName\enspace\PageFor{\Other-#1}\enspace\(\rightarrow\)}}\par\nobreak
+ \vskip 4pt\Rule\nobreak\ignorespaces}
+% ---- titles: \PTitle{preface}, \ParTitle{number of the section}{title}
+\newcommand{\PTitle}[1]{\par\nobreak\vskip 15pt\begingroup\centering\interlinepenalty=10000\color{Ink}{\fontsize{15.5}{19.5}\selectfont\NF@use #1\par}\endgroup\nobreak\vskip 11pt\nobreak\@afterindentfalse\@afterheading}
+\csdef{Par@de}{\S.~}\csdef{Par@en}{\S~}
+\newcommand{\ParTitle}[2]{\par\nobreak\vskip 13pt\begingroup\centering\interlinepenalty=10000\color{Ink}{\large\NF@use\csname Par@\Here\endcsname#1.\par}\nobreak\vskip 3pt{\fontsize{14}{18}\selectfont #2\par}\endgroup\nobreak\vskip 10pt\nobreak\@afterindentfalse\@afterheading}
+% ---- articles of the second work: \Art{number}{Satz.} opens one, \R{number} leads to it
+\newcommand{\Gap}{\par\addvspace{4.5pt plus 1.5pt minus 1pt}}
+\newcommand{\Art}[2]{\AtKey{\Here-art-#1}{\bfseries\color{Ink}#1.}\enspace\if\relax\detokenize{#2}\relax\else#2\@ifnextchar\Fn{}{\enspace}\fi}
+\newcommand{\R}[1]{\Go{\Here-art-#1}{#1}}
+% \Sec{part}{text}: a reference to a section of one of the two works
+\newcommand{\Sec}[2]{\Go{\Here-#1}{#2}}
+% ---- words: \Name{} is spaced in the print, \Latin{} stands there in roman type among the Fraktur
+\newcommand{\Name}[1]{\textsc{#1}}
+\newcommand{\Latin}[1]{\textit{#1}}
+\newcommand{\Dated}[1]{\par\addvspace{8pt}\noindent\hspace*{1.35em}#1\par}
+\newcommand{\Signed}[1]{\par\nobreak\addvspace{4pt}\noindent\hspace*{\fill}#1\hspace*{12mm}\par}
+% ---- notes. The marks stand in parentheses, so that they are not read as exponents
+\def\@makefnmark{\hbox{\kern.06em\@textsuperscript{\normalfont\sffamily\color{Sea}(\@thefnmark)}}}
+\long\def\@makefntext#1{\parindent1em\noindent\hspace*{1em}\@makefnmark\enspace#1}
+\newcommand{\Fn}[1]{\footnote{#1}}
+% misprints of the print: a small circle that leads to the list
+\newcommand{\Sic}[1]{\hyperlink{sic-#1}{\textcolor{Ochre}{\raisebox{.72ex}{\scalebox{.62}{$\circ$}}}}}
+% ---- title pages: \BookTitle{title}{by}{name}{position}{motto}{place and printer}{year}
+\newcommand{\BookTitle}[7]{\par\vskip 22pt\begingroup\centering\color{Ink}{\fontsize{24}{31}\selectfont\NF@use #1\par}\vskip 16pt{\small #2\par}\vskip 8pt{\Large #3\par}\vskip 4pt{\footnotesize #4\par}\endgroup
+ \if\relax\detokenize{#5}\relax\else\vskip 12pt\noindent\hfill{\itshape\color{Ink}\begin{tabular}{@{}r@{}}#5\end{tabular}}\hspace*{16mm}\par\fi
+ \vskip 14pt\begingroup\centering\color{Ink}{\color{Hairline}\rule{.72\linewidth}{.5pt}\par}\vskip 7pt{\small #6\par}\vskip 2pt{\small #7\par}\endgroup}
+\newcommand{\Verso}[1]{\par\vskip 12pt{\centering\footnotesize #1\par}}
+\newcommand{\Dedication}[1]{\par\vskip 22pt\begingroup\centering\color{Ink}#1\par\endgroup}
+\newcommand{\DL}[1]{{\small\NF@use #1\par}\vskip 1.5pt}
+\newcommand{\DN}[1]{\vskip 1.5pt{\Large #1\par}\vskip 3.5pt}
+% the contents list of the print: \TocEntry{part}{page to open}{title}{page as printed}; the title leads to the part, the number to the page
+\newcommand{\TocHead}[2]{\par\vskip 20pt{\centering\Large\color{Ink}\NF@use #1\par}\vskip 6pt\noindent\hfill{\footnotesize #2}\par\vskip 1pt}
+\newcommand{\TocLine}[3]{\par{\noindent\small\hangindent=1.6em\hangafter=1\rightskip=3em plus 1fil\parfillskip=-\rightskip\relax #1\nobreak\enspace\leaders\hbox to .6em{\hss.\hss}\hfill\nobreak\makebox[#2][r]{#3}\par}\vskip .5pt}
+\newcommand{\TocEntry}[4]{\TocLine{\Go{\Here-#1}{#3}}{5em}{\Go{\Here-f-#2}{#4}}}
+% ---- a page of the print begins: the position is taken in the line, except before a title
+\let\NFolioHere\NFolio
+\gdef\NF@wait{}\newcommand{\NF@use}{\leavevmode\NF@wait\gdef\NF@wait{}}
+\renewcommand{\NFolio}[2]{\def\NF@do{\NFolioHere{#1}{#2}}\gdef\NF@later{\NFolioHere{#1}{#2}}\futurelet\NF@next\NF@go}
+\def\NF@go{\ifnum0\ifx\NF@next\PTitle1\fi\ifx\NF@next\ParTitle1\fi\ifx\NF@next\BookTitle1\fi\ifx\NF@next\Dedication1\fi\ifx\NF@next\TocHead1\fi>0 \global\let\NF@wait\NF@later\else\leavevmode\NF@do\fi}
+% ---- contents in front: \URow{part}{pages of the print}{German}{English}, \DRow{part}{German}{English}
+\newcommand{\URow}[4]{\par\vfil
+\noindent\hbox to\linewidth{\vtop{\hsize=17mm\raggedright\noindent\sffamily\footnotesize\color{Ink}\strut#2\par}%
+\parbox[t]{61mm}{\raggedright\small\Go{de-#1}{\strut#3\strut}}\hspace{4mm}\parbox[t]{61mm}{\raggedright\small\itshape\Go{en-#1}{\strut#4\strut}}%
+\hfil\@for\LC:=\Languages\do{\makebox[\PageCol][r]{\sffamily\small\Go{\LC-#1}{\PageFor{\LC-#1}}}}}\par\vfil\Rule}
+\newcommand{\DRow}[3]{\par\vfil\vskip 4pt\noindent\hbox to\linewidth{\hspace*{17mm}\parbox[t]{63mm}{\raggedright\small\bfseries\Go{de-#1}{\textcolor{Ochre}{\strut#2\strut}}}\hspace{2mm}\parbox[t]{61mm}{\raggedright\small\bfseries\itshape\Go{en-#1}{\textcolor{Ochre}{\strut#3\strut}}}%
+\hfil\@for\LC:=\Languages\do{\makebox[\PageCol][r]{\sffamily\small\Go{\LC-#1}{\PageFor{\LC-#1}}}}}\par\vfil\Rule}
+% ---- notation: \KSym{series}{page}{sign}{explanation}; the series is S (1872) or W (1888)
+\csdef{Bk@S}{1872}\csdef{Bk@W}{1888}
+\newcommand{\KSym}[4]{\par\addvspace{8pt}\noindent\begin{minipage}{\linewidth}\raggedright
+ \noindent{\color{Ink}\large #3}\hfill{\sffamily\small \csname Bk@#1\endcsname, p.~#2\quad\Go{de-f-#1-#2}{German}\quad\Go{en-f-#1-#2}{English}}\par\smallskip\leavevmode\strut #4\strut\par\vskip 3.6pt\Rule\end{minipage}\par}
+% ---- misprints: \Mis{mark}{series}{page}{print}{read}{note}
+\newcommand{\Mis}[6]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.6pt\small\AtKey{sic-#1}\parbox[t]{.13\linewidth}{\sffamily\Go{de-f-#2-#3}{\csname Bk@#2\endcsname, p.~#3}}\parbox[t]{.26\linewidth}{\raggedright\strut #4\strut}\hspace{.01\linewidth}\parbox[t]{.26\linewidth}{\raggedright\strut #5\strut}\hfill\parbox[t]{.31\linewidth}{\raggedright\footnotesize\strut #6\strut}\vskip 2.6pt\end{minipage}\par\nointerlineskip\Rule}
+\makeatother

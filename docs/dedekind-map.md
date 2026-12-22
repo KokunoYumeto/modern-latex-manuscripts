@@ -1,8 +1,12 @@
-# Richard Dedekind · Gesammelte mathematische Werke
+# Richard Dedekind
+
+**Finished, 22 December 2026:** [*Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*](../editions/dedekind/), German and English in one reader, read against the first printings. The earlier texts of both works, listed below, are kept for comparison and have errors that this edition corrects.
+
+## Gesammelte mathematische Werke: working texts
 
 [German and English readers](../reader-pdfs/dedekind/) · [Source collection](../sources/dedekind/)
 
-**Reading drafts.** The German and English files can share the same altered formula or missing qualification. For exact readings use the printing, especially for congruences in I, the inequalities in *Stetigkeit* and the part–whole signs in *Was sind und was sollen die Zahlen?*
+**Reading drafts.** The German and English files can share the same altered formula or missing qualification. For exact readings use the printing, especially for congruences in I. For the two works on numbers use the [edition](../editions/dedekind/).
 
 [German and English sources](../working-texts/dedekind.zip) include Volume I, items I–X, pp. 1–100, and Volume III, L–LXVII, pp. 315–504. The opening of the first paper on Eulerian integrals has a separate German and English text for pp. 1–6 in I/opening. Volume III includes both *Stetigkeit* and *Was sind und was sollen die Zahlen?* The same selection includes the prefaces and notices on Dirichlet, LII–LIX.
 

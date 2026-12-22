@@ -2,7 +2,7 @@
 
 [Catalogue](../README.md) · [Published reader PDFs](../reader-pdfs/) · [Source collections](../sources/) · [Noether by language](noether/) · [Early drafts by author](early/)
 
-**Finished editions** exist for Dirichlet, Eisenstein, Lie and Engel (II and III), Steinitz, Sylvester I and Weber: the rows link them, and the texts here are the drafts that came before. [What is whole, and what is open](../docs/open-work.md) lists the rest.
+**Finished editions** exist for Dedekind’s two works on numbers, Dirichlet, Eisenstein, Lie and Engel (II and III), Steinitz, Sylvester I and Weber: the rows link them, and the texts here are the drafts that came before. [What is whole, and what is open](../docs/open-work.md) lists the rest.
 
 **Dirichlet and Dedekind.** The working texts are suitable for following the arguments. They include paraphrases, omissions and changes to mathematical notation. Check the original printing before quoting or relying on a formula. The [Dirichlet guide](../docs/dirichlet-map.md) and [Dedekind guide](../docs/dedekind-map.md) distinguish the readings and their limits.
 
@@ -12,7 +12,7 @@ These are editable texts for readers who want to compare passages or continue an
 
 | Author and text | Extent and languages | Sources |
 |---|---|---|
-| Richard Dedekind, *Gesammelte mathematische Werke* | German and English. I, items I–X, pp. 1–100, with a second reading of pp. 1–6. III, items L–LXVII, pp. 315–504, including *Stetigkeit* and *Was sind und was sollen die Zahlen?* | [LaTeX](dedekind.zip) |
+| Richard Dedekind, *Gesammelte mathematische Werke* | Finished: [*Stetigkeit* and *Was sind und was sollen die Zahlen?*](../editions/dedekind/). Draft: German and English. I, items I–X, pp. 1–100, with a second reading of pp. 1–6. III, items L–LXVII, pp. 315–504, including *Stetigkeit* and *Was sind und was sollen die Zahlen?* | [LaTeX](dedekind.zip) |
 | P. G. L. Dirichlet, *Werke* I | Finished: [both volumes in one edition](https://github.com/KokunoYumeto/dirichlet-collected-works). Draft: preliminaries and Papers I–XXXVI. English drafts for I–IV. Use 04 for the French and English of IV through p. 98. The Toronto directory contains the front matter and the French and German of V–XXXVI, pp. 99–644. | [LaTeX, paper index, terms and symbols](dirichlet.zip) · [Guide](../docs/dirichlet-map.md) |
 | P. G. L. Dirichlet, *Werke* II | Finished: [the same edition](https://github.com/KokunoYumeto/dirichlet-collected-works). Draft: working files for I–XLI, two division headings and the errata to Volume I. XXV has German OCR and an English abridgment. XXVII has a provisional German text. XXXVII uses a German text file. | [LaTeX, fragments and printed page guide](dirichlet-II.zip) |
 | Gotthold Eisenstein, *Mathematische Abhandlungen* (1847) | Finished: [all the papers](https://github.com/KokunoYumeto/eisenstein-mathematical-papers). Draft: German. Scan pages 1–68, through printed p. 56. Gauss wrote the preface. | [LaTeX](eisenstein/abhandlungen.zip) |

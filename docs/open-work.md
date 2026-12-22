@@ -12,6 +12,7 @@ State of 22 December 2026. For every work in this collection: what is complete, 
 | [Carl Friedrich Gauss](https://github.com/KokunoYumeto/gauss-collected-works), *Werke*, fourteen books | the original languages and English; twelve also in modern German | the facsimile of the diary in X.1 is transcribed in part |
 | [Heinrich Weber](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra), *Lehrbuch der Algebra* I–III | German, English | |
 | [P. G. L. Dirichlet](https://github.com/KokunoYumeto/dirichlet-collected-works), *Werke* I and II | the original languages, English | |
+| [Richard Dedekind](../editions/dedekind/), *Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?* | German, English | the editors' notes of 1932 and the letters on the subject are [working texts](../working-texts/dedekind.zip) |
 | [Bernhard Riemann](https://github.com/KokunoYumeto/riemann-collected-works), *Werke* with the *Nachträge* | the original languages, English | |
 | [Gotthold Eisenstein](https://github.com/KokunoYumeto/eisenstein-mathematical-papers), all 54 papers, notes and letters | the original languages, English | |
 | [Sophus Lie and Friedrich Engel](https://github.com/KokunoYumeto/lie-engel-transformationsgruppen), *Transformationsgruppen* II and III | German, English | Volume I (1888, 632 pages) is not here |
@@ -51,7 +52,7 @@ State of 22 December 2026. For every work in this collection: what is complete, 
 | [Poincaré](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1), *Œuvres* I | from the opening through the memoir on curves, French and English | Chapters XV and XVI of the memoir, and the end of the volume |
 | [Gibbs](https://github.com/KokunoYumeto/gibbs-scientific-papers), *Scientific Papers* I | pp. 1–134 | from p. 135 on; Volume II |
 | [Bianchi](https://github.com/KokunoYumeto/bianchi-lezioni), *Gruppi continui* | pp. 1–116, Italian and English | pp. 117–708 |
-| [Dedekind](../working-texts/dedekind.zip), *Werke* | I, pp. 1–100, and III, pp. 315–504, German and English, with both booklets on numbers whole | the rest of I and III; II |
+| [Dedekind](../working-texts/dedekind.zip), *Werke* | I, pp. 1–100, and III, pp. 315–504, German and English. The two works on numbers among them are finished, see above | the rest of I and III; II |
 | [Klein and Fricke](../working-texts/klein-fricke.zip), *Elliptische Modulfunctionen* I | scan pp. 1–42, German and English | the rest of I; II |
 | [Kronecker](../working-texts/kronecker.zip), *Grundzüge* | scan pp. 5–41, German and English | the rest |
 | [Picard](../working-texts/picard.zip), *Traité d'analyse* I | to p. 87, French and English | the rest |
