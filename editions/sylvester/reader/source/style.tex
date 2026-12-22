@@ -1,0 +1,101 @@
+% Reader navigation, common to both texts.
+\usepackage{bookmark}
+\usepackage{etoolbox}
+\definecolor{Ink}{HTML}{182D3E}
+\definecolor{Sea}{HTML}{185966}
+\definecolor{Ochre}{HTML}{88471F}
+\definecolor{Hairline}{HTML}{A8BCC0}
+\hypersetup{pdflinkmargin=0pt,pdftitle={James Joseph Sylvester, Collected Mathematical Papers, volume I (1837–1853). AI-transcribed text},
+pdfsubject={The volume of 1904, edited by H. F. Baker. Generated under the coordination of Floris Alderliefste.},
+pdfauthor={James Joseph Sylvester},pdfdisplaydoctitle=true,pdfstartview=FitH,linkcolor=Sea,urlcolor=Sea}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\renewcommand*{\HyperDestNameFilter}[1]{Sylvester-1-#1}
+\makeatletter
+% The rotated panels each fill one page. Give them whole-page destinations.
+\newcommand{\PanelTarget}[1]{\pdfdest name {Sylvester-1-#1} fit\relax\zref@labelbyprops{#1}{abspage}}
+\newcommand{\AtKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}\zref@labelbyprops{#1}{abspage}}
+\newcommand{\PageFor}[1]{\zref@extractdefault{#1}{abspage}{--}}
+\makeatother
+\makeatletter
+\newcounter{PrintedNote}
+\newcommand{\RecordNote}{\stepcounter{PrintedNote}\begingroup
+ \edef\NoteKey{\Here-note-\number\inputlineno-\arabic{PrintedNote}}%
+ \zref@labelbyprops{\NoteKey}{abspage}\endgroup}
+\newcounter{PrintedMark}
+\newcommand{\RecordCall}{\stepcounter{PrintedMark}\begingroup
+ \edef\CallKey{\Here-call-\number\inputlineno-\arabic{PrintedMark}}%
+ \zref@labelbyprops{\CallKey}{abspage}\endgroup}
+\AtBeginDocument{%
+ \pretocmd{\@makefntext}{\noindent\RecordNote}{}{}%
+ \apptocmd{\@footnotemark}{\RecordCall}{}{}}
+\interfootnotelinepenalty=1800
+\makeatother
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=Sylvester-1-#1,level=#2]{#3}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
+\newcommand{\Banner}[2]{\par\noindent\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\noindent #2\par}\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\Subhead}[1]{\par\addvspace{12pt}\needspace{5\baselineskip}\noindent{\large\bfseries\color{Ink}#1}\par\nobreak\smallskip}
+\newmarks\PaperMarks
+\newcommand{\TopID}{\firstmarks\PaperMarks}
+\newcommand{\OtherName}{French original}
+\newcommand{\HereName}{English}
+\newcommand{\Here}{en}
+\newcommand{\Other}{fr}
+\makeatletter\newcommand{\IfKey}[3]{\zref@ifrefundefined{#1}{#3}{#2}}\makeatother
+\newcommand{\UnitWord}[1]{\ifnum#1=0 Prefatory note\else\ifnum#1=69 Editor's note\else Paper #1\fi\fi}
+\newcommand{\THead}{\noindent{\sffamily\footnotesize\bfseries\color{Ink}\makebox[.075\linewidth][l]{NO.}TITLE AND FIRST PUBLICATION\hfill\makebox[.12\linewidth][r]{PRINT}\makebox[.09\linewidth][r]{PDF}}\par\vskip 6pt\Rule}
+\newcommand{\TRow}[5]{\par\vfil
+\noindent\hbox to\linewidth{\vtop{\hsize=.075\linewidth\raggedright\noindent\strut\sffamily\color{Ochre}\bfseries \ifnum#1=0 \else\ifnum#1=69 \else#1\fi\fi\par\vskip 1pt{\normalfont\sffamily\footnotesize\color{Ink}#2\par}}%
+\parbox[t]{.70\linewidth}{\raggedright\Go{en-#1}{\strut#3}\if\relax\detokenize{#4}\relax\else\par\vskip 1pt{\small\color{Ink}#4\strut}\fi\IfKey{fr-#1}{\par{\small\Go{fr-#1}{French original, PDF p.~\PageFor{fr-#1}}\strut}}{}}%
+\hfill\makebox[.12\linewidth][r]{\sffamily\small #5}\makebox[.09\linewidth][r]{\sffamily\bfseries\Go{en-#1}{\PageFor{en-#1}}}}\par\vfil\Rule}
+\newcommand{\ContentsFoot}{\vskip 12pt\par\noindent{\sffamily\small\Go{cover}{Title}\hfill\Go{list-1}{1–14}\quad\Go{list-2}{15–28}\quad\Go{list-3}{29–42}\quad\Go{list-4}{43–56}\quad\Go{list-5}{57–68}\hfill\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}\hfill\thepage}\par}
+\newcommand{\ReadHeader}{%
+ \begingroup\normalfont\sffamily\footnotesize\color{Ink}%
+ \edef\Current{\TopID}%
+ \vbox{\hbox to\textwidth{\Go{cover}{\bfseries James Joseph Sylvester}\quad\HereName\enspace\textcolor{Hairline}{/}\enspace\ifx\Current\empty\else\UnitWord{\Current}\fi%
+ \hfil\IfKey{\Other-\Current}{\Go{\Other-\Current}{\OtherName\enspace\(\rightarrow\)}\qquad}{}\Go{list-1}{Contents}\quad\Go{en-f-S-580}{Sylvester's glossary}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}}\kern4pt\Rule}\endgroup}
+\makeatletter
+\def\ps@reading{\def\@oddhead{\ReadHeader}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+\def\ps@guide{\def\@oddhead{\vbox{\hbox to\textwidth{\sffamily\footnotesize\Go{cover}{\bfseries James Joseph Sylvester}\quad\textcolor{Ink}{Editorial appendix}\hfil
+ \Go{list-1}{Contents}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}}\kern4pt\Rule}}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+\makeatother
+\newcommand{\PaperStart}[3]{%
+ \par\addvspace{21pt plus 2pt minus 3pt}\Needspace{13\baselineskip}%
+ \marks\PaperMarks{#1}\nobreak
+ \Drop{\Here-#1}{1}{\ifnum#1=0 \else\ifnum#1=69 \else#1. \fi\fi#3}\nobreak
+ \noindent\hbox to\linewidth{\sffamily\small\color{Ochre}\bfseries
+ \ifnum#1=0 PREFATORY NOTE\else\ifnum#1=69 EDITOR'S NOTE\else PAPER\enspace #1\fi\fi\quad\textcolor{Hairline}{/}\quad #2\hfil
+ \normalfont\small\sffamily\IfKey{\Other-#1}{\Go{\Other-#1}{\OtherName\enspace\PageFor{\Other-#1}\enspace\(\rightarrow\)}}{}}\par\nobreak
+ \vskip 4pt\Rule\nobreak\ignorespaces}
+\makeatletter
+\newcommand{\PlacePrint}[5]{\csgappto{StzSide@#4}{\put(192mm,\dimexpr#5sp-\paperheight\relax){%
+ \makebox[13mm][l]{\normalfont\sffamily\footnotesize\IfKey{#1-f-#2-#3}{\Go{#1-f-#2-#3}{#3}}{\color{Sea}#3}}}}}
+\AddToHook{shipout/foreground}{\csname StzSide@\number\c@page\endcsname}
+\newcommand{\NFolio}[2]{\AtKey{\Here-f-#1-#2}\pdfsavepos
+ \begingroup\edef\X{\endgroup\noexpand\write\noexpand\@auxout{\string\PlacePrint{\Other}{#1}{#2}{\noexpand\number\noexpand\c@page}{\noexpand\number\noexpand\pdflastypos}}}\X}
+\makeatother
+\newcommand{\Historic}[2]{\Go{\Here-s-#1}{#2}}
+\newcommand{\HistoryTarget}[1]{\leavevmode\AtKey{\Here-s-#1}}
+\newcommand{\Example}[1]{\AtKey{\Here-example-#1}}
+\setlength\parindent{1.35em}
+\setlength\emergencystretch{3em}
+\setlength{\skip\footins}{12pt plus 3pt minus 3pt}
+\widowpenalty=3000 \clubpenalty=3000 \displaywidowpenalty=3000
+\brokenpenalty=2500
+\raggedbottom
+\pagestyle{empty}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{Ink}\filcenter}{}{0pt}{}
+\titlespacing*{\section}{0pt}{16pt plus 3pt minus 2pt}{8pt plus 1pt}
+\titleformat{\subsection}{\normalfont\bfseries\color{Ink}\filcenter}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{12pt plus 2pt minus 2pt}{6pt plus 1pt}
+\titleformat{\paragraph}[runin]{\normalfont\bfseries\color{Ink}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{10pt plus 2pt}{.7em}
+\newcommand{\PaperTitle}[1]{\par\nobreak\vskip 16pt{\centering\LARGE\color{Ink}\interlinepenalty=10000 #1\par}\nobreak\vskip 7pt\nobreak}
+\newcommand{\SourceLine}[1]{{\centering\sffamily\footnotesize\color{Sea}#1\par}\nobreak\vskip 5pt\nobreak}
+\input{macros}

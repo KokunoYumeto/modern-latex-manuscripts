@@ -1,5 +1,7 @@
 # Sylvester GitHub Coverage Map
 
+**The current edition of Volume I is [editions/sylvester](../editions/sylvester/): all 650 pages, 22 December 2026.** This page describes the material of August 2026.
+
 [Volume I by language](../working-texts/sylvester/) · [Korean LaTeX](../working-texts/sylvester/korean.zip) · [Japanese Paper 41](../working-texts/sylvester/japanese-41.zip)
 
 The separate paper texts include [Japanese selections](../working-texts/sylvester/japanese.zip), [Simplified Chinese selections](../working-texts/sylvester/simplified-chinese.zip) and [the English texts of Papers 61–68](../working-texts/sylvester/original.zip). See the guide for the nonconsecutive paper numbers.

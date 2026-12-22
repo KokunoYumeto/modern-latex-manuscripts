@@ -1,5 +1,7 @@
 # James Joseph Sylvester · Collected Mathematical Papers I
 
+**The whole English volume, read against the print and corrected, is in [editions/sylvester](../../editions/sylvester/) since 22 December 2026.** The texts below were made before that reading.
+
 [Reader through printed p. 493](../../reader-pdfs/sylvester/Sylvester%20-%20Collected%20Mathematical%20Papers%2C%20Volume%20I%20-%20Source-Checked%20Edition%20through%20Book%20Page%20493.pdf) · [Original source files](../../sources/sylvester/) · [Korean LaTeX](korean.zip) · [Japanese Paper 41](japanese-41.zip)
 
 Cambridge University Press, 1904. H. F. Baker edited Volume I. His concluding note occupies pp. 647–650. The numbered papers end on p. 646.

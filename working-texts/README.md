@@ -23,7 +23,7 @@ These are editable texts for readers who want to compare passages or continue an
 | Émile Picard, *Traité d’analyse* I | French and English. Scan leaves 1–107, through printed p. 87. | [LaTeX and TikZ](picard.zip) |
 | Seki Takakazu, *Hatsubi sanpō* (1674) | Bilingual text through image 7. Notes and readings to image 17, into the second 平形斜積門 problem. Five figures on image 9 remain open. | [Text, tables and drawings](seki.zip) |
 | Ernst Steinitz, *Algebraische Theorie der Körper* | German working text through §24. German and English sections overlap the [reading edition](../editions/steinitz/). Compare §§13–14 and 17–19 separately. | [LaTeX](steinitz/fields.zip) |
-| James Joseph Sylvester, *Collected Mathematical Papers* I | Korean through p. 264 with drafts to p. 283. Japanese and Simplified Chinese selections, a second Japanese text of Paper 41 and the English originals of Papers 61–68. | [Texts and page ranges](sylvester/) |
+| James Joseph Sylvester, *Collected Mathematical Papers* I | Korean through p. 264 with drafts to p. 283. Japanese and Simplified Chinese selections, a second Japanese text of Paper 41 and the English originals of Papers 61–68. The whole English volume is in [editions/sylvester](../editions/sylvester/). | [Texts and page ranges](sylvester/) |
 | Heinrich Weber, *Lehrbuch der Algebra* | [Three German readings of I](early/weber.zip). English selections from the preface of II to §194, with gaps. | [English II](early/weber-II.zip) |
 | al-Battānī, *Zīj* | 206 entries and a guide to Chinese notation. The earlier trilingual selection contains summaries in Chinese. | [Terminology](al-battani/) |
 
