@@ -9,6 +9,6 @@ Read by Claude Opus 5.6 (Anthropic) at effort max. The numbers of the papers are
 
 Files:
 
-- [changes_german_english.tsv](changes_german_english.tsv): 4302 rows, the changes made to the texts of August 2026.
-- [misprints_of_the_prints.tsv](misprints_of_the_prints.tsv): 222 misprints of the original printings. They stay in the text, are marked there with a small circle, and are listed in the appendix of the reader.
+- [changes_german_english.tsv](changes_german_english.tsv): 4305 rows, the changes made to the texts of August 2026.
+- [misprints_of_the_prints.tsv](misprints_of_the_prints.tsv): 224 misprints of the original printings. They stay in the text, are marked there with a small circle, and are listed in the appendix of the reader.
 - [open_places.tsv](open_places.tsv): 2 places where the scan is cut and the reading comes from the context.
