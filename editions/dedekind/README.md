@@ -2,7 +2,7 @@
 
 The two works in which Dedekind founds arithmetic, whole, and what he said and wrote about them elsewhere, in German and in English.
 
-**Reader, 22 December 2026:** [PDF](reader/Dedekind_Stetigkeit_1872_Zahlen_1888_German_English_Reader.pdf) (155 pages) · [LaTeX source](reader/source/)
+**Reader, 22 December 2026:** [PDF](reader/Dedekind_Stetigkeit_1872_Zahlen_1888_German_English_Reader.pdf) (158 pages) · [LaTeX source](reader/source/)
 
 The two works, after the first printings:
 
@@ -46,6 +46,6 @@ The first papers of the collected works, the prefaces and notices on Dirichlet, 
 
 ## Rights
 
-The rights in the original works belong to their authors or the authors' representatives or heirs. Dedekind died in 1916, Lipschitz, whose letters he quotes, in 1903, and Noether in 1935, so their texts are in the public domain in the European Union. The two works and the three prefaces are in the public domain in the United States too. The pieces first published in 1932 can still be protected there.
+The rights in the original works belong to their authors or the authors' representatives or heirs. Dedekind died in 1916, Lipschitz, whose letters he quotes, in 1903, and Noether in 1935, so their texts are in the public domain in the European Union. What Dedekind and Lipschitz wrote is in the public domain in the United States too: the pieces of 1932 had no renewal there, and their protection in Germany had ended before 1996. Noether's notes of 1932 are still protected in the United States.
 
 Our transcription, translation, corrections and typesetting were produced by AI. Where any right of ours exists in them, it is dedicated to the public domain under CC0 1.0. That does not license the use of an original work that is still protected. The edition is published for educational, non-profit purposes. If you hold rights in this work and object to its publication here, please open an issue and we will take it down.
