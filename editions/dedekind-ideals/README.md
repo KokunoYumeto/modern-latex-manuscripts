@@ -4,7 +4,7 @@ What Dedekind wrote on algebraic numbers and on what grew out of them, in the or
 
 **Reader, 23 December 2026:** [PDF](reader/Dedekind_Ideals_Fields_Modules_1863-1905_Original_English_Reader.pdf) (1,263 pages) · [LaTeX source](reader/source/)
 
-- **The theory of ideals in its three forms.** It appeared first at the end of Dirichlet's lectures on number theory in 1871. Dedekind told it a second time, at leisure and for readers abroad, in the French memoir of 1876 and 1877, and gave it its last form in 1894. Four sections of the edition of 1879 show how the multiplication of ideals got a new foundation in between.
+- **The theory of ideals.** Dedekind published four accounts of it. Three of them are here whole: the first, at the end of Dirichlet's lectures on number theory in 1871; the French memoir of 1876 and 1877, told at leisure and for readers abroad; and the great supplement of 1894, which gave the theory its last form. Of the account of 1879 there are the four sections in which the multiplication of ideals got a new foundation.
 - **What grew out of it:** orders and their classes (1877), higher congruences (1878), algebraic functions with Heinrich Weber (1882), discriminants (1882), groups all of whose subgroups are normal (1897), dual groups, which are now called lattices (1897 and 1900), pure cubic fields (1900), the permutations of the algebraic numbers (1901) and the composition of quadratic forms (1905).
 - **To hear him speak:** the forewords to the four editions of Dirichlet's lectures, his own announcements of two of them, a sharp little answer to Sylvester (1880), and his memories of Gauss in the lecture room (1901).
 - **From his papers:** studies on groups from the 1850s, a proof that he struck out of the edition of 1879, a letter to Minkowski, and notes on quaternion fields, characters and cyclotomic fields.
@@ -66,7 +66,7 @@ The last two columns give the page of the reader. The Roman numbers are those of
 
 ## What is left out
 
-The early papers of 1855 to 1862 are not in this volume; there are German and English [working texts](../../docs/dedekind-map.md) of them. Left out too are the two papers on complex quantities of 1885 and 1887, the paper of 1912 on a proof of the law of reciprocity, the reviews of books by others, three pieces from his papers on spaces and mappings (XXXV to XXXVII of the collected works) and the letters to Frobenius. The notes of the editors of the collected works, Robert Fricke, Emmy Noether and Øystein Ore, are not reproduced. At the end of the piece on quaternion fields (XXXIX) the editor had joined a calculation together in words of his own; a note tells its result instead.
+The early papers of 1855 to 1862 are not in this volume; there are German and English [working texts](../../docs/dedekind-map.md) of them. Left out too are the other sections of the supplement of 1879, the two papers on complex quantities of 1885 and 1887, the paper of 1912 on a proof of the law of reciprocity, the reviews of books by others, three pieces from his papers on spaces and mappings (XXXV to XXXVII of the collected works) and the letters to Frobenius. The notes of the editors of the collected works, Robert Fricke, Emmy Noether and Øystein Ore, are not reproduced. At the end of the piece on quaternion fields (XXXIX) the editor had joined a calculation together in words of his own; a note tells its result instead.
 
 ## How it was made
 
