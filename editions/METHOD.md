@@ -1,6 +1,6 @@
 # How we transcribe and translate old mathematics
 
-This is how our editions of classical mathematics have been made since 23 December 2026: what the models do, what it costs, and how the translation keeps the author's voice. The instructions the models get are in [method/](method/), so that anyone can try them; words between << and >> are filled in for each book. The numbers for whole books come from Edmund Landau's *Handbuch der Lehre von der Verteilung der Primzahlen* (1909, two volumes, 955 pages) from the *Œuvres complètes* of Niels Henrik Abel (1881, two volumes, 959 pages), from Felix Hausdorff's *Grundzüge der Mengenlehre* (1914, 483 pages) and from Luigi Bianchi's *Gruppi continui* (1903, 708 pages printed from handwriting).
+This is how our editions of classical mathematics have been made since 23 December 2026: what the models do, what it costs, and how the translation keeps the author's voice. The instructions the models get are in [method/](method/), so that anyone can try them; words between << and >> are filled in for each book. The numbers for whole books come from Edmund Landau's *Handbuch der Lehre von der Verteilung der Primzahlen* (1909, two volumes, 955 pages), from the *Œuvres complètes* of Niels Henrik Abel (1881, two volumes, 959 pages), from Felix Hausdorff's *Grundzüge der Mengenlehre* (1914, 483 pages), from Luigi Bianchi's *Gruppi continui* (1903, 708 pages printed from handwriting) and from the papers of Georg Cantor (1867 to 1899, 500 pages).
 
 ## In short
 
@@ -14,17 +14,17 @@ This is how our editions of classical mathematics have been made since 23 Decemb
 
 Together that is about $38 for Landau's two volumes, from the scan to an English text that has been checked once. These are the fees of the batch interfaces of Anthropic and OpenAI. They leave out the work around it, which Claude Opus 5.6 at effort max does in a running session: preparing the pictures, writing the programs and the author's page, deciding doubtful places on the scan, and setting the book. For Landau that work came to roughly $90 at list prices. Our earlier transcriptions cost 6 to 10 cents a page for a single reading.
 
-**The same work with agents.** For the other three books, agents in a running session did the reading, and only the translation went over a batch interface. In cents a page, at list prices:
+**The same work with agents.** For the other four books, agents in a running session did the reading, and only the translation went over a batch interface. In cents a page, at list prices:
 
-| Step | Model and setting | Abel | Hausdorff | Bianchi |
-|---|---|---|---|---|
-| First reading | Claude Opus 5.6 at effort low | 7.5 | 8.5 | 14.0 |
-| Second reading | Claude Sonnet 5.6 at effort low | 3.9 | 4.3 | 7.5 |
-| Places where the two differ | Claude Opus 5.6, at effort high for Abel, at effort max in the running session for the others | 2.6 | not measured | not measured |
-| Translation | GPT-6.2 Sol at reasoning effort max | 0.5 | 1.0 | 0.4 |
-| The translation read beside the original | Claude Opus 5.6 at effort high | 3.8 | 5.4 | 5.0 |
+| Step | Model and setting | Abel | Hausdorff | Bianchi | Cantor |
+|---|---|---|---|---|---|
+| First reading | Claude Opus 5.6 at effort low | 7.5 | 8.5 | 14.0 | 8.4 |
+| Second reading | Claude Sonnet 5.6 at effort low | 3.9 | 4.3 | 7.5 | 4.5 |
+| Places where the two differ | Claude Opus 5.6, at effort high for Abel, at effort max in the running session for the others | 2.6 | not measured | not measured | not measured |
+| Translation | GPT-6.2 Sol at reasoning effort max | 0.5 | 1.0 | 0.4 | 1.0 |
+| The translation read beside the original | Claude Opus 5.6 at effort high | 3.8 | 5.4 | 5.0 | 5.1 |
 
-That is four to seven times Landau's price. Half of the difference is the discount of the batch interface; the rest is what an agent needs besides the page. The batch interface is the cheaper way. Bianchi's pages cost more to read because handwriting needs larger pictures, two for each page.
+That is four to seven times Landau's price. Half of the difference is the discount of the batch interface; the rest is what an agent needs besides the page. The batch interface is the cheaper way. Bianchi's pages cost more to read because handwriting needs larger pictures, two for each page. For Cantor a third reading of 282 pages, by Claude Opus 5.6 at effort low from better photographs, cost 8.2 cents a page. It found almost nothing in the words and formulas, but on one page thin strokes were missing in the first photograph, so that ≦ had been read as <.
 
 ## Transcription
 
@@ -110,7 +110,7 @@ The judge is a model too, and these are small numbers. Whether a translation is 
 
 ## Where it is used
 
-All of it in Landau's *Handbuch*, in Abel's *Œuvres complètes*, in Hausdorff's *Grundzüge der Mengenlehre*, in Bianchi's *Gruppi continui* and in the *Manuscrits* of Galois. The author's voice in Galois's *Œuvres mathématiques*, Dedekind's *Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*, Hensel's *Zahlentheorie*, and works by Weierstrass, Schottky, Hermite and Lindelöf. For these the original text came from earlier transcriptions, ours or Project Gutenberg's. Each edition says what was done for it.
+All of it in Landau's *Handbuch*, in Abel's *Œuvres complètes*, in Hausdorff's *Grundzüge der Mengenlehre*, in Bianchi's *Gruppi continui*, in the papers of Cantor and in the *Manuscrits* of Galois. The author's voice in Galois's *Œuvres mathématiques*, Dedekind's *Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*, Hensel's *Zahlentheorie*, and works by Weierstrass, Schottky, Hermite and Lindelöf. For these the original text came from earlier transcriptions, ours or Project Gutenberg's. Each edition says what was done for it.
 
 ## Who made this
 
