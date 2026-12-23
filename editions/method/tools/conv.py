@@ -60,8 +60,19 @@ class Conv:
         class Z: pass
         I = Z(); I.x, I.g, I.e = x, g, e; I.dd = len(g.D) == len(e.D) and g.main == e.main; I.nn = len(g.N) == len(e.N)
         I.D = list(e.D) if I.dd else C.match(g.D, e.D); I.own = [] if I.dd else [k for k, d in enumerate(I.D) if d is None]; I.D = [d if d is not None else g.D[k] for k, d in enumerate(I.D)]
+        for k, a, b in C.own_words().get(x.id, []):
+            if I.D[k - 1].count(a) < 1: print('displays.tsv: not found P%04d D%d' % (x.id, k), a[:60])
+            I.D[k - 1] = I.D[k - 1].replace(a, b)
         I.plain = ' \\Br{} '.join(s for s in g.s if s); I.empty = [k for k, s in enumerate(g.s) if not s]
         show = lambda s: re.sub(r'\{\{D(\d+)\}\}', lambda m: '{{D%s: %s}}' % (m[1], C.tidy(C.flat(I.D[int(m[1]) - 1]), int(m[1]) - 1 in I.own)), s); I.show = show(I.plain); I.notes = [(k + 1, show(s), s) for k, s in enumerate(g.Nt)]; C._i[x.id] = I; return I
+    def own_words(C):
+        """corrections/displays.tsv: P0167.D1 TAB words in the display TAB English words (⏎ is a line break)"""
+        if not hasattr(C, '_w'):
+            C._w = {}; f = C.B.dir + 'corrections/displays.tsv'
+            if os.path.exists(f):
+                for l in open(f, encoding='utf8').read().split('\n'):
+                    if l.strip() and l[0] != '#': k, a, b = [w.replace('⏎', '\n') for w in (l.split('\t') + [''])[:3]]; p, n = k.lstrip('P').split('.D'); C._w.setdefault(int(p), []).append((int(n), a, b))
+        return C._w
     def match(C, a, b):
         """for each display of the original the display of the English that is the same formula, or None"""
         import difflib
@@ -71,28 +82,40 @@ class Conv:
             if c and max(c)[0] > .8: out[i] = b[max(c)[1]]; j0 = max(c)[1] + 1
         return out
     # ---- back
-    CLOSE = re.compile(r'(?:\\end\{[a-z*]+\}|\\\\(?:\[[^\]]*\])?|\s|\\right\.|\\tag\*?\{(?:[^{}]|\{[^{}]*\})*\}|\\[,;:!]|\\q?quad|\})$')
+    CLOSE = re.compile(r'(?:(?<!\\)%[^\n]*|\\end\{[a-z*]+\}|\\\\(?:\[[^\]]*\])?|\s|\\right\.|\\tag\*?\{(?:[^{}]|\{[^{}]*\})*\}|\\[,;:!]|\\q?quad|\\footnotemark(?:\[\d+\])?|\\srcfnmark\{[^{}]*\}|\})\Z')
     def tail(C, d):
         """the closing sign of a display and the place behind it"""
         t = re.sub(r'\\\]$|\\end\{[a-z*]+\}$', '', d.strip())
-        while C.CLOSE.search(t): t = C.CLOSE.sub('', t)
+        while C.CLOSE.search(t):
+            if t[-1] == '}' and C.CLOSE.search(t)[0] == '}':              # only a group that stands by itself is entered, not an exponent or the argument of a command
+                n = 0; j = len(t)
+                while j > 0:
+                    j -= 1
+                    if j and t[j - 1] == '\\' and t[j] in '{}': j -= 1; continue
+                    n += (t[j] == '}') - (t[j] == '{')
+                    if not n: break
+                if t.endswith('\\}') or re.search(r'(?:[_^}]|\\[A-Za-z]+\*?)\s*$', t[:j]): break
+            t = C.CLOSE.sub('', t)
         m = re.search(r'(?<!\\)[.,;:]$', t)
         if m and t.endswith('\\right.'): m = None
         return (m[0], len(t)) if m else ('', len(t))
     def setend(C, d, p):
         q, i = C.tail(d); lead = len(d) - len(d.lstrip()); i += lead
-        if q == p or (p == '.' and not q and re.search(r'\.\}$', d[:i])): return d
+        if q == p or (p == '.' and not q and re.search(r'\.\}?\)?$|\.\)\}$', d[:i])): return d
         return d[:i - 1] + p + d[i:] if q else d[:i] + p + d[i:]
     def untidy(C, t): return re.sub(r'§§ ?', r'\\S\\S~', re.sub(r'(?<!§)§ ?(?!§)', r'\\S~', t.replace('„', '``').replace('“', "''").replace('”', "''")))
     def fill(C, I, s, notes, log=None):
         def d(m):
-            n, p = int(m[1]), m[2]; x = I.D[n - 1].strip()
+            n, p = int(m[1]), m[2]; x = I.D[n - 1].strip(); rest = m.string[m.end():m.end() + 60]
+            if not p and C.tail(x)[0] in ('.', ',', ';') and re.match(r'(?:\\Pg\{[^{}]*\}\s*|\\(?:emph|textit|textbf|srcspaced)\{|\$|\\\(|\(|-+\s*|—|–|\s)*[A-Za-z0-9]', rest):          # the sentence runs on: the older display kept a sign of its own
+                if log is not None: log.append((n, C.tail(x)[0], ''))
+                x = C.setend(x, '')
             if p and C.tail(x)[0] != p:
                 if log is not None: log.append((n, C.tail(x)[0], p))
                 x = C.setend(x, p)
             return '\n' + x + '\n'
         def nn(m):
-            k = int(m[1]) - 1; a, x, e = (I.e if I.nn else I.g).N[k]; t = notes.get(k + 1); return a + (C.fill(I, t, {}, log) if t is not None else x) + e
+            k = int(m[1]) - 1; a, x, e = (I.e if I.nn and getattr(getattr(I, 'x', None), 'id', None) not in C.B.c.get('gnotes', []) else I.g).N[k]; t = notes.get(k + 1); return a + (C.fill(I, t, {}, log) if t is not None else x) + e
         def pg(m):
             k = [y for q, y in I.e.P + I.g.P if q == m[1]]; return k[0] if k else m[0]
         s = C.untidy(s); s = re.sub(r'\s*\{\{D(\d+)\}\}([.,;:]?)[ \t]*', d, s); s = re.sub(r'\{\{N(\d+)\}\}', nn, s); return re.sub(r'\\Pg\{([^{}]*)\}', pg, s).strip()
@@ -102,7 +125,7 @@ class Conv:
         for k, s in enumerate(T):
             f = C.fill(I, s, notes, log); pre = E.pre[k] if k < len(E.pre) else ''; suf = E.suf[k] if k < len(E.suf) else ''
             if k == len(T) - 1 and len(E.pre) > len(T): pre = pre + ''.join(E.pre[len(T):]).strip()
-            f = re.sub(r'^((?:\\[a-z]+\{)*)(?=\\(?:' + '|'.join(q[0] for q in C.B.c.get('page', [])) + r')\{)', r'\\leavevmode \1', f); f = f.replace('{de-p', '{en-p'); out.append(pre + f + suf)
+            f = re.sub(r'^((?:\\[a-z]+\{)*)(?=\\(?:' + '|'.join(q[0] for q in C.B.c.get('page', [])) + r')\{)', r'\\leavevmode \1', f); f = re.sub(r'\{de-(?=p\d|noeth)', '{en-', f); out.append(pre + (' ' if re.search(r'\\[A-Za-z]+$', pre) and re.match(r'[A-Za-z]', f) else '') + f + suf)
         return out
     def chosen(C):
         c = C.B.c; lo, r = c.get('min', 25), c.get('ratio', 4); wh = set(c.get('whole', [])); no = set(c.get('leave', [])); out = []
@@ -111,7 +134,7 @@ class Conv:
             I = C.item(x)
             if re.search(r'\\(?:begin|end)\{center\}|\\Large', I.plain): continue
             w = C.words(I.plain) if I.plain else 0
-            if w >= lo and (x.key in wh or C.words(I.plain) / (1 + x.n('inl') + 3 * x.n('disp')) >= r): x.pw = w; out.append(x)
+            if w >= lo and (x.key in wh or C.words(I.plain) / (1 + x.n('inl') + 3 * x.n('disp')) >= r) or w >= c.get('also', 10 ** 6): x.pw = w; out.append(x)          # also: paragraphs with few words for their formulas, from this many words on
         return out
     def words(C, s): return len(re.findall(r"[A-Za-zÀ-ÿ]{2,}", re.sub(r'\\[A-Za-z]+\*?|\{\{[DN]\d+\}\}', ' ', C.noform(s))))
     def noform(C, s):
@@ -120,6 +143,41 @@ class Conv:
             if q.k == 'inl': out.append(s[i:q.a]); i = q.b
         return ' '.join(out + [s[i:]])
     def forms(C, s): return collections.Counter(re.sub(r'\s', '', '\\(' + s[q.a:q.b][1:-1] + '\\)' if s[q.a] == '$' else s[q.a:q.b]) for q in C.B.scan(s) if q.k == 'inl')
+def signs_in(t, cmds=()):
+    """a full stop, comma or semicolon that landed behind a display goes into it; where the display has one already, it gets the sign of the new sentence and the second one goes"""
+    def close(i):
+        n = 0
+        while i < len(t):
+            if t[i] == '\\': i += 2; continue
+            n += (t[i] == '{') - (t[i] == '}'); i += 1
+            if not n: return i
+        return len(t)
+    names = '|'.join(sorted({re.escape((c if isinstance(c, str) else c[0]).lstrip('\\')) for c in cmds} | {'srcnumdisplay', 'srcdisplay', 'srcdisplaytwo', 'srcdisplayblock'}, key=len, reverse=True)); R = []
+    for m in re.finditer(r'(?<!\{)\\(?:%s)(?![A-Za-z])(?:\[[^\]]*\])?' % names, t):
+        j = m.end(); a = None
+        while True:
+            q = re.compile(r'(?:%[^\n]*\n)?[ \t]*\{').match(t, j)
+            if not q: break
+            a = q.end(); j = close(q.end() - 1)
+        if a: R.append((a, j - 1, j))
+    for m in re.finditer(r'\\\[(.*?)\\\]|\\begin\{(equation|align|gather|multline|displaymath)(\*?)\}(.*?)\\end\{\2\3\}', t, re.S): k = 1 if m[1] is not None else 4; R.append((m.start(k), m.end(k), m.end()))
+    TAIL = re.compile(r'(?:\s+|\\end\{(?:aligned|gathered|array|cases|split|alignedat|adjustbox)\}|\\right\.|\\tag\*?\{(?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*\}|(?:\\text\{)?\\srcfnmark\{[^{}]*\}\}?|\\footnotemark(?:\[\d+\])?|\\hyperlink\{[^{}]*\}\{\\textsuperscript\{[^{}]*\}\}|\\q?quad|(?<!\\)\\[,; ]|~|(?<!\\)%[^\n]*\n|\\\\(?:\[[^\]]*\])?|\})\Z')
+    n = 0
+    for a, b, j in sorted(R, reverse=True):
+        m = re.compile(r'((?:%[^\n]*\n|\s|\\endgroup|\\par\b|\\noindent\b|\{\}|\\NFolio\{\d+\}\{[^{}]*\}|\\srcfntext\{[^{}]*\}\{(?:[^{}]|\{(?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*\})*\}|\\footnotetext(?:\[\d+\])?\{(?:[^{}]|\{(?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*\})*\})*)([.,;:])(?=[\s\\]|$)').match(t, j)
+        if not m or '\n\n' in m[1]: continue
+        p = b
+        while True:
+            q = TAIL.search(t, a, p)
+            if not q or q.start() < a or q[0] == '}' and t[a:p].count('{') >= t[a:p].count('}'): break
+            p = q.start()
+        rest = t[:m.start(2)] + t[m.end(2):]                    # the sign behind the display goes
+        if t[p - 1] in '.,;:' and t[p - 2] != '\\': t = rest[:p - 1] + m[2] + rest[p:]
+        elif re.search(r'(?:\\vdots|&)\Z', t[a:p]): t = rest
+        else: t = rest[:p] + m[2] + rest[p:]
+        n += 1
+    return t, n
+
 if __name__ == '__main__':
     B = rv.Book(sys.argv[1]); C = Conv(B); S = C.chosen()
     if sys.argv[2] == 'self':

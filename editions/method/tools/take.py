@@ -2,11 +2,13 @@
 """take.py: the new English of a book, received, checked, put back. Claude Opus 5.6 at effort max, 23 Dec 2026.
    python -I -B -X utf8 take.py BOOK raw FILE.jsonl    answers/ID.txt, answers/ID.notes.tsv, tokens and cost
    python -I -B -X utf8 take.py BOOK check             every paragraph against the original: marks, formulas, commands, words left in the other language -> checks/take.txt
-   python -I -B -X utf8 take.py BOOK put               english/en.tex; what could not be put in, the anchors that want a place by hand, closing signs of displays that changed (checks/ends.txt)
+   python -I -B -X utf8 take.py BOOK put               english/en.tex; what could not be put in, the anchors that want a place by hand, closing signs of displays that changed (checks/ends.txt),
+                                                       headings, targets, links, notes, page marks and bold type that a paragraph lost or got twice (checks/structure.txt)
 corrections/after.tsv: paragraph[.Nn] TAB old TAB new TAB why, entered into the answers when they are read"""
 import sys, re, json, glob, collections, os
 sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__))); _a = sys.argv; sys.argv = ['x']; import rv, conv, req; sys.argv = _a
 MARK = re.compile(r'\\Pg\{([^{}]*)\}|\\Br\{\}')
+FRAME = re.compile(r'\\(?:(?:sub)*section|paragraph|chapter|HistoryTarget|hypertarget|hyperlink|href|label|ref|eqref|footnotemark|footnotetext|footnote|srcfnmark|srcfntext|srcfn|PairedNote|NoetherSrcNote|addtocounter|setcounter|textbf|bfseries|textsc|Needspace|begin\{(?:center|quote|quotation|enumerate|itemize|theorem|minipage|tabular)\})(?![A-Za-z])')
 LEFT = {'de': r'\b(?:und|der|die|das|den|dem|des|nicht|wird|werden|ist|sind|eine|einer|eines|einen|durch|welche[rsnm]?|auch|oder|wenn|dass|daß|für|von|nach|über|zwischen|bzw|vgl)\b', 'fr': r'\b(?:les|une|dans|pour|avec|sur|cette|est|que|qui|des|du|par|sont|aux)\b', 'it': r'\b(?:della|che|nella|delle|degli|una|sono|per|con|questo|questa|dalla)\b', 'la': r'\b(?:quae|esse|sunt|est|autem|quod|sive|ita|ut)\b'}
 class Take:
     def __init__(T, name):
@@ -56,7 +58,9 @@ class Take:
         """the marks taken out for the translator (examples of the glossary) go back in front of their word; what finds no place is reported"""
         I = T.C.item(x); left = []
         for key, after in I.e.X:
-            cmd = next(q for q in T.B.c.get('drop', [])); s = '\\protect\\%s{%s}' % (cmd[0], key); w = re.sub(r'\s+', ' ', after).strip(); w = re.sub(r'^(?:``|\\emph\{|\\textit\{|\\srcspaced\{)', '', w); W = re.findall(r"[A-Za-zÀ-ÿ'-]+", re.split(r'[$\\({]', w)[0]); ok = False
+            cmd = next(q for q in T.B.c.get('drop', [])); s = '\\protect\\%s{%s}' % (cmd[0], key)
+            if any(s in b for b in new): continue                   # placed by hand in after.tsv
+            w = re.sub(r'\s+', ' ', after).strip(); w = re.sub(r'^(?:``|\\emph\{|\\textit\{|\\srcspaced\{)', '', w); W = re.findall(r"[A-Za-zÀ-ÿ'-]+", re.split(r'[$\\({]', w)[0]); ok = False
             for n in range(min(4, len(W)), 0, -1):
                 rx = re.compile(r'(?<![A-Za-z{\\])' + r'\s+'.join(map(re.escape, W[:n])), re.I)
                 if n == 1 and len(W[0]) < 5: continue
@@ -67,17 +71,33 @@ class Take:
             if not ok: left.append((x.id, x.key, key, w[:50]))
         return left
     def put(T):
-        N, C, B = T.N, T.C, T.B; log = []; done = 0; left = []; anc = []; E = [list(u[2]) for u in B.UE]
+        N, C, B = T.N, T.C, T.B; log = []; done = 0; left = []; anc = []; fr = []; E = [list(u[2]) for u in B.UE]
         for x in T.S:
             t = N.get((x.id, 0)); I = C.item(x)
             if t is None: left.append((x.id, 'no answer')); continue
-            if sorted(re.findall(r'\{\{[DN]\d+\}\}', t)) != sorted(re.findall(r'\{\{[DN]\d+\}\}', I.plain)) or t.count('\\Br{}') != I.plain.count('\\Br{}'): left.append((x.id, 'marks')); continue
+            if sorted(re.findall(r'\{\{[DN]\d+\}\}', t)) != sorted(re.findall(r'\{\{[DN]\d+\}\}', I.plain)) or t.count('\\Br{}') != I.plain.count('\\Br{}') and x.id not in B.c.get('moved', []): left.append((x.id, 'marks')); continue          # moved: a part of the paragraph was put into its neighbor by hand
             nt = {q[0]: N[x.id, q[0]] for q in I.notes if (x.id, q[0]) in N}; l = []; new = C.put(I, t, nt, l); log += [(x.id, x.key) + y for y in l]; anc += T.anchor(x, new); U = E[x.ue]; y = x.y
+            fr.append((x, FRAME, '\n\n'.join(U[j] for j in y), '\n\n'.join(new)))
             for k, j in enumerate(y): U[j] = new[k] if k < len(new) else ''
             if len(new) > len(y): U[y[-1]] = '\n\n'.join(new[len(y) - 1:])
             done += 1
-        s = ''.join(''.join(b + q for b, q in zip(bl, u[3] + [''])) for bl, u in zip(E, B.UE)); s = re.sub(r'\n[ \t]*\n(?:[ \t]*\n)+', '\n\n', s); os.makedirs(T.d + 'english', exist_ok=True); open(T.d + 'english/en.tex', 'w', encoding='utf8', newline='\n').write(s)
-        open(T.d + 'checks/ends.txt', 'w', encoding='utf8', newline='\n').write('\n'.join('P%04d %s D%d %r -> %r' % y for y in log) + '\n'); print(done, 'paragraphs put in,', len(left), 'left as they were', left[:20], '; closing signs of displays changed:', len(log)); print('anchors without a place:', len(anc)); [print('  ', a) for a in anc[:80]]
+        s = ''.join(''.join(b + q for b, q in zip(bl, u[3] + [''])) for bl, u in zip(E, B.UE)); s = re.sub(r'\n[ \t]*\n(?:[ \t]*\n)+', '\n\n', s); s, moved = conv.signs_in(s, B.c.get('disps', [])); print('closing signs moved into their displays:', moved); T.balance(''.join(''.join(b + q for b, q in zip(u[2], u[3] + [''])) for u in B.UE), s); os.makedirs(T.d + 'english', exist_ok=True); open(T.d + 'english/en.tex', 'w', encoding='utf8', newline='\n').write(s)
+        open(T.d + 'checks/ends.txt', 'w', encoding='utf8', newline='\n').write('\n'.join('P%04d %s D%d %r -> %r' % y for y in log) + '\n'); print(done, 'paragraphs put in,', len(left), 'left as they were', left[:20], '; closing signs of displays changed:', len(log)); print('anchors without a place:', len(anc)); [print('  ', a) for a in anc[:80]]; T.frame(fr)
+    def balance(T, a, b):
+        """braces and groups, paper by paragraph group: what the older English has balanced has to be balanced in the new one"""
+        def cnt(t): t = re.sub(r'(?<!\\)%[^\n]*|\\[{}]', '', t.replace('\\\\', '')); return t.count('{') - t.count('}'), len(re.findall(r'\\(?:begingroup|bgroup)\b', t)) - len(re.findall(r'\\(?:endgroup|egroup)\b', t))
+        rx = re.compile(T.B.c['unit'], re.M) if isinstance(T.B.c.get('unit'), str) else None; P = lambda t: ([t[i:j] for i, j in zip([m.start() for m in rx.finditer(t)], [m.start() for m in rx.finditer(t)][1:] + [len(t)])] if rx else [t]) or [t]
+        for k, (x, y) in enumerate(zip(P(a), P(b)), 1):
+            if cnt(x) != cnt(y): print('UNBALANCED part %d (braces, groups): before %s, now %s: %s' % (k, cnt(x), cnt(y), y[:60].replace('\n', ' ')))
+    def frame(T, fr):
+        """the commands that carry the frame of the page, paragraph by paragraph: older English against the new one; what the original has too is no loss"""
+        out = []; K = collections.Counter(); W = {r.split('\t')[0] for r in open(T.d + 'corrections/frame_ok.tsv', encoding='utf8').read().split('\n') if r.strip()} if os.path.exists(T.d + 'corrections/frame_ok.tsv') else set()
+        for x, rx, a, b in fr:
+            c0, c1, c2 = [collections.Counter(rx.findall(re.sub(r'(?<!\\\\)%[^\n]*', '', q))) for q in (a, b, x.o)]
+            lo, mo = c0 - c1, c1 - c0
+            if (lo or mo) and 'P%04d' % x.id not in W:
+                same = c1 == c2; K.update((('-' if same else '-- ') + k for k in lo)); K.update((('+' if same else '++ ') + k for k in mo)); out.append('P%04d %s\tlost %s\tmore %s\t%s' % (x.id, x.key, dict(lo), dict(mo), 'as in the original' if same else 'original %s' % dict(c2)))
+        open(T.d + 'checks/structure.txt', 'w', encoding='utf8', newline='\n').write('\n'.join(out) + '\n'); print('frame changed in', len(out), 'paragraphs (checks/structure.txt):', dict(K))
 if __name__ == '__main__':
     name, act = sys.argv[1:3]; d = rv.R + name + '/'
     if act == 'raw':

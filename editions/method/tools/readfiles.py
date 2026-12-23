@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 """readfiles.py: the new English beside the original, for the readers. Claude Opus 5.6 at effort max, 23 Dec 2026.
    python -I -B -X utf8 readfiles.py BOOK write [N]    read/read_1.txt ... read_N.txt, with planted changes of meaning (key: checks/plant_key.json, not for the readers)
-   python -I -B -X utf8 readfiles.py BOOK score        which planted changes the rows in read/rows_K.tsv found"""
+   python -I -B -X utf8 readfiles.py BOOK rest FILE.json K [PLANTS]   the paragraphs whose numbers stand in FILE.json into read/read_K.txt (a second batch), key: checks/plant_key_K.json
+   python -I -B -X utf8 readfiles.py BOOK score [KEYFILE]   which planted changes the rows in read/rows_K.tsv found"""
 import sys, re, json, random, os
 sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__))); _a = sys.argv; sys.argv = ['x']; import rv, take; sys.argv = _a
 CH = [(r'\bfor every\b', 'for some'), (r'\buniquely ', ''), (r'\bat most\b', 'at least'), (r'\bat least\b', 'at most'), (r'\binfinitely many\b', 'finitely many'), (r'\bpositive\b', 'negative'), (r'\bonly\b ', ''), (r'\bnot\b ', ''), (r'\bnever\b', 'rarely'), (r'\balways\b', 'often'),
@@ -15,9 +16,11 @@ def sets(T, n):
     return out
 if __name__ == '__main__':
     T = take.Take(sys.argv[1]); d = T.d; C = T.C; os.makedirs(d + 'read', exist_ok=True)
-    if sys.argv[2] == 'write':
-        n = int(sys.argv[3]) if len(sys.argv) > 3 else 6; N = T.N; rng = random.Random(1882); key = {}
-        for k, L in enumerate(sets(T, n), 1):
+    if sys.argv[2] in ('write', 'rest'):
+        rest = sys.argv[2] == 'rest'; N = T.N; key = {}
+        if rest: ids = set(json.load(open(sys.argv[3]))); K0 = int(sys.argv[4]); plants = int(sys.argv[5]) if len(sys.argv) > 5 else 7; rng = random.Random(1907); parts = [(K0, [x for x in T.S if x.id in ids])]
+        else: n = int(sys.argv[3]) if len(sys.argv) > 3 else 6; plants = 7; rng = random.Random(1882); parts = list(enumerate(sets(T, n), 1))
+        for k, L in parts:
             t = ''; cand = []; last = None
             for x in L:
                 e = N.get((x.id, 0))
@@ -30,8 +33,8 @@ if __name__ == '__main__':
                     for m in re.finditer(a, s): cand.append((x.id, m.start(), m.end(), b, a, x.pw))
             rng.shuffle(cand); P = {}; used = set()
             for i, s, z, b, a, w in cand:
-                if len(P) >= 7: break
-                if i in P or a in used or w < 40: continue
+                if len(P) >= plants: break
+                if i in P or a in used or w < (18 if rest else 40): continue
                 P[i] = (s, z, b); used.add(a)
             key[k] = []
             for x in L:
@@ -43,9 +46,9 @@ if __name__ == '__main__':
                 for q in I.notes:
                     if (x.id, q[0]) in N and C.words(q[2]) >= 1: t += 'O.N%d: %s\nE.N%d: %s\n' % (q[0], q[1], q[0], N[x.id, q[0]])
             open(d + 'read/read_%d.txt' % k, 'w', encoding='utf8', newline='\n').write(t); print(k, len(L), 'paragraphs', sum(T.R.nw(x) for x in L), 'words', len(t) // 1000, 'KB', L[0].key, '-', L[-1].key, 'planted', len(key[k]))
-        json.dump(key, open(d + 'checks/plant_key.json', 'w', encoding='utf8'), ensure_ascii=False, indent=0)
+        json.dump(key, open(d + 'checks/plant_key%s.json' % ('_%d' % K0 if rest else ''), 'w', encoding='utf8'), ensure_ascii=False, indent=0)
     if sys.argv[2] == 'score':
-        K = json.load(open(d + 'checks/plant_key.json', encoding='utf8')); tot = hit = 0
+        K = json.load(open(d + 'checks/' + (sys.argv[3] if len(sys.argv) > 3 else 'plant_key.json'), encoding='utf8')); tot = hit = 0
         for k, L in K.items():
             try: R = [l.split('\t') for l in open(d + 'read/rows_%s.tsv' % k, encoding='utf8').read().split('\n') if l.count('\t') >= 3]
             except FileNotFoundError: continue
