@@ -37,6 +37,8 @@ That is four to seven times Landau's price. Half of the difference is the discou
 
 What an enlarged strip seems to show is therefore looked at on the whole page, and in a second copy if there is one, before a sign, a letter or a digit is changed. The same goes for every entry in a list of misprints: four of the 68 we first had for Landau were specks, or digits that had fallen out of the type in one copy.
 
+The same difference often comes up many times in one work, and then it is tempting to look at a few places only. If one of them goes against the first reading, every place of that kind has to be looked at. In a paper by Frobenius that we have not published yet, a worn 0 had been read as a 1 in 39 places. The model had been asked about a few of them, and it answered correctly wherever its strip showed the sign, but nobody carried the answer over to the rest. A later check found them.
+
 A mistake that both readers make in the same way is not found by this. We measured what is left. A program drew 72 pages from six books, and they were read once more beside the scan, sign by sign. There was no certain mistake in a formula or a word; two places in a book printed from handwriting stayed open. That means at most about 4 mistakes in formulas on 100 pages. The check was made by the same model as the first reading, so where a formula matters, look at the scan.
 
 About four pages go into one request, one picture a page for the first reader and two for the second.
