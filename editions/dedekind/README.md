@@ -4,6 +4,8 @@ The two works in which Dedekind founds arithmetic, whole, and what he said and w
 
 **Reader, 23 December 2026:** [PDF](reader/Dedekind_Stetigkeit_1872_Zahlen_1888_German_English_Reader.pdf) (219 pages) · [LaTeX source](reader/source/)
 
+**On Hexagon:** [hexagon:2612.06352](https://hexagonmath.org/2612.06352), the two works of 1872 and 1888 alone, with glossary, notation and list of misprints (103 pages)
+
 The two works, after the first printings:
 
 - *Stetigkeit und irrationale Zahlen* defines the real numbers by cuts in the system of the rational numbers.
