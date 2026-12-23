@@ -41,6 +41,8 @@ The same difference often comes up many times in one work, and then it is tempti
 
 A mistake that both readers make in the same way is not found by this. We measured what is left. A program drew 72 pages from six books, and they were read once more beside the scan, sign by sign. There was no certain mistake in a formula or a word; two places in a book printed from handwriting stayed open. That means at most about 4 mistakes in formulas on 100 pages. The check was made by the same model as the first reading, so where a formula matters, look at the scan.
 
+There is one kind of mistake where both readers do go wrong together: a printed sign that has lost a part. In Minkowski's *Geometrie der Zahlen*, which we have not published yet, the bars under some of the signs ≤ and ≥ are broken down to a few specks. Both readers had written < or >. A program then picked out the plain signs of the book on the scan by their shape, and we looked at 918 of the 938. Sixteen were ≤ or ≥ in print, one of them in a triangle inequality. At 17 other places nothing of the bar is left, and only the sense shows that it was meant; those go into the list of misprints. The other books get the same check.
+
 About four pages go into one request, one picture a page for the first reader and two for the second.
 
 ## Translation
