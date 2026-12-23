@@ -15,6 +15,7 @@ State of 23 December 2026. For every work in this collection: what is complete, 
 | [P. G. L. Dirichlet](https://github.com/KokunoYumeto/dirichlet-collected-works), *Werke* I and II | the original languages, English | |
 | [Richard Dedekind](../editions/dedekind/), *Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*, with the lecture of 1854, two posthumous pieces, letters to Lipschitz and Weber, the letter to Borchardt (1877) and the explanations of two fragments of Riemann (1892) | German, English | two recollections of Felix Bernstein are left out, since they are still protected |
 | [Dedekind](../editions/dedekind-ideals/), *Ideals, Fields and Modules*, the writings of 1863 to 1905 on algebraic numbers and what grew out of them, 39 pieces | German, French, English | the letters to Frobenius, the papers of 1885 and 1887 on complex quantities and that of 1912 on a proof of the law of reciprocity are not here |
+| [Georg Cantor](../editions/cantor/), the papers of 1867 to 1899 from the first printings, with the letters of 1899 to Dedekind | German, French, Latin, English | one paper of 1894, a table for Goldbach’s conjecture (Compte rendu of the congress in Caen, pp. 117–134): no copy found that can be read online |
 | [Bernhard Riemann](https://github.com/KokunoYumeto/riemann-collected-works), *Werke* with the *Nachträge* | the original languages, English | |
 | [Gotthold Eisenstein](https://github.com/KokunoYumeto/eisenstein-mathematical-papers), all 54 papers, notes and letters | the original languages, English | |
 | [Sophus Lie and Friedrich Engel](https://github.com/KokunoYumeto/lie-engel-transformationsgruppen), *Transformationsgruppen* II and III | German, English | Volume I (1888, 632 pages) is not here |
@@ -23,6 +24,10 @@ State of 23 December 2026. For every work in this collection: what is complete, 
 | [Kurt Hensel](../editions/hensel/), *Zahlentheorie* (1913) | German, English | |
 | [Charles Hermite](../editions/hermite/), *Sur quelques applications des fonctions elliptiques* (1885) | French, English | his *Œuvres* are not here |
 | [Edmund Landau](../editions/landau/), *Handbuch der Lehre von der Verteilung der Primzahlen* I and II (1909) | German, English | |
+| [Landau](../editions/landau-einfuehrung/), *Einführung in die elementare und analytische Theorie der algebraischen Zahlen und der Ideale* (1918) | German, English | |
+| [Hermann Minkowski](../editions/minkowski-geometrie/), *Geometrie der Zahlen* (1896, 1910) | German, English | the foreword and the list of signs and words by Hilbert and Speiser (1910) are left out, since they are still protected |
+| [Minkowski](../editions/minkowski-approximationen/), *Diophantische Approximationen* (1907) | German, English | |
+| [Erich Hecke](../editions/hecke/), *Vorlesungen über die Theorie der algebraischen Zahlen* (1923) | German, English | |
 | [Ernst Lindelöf](../editions/lindelof/), *Le calcul des résidus* (1905) | French, English | |
 | [Friedrich Schottky](../editions/schottky/), *Abriss einer Theorie der Abel’schen Functionen von drei Variabeln* (1880) | German, English | |
 | [Karl Weierstrass](../editions/weierstrass/), *Theorie der Abel’schen Functionen* (1849, 1854, 1856) | German, English | his *Werke* are not here |
@@ -62,11 +67,11 @@ State of 23 December 2026. For every work in this collection: what is complete, 
 | --- | --- | --- |
 | [Poincaré](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1), *Œuvres* I | from the opening through the memoir on curves, French and English | Chapters XV and XVI of the memoir, and the end of the volume |
 | [Dedekind](../working-texts/dedekind.zip), *Werke* | I, pp. 1–100, and III, pp. 315–504, German and English. Finished, see above: XII to XIX of I, XXII to XXXIII and XXXVIII to XLIV of II, and all of III but LVI, LVII and LXVII | XI of I; XX, XXI, XXXIV to XXXVII and XLV of II |
-| [Klein and Fricke](../working-texts/klein-fricke.zip), *Elliptische Modulfunctionen* I | scan pp. 1–42, German and English | the rest of I; II |
+| [Klein and Fricke](../working-texts/klein-fricke.zip), *Elliptische Modulfunctionen* I and II | scan pp. 1–42 of I, German and English. Since 23 December 2026 both volumes are transcribed whole; the edition in German and English is being made | the edition |
 | [Kronecker](../working-texts/kronecker.zip), *Grundzüge* | scan pp. 5–41, German and English | the rest |
 | [Picard](../working-texts/picard.zip), *Traité d'analyse* I | to p. 87, French and English | the rest |
 | [Seki](../working-texts/seki.zip), *Hatsubi sanpō* | images 1–7, notes to image 17 | the rest |
-| [Early German texts](../working-texts/early/) | Hecke, Minkowski and Kummer in part; German only. Hensel and Landau are finished, see above | the rest, a comparison with the print, a translation |
+| [Early German texts](../working-texts/early/) | Kummer in part; German only. Hecke, Hensel, Landau and Minkowski are finished, see above | the rest, a comparison with the print, a translation |
 
 ## Drafts not to rely on
 
