@@ -28,7 +28,7 @@
 % ---- titles: \PTitle{preface}, \ParTitle{number of the section}{title}
 \newcommand{\PTitle}[1]{\par\nobreak\vskip 15pt\begingroup\centering\interlinepenalty=10000\color{Ink}{\fontsize{15.5}{19.5}\selectfont\NF@use #1\par}\endgroup\nobreak\vskip 11pt\nobreak\@afterindentfalse\@afterheading}
 \csdef{Par@de}{\S.~}\csdef{Par@en}{\S~}
-\newcommand{\ParTitle}[2]{\par\nobreak\vskip 13pt\begingroup\centering\interlinepenalty=10000\color{Ink}{\large\NF@use\csname Par@\Here\endcsname#1.\par}\nobreak\vskip 3pt{\fontsize{14}{18}\selectfont #2\par}\endgroup\nobreak\vskip 10pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\ParTitle}[2]{\par\nobreak\vskip 13pt\begingroup\centering\interlinepenalty=10000\color{Ink}{\large\NF@use\csname Par@\Here\endcsname#1.\par}\nobreak\vskip 3pt{\fontsize{14}{18}\selectfont\leavevmode #2\par}\endgroup\nobreak\vskip 10pt\nobreak\@afterindentfalse\@afterheading}
 % ---- articles of the second work: \Art{number}{Satz.} opens one, \R{number} leads to it
 \newcommand{\Gap}{\par\addvspace{4.5pt plus 1.5pt minus 1pt}}
 \newcommand{\Art}[2]{\AtKey{\Here-art-#1}{\bfseries\color{Ink}#1.}\enspace\if\relax\detokenize{#2}\relax\else#2\@ifnextchar\Fn{}{\enspace}\fi}
@@ -118,4 +118,23 @@
 \renewcommand{\Mis}[6]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.6pt\small\AtKey{sic-#1}\parbox[t]{.13\linewidth}{\sffamily\Go{de-f-#2-#3}{\csname Bs@#2\endcsname, p.~#3}}\parbox[t]{.26\linewidth}{\raggedright\strut #4\strut}\hspace{.01\linewidth}\parbox[t]{.26\linewidth}{\raggedright\strut #5\strut}\hfill\parbox[t]{.31\linewidth}{\raggedright\footnotesize\strut #6\strut}\vskip 2.6pt\end{minipage}\par\nointerlineskip\Rule}
 % ---- a page of the print begins: the titles of this part wait too
 \def\NF@go{\ifnum0\ifx\NF@next\PTitle1\fi\ifx\NF@next\ParTitle1\fi\ifx\NF@next\BookTitle1\fi\ifx\NF@next\Dedication1\fi\ifx\NF@next\TocHead1\fi\ifx\NF@next\WTitle1\fi\ifx\NF@next\LDate1\fi\ifx\NF@next\EdHead1\fi>0 \global\let\NF@wait\NF@later\else\leavevmode\NF@do\fi}
+\makeatother
+% Commands of the fourth part, the papers on the elliptic modular functions (1877 and 1892).
+\makeatletter
+\csdef{Bk@M}{1877}\csdef{Bk@R}{1892}\csdef{Bs@M}{1877}\csdef{Bs@R}{1892}
+% the numbers of the formulas stand on the left, as in the prints: \tag*{(1.)}
+\tagsleft@true
+% \Mod{n}: the modulus of a congruence, "(mod. n)" in the German text and "(mod n)" in the translation
+\newcommand{\Mod}[1]{\mkern9mu(\ifnum\pdfstrcmp{\Here}{de}=0 \mathrm{mod.}\else\mathrm{mod}\fi\mkern6mu#1)}
+% Dedekind's double brackets: \Saw{z} is the number between -1/2 and 1/2 that differs from z by an integer; \SAW{} is the same sign for tall formulas
+\newcommand{\Saw}[1]{(\mkern-4mu(#1)\mkern-4mu)}
+\newcommand{\SAW}[1]{\Bigl(\mkern-8mu\Bigl(#1\Bigr)\mkern-8mu\Bigr)}
+% \CaseHead{(I.)}{formula}: the heading of a case
+\newcommand{\CaseHead}[2]{\par\addvspace{10pt plus 2pt minus 2pt}\Needspace{4\baselineskip}\begingroup\centering{\color{Ink}#1\enspace\(#2\)}\par\endgroup\nobreak\vskip 5pt\nobreak\@afterindentfalse\@afterheading}
+% \OwnSec{number}: the place to which references to a section of the letter lead; \Sec{m-5}{§ 5} leads there
+\newcommand{\OwnSec}[1]{\AtKey{\Here-m-#1}}
+% a title without a number above it
+\let\WTitleNumbered\WTitle
+\renewcommand{\WTitle}[4]{\if\relax\detokenize{#1}\relax\par\nobreak\vskip 15pt\begingroup\centering\interlinepenalty=10000\color{Ink}{\fontsize{15.5}{19.5}\selectfont\NF@use #3\par}\nobreak
+ \if\relax\detokenize{#4}\relax\else\vskip 4pt{\small #4\par}\fi\endgroup\nobreak\vskip 11pt\nobreak\@afterindentfalse\@afterheading\else\WTitleNumbered{#1}{#2}{#3}{#4}\fi}
 \makeatother

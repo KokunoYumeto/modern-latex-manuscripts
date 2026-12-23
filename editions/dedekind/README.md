@@ -1,8 +1,8 @@
-# Richard Dedekind, *Stetigkeit und irrationale Zahlen* (1872) and *Was sind und was sollen die Zahlen?* (1888), with a lecture, posthumous pieces and letters
+# Richard Dedekind, *Stetigkeit und irrationale Zahlen* (1872) and *Was sind und was sollen die Zahlen?* (1888), with a lecture, posthumous pieces, letters and two papers on elliptic modular functions
 
 The two works in which Dedekind founds arithmetic, whole, and what he said and wrote about them elsewhere, in German and in English.
 
-**Reader, 22 December 2026:** [PDF](reader/Dedekind_Stetigkeit_1872_Zahlen_1888_German_English_Reader.pdf) (158 pages) · [LaTeX source](reader/source/)
+**Reader, 23 December 2026:** [PDF](reader/Dedekind_Stetigkeit_1872_Zahlen_1888_German_English_Reader.pdf) (219 pages) · [LaTeX source](reader/source/)
 
 The two works, after the first printings:
 
@@ -18,13 +18,20 @@ From volume III of the *Gesammelte mathematische Werke* (1932):
 - letters to Heinrich Weber, 1876 to 1888, on the teaching of arithmetic, on algebraic functions and on why a cardinal number is not a class (LXVI)
 - Emmy Noether's notes on these pieces and on the second work
 
+On the elliptic modular functions:
+
+- the letter to Carl Wilhelm Borchardt (*Journal für die reine und angewandte Mathematik* 83, 1877), which builds the theory of these functions without the elliptic functions, with the first appearance of what is now called the Dedekind eta function. We know of no earlier English translation.
+- the explanations of two fragments of Riemann (Riemann's *Werke*, second edition, 1892), with the sums now called Dedekind sums
+
 How to use the reader:
 
 - The numbers in the margin are the page numbers of the prints. They and the letters at the head of a page lead to the same place in the other language.
 - In the second work and in the second definition of the finite the references to numbered articles are links.
-- The appendix has a glossary of 84 terms with works in English that use them, a guide to the notation and a list of the misprints of the prints.
+- The appendix has a glossary of 110 terms with works in English that use them, a guide to the notation and a list of the misprints of the prints.
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
+
+New on 23 December 2026: the two papers on modular functions, and a new English version of everything else, made to sound like Dedekind in the English of today. The version of the day before stays in the history of this folder.
 
 ## What is left out
 
@@ -32,11 +39,11 @@ Two recollections of Felix Bernstein (pp. 449 and 481 of the *Werke*) are still 
 
 ## How it was made
 
-OpenAI GPT-5.5 Pro in ChatGPT, at reasoning effort ultra, transcribed the German text from the collected works in June 2026. In December 2026 OpenAI Codex with GPT-6.3 Astra at reasoning effort max corrected 17 formulas in the first work and the letters to Weber.
+OpenAI GPT-5.5 Pro in ChatGPT, at reasoning effort ultra, transcribed the German text from the collected works in June 2026. In December 2026 OpenAI Codex with GPT-6.3 Astra at reasoning effort max corrected 17 formulas in the first work and the letters to Weber. Claude Opus 5.5 (Anthropic) at effort xhigh, over the Message Batches API, transcribed the explanations of the fragments of Riemann on 19 December 2026 for the [edition of Riemann's works](https://github.com/KokunoYumeto/riemann-collected-works).
 
-On 22 December 2026 Claude Opus 5.6 (Anthropic) at effort max read the German text page by page against the prints, corrected it and restored their spelling, punctuation and emphasis. It then translated all of it into English, read the translation against the German sentence by sentence, and made the glossary, the guide to the notation, the list of misprints and the reader. The [record of the proofreading](proofreading/) lists what was corrected.
+On 22 and 23 December 2026 Claude Opus 5.6 (Anthropic) at effort max transcribed the letter to Borchardt from the first printing, read the whole German text page by page against the prints, corrected it and restored their spelling, punctuation and emphasis. It translated all of it into English and made the glossary, the guide to the notation, the list of misprints and the reader. Two second readers, Claude Opus 5.6 at effort high, compared the whole translation with the German, sentence by sentence. The [record of the proofreading](proofreading/) lists what was corrected.
 
-Scans in the Internet Archive, from the Institute of Mathematics of the Polish Academy of Sciences in Warsaw ([RCIN](https://rcin.org.pl)): [1872](https://archive.org/details/rcin.org.pl.WA35_13029_4795_Stetigkeit_2281), [1888](https://archive.org/details/rcin.org.pl.WA35_13030_4797_Was-sind_5138), and the collected works for the [second work](https://archive.org/details/rcin.org.pl.WA35_176312_15883-3_Art6_142188), the [lecture](https://archive.org/details/rcin.org.pl.WA35_176321_15883-3_Art15_142310), the pieces of [1887](https://archive.org/details/rcin.org.pl.WA35_176323_15883-3_Art17_142326) and [1889](https://archive.org/details/rcin.org.pl.WA35_176324_15883-3_Art18_142327) and the letters to [Lipschitz](https://archive.org/details/rcin.org.pl.WA35_176327_15883-3_Art20_142332) and [Weber](https://archive.org/details/rcin.org.pl.WA35_176329_15883-3_Art21_142334). Also [1892](https://archive.org/details/stetigkeitundir00dedegoog) and [1893](https://archive.org/details/wassindundwasso00dedegoog), digitized by Google, and [1918](https://archive.org/details/WasSindUndWasSollenDieZahlen), from the University Library in Bonn.
+Scans in the Internet Archive, from the Institute of Mathematics of the Polish Academy of Sciences in Warsaw ([RCIN](https://rcin.org.pl)): [1872](https://archive.org/details/rcin.org.pl.WA35_13029_4795_Stetigkeit_2281), [1888](https://archive.org/details/rcin.org.pl.WA35_13030_4797_Was-sind_5138), and the collected works for the [second work](https://archive.org/details/rcin.org.pl.WA35_176312_15883-3_Art6_142188), the [lecture](https://archive.org/details/rcin.org.pl.WA35_176321_15883-3_Art15_142310), the pieces of [1887](https://archive.org/details/rcin.org.pl.WA35_176323_15883-3_Art17_142326) and [1889](https://archive.org/details/rcin.org.pl.WA35_176324_15883-3_Art18_142327) and the letters to [Lipschitz](https://archive.org/details/rcin.org.pl.WA35_176327_15883-3_Art20_142332) and [Weber](https://archive.org/details/rcin.org.pl.WA35_176329_15883-3_Art21_142334). Also [1892](https://archive.org/details/stetigkeitundir00dedegoog) and [1893](https://archive.org/details/wassindundwasso00dedegoog), digitized by Google, and [1918](https://archive.org/details/WasSindUndWasSollenDieZahlen), from the University Library in Bonn, and [Riemann's works of 1892](https://archive.org/details/gesammeltemathem00riemuoft), from the University of Toronto. The scan of [Crelle's Journal](https://gdz.sub.uni-goettingen.de/id/PPN243919689_0083) is that of the Göttingen State and University Library.
 
 Errors may remain. Corrections are welcome through the [issues page](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues).
 
