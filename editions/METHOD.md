@@ -94,7 +94,7 @@ The judge is a model too, and these are small numbers. Whether a translation is 
 
 ## Where it is used
 
-All of it in Landau's *Handbuch* and in Abel's *Œuvres complètes*. The author's voice in Dedekind's *Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*, Hensel's *Zahlentheorie*, and works by Weierstrass, Schottky, Hermite and Lindelöf. For these the original text came from earlier transcriptions, ours or Project Gutenberg's. Each edition says what was done for it.
+All of it in Landau's *Handbuch*, in Abel's *Œuvres complètes* and in the *Manuscrits* of Galois. The author's voice in Galois's *Œuvres mathématiques*, Dedekind's *Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*, Hensel's *Zahlentheorie*, and works by Weierstrass, Schottky, Hermite and Lindelöf. For these the original text came from earlier transcriptions, ours or Project Gutenberg's. Each edition says what was done for it.
 
 ## Who made this
 
