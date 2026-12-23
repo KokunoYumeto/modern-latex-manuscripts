@@ -1,0 +1,82 @@
+% Commands of this book: signs of the formulas, papers, headings, notes, marks of misprints.
+\makeatletter
+% ---- formulas. The limits stand beside the signs of sum and product unless \limits says otherwise; \Sum{index}{lower}{upper} has the index beside the sign, as in the print
+\DeclareUnicodeCharacter{0254}{\text{\reflectbox{c}}}      % the old sign for "that is", II 239
+\AtBeginDocument{\let\SumSign\sum\renewcommand{\sum}{\SumSign\nolimits}\let\ProdSign\prod\renewcommand{\prod}{\ProdSign\nolimits}}
+\newcommand{\Sum}[3]{\SumSign\limits_{#2}^{#3}{}_{\mkern-3mu#1}\mkern3mu}
+\newcommand{\Prod}[3]{\ProdSign\limits_{#2}^{#3}{}_{\mkern-3mu#1}\mkern3mu}
+% the three figures, drawn after the print
+\newcommand{\FigCurve}[7]{\par\addvspace{8pt}\noindent\hbox to\linewidth{\hfil\begin{tikzpicture}[x=.0108cm,y=-.0108cm,line width=.45pt,every node/.style={font=\small,inner sep=2.5pt}]
+\draw (3,6)--(308,6)--(308,305);\draw (28,84)--(308,84);\draw (79,163)--(308,163);
+\draw plot[smooth,tension=.6] coordinates {(3,6)(10,28)(18,54)(28,84)(40,107)(57,134)(79,163)(92,178)(109,195)(137,220)(169,245)(211,271)(252,290)(308,305)};
+\node[left] at (3,6){$#1$};\node[right] at (308,6){$#2$};\node[left] at (26,86){$#3$};\node[right] at (308,84){$#4$};\node[left] at (76,167){$#5$};\node[right] at (308,163){$#6$};\node[right] at (308,303){$#7$};
+\end{tikzpicture}\hfil}\par\addvspace{8pt}}
+\newcommand{\FigLemniscate}{\par\addvspace{8pt}\noindent\hbox to\linewidth{\hfil\begin{tikzpicture}[x=2.7cm,y=2.7cm,line width=.45pt,every node/.style={font=\small,inner sep=2.5pt}]
+\draw plot[domain=0:360,samples=241,variable=\t] ({cos(\t)/(1+sin(\t)*sin(\t))},{sin(\t)*cos(\t)/(1+sin(\t)*sin(\t))});
+\draw (-1,0)--(1,0);\draw (0,0)--(.7924,.3151)--(.7924,0);
+\node[above] at (0,.02){$A$};\node[right] at (1,0){$B$};\node[above right] at (.76,.31){$M$};\node[below] at (.7924,0){$P$};\node[below right] at (.70,-.335){$N$};
+\end{tikzpicture}\hfil}\par\addvspace{8pt}}
+\newcommand{\Dots}{\hbox to 13em{\leaders\hbox to .72em{\hss.\hss}\hfil}}
+\AtBeginDocument{\predisplaypenalty=1000\binoppenalty=9000\relpenalty=2500\allowdisplaybreaks[1]}
+\setlength{\jot}{4pt}
+\AtBeginDocument{\lineskiplimit=.6pt\lineskip=2.5pt}
+\AtBeginDocument{\abovedisplayskip=7pt plus 3pt minus 4pt\belowdisplayskip=7pt plus 3pt minus 4pt\abovedisplayshortskip=3pt plus 3pt\belowdisplayshortskip=5pt plus 3pt minus 2pt}
+% ---- parts of the book: \UnitName{language}{number}{short name for the header}
+\newcommand{\UnitName}[3]{\@namedef{U@#1@#2}{#3}}
+\newcommand{\UName}[1]{\@nameuse{U@\Here @#1}}
+\newcommand{\PaperStart}[4]{% number, level of the bookmark, title, 1 for a new page
+ \par\ifnum#4=1 \clearpage\else\addvspace{30pt plus 4pt minus 4pt}\Needspace{15\baselineskip}\fi
+ \setcounter{footnote}{0}\marks\PaperMarks{#1}\nobreak
+ \Drop{\Here-#1}{#2}{#3}\nobreak
+ \noindent\hbox to\linewidth{\sffamily\small\color{Ochre}\bfseries \UName{#1}\hfil
+ \normalfont\small\sffamily\Go{\Other-#1}{\OtherName\enspace\PageFor{\Other-#1}\enspace\(\rightarrow\)}}\par\nobreak
+ \vskip 4pt\Rule\nobreak\ignorespaces}
+% ---- titles: \PaperNo{XII.}, \PaperTitle{...}, \Head{...}, \Center{...}, \Right{...}
+\newcommand{\PaperNo}[1]{\par\nobreak\vskip 15pt\begingroup\centering\color{Ink}{\Large\NF@use #1\par}\endgroup\nobreak}
+\newcommand{\PaperTitle}[1]{\par\nobreak\vskip 7pt\begingroup\leftskip=8mm plus 1fil\rightskip=8mm plus 1fil\parfillskip=0pt\parindent=0pt\interlinepenalty=10000\color{Ink}{\fontsize{13.6}{18.5}\selectfont\NF@use #1\par}\endgroup\nobreak\vskip 9pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\Head}[1]{\par\addvspace{12pt plus 3pt minus 2pt}\Needspace{4\baselineskip}\begingroup\leftskip=6mm plus 1fil\rightskip=6mm plus 1fil\parfillskip=0pt\parindent=0pt\interlinepenalty=10000\color{Ink}\NF@use #1\par\endgroup\nobreak\vskip 5pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\Center}[1]{\par\nobreak\begingroup\leftskip=8mm plus 1fil\rightskip=8mm plus 1fil\parfillskip=0pt\parindent=0pt\small\NF@use #1\par\endgroup\nobreak\vskip 6pt}
+\newcommand{\Right}[1]{\par\addvspace{4pt}\noindent\hspace*{\fill}\NF@use #1\hspace*{8mm}\par\addvspace{2pt}}
+\newcommand{\ShortRule}{\par\addvspace{7pt}\noindent\hbox to\linewidth{\hfil{\color{Hairline}\vrule height .5pt width 24mm}\hfil}\par\addvspace{7pt}}
+% ---- notes. The marks stand in parentheses, so that they are not read as exponents
+\def\@makefnmark{\hbox{\kern.06em\@textsuperscript{\normalfont\sffamily\color{Sea}(\@thefnmark)}}}
+\long\def\@makefntext#1{\parindent1em\noindent\hspace*{1em}\@makefnmark\enspace#1}
+\newcommand{\Fn}[1]{\footnote{#1}}
+% misprints of the print: a small circle that leads to the list
+\newcommand{\Sic}[1]{\hyperlink{sic-#1}{\textcolor{Ochre}{\raisebox{.72ex}{\scalebox{.62}{$\circ$}}}}}
+% ---- a page of the print begins: the position is taken in the line, except before a title
+\let\NFolioHere\NFolio
+\gdef\NF@wait{}\newcommand{\NF@use}{\leavevmode\NF@wait\gdef\NF@wait{}}
+\renewcommand{\NFolio}[2]{\def\NF@do{\NFolioHere{#1}{#2}}\gdef\NF@later{\NFolioHere{#1}{#2}}\futurelet\NF@next\NF@go}
+\def\NF@go{\ifnum0\ifx\NF@next\PaperNo1\fi\ifx\NF@next\PaperTitle1\fi\ifx\NF@next\Head1\fi\ifx\NF@next\Center1\fi\ifx\NF@next\Right1\fi>0 \global\let\NF@wait\NF@later\else\leavevmode\NF@do\fi}
+% ---- the volumes: \VolumeStart{I}{name}, \VolumeTitle{nine lines}, \TocStart{I}{name}, \TocHead, \TocEntry{paper}{page to open}{title}{page as printed}
+\newcommand{\VolumeStart}[2]{\setcounter{footnote}{0}\marks\PaperMarks{vol-#1}\ifnum\pdfstrcmp{#1}{I}=0 \AtKey{\Here-1}\fi\Drop{\Here-vol-#1}{1}{#2}}
+\newcommand{\VolumeTitle}[9]{\par\vspace*{16mm}\begingroup\centering\color{Ink}{\fontsize{25}{31}\selectfont #1\par}\vskip 9pt{\small #2\par}\vskip 15pt{\fontsize{22}{28}\selectfont #3\par}\vskip 20pt{\large #4\par}\vskip 9pt{\footnotesize #5\par}\vskip 9pt{\small #6\par}
+ \vskip 17pt{\color{Hairline}\rule{24mm}{.5pt}\par}\vskip 15pt{\large #7\par}\vskip 6pt{\footnotesize #8\par}\vskip 40pt{\small #9\par}\endgroup}
+\newcommand{\TocStart}[2]{\marks\PaperMarks{toc-#1}\Drop{\Here-toc-#1}{2}{#2}}
+\newcommand{\TocHead}[2]{\par\vskip 6pt{\centering\large\color{Ink}#1\par}\vskip 9pt\noindent\hfill{\footnotesize #2}\par\vskip 2pt}
+\newcommand{\TocLine}[3]{\par{\noindent\hangindent=1.6em\hangafter=1\rightskip=3em plus 1fil\parfillskip=-\rightskip\relax #1\nobreak\enspace\leaders\hbox to .6em{\hss.\hss}\hfill\nobreak\makebox[#2][r]{#3}\par}\vskip 2.4pt}
+\newcommand{\TocEntry}[4]{\TocLine{\Go{\Here-#1}{#3}}{3em}{\Go{\Here-f-#2}{#4}}}
+% ---- a section inside a paper: a target and a bookmark
+\newcommand{\SecMark}[2]{\AtKey{\Here-#1}\bookmark[dest=Abel-\Here-#1,level=3]{#2}}
+% ---- words of this edition
+\newcommand{\Ours}[1]{{\sffamily\footnotesize\color{Sea}[#1]}}
+% ---- contents in front: \URow{paper}{pages of the print}{French}{English}, \DRow{part}{French}{English}
+\newcommand{\URow}[4]{\par\vskip 2.6pt\noindent\begin{minipage}{\linewidth}
+\noindent\hbox to\linewidth{\vtop{\hsize=17mm\raggedright\noindent\sffamily\footnotesize\color{Ink}\strut#2\par}%
+\parbox[t]{61mm}{\raggedright\small\Go{fr-#1}{\strut#3\strut}}\hspace{4mm}\parbox[t]{61mm}{\raggedright\small\itshape\Go{en-#1}{\strut#4\strut}}%
+\hfil\@for\LC:=\Languages\do{\makebox[\PageCol][r]{\sffamily\small\Go{\LC-#1}{\PageFor{\LC-#1}}}}}\vskip 2.6pt\Rule\end{minipage}\par}
+\newcommand{\DRow}[3]{\par\addvspace{9pt}\noindent\begin{minipage}{\linewidth}\noindent\hbox to\linewidth{\hspace*{17mm}\parbox[t]{63mm}{\raggedright\bfseries\Go{fr-#1}{\textcolor{Ochre}{\strut#2\strut}}}\hspace{2mm}\parbox[t]{61mm}{\raggedright\bfseries\itshape\Go{en-#1}{\textcolor{Ochre}{\strut#3\strut}}}%
+\hfil\@for\LC:=\Languages\do{\makebox[\PageCol][r]{\sffamily\small\Go{\LC-#1}{\PageFor{\LC-#1}}}}}\vskip 2.6pt\Rule\end{minipage}\par\nobreak}
+% ---- notation: \KSym{volume}{page}{sign}{explanation}
+\newcommand{\KSym}[4]{\par\addvspace{8pt}\noindent\begin{minipage}{\linewidth}\raggedright
+ \noindent{\color{Ink}\large #3}\hfill{\sffamily\small #1, p.~#2\quad\Go{fr-f-#1-#2}{French}\quad\Go{en-f-#1-#2}{English}}\par\smallskip\leavevmode\strut #4\strut\par\vskip 3.6pt\Rule\end{minipage}\par}
+% ---- misprints: \Mis{mark}{volume}{page}{print}{read}{note}
+\newcommand{\Mis}[6]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.6pt\small\AtKey{sic-#1}\parbox[t]{.10\linewidth}{\sffamily\Go{fr-f-#2-#3}{#2, p.~#3}}\parbox[t]{.28\linewidth}{\raggedright\strut #4\strut}\hspace{.01\linewidth}\parbox[t]{.28\linewidth}{\raggedright\strut #5\strut}\hfill\parbox[t]{.31\linewidth}{\raggedright\footnotesize\strut #6\strut}\vskip 2.6pt\end{minipage}\par\nointerlineskip{\color{Hairline}\hrule height .3pt}\penalty0}
+% ---- the letters: a mark that leads to Abel's own Norwegian words, and the rows of that table
+% \NRow{number}{volume}{page}{French of 1881}{Norwegian}{page of the volume of 1902}{English of the Norwegian}
+\newcommand{\Slp}[1]{\Go{slip-#1}{\textsuperscript{\normalfont\sffamily\bfseries S#1}}}
+\newcommand{\SRow}[5]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.6pt\small\AtKey{slip-#1}\parbox[t]{.16\linewidth}{\raggedright\sffamily\textbf{\textcolor{Sea}{S#1}}\enspace\Go{en-f-#2-#3}{#2, p.~#3}}\parbox[t]{.31\linewidth}{\raggedright\strut #4\strut}\hfill\parbox[t]{.50\linewidth}{\raggedright\strut #5\strut}\vskip 2.6pt\end{minipage}\par\nointerlineskip{\color{Hairline}\hrule height .3pt}\penalty0}
+\newcommand{\Nor}[1]{\Go{nor-#1}{\textsuperscript{\normalfont\sffamily\bfseries N#1}}}
+\newcommand{\NRow}[7]{\par\noindent\begin{minipage}{\linewidth}\vskip 3.4pt\small\AtKey{nor-#1}\parbox[t]{.12\linewidth}{\raggedright\sffamily\strut\textcolor{Ochre}{N#1}\\\Go{fr-f-#2-#3}{#2, p.~#3}\strut}\parbox[t]{.25\linewidth}{\raggedright\foreignlanguage{french}{\strut #4\strut}}\hspace{.02\linewidth}\parbox[t]{.30\linewidth}{\raggedright\itshape\strut #5\/\strut\ {\upshape\sffamily\footnotesize(p.~#6)}}\hfill\parbox[t]{.29\linewidth}{\raggedright\strut #7\strut}\vskip 3.4pt\end{minipage}\par\nointerlineskip{\color{Hairline}\hrule height .3pt}\penalty0}
+\makeatother
