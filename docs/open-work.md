@@ -14,6 +14,7 @@ State of 23 December 2026. For every work in this collection: what is complete, 
 | [Heinrich Weber](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra), *Lehrbuch der Algebra* I–III | German, English | |
 | [P. G. L. Dirichlet](https://github.com/KokunoYumeto/dirichlet-collected-works), *Werke* I and II | the original languages, English | |
 | [Richard Dedekind](../editions/dedekind/), *Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*, with the lecture of 1854, two posthumous pieces, letters to Lipschitz and Weber, the letter to Borchardt (1877) and the explanations of two fragments of Riemann (1892) | German, English | two recollections of Felix Bernstein are left out, since they are still protected |
+| [Dedekind](../editions/dedekind-ideals/), *Ideals, Fields and Modules*, the writings of 1863 to 1905 on algebraic numbers and what grew out of them, 39 pieces | German, French, English | the letters to Frobenius, the papers of 1885 and 1887 on complex quantities and that of 1912 on a proof of the law of reciprocity are not here |
 | [Bernhard Riemann](https://github.com/KokunoYumeto/riemann-collected-works), *Werke* with the *Nachträge* | the original languages, English | |
 | [Gotthold Eisenstein](https://github.com/KokunoYumeto/eisenstein-mathematical-papers), all 54 papers, notes and letters | the original languages, English | |
 | [Sophus Lie and Friedrich Engel](https://github.com/KokunoYumeto/lie-engel-transformationsgruppen), *Transformationsgruppen* II and III | German, English | Volume I (1888, 632 pages) is not here |
@@ -60,7 +61,7 @@ State of 23 December 2026. For every work in this collection: what is complete, 
 | Work | Here | Missing |
 | --- | --- | --- |
 | [Poincaré](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1), *Œuvres* I | from the opening through the memoir on curves, French and English | Chapters XV and XVI of the memoir, and the end of the volume |
-| [Dedekind](../working-texts/dedekind.zip), *Werke* | I, pp. 1–100, and III, pp. 315–504, German and English. The two works on numbers, the lecture, LXII, LXIII and the letters among them are finished, see above, and so are XIII and XIV of I | the rest of I and III; II |
+| [Dedekind](../working-texts/dedekind.zip), *Werke* | I, pp. 1–100, and III, pp. 315–504, German and English. Finished, see above: XII to XIX of I, XXII to XXXIII and XXXVIII to XLIV of II, and all of III but LVI, LVII and LXVII | XI of I; XX, XXI, XXXIV to XXXVII and XLV of II |
 | [Klein and Fricke](../working-texts/klein-fricke.zip), *Elliptische Modulfunctionen* I | scan pp. 1–42, German and English | the rest of I; II |
 | [Kronecker](../working-texts/kronecker.zip), *Grundzüge* | scan pp. 5–41, German and English | the rest |
 | [Picard](../working-texts/picard.zip), *Traité d'analyse* I | to p. 87, French and English | the rest |

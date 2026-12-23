@@ -2,11 +2,13 @@
 
 **Finished, 23 December 2026:** [*Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*](../editions/dedekind/), with the lecture of 1854 (LX), the pieces of 1887 and 1889 (LXII, LXIII), the letters to Lipschitz and Weber (LXV, LXVI) and Emmy Noether's notes on them, and with two papers on elliptic modular functions, the letter to Borchardt of 1877 (XIV) and the explanations of two fragments of Riemann of 1892 (XIII). German and English in one reader, read against the prints. The earlier texts of all these, listed below, are kept for comparison and have errors that this edition corrects.
 
+**Finished, 23 December 2026:** [*Ideals, Fields and Modules*](../editions/dedekind-ideals/), the writings of 1863 to 1905 on algebraic numbers and what grew out of them, 39 pieces from the first printings. In the collected works these are XII and XV to XIX of volume I, XXII to XXXIII and XXXVIII to XLIV of volume II, and XLVI to XLIX, LII to LV, LVIII, LIX, LXI and LXIV of volume III. Sections 164 to 170 of the supplement of 1871, which the collected works leave out, are there too.
+
 ## Gesammelte mathematische Werke: working texts
 
 [German and English readers](../reader-pdfs/dedekind/) · [Source collection](../sources/dedekind/)
 
-**Reading drafts.** The German and English files can share the same altered formula or missing qualification. For exact readings use the printing, especially for congruences in I. For the two works on numbers, XIII, XIV, LX, LXII, LXIII, LXV and LXVI use the [edition](../editions/dedekind/).
+**Reading drafts.** The German and English files can share the same altered formula or missing qualification. For exact readings use the printing, especially for congruences in I. For everything named above use the editions.
 
 [German and English sources](../working-texts/dedekind.zip) include Volume I, items I–X, pp. 1–100, and Volume III, L–LXVII, pp. 315–504. The opening of the first paper on Eulerian integrals has a separate German and English text for pp. 1–6 in I/opening. Volume III includes both *Stetigkeit* and *Was sind und was sollen die Zahlen?* The same selection includes the prefaces and notices on Dirichlet, LII–LIX.
 

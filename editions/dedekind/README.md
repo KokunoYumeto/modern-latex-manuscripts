@@ -51,7 +51,7 @@ Errors may remain. Corrections are welcome through the [issues page](https://git
 
 ## More of Dedekind
 
-The first papers of the collected works, the prefaces and notices on Dirichlet, the group studies, the letter to Minkowski and the paper on hydrodynamics are [working texts](../../working-texts/dedekind.zip) in German and English. The [guide to Dedekind](../../docs/dedekind-map.md) lists everything that is here.
+His writings on algebraic numbers, algebraic functions, groups and lattices, with the forewords to Dirichlet's lectures and the memories of Gauss, are in a second volume, [*Ideals, Fields and Modules*](../dedekind-ideals/). The first papers of the collected works and the paper on hydrodynamics are [working texts](../../working-texts/dedekind.zip) in German and English. The [guide to Dedekind](../../docs/dedekind-map.md) lists everything that is here.
 
 ## Rights
 

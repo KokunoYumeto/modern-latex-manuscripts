@@ -1,0 +1,68 @@
+% Reader navigation, common to both texts.
+\usepackage{bookmark}
+\usepackage{etoolbox}
+\definecolor{Ink}{HTML}{182D3E}
+\definecolor{Sea}{HTML}{185966}
+\definecolor{Ochre}{HTML}{88471F}
+\definecolor{Hairline}{HTML}{A8BCC0}
+\hypersetup{pdflinkmargin=0pt,pdftitle={Richard Dedekind, Ideals, Fields and Modules. Writings 1863–1905. Original text with an AI translation into English},
+pdfsubject={The writings in which Dedekind made the theory of ideals, fields and modules, with his forewords to Dirichlet's lectures and his memories of Gauss, in German and French with a translation into English. Generated under the coordination of Floris Alderliefste.},
+pdfauthor={Richard Dedekind; with Heinrich Weber (Theorie der algebraischen Functionen, 1882)},pdfdisplaydoctitle=true,pdfstartview=FitH,linkcolor=Sea,urlcolor=Sea}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\renewcommand*{\HyperDestNameFilter}[1]{Dedekind-#1}
+\makeatletter
+\newcommand{\AtKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}\zref@labelbyprops{#1}{abspage}}
+\newcommand{\PageFor}[1]{\zref@extractdefault{#1}{abspage}{--}}
+\interfootnotelinepenalty=1800
+\makeatother
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=Dedekind-#1,level=#2]{#3}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
+\newcommand{\Banner}[2]{\par\noindent\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\noindent #2\par}\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\Subhead}[1]{\par\addvspace{12pt}\Needspace{5\baselineskip}\noindent{\large\bfseries\color{Ink}#1}\par\nobreak\smallskip}
+\newmarks\UnitMarks
+\newcommand{\TopID}{\firstmarks\UnitMarks}
+% ---- the two languages: \EnterLanguage{code}{code of the other}{name}{name of the other}
+\newcommand{\Here}{de}
+\newcommand{\Other}{en}
+\newcommand{\HereName}{Original}
+\newcommand{\OtherName}{English}
+\newcommand{\Languages}{de,en}
+\csdef{L@de@code}{ORIGINAL}\csdef{L@en@code}{ENGLISH}
+\newcommand{\EnterLanguage}[4]{\renewcommand{\Here}{#1}\renewcommand{\Other}{#2}\renewcommand{\HereName}{#3}\renewcommand{\OtherName}{#4}\setcounter{footnote}{0}}
+\makeatletter
+\newcommand{\LangCodes}{\@for\LC:=\Languages\do{%
+ \ifnum\pdfstrcmp{\LC}{\Here}=0 {\bfseries\csname L@\LC @code\endcsname}\else\Go{\LC-\Current}{\csname L@\LC @code\endcsname}\fi\hskip.5em\relax}\unskip}
+\newcommand{\ReadHeader}{%
+ \begingroup\normalfont\sffamily\footnotesize\color{Ink}\edef\Current{\TopID}%
+ \vbox{\hbox to\textwidth{\Go{cover}{\bfseries Dedekind}\quad\ifx\Current\@empty\else\UName{\Current}\fi
+ \hfil\Go{list-1}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\qquad\LangCodes}\kern4pt\Rule}\endgroup}
+\newcommand{\GuideHeader}{\vbox{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\Go{cover}{\bfseries Dedekind}\quad Editorial appendix\hfil
+ \Go{list-1}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}}\kern4pt\Rule}}
+\def\ps@reading{\def\@oddhead{\ReadHeader}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+\def\ps@guide{\def\@oddhead{\GuideHeader}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+% contents in front: every part in both languages
+\newlength{\PageCol}\setlength{\PageCol}{13mm}
+\newcommand{\THead}{\noindent\hbox to\linewidth{\sffamily\footnotesize\bfseries\color{Ink}Year\hfil\makebox[\PageCol][r]{Original}\makebox[\PageCol][r]{English}}\par\vskip 6pt\Rule}
+\newcommand{\ContentsFoot}{\vskip 12pt\par\noindent{\sffamily\small\Go{cover}{Title}\hfill\Go{list-1}{Contents}\hfill\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}\hfill\thepage}\par}
+% \NFolio{paper}{page}: a page of the print begins here. Its number stands in the margin and opens the same page in the other language
+\newcommand{\PlacePrint}[5]{\csgappto{PrintSide@#4}{\put(192mm,\dimexpr#5sp-\paperheight\relax){%
+ \makebox[13mm][l]{\normalfont\sffamily\footnotesize\Go{#1-f-#2-#3}{#3}}}}}
+\AddToHook{shipout/foreground}{\csname PrintSide@\number\c@page\endcsname}
+\newcommand{\NFolio}[2]{\AtKey{\Here-f-#1-#2}\pdfsavepos
+ \begingroup\edef\X{\endgroup\noexpand\write\noexpand\@auxout{\string\PlacePrint{\Other}{#1}{#2}{\noexpand\number\noexpand\c@page}{\noexpand\number\noexpand\pdflastypos}}}\X}
+\makeatother
+\setlength\parindent{1.35em}
+\setlength\emergencystretch{3em}
+\setlength{\skip\footins}{12pt plus 3pt minus 3pt}
+\widowpenalty=3000 \clubpenalty=3000 \displaywidowpenalty=3000
+\brokenpenalty=2500
+\raggedbottom
+\pagestyle{empty}
+\input{dedekind}
+\input{names}
