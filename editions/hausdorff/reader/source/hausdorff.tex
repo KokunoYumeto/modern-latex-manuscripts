@@ -1,0 +1,86 @@
+% Commands of this book: signs of the formulas, chapters and sections, notes, figures, marks of misprints.
+\makeatletter
+% ---- signs. Sum, intersection and product of sets are the German letters S, D (Durchschnitt), P; indices stand under and over them in a display
+\DeclareMathOperator*{\gS}{\mathfrak{S}}
+\DeclareMathOperator*{\gD}{\mathfrak{D}}
+\DeclareMathOperator*{\gP}{\mathfrak{P}}
+\DeclareMathOperator*{\Lim}{Lim}
+\DeclareMathOperator*{\Limsup}{Lim\,sup}
+\DeclareMathOperator*{\Liminf}{Lim\,inf}
+\newcommand{\Stack@three}[3]{\mathrel{\vcenter{\offinterlineskip\halign{\hfil$\m@th\scriptstyle##$\hfil\cr#1\cr\noalign{\vskip.5pt}#2\cr\noalign{\vskip.5pt}#3\cr}}}}
+\newcommand{\Stack@two}[2]{\mathrel{\vcenter{\offinterlineskip\halign{\hfil$\m@th\scriptstyle##$\hfil\cr#1\cr\noalign{\vskip.8pt}#2\cr}}}}
+\newcommand{\subeqsup}{\Stack@three{\subset}{=}{\supset}}
+\newcommand{\supeqsub}{\Stack@three{\supset}{=}{\subset}}
+\newcommand{\supsub}{\Stack@two{\supset}{\subset}}
+\newcommand{\upint}{\mathop{\overline{\intop}}\nolimits}
+\newcommand{\lowint}{\mathop{\underline{\intop}}\nolimits}
+\newcommand{\Dito}{\text{,,}}                       % the sign for "the same" in a table
+\AtBeginDocument{\predisplaypenalty=1000\binoppenalty=7000\relpenalty=2500\allowdisplaybreaks[1]}
+\setlength{\jot}{4pt}
+\AtBeginDocument{\lineskiplimit=.6pt\lineskip=2.5pt}
+\AtBeginDocument{\abovedisplayskip=7pt plus 3pt minus 4pt\belowdisplayskip=7pt plus 3pt minus 4pt\abovedisplayshortskip=3pt plus 3pt\belowdisplayshortskip=5pt plus 3pt minus 2pt}
+% ---- names of persons, spaced in the print
+\newcommand{\Name}[1]{{\ifdim\fontdimen1\font>0pt \upshape\fi\scshape #1}}
+% ---- smaller type of the print (examples): \KlA ... \KlE
+\newcommand{\KlA}{\par\begingroup\small}
+\newcommand{\KlE}{\par\endgroup}
+% ---- parts of the book: \UnitName{language}{unit}{short name for the header}
+\newcommand{\UnitName}[3]{\@namedef{U@#1@#2}{#3}}
+\newcommand{\UName}[1]{\@nameuse{U@\Here @#1}}
+\newcommand{\OtherPage}[1]{{\normalfont\small\sffamily\Go{\Other-#1}{\OtherName\enspace\PageFor{\Other-#1}\enspace\(\rightarrow\)}}}
+% \UnitStart{unit}{level of the bookmark}{title for the bookmark}{1 new page, 0 with a line above, 2 directly under the title of a chapter, 3 the same without a new target line}
+\newcommand{\UnitStart}[4]{\par
+ \ifcase#4\relax \addvspace{20pt plus 4pt minus 4pt}\Needspace{9\baselineskip}\or\clearpage\else\nobreak\fi
+ \ifnum#2=1 \setcounter{footnote}{0}\fi\marks\UnitMarks{#1}\nobreak\Drop{\Here-#1}{#2}{#3}\nobreak
+ \ifnum#4<2 \noindent\hbox to\linewidth{\hfil\OtherPage{#1}}\par\nobreak\vskip 3pt\Rule\nobreak\fi\ignorespaces}
+% ---- headings
+\newcommand{\Line@c}[2]{\begingroup\leftskip=8mm plus 1fil\rightskip=8mm plus 1fil\parfillskip=0pt\parindent=0pt\interlinepenalty=10000\color{Ink}#1\NF@use #2\par\endgroup}
+\newcommand{\ChapNo}[1]{\par\nobreak\vskip 17pt\Line@c{\large}{#1}\nobreak}
+\newcommand{\ChapTitle}[1]{\par\nobreak\vskip 7pt\Line@c{\fontsize{15.5}{20.5}\selectfont\bfseries}{#1}\nobreak\vskip 13pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\SecTitle}[1]{\par\nobreak\vskip 8pt\Line@c{\large\bfseries\boldmath}{#1}\nobreak\vskip 6pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\Head}[1]{\par\addvspace{11pt plus 3pt minus 2pt}\Needspace{4\baselineskip}\Line@c{\bfseries}{#1}\nobreak\vskip 4pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\Center}[1]{\par\addvspace{4pt}\Line@c{\color{black}}{#1}\nobreak\vskip 4pt}
+\newcommand{\Right}[1]{\par\addvspace{4pt}\noindent\hspace*{\fill}\NF@use #1\hspace*{8mm}\par\addvspace{2pt}}
+\newcommand{\SecMark}[2]{\AtKey{\Here-#1}\bookmark[dest=Hausdorff-\Here-#1,level=3]{#2}}
+% ---- notes. The marks stand in parentheses, so that they are not read as exponents
+\def\@makefnmark{\hbox{\kern.06em\@textsuperscript{\normalfont\sffamily\color{Sea}(\@thefnmark)}}}
+\long\def\@makefntext#1{\parindent1em\noindent\hspace*{1em}\@makefnmark\enspace#1}
+\newcommand{\Fn}[1]{\footnote{#1}}
+\newcommand{\NPar}{\par}
+% misprints of the print: a small circle that leads to the list
+\newcommand{\Sic}[1]{\hyperlink{sic-#1}{\textcolor{Ochre}{\raisebox{.72ex}{\scalebox{.62}{$\circ$}}}}}
+% ---- a page of the print begins: the position is taken in the line, except before a heading
+\let\NFolioHere\NFolio
+\gdef\NF@wait{}\newcommand{\NF@use}{\leavevmode\NF@wait\gdef\NF@wait{}}
+\renewcommand{\NFolio}[1]{\def\NF@do{\NFolioHere{#1}}\gdef\NF@later{\NFolioHere{#1}}\futurelet\NF@next\NF@go}
+\def\NF@go{\ifnum0\ifx\NF@next\ChapNo1\fi\ifx\NF@next\ChapTitle1\fi\ifx\NF@next\SecTitle1\fi\ifx\NF@next\Head1\fi\ifx\NF@next\Center1\fi\ifx\NF@next\Right1\fi>0 \global\let\NF@wait\NF@later\else\leavevmode\NF@do\fi}
+% ---- figures, side by side as long as the line has room
+\newcommand{\HF}[1]{\hbox{\AtKey{\Here-fig-#1}\begin{tabular}[b]{@{}c@{}}\HFig{#1}\\[5pt]\footnotesize Fig.~#1.\end{tabular}}\hskip 9mm plus 3mm\penalty0 }
+\newcommand{\HFs}[2]{\hbox{\AtKey{\Here-fig-#2}\begin{tabular}[b]{@{}c@{}}\scalebox{#1}{\HFig{#2}}\\[5pt]\footnotesize Fig.~#2.\end{tabular}}\hskip 9mm plus 3mm\penalty0 }
+\newcommand{\HS}{\hbox{\HFig{S}}\penalty0 }
+\newcommand{\Figs}[1]{\par\addvspace{9pt plus 3pt}\begingroup\centering\parindent=0pt\lineskip=11pt\lineskiplimit=11pt\leavevmode#1\unskip\par\endgroup\addvspace{11pt plus 3pt}}
+% ---- the table of contents of the print: \TocChap{title}, \TocLine{unit}{number}{title}{page}
+\newcommand{\TocChap}[1]{\par\addvspace{8pt}{\noindent\NF@use#1\par}\nobreak\vskip 2pt}
+\newcommand{\TocLine}[4]{\par{\noindent\hangindent=3.4em\hangafter=1\rightskip=3em plus 1fil\parfillskip=-\rightskip\relax\makebox[3.4em][l]{#2}\Go{\Here-#1}{#3}\nobreak\enspace\leaders\hbox to .6em{\hss.\hss}\hfill\nobreak\makebox[3em][r]{\Go{\Here-f-#4}{#4}}\par}\vskip 1pt}
+\newcommand{\TocLast}[3]{\par\addvspace{8pt}{\noindent\rightskip=3em plus 1fil\parfillskip=-\rightskip\relax\Go{\Here-#1}{#2}\nobreak\enspace\leaders\hbox to .6em{\hss.\hss}\hfill\nobreak\makebox[3em][r]{\Go{\Here-f-#3}{#3}}\par}}
+% ---- the index
+\newcommand{\IdxE}[1]{\par{\noindent\hangindent=1.4em\hangafter=1\raggedright\small #1\par}}
+\newcommand{\IdxGap}{\par\addvspace{6pt}}
+% ---- words of this edition
+\newcommand{\Ours}[1]{{\sffamily\footnotesize\color{Sea}[#1]}}
+% ---- contents in front: \URow{unit}{pages of the print}{number}{German}{English}, \DRow{unit}{pages}{German}{English}
+\newcommand{\URow}[5]{\par\nointerlineskip\noindent\begin{minipage}{\linewidth}\vskip 2.2pt
+\noindent\hbox to\linewidth{\vtop{\hsize=17mm\raggedright\noindent\sffamily\footnotesize\color{Ink}\strut#2\par}%
+\makebox[9mm][l]{\small\strut#3}\parbox[t]{57mm}{\raggedright\small\Go{de-#1}{\strut#4\strut}}\hspace{4mm}\parbox[t]{57mm}{\raggedright\small\itshape\Go{en-#1}{\strut#5\strut}}%
+\hfil\@for\LC:=\Languages\do{\makebox[\PageCol][r]{\sffamily\small\Go{\LC-#1}{\PageFor{\LC-#1}}}}}\vskip 2.2pt\Rule\end{minipage}\par}
+\newcommand{\DRow}[4]{\par\addvspace{9pt}\noindent\begin{minipage}{\linewidth}\noindent\hbox to\linewidth{\vtop{\hsize=17mm\raggedright\noindent\sffamily\footnotesize\color{Ink}\strut#2\par}\parbox[t]{64mm}{\raggedright\bfseries\Go{de-#1}{\textcolor{Ochre}{\strut#3\strut}}}\hspace{4mm}\parbox[t]{59mm}{\raggedright\bfseries\itshape\Go{en-#1}{\textcolor{Ochre}{\strut#4\strut}}}%
+\hfil\@for\LC:=\Languages\do{\makebox[\PageCol][r]{\sffamily\small\Go{\LC-#1}{\PageFor{\LC-#1}}}}}\vskip 2.6pt\Rule\end{minipage}\par\nobreak}
+% ---- notation: \KSym{page}{sign}{explanation}
+\newcommand{\KSym}[3]{\par\addvspace{8pt}\noindent\begin{minipage}{\linewidth}\raggedright
+ \noindent{\color{Ink}\large #2}\hfill{\sffamily\small p.~#1\quad\Go{de-f-#1}{German}\quad\Go{en-f-#1}{English}}\par\smallskip\leavevmode\strut #3\strut\par\vskip 3.6pt\Rule\end{minipage}\par}
+% ---- misprints: \Mis{mark}{page}{print}{read}{note}
+\newcommand{\Mis}[5]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.6pt\small\AtKey{sic-#1}\parbox[t]{.10\linewidth}{\sffamily\Go{de-f-#2}{p.~#2}}\parbox[t]{.28\linewidth}{\raggedright\strut #3\strut}\hspace{.01\linewidth}\parbox[t]{.28\linewidth}{\raggedright\strut #4\strut}\hfill\parbox[t]{.31\linewidth}{\raggedright\footnotesize\strut #5\strut}\vskip 2.6pt\end{minipage}\par\nointerlineskip{\color{Hairline}\hrule height .3pt}\penalty0}
+% ---- errors in the mathematics: the mark in the text, the rows of the table \SRow{number}{page}{text}{what is right}
+\newcommand{\Slp}[1]{\Go{slip-#1}{\textsuperscript{\normalfont\sffamily\bfseries S#1}}}
+\newcommand{\SRow}[4]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.6pt\small\AtKey{slip-#1}\parbox[t]{.16\linewidth}{\raggedright\sffamily\textbf{\textcolor{Sea}{S#1}}\enspace\Go{en-f-#2}{p.~#2}}\parbox[t]{.31\linewidth}{\raggedright\strut #3\strut}\hfill\parbox[t]{.50\linewidth}{\raggedright\strut #4\strut}\vskip 2.6pt\end{minipage}\par\nointerlineskip{\color{Hairline}\hrule height .3pt}\penalty0}
+\makeatother
