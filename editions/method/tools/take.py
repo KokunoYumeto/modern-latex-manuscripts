@@ -10,6 +10,9 @@ sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(_
 MARK = re.compile(r'\\Pg\{([^{}]*)\}|\\Br\{\}')
 FRAME = re.compile(r'\\(?:(?:sub)*section|paragraph|chapter|HistoryTarget|hypertarget|hyperlink|href|label|ref|eqref|footnotemark|footnotetext|footnote|srcfnmark|srcfntext|srcfn|PairedNote|NoetherSrcNote|addtocounter|setcounter|textbf|bfseries|textsc|Needspace|begin\{(?:center|quote|quotation|enumerate|itemize|theorem|minipage|tabular)\})(?![A-Za-z])')
 LEFT = {'de': r'\b(?:und|der|die|das|den|dem|des|nicht|wird|werden|ist|sind|eine|einer|eines|einen|durch|welche[rsnm]?|auch|oder|wenn|dass|daß|für|von|nach|über|zwischen|bzw|vgl)\b', 'fr': r'\b(?:les|une|dans|pour|avec|sur|cette|est|que|qui|des|du|par|sont|aux)\b', 'it': r'\b(?:della|che|nella|delle|degli|una|sono|per|con|questo|questa|dalla)\b', 'la': r'\b(?:quae|esse|sunt|est|autem|quod|sive|ita|ut)\b'}
+def tidy(t):
+    """small forms made even in the whole book ("tidy": true in book.json): § without a full stop, dashes inside a sentence without spaces (one that parts two topics keeps them), decimal points"""
+    t = re.sub(r'(§|\\S(?![A-Za-z]))\s*\.\s*~?\s*', r'\1~', t); t = re.sub(r'(?<=[^\s.!?:;(])[ ~]+---[ ~]+(?=[^\s])', '---', t); return re.sub(r'(\d)\{,\}(?=\d)', r'\1.', t)
 class Take:
     def __init__(T, name):
         T.R = req.Req(name); T.B = T.R.B; T.C = T.R.C; T.S = T.R.S; T.d = T.B.dir; T.N = T.answers(); T.lang = {'German': 'de', 'French': 'fr', 'Italian': 'it', 'Latin': 'la'}.get(T.B.lang, T.B.lang)
@@ -19,6 +22,7 @@ class Take:
             t = open(f, encoding='utf8').read(); a, z = t.find('=====BEGIN====='), t.find('=====END=====')
             if a < 0 or z < 0: print('no BEGIN/END in', f); z = len(t) if z < 0 else z; a = max(a, 0)
             for m in re.finditer(r'(?ms)^\[P(\d+)(?:\.N(\d+))?\] ?(.*?)(?=^\[P\d+(?:\.N\d+)?\]|\Z)', t[a + 15:z]): N[int(m[1]), int(m[2] or 0)] = ' '.join(m[3].split())
+        if T.B.c.get('tidy'): N = {k: tidy(t) for k, t in N.items()}
         fx = T.d + 'corrections/after.tsv'
         if os.path.exists(fx):
             for l in open(fx, encoding='utf8').read().split('\n'):
@@ -44,7 +48,7 @@ class Take:
             e0, e1 = [sum(T.cmds(q)[w] for w in ('\\emph', '\\textit')) for q in (a, t)]
             if e0 != e1: say('STRESS %d -> %d' % (e0, e1))
             if t.count('{') - t.count('}') != a.count('{') - a.count('}') or t.count('\\(') != t.count('\\)') or len(re.findall(r'(?<!\\)\$', t)) % 2: say('BALANCE')
-            p = re.sub(r'„[^“]*“|\\(?:emph|textit)\{[^{}]*\}', ' ', C.noform(t)); w = re.findall(LEFT.get(T.lang, '$^'), p)
+            p = re.sub(r'„[^“]*“|\\(?:emph|textit)\{[^{}]*\}', ' ', C.noform(t)); w = re.findall(LEFT.get({'German': 'de', 'French': 'fr', 'Italian': 'it', 'Latin': 'la'}.get(T.R.lang(x), T.lang), '$^'), p)
             if len(w) > 1: say('OTHER LANGUAGE', w[:8])
             r = C.words(t) / max(1, x.pw)
             if x.pw > 24 and not .85 < r < 1.65: say('LENGTH %.2f (%d words)' % (r, x.pw))

@@ -10,7 +10,8 @@ A book is a folder with book.json:
   notes               [[command, number of arguments, which argument is the text], ...]   notes at the foot of the page
   disps               [[command, number of arguments], ...]                               commands that set a displayed formula
 Blocks are separated by empty lines. The blocks of both languages are paired paper by paper, by their formulas, marks and lengths.
-   python -I -B -X utf8 rv.py BOOK pairs [-v]     how well the two texts can be paired"""
+   python -I -B -X utf8 rv.py BOOK pairs [-v]     how well the two texts can be paired
+   python -I -B -X utf8 rv.py BOOK fix            writes checks/pairs.json: from now on the paragraphs keep their numbers (run it when the requests go out)"""
 import re, json, sys, collections, os
 R = os.environ.get('BOOKS', '.').rstrip('/\\') + '/'                       # the folder that holds the folders of the books
 ENV = r'gather\*?|align\*?|equation\*?|multline\*?|flalign\*?|alignat\*?|displaymath|eqnarray\*?'
@@ -147,6 +148,9 @@ class Item:
         return out
 if __name__ == '__main__':
     B = Book(sys.argv[1])
+    if sys.argv[2] == 'fix':
+        f = B.dir + 'checks/pairs.json'; assert not os.path.exists(f), 'the pairs are fixed already'; os.makedirs(B.dir + 'checks', exist_ok=True); L = [[x.key, x.x, x.y] for x in B.items()]
+        open(f, 'w', encoding='utf8', newline='\n').write(json.dumps(L, ensure_ascii=False)); print(len(L), 'pairs fixed')
     if sys.argv[2] == 'pairs':
         assert B.join(B.UO) == B.to and B.join(B.UE) == B.te; print(len(B.UO) - 1, 'units; the blocks give the files back')
         KE = {u[0]: u for u in B.UE}; odd = 0; C = collections.Counter(); tot = 0

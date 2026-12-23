@@ -48,11 +48,12 @@ def words(t):
         if c == '}':
             if len(st) > 1: st.pop()
             i += 1; continue
-        m = re.compile(r"[A-Za-zÄÖÜäöüßéèáàâêîôûç]+(?:-[a-zäöüßA-Z][A-Za-zÄÖÜäöüßéèáàâêîôûç]+)*").match(t, i)
+        m = re.compile(r"[A-Za-zÄÖÜäöüßéèáàâêîôûçëïùúóíñœæÀÂÇÉÈÊËÎÏÔÛÙŒÆ]+(?:-[a-zäöüßA-Z][A-Za-zÄÖÜäöüßéèáàâêîôûçëïùúóíñœæÀÂÇÉÈÊËÎÏÔÛÙŒÆ]+)*").match(t, i)
         if m: out.append((m[0], st[-1][0], st[-1][1], i)); i = m.end(); continue
         i += 1
     return out
-def norm(w): return re.sub(r'[^a-z]', '', w.lower().replace('ä', 'a').replace('ö', 'o').replace('ü', 'u').replace('ß', 'b').replace('é', 'e').replace('8', 'b').replace('1', 'l').replace('0', 'o'))
+PL = str.maketrans('éèêëáàâíîïóôúùûçñ', 'eeeeaaaiiioouuucn')
+def norm(w): return re.sub(r'[^a-z]', '', w.lower().replace('ä', 'a').replace('ö', 'o').replace('ü', 'u').replace('ß', 'b').translate(PL).replace('8', 'b').replace('1', 'l').replace('0', 'o'))
 TAN = {a: math.tan(math.radians(a)) for a in range(-8, 27)}
 def slant(ink):
     ys, xs = np.nonzero(ink); h, w = ink.shape

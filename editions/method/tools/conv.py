@@ -12,7 +12,8 @@ LAY = [r'\s+', r'%[^\n]*\n', r'\\(?:par|noindent|medskip|smallskip|bigskip|leave
 class Conv:
     def __init__(C, B):
         C.B = B; c = B.c; C.lay = re.compile(r'(?:' + '|'.join(LAY + c.get('lay', [])) + r'|\\begin\{center\}.*?\\end\{center\}|\\begin\{flush(?:left|right)\}.*?\\end\{flush(?:left|right)\})*', re.S); C.suf = re.compile(r'(?:' + '|'.join(LAY[:5]) + r')*$')
-        pg = [re.escape('\\' + q[0]) + (r'\s*' + ARG) * q[1] for q in c.get('page', [])]; C.layp = re.compile(r'(?:' + C.lay.pattern + ('|' + '|'.join(pg) if pg else '') + r')*', re.S); C.pgs = re.compile(r'(?:\s|\\leavevmode|' + '|'.join(pg) + r')+$') if pg else None
+        pg = [re.escape('\\' + q[0]) + (r'\s*' + ARG) * q[1] for q in c.get('page', [])]; C.layp = re.compile(r'(?:' + ('|'.join(pg) + '|' + C.lay.pattern if pg and c.get('pagelay') else C.lay.pattern + ('|' + '|'.join(pg) if pg else '')) + r')*', re.S)          # pagelay: true in every new book (a page mark between two pieces of layout is layout; the older order stopped there)
+        C.pgs = re.compile(r'(?:\s|\\leavevmode|' + '|'.join(pg) + r')+$') if pg else None
         C.names = set(c.get('names', [])); C.space = c.get('spaced', []); C.unit_page = c.get('page_unit', True); C.by = c.get('oq', ['\\glqq{}', '\\grqq{}']); C._i = {}
     def head(C, b):
         """length of the layout at the beginning of a block; page marks in front of the first word belong to the text"""
@@ -103,7 +104,7 @@ class Conv:
         q, i = C.tail(d); lead = len(d) - len(d.lstrip()); i += lead
         if q == p or (p == '.' and not q and re.search(r'\.\}?\)?$|\.\)\}$', d[:i])): return d
         return d[:i - 1] + p + d[i:] if q else d[:i] + p + d[i:]
-    def untidy(C, t): return re.sub(r'§§ ?', r'\\S\\S~', re.sub(r'(?<!§)§ ?(?!§)', r'\\S~', t.replace('„', '``').replace('“', "''").replace('”', "''")))
+    def untidy(C, t): return re.sub(r'§§[ ~]?', r'\\S\\S~', re.sub(r'(?<!§)§[ ~]?(?!§)', r'\\S~', t.replace('„', '``').replace('“', "''").replace('”', "''")))
     def fill(C, I, s, notes, log=None):
         def d(m):
             n, p = int(m[1]), m[2]; x = I.D[n - 1].strip(); rest = m.string[m.end():m.end() + 60]
@@ -125,14 +126,24 @@ class Conv:
         for k, s in enumerate(T):
             f = C.fill(I, s, notes, log); pre = E.pre[k] if k < len(E.pre) else ''; suf = E.suf[k] if k < len(E.suf) else ''
             if k == len(T) - 1 and len(E.pre) > len(T): pre = pre + ''.join(E.pre[len(T):]).strip()
+            pre = re.sub(r'(?<!\\)%[ \t]*$', '%\n', pre)                        # a comment sign at the end of the layout needs its line break
+            m = re.match(r'\\footnotetext(?=\{)', f)                           # the note of a title, in front of the first sentence
+            if m:
+                j = m.end(); n = 0
+                while True:
+                    if f[j] == '\\': j += 2; continue
+                    n += (f[j] == '{') - (f[j] == '}'); j += 1
+                    if not n: break
+                f = f[:j] + '%\n' + f[j:].lstrip()
             f = re.sub(r'^((?:\\[a-z]+\{)*)(?=\\(?:' + '|'.join(q[0] for q in C.B.c.get('page', [])) + r')\{)', r'\\leavevmode \1', f); f = re.sub(r'\{de-(?=p\d|noeth)', '{en-', f); out.append(pre + (' ' if re.search(r'\\[A-Za-z]+$', pre) and re.match(r'[A-Za-z]', f) else '') + f + suf)
         return out
     def chosen(C):
         c = C.B.c; lo, r = c.get('min', 25), c.get('ratio', 4); wh = set(c.get('whole', [])); no = set(c.get('leave', [])); out = []
         for x in C.B.items():
-            if x.id in no or re.search(r'\\begin\{(?:tabular|landscape|adjustbox|longtable|minipage)|\\TableHead', x.o): continue
+            if x.id in no: continue
             I = C.item(x)
-            if re.search(r'\\(?:begin|end)\{center\}|\\Large', I.plain): continue
+            if re.search(r'\\begin\{(?:tabular|landscape|adjustbox|longtable|minipage)|\\TableHead', I.plain if c.get('tables') else x.o): continue          # tables: true where a table inside a paragraph is wrapped as a display
+            if re.search(r'\\(?:begin|end)\{center\}|\\Large', I.plain) and x.id not in c.get('take', []): continue          # take: paragraphs with a centered line that belongs to the sentence
             w = C.words(I.plain) if I.plain else 0
             if w >= lo and (x.key in wh or C.words(I.plain) / (1 + x.n('inl') + 3 * x.n('disp')) >= r) or w >= c.get('also', 10 ** 6): x.pw = w; out.append(x)          # also: paragraphs with few words for their formulas, from this many words on
         return out
@@ -173,7 +184,7 @@ def signs_in(t, cmds=()):
             p = q.start()
         rest = t[:m.start(2)] + t[m.end(2):]                    # the sign behind the display goes
         if t[p - 1] in '.,;:' and t[p - 2] != '\\': t = rest[:p - 1] + m[2] + rest[p:]
-        elif re.search(r'(?:\\vdots|&)\Z', t[a:p]): t = rest
+        elif re.search(r'(?:\\vdots|&)\Z|\\end\{(?:center|tabular|tabularx|picture|tikzpicture|figure|table)\*?\}\Z', t[a:p]): t = rest          # a table or drawing takes no sign
         else: t = rest[:p] + m[2] + rest[p:]
         n += 1
     return t, n
