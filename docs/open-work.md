@@ -1,6 +1,6 @@
 # What is whole, and what is open
 
-State of 22 December 2026. For every work in this collection: what is complete, and what is missing. The links to read are on the [front page](../README.md).
+State of 23 December 2026. For every work in this collection: what is complete, and what is missing. The links to read are on the [front page](../README.md).
 
 "Whole" means that the text runs from the first page of the work to the last. How each text was made and checked is said on its own page. The texts are AI-produced, and no person has checked them unless the page says so.
 
@@ -8,6 +8,7 @@ State of 22 December 2026. For every work in this collection: what is complete, 
 
 | Work | Languages | Still open |
 | --- | --- | --- |
+| [Niels Henrik Abel](../editions/abel/), *Œuvres complètes* I and II (1881) | French, English | |
 | [Emmy Noether](https://github.com/KokunoYumeto/emmy-noether), Papers 1–43, the lectures of 1929/30 and the supplements | German and ten translations | Corrections of 22 December to Papers 23–31, 33, 35 and 36 are in the [selected papers](https://github.com/KokunoYumeto/emmy-noether#selected-papers-19071930) and not yet in the collected editions. Partial: Arabic and Persian (Works 1–8, part of 9), Indonesian (Papers 1–18, part of 19, and 36), Turkish (Paper 36) |
 | [Carl Friedrich Gauss](https://github.com/KokunoYumeto/gauss-collected-works), *Werke*, fourteen books | the original languages and English; twelve also in modern German | the facsimile of the diary in X.1 is transcribed in part |
 | [Heinrich Weber](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra), *Lehrbuch der Algebra* I–III | German, English | |
@@ -17,13 +18,23 @@ State of 22 December 2026. For every work in this collection: what is complete, 
 | [Gotthold Eisenstein](https://github.com/KokunoYumeto/eisenstein-mathematical-papers), all 54 papers, notes and letters | the original languages, English | |
 | [Sophus Lie and Friedrich Engel](https://github.com/KokunoYumeto/lie-engel-transformationsgruppen), *Transformationsgruppen* II and III | German, English | Volume I (1888, 632 pages) is not here |
 | [Paul Gordan](https://github.com/KokunoYumeto/paul-gordan): *Invariantentheorie* I and II, the three short works, and *Abelsche Functionen* with Alfred Clebsch | German or Latin, English | |
+| [Felix Hausdorff](../editions/hausdorff/), *Grundzüge der Mengenlehre* (1914) | German, English | |
+| [Kurt Hensel](../editions/hensel/), *Zahlentheorie* (1913) | German, English | |
+| [Charles Hermite](../editions/hermite/), *Sur quelques applications des fonctions elliptiques* (1885) | French, English | his *Œuvres* are not here |
+| [Edmund Landau](../editions/landau/), *Handbuch der Lehre von der Verteilung der Primzahlen* I and II (1909) | German, English | |
+| [Ernst Lindelöf](../editions/lindelof/), *Le calcul des résidus* (1905) | French, English | |
+| [Friedrich Schottky](../editions/schottky/), *Abriss einer Theorie der Abel’schen Functionen von drei Variabeln* (1880) | German, English | |
+| [Karl Weierstrass](../editions/weierstrass/), *Theorie der Abel’schen Functionen* (1849, 1854, 1856) | German, English | his *Werke* are not here |
+| [James Clerk Maxwell](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism), *A Treatise on Electricity and Magnetism* I and II (1873) | English | |
+| [J. Willard Gibbs](https://github.com/KokunoYumeto/gibbs-scientific-papers), *Scientific Papers* I and II (1906) | English | |
 | [Ernst Steinitz](../editions/steinitz/), eighteen works | German, English, Chinese | seven other publications, 152 pages, are listed there and not transcribed |
 | [Adolf Kneser](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung), *Variationsrechnung* | German, English, Chinese | |
 | [Luigi Bianchi](https://github.com/KokunoYumeto/bianchi-lezioni), *Geometria differenziale* I | Italian, English, Chinese | Volumes II (1903) and III (1909) are not here |
+| [Bianchi](https://github.com/KokunoYumeto/bianchi-lezioni/tree/main/gruppi-continui), *Lezioni sulla teoria dei gruppi continui finiti di trasformazioni* (1903) | Italian, English | the second edition of 1918 has more sections and is not here |
 | [Federigo Enriques](https://github.com/KokunoYumeto/enriques-superficie-algebriche), *Le superficie algebriche* | Italian, English | pages 284–285 are missing from the only scan we have. If you have the book, a photograph of the two pages would complete it |
 | [J. J. Sylvester](../editions/sylvester/), *Collected Mathematical Papers* I | English, with the three French originals | the [Chinese, Japanese and Korean texts](../working-texts/sylvester/) are working texts, the Korean through Paper 41 of 69. Volumes II–IV are not here |
 | [F. G. Frobenius](https://github.com/KokunoYumeto/frobenius-group-characters), ten papers on group characters | German, English | five later papers on the subject, about 85 pages |
-| [Évariste Galois](https://github.com/KokunoYumeto/evariste-galois-fr), *Œuvres mathématiques* (1897) | French, [English](https://github.com/KokunoYumeto/evariste-galois-en) | the manuscripts that Tannery published in 1908 (77 pages) are here only as a scan |
+| [Évariste Galois](https://github.com/KokunoYumeto/evariste-galois-fr), *Œuvres mathématiques* (1897) and the *Manuscrits* that Tannery published in 1908 | French, [English](https://github.com/KokunoYumeto/evariste-galois-en) | |
 | [Yoshio Mikami](https://github.com/KokunoYumeto/mikami-development-of-mathematics-in-china-and-japan), *Mathematics in China and Japan* | English, Japanese | |
 | [al-Battānī](https://github.com/KokunoYumeto/al-battani), *Zīj* | Arabic, Latin, English, Chinese | |
 | [al-Khwārizmī](https://github.com/KokunoYumeto/al-khwarizmi-public) | by work, see the table there | Rosen's Arabic text of the *Algebra* |
@@ -48,16 +59,13 @@ State of 22 December 2026. For every work in this collection: what is complete, 
 
 | Work | Here | Missing |
 | --- | --- | --- |
-| [Maxwell](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism), *Treatise* I | pp. 1–79 and 111–267 | pp. 80–110 and 268–425; Volume II |
 | [Poincaré](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1), *Œuvres* I | from the opening through the memoir on curves, French and English | Chapters XV and XVI of the memoir, and the end of the volume |
-| [Gibbs](https://github.com/KokunoYumeto/gibbs-scientific-papers), *Scientific Papers* I | pp. 1–134 | from p. 135 on; Volume II |
-| [Bianchi](https://github.com/KokunoYumeto/bianchi-lezioni), *Gruppi continui* | pp. 1–116, Italian and English | pp. 117–708 |
 | [Dedekind](../working-texts/dedekind.zip), *Werke* | I, pp. 1–100, and III, pp. 315–504, German and English. The two works on numbers, the lecture, LXII, LXIII and the letters among them are finished, see above, and so are XIII and XIV of I | the rest of I and III; II |
 | [Klein and Fricke](../working-texts/klein-fricke.zip), *Elliptische Modulfunctionen* I | scan pp. 1–42, German and English | the rest of I; II |
 | [Kronecker](../working-texts/kronecker.zip), *Grundzüge* | scan pp. 5–41, German and English | the rest |
 | [Picard](../working-texts/picard.zip), *Traité d'analyse* I | to p. 87, French and English | the rest |
 | [Seki](../working-texts/seki.zip), *Hatsubi sanpō* | images 1–7, notes to image 17 | the rest |
-| [Early German texts](../working-texts/early/) | Hensel whole; Hecke, Landau, Minkowski and Kummer in part; German only | the rest, a comparison with the print, a translation |
+| [Early German texts](../working-texts/early/) | Hecke, Minkowski and Kummer in part; German only. Hensel and Landau are finished, see above | the rest, a comparison with the print, a translation |
 
 ## Drafts not to rely on
 

@@ -1,6 +1,6 @@
 # How we transcribe and translate old mathematics
 
-This is how our editions of classical mathematics have been made since 23 December 2026: what the models do, what it costs, and how the translation keeps the author's voice. The instructions the models get are in [method/](method/), so that anyone can try them; words between << and >> are filled in for each book. The numbers for whole books come from Edmund Landau's *Handbuch der Lehre von der Verteilung der Primzahlen* (1909, two volumes, 955 pages) and from the *Œuvres complètes* of Niels Henrik Abel (1881, two volumes, 959 pages).
+This is how our editions of classical mathematics have been made since 23 December 2026: what the models do, what it costs, and how the translation keeps the author's voice. The instructions the models get are in [method/](method/), so that anyone can try them; words between << and >> are filled in for each book. The numbers for whole books come from Edmund Landau's *Handbuch der Lehre von der Verteilung der Primzahlen* (1909, two volumes, 955 pages) from the *Œuvres complètes* of Niels Henrik Abel (1881, two volumes, 959 pages), from Felix Hausdorff's *Grundzüge der Mengenlehre* (1914, 483 pages) and from Luigi Bianchi's *Gruppi continui* (1903, 708 pages printed from handwriting).
 
 ## In short
 
@@ -14,7 +14,17 @@ This is how our editions of classical mathematics have been made since 23 Decemb
 
 Together that is about $38 for Landau's two volumes, from the scan to an English text that has been checked once. These are the fees of the batch interfaces of Anthropic and OpenAI. They leave out the work around it, which Claude Opus 5.6 at effort max does in a running session: preparing the pictures, writing the programs and the author's page, deciding doubtful places on the scan, and setting the book. Our earlier transcriptions cost 6 to 10 cents a page for a single reading.
 
-**The same work with agents.** For Abel, agents in a running session did the reading, and only the translation went over a batch interface. At list prices the first reading (Claude Opus 5.6 at effort low) came to 7.5 cents a page, the second (Claude Sonnet 5.6 at effort low) to 3.9, the doubtful places (Claude Opus 5.6 at effort high) to 2.6, the translation (GPT-6.2 Sol at reasoning effort max) to 0.5, and reading the English beside the French (Claude Opus 5.6 at effort high) to 3.8. That is about 18 cents a page, more than four times Landau's price. An agent reads its whole conversation again at every step, and a batch request does not. The batch interface is the cheaper way.
+**The same work with agents.** For the other three books, agents in a running session did the reading, and only the translation went over a batch interface. In cents a page, at list prices:
+
+| Step | Model and setting | Abel | Hausdorff | Bianchi |
+|---|---|---|---|---|
+| First reading | Claude Opus 5.6 at effort low | 7.5 | 8.5 | 14.0 |
+| Second reading | Claude Sonnet 5.6 at effort low | 3.9 | 4.3 | 7.5 |
+| Places where the two differ | Claude Opus 5.6, at effort high for Abel, at effort max in the running session for the others | 2.6 | not measured | not measured |
+| Translation | GPT-6.2 Sol at reasoning effort max | 0.5 | 1.0 | 0.4 |
+| The translation read beside the original | Claude Opus 5.6 at effort high | 3.8 | 5.4 | 5.0 |
+
+That is four to seven times Landau's price. An agent reads its whole conversation again at every step, and a batch request does not. The batch interface is the cheaper way. Bianchi's pages cost more to read because handwriting needs larger pictures, two for each page.
 
 ## Transcription
 
@@ -22,7 +32,7 @@ Together that is about $38 for Landau's two volumes, from the scan to an English
 2. **Settle the form before the first page.** Every kind of thing that the book prints gets one form in LaTeX: headings, footnotes, spaced words, Fraktur letters, sums, tables, figures. These rules go with every request ([transcription.txt](method/transcription.txt)). Without them each page comes back in its own dialect, and two readings cannot be compared.
 3. **Find the cheapest setting that reads correctly.** We had the same thirteen pages read in six settings before we sent a book. That test cost $2.16.
 4. **Add a second reader of another kind.** A smaller model reads every page again for a tenth of the price. It makes more mistakes than the first, but they are different ones.
-5. **Look only at the differences.** A program first makes equal what prints the same, then lists every place where the two readings differ. For each place a model gets an enlarged strip of the page and both readings, without being told which is which, and says what is printed ([differences.txt](method/differences.txt)). In Landau, from page 57 on, there were 1,147 such places on 372 of 896 pages. The first reader was right in 1,026 of them, the second in 80, and neither in 41. So the second reader uncovered 121 mistakes of the first, for a quarter of a cent a page. For Abel the second reader was a stronger model, Claude Sonnet 5.6 at effort low. The two readings differed in only 161 places, on 76 of 959 pages; about 25 of these were mistakes of the first reader, most of them full stops and commas.
+5. **Look only at the differences.** A program first makes equal what prints the same, then lists every place where the two readings differ. For each place a model gets an enlarged strip of the page and both readings, without being told which is which, and says what is printed ([differences.txt](method/differences.txt)). In Landau, from page 57 on, there were 1,147 such places on 372 of 896 pages. The first reader was right in 1,026 of them, the second in 80, and neither in 41. So the second reader uncovered 121 mistakes of the first, for a quarter of a cent a page. For Abel the second reader was a stronger model, Claude Sonnet 5.6 at effort low. The two readings differed in only 161 places, on 76 of 959 pages; about 25 of these were mistakes of the first reader, most of them full stops and commas. For Hausdorff the same two models differed in 233 places, on 70 of 483 pages, and seven of these were small mistakes of the first reader. Bianchi's handwriting gave 587 differences besides punctuation, and 28 mistakes of the first reader.
 6. **Keep the misprints.** The original text stays as it was printed. Misprints are marked and listed, and the translation has the corrected reading.
 
 A mistake that both readers make in the same way is not found by this. Where the wording or a formula matters, look at the scan.
@@ -35,7 +45,7 @@ About four pages go into one request, one picture a page for the first reader an
 2. **Large parts.** At reasoning effort max the model spends 38,000 to 57,000 tokens on an answer, almost whatever the length of the text. A part of 50 to 60 printed pages therefore costs half as much a page as a part of 27.
 3. **A glossary goes with every part.** It names the works in English from which each term comes.
 4. **The model also reports.** Besides the translation it lists the terms it had to choose, mistakes it noticed in the original, and places whose meaning it could not settle.
-5. **A second model reads the English beside the original**, paragraph by paragraph, and reports four things only: a changed meaning, a wrong term, a sentence that has to be read twice, and a place where the author speaks and the English merely reports it ([check.txt](method/check.txt)). We tested this reader by planting 28 changes of meaning in 113 paragraphs. It found 27 of them, at low, medium and high effort alike. In Landau's two volumes it improved 117 places, about 30 of them shifts of meaning, and in Abel's two volumes 113 places.
+5. **A second model reads the English beside the original**, paragraph by paragraph, and reports four things only: a changed meaning, a wrong term, a sentence that has to be read twice, and a place where the author speaks and the English merely reports it ([check.txt](method/check.txt)). We tested this reader by planting 28 changes of meaning in 113 paragraphs. It found 27 of them, at low, medium and high effort alike. In Landau's two volumes it improved 117 places, about 30 of them shifts of meaning, in Abel's two volumes 113 places, in Hausdorff 83 and in Bianchi 95.
 
 A stronger model did not pay. On 48 pages of Kurt Hensel's *Zahlentheorie*, GPT-6.3 Astra at reasoning effort max cost five times as much as GPT-6.2 Sol. A blind comparison of the 53 passages that differed most came out about even.
 
@@ -50,7 +60,7 @@ People read these books for pleasure. They know the theorems, or can look them u
 
 ### What the model gets
 
-1. **A text about the voice.** It is part of the instructions for translating ([from German](method/translation_from_german.txt), [from French](method/translation_from_french.txt)). Its main points:
+1. **A text about the voice.** It is part of the instructions for translating ([from German](method/translation_from_german.txt), [from French](method/translation_from_french.txt), [from Italian](method/translation_from_italian.txt)). Its main points:
    - Read the whole part before you translate a word. How long are the author's sentences, and where do they land? What excites them, what bores them, where are they joking with a straight face?
    - Before each paragraph, settle what the author is doing in it: telling a story, boasting, warning, teasing, settling an account, or simply working. Then make the English reader feel it.
    - The voice is what the author chose. The grammar of the language and the manners of the time made everybody write certain things in a certain way; that is not the voice, and it becomes good English. What could have been said differently, and was not, is the author's own.
@@ -59,7 +69,7 @@ People read these books for pleasure. They know the theorems, or can look them u
    - In proofs the voice is the pace: how the author begins, how fast they move, what they call trivial, how they stop.
    - A list of what makes a translation dead: nouns where English has a verb, "there results", "it is to be remarked that", *thereby* and *whereof*, the word order of the original.
 2. **A page about the author**, made from the original alone before the first word is translated ([method/authors/](method/authors/)). We read the foreword, the introductions, the remarks and some thirty pages of the text, and write down how the author talks: the length and shape of the sentences, "I" and "we", the temper, the humour, and what they never do. Then come about ten of the author's own sentences, each with an English that keeps its effect.
-3. **The prose in whole paragraphs.** Units between formulas cut an author's sentences to pieces. Forewords, introductions, histories and remarks are therefore translated as whole paragraphs, in parts of about 4,000 words.
+3. **The prose in whole paragraphs.** Units between formulas cut an author's sentences to pieces. Forewords, introductions, histories and remarks are therefore translated as whole paragraphs, in parts of about 4,000 words. Hausdorff and Bianchi were translated in whole paragraphs from beginning to end: the model sees each displayed formula in its place and writes only a mark for it. The Italian instructions have this form.
 
 ### What the tests showed
 
@@ -94,7 +104,7 @@ The judge is a model too, and these are small numbers. Whether a translation is 
 
 ## Where it is used
 
-All of it in Landau's *Handbuch*, in Abel's *Œuvres complètes* and in the *Manuscrits* of Galois. The author's voice in Galois's *Œuvres mathématiques*, Dedekind's *Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*, Hensel's *Zahlentheorie*, and works by Weierstrass, Schottky, Hermite and Lindelöf. For these the original text came from earlier transcriptions, ours or Project Gutenberg's. Each edition says what was done for it.
+All of it in Landau's *Handbuch*, in Abel's *Œuvres complètes*, in Hausdorff's *Grundzüge der Mengenlehre*, in Bianchi's *Gruppi continui* and in the *Manuscrits* of Galois. The author's voice in Galois's *Œuvres mathématiques*, Dedekind's *Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*, Hensel's *Zahlentheorie*, and works by Weierstrass, Schottky, Hermite and Lindelöf. For these the original text came from earlier transcriptions, ours or Project Gutenberg's. Each edition says what was done for it.
 
 ## Who made this
 
