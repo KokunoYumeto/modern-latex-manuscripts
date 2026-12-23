@@ -1,6 +1,6 @@
 # How we transcribe and translate old mathematics
 
-This is how our editions of classical mathematics have been made since 23 December 2026: what the models do, what it costs, and how the translation keeps the author's voice. The instructions the models get are in [method/](method/), so that anyone can try them; words between << and >> are filled in for each book. The numbers for whole books come from Edmund Landau's *Handbuch der Lehre von der Verteilung der Primzahlen* (1909, two volumes, 955 pages).
+This is how our editions of classical mathematics have been made since 23 December 2026: what the models do, what it costs, and how the translation keeps the author's voice. The instructions the models get are in [method/](method/), so that anyone can try them; words between << and >> are filled in for each book. The numbers for whole books come from Edmund Landau's *Handbuch der Lehre von der Verteilung der Primzahlen* (1909, two volumes, 955 pages) and from the *Œuvres complètes* of Niels Henrik Abel (1881, two volumes, 959 pages).
 
 ## In short
 
@@ -14,13 +14,15 @@ This is how our editions of classical mathematics have been made since 23 Decemb
 
 Together that is about $38 for Landau's two volumes, from the scan to an English text that has been checked once. These are the fees of the batch interfaces of Anthropic and OpenAI. They leave out the work around it, which Claude Opus 5.6 at effort max does in a running session: preparing the pictures, writing the programs and the author's page, deciding doubtful places on the scan, and setting the book. Our earlier transcriptions cost 6 to 10 cents a page for a single reading.
 
+**The same work with agents.** For Abel, agents in a running session did the reading, and only the translation went over a batch interface. At list prices the first reading (Claude Opus 5.6 at effort low) came to 7.5 cents a page, the second (Claude Sonnet 5.6 at effort low) to 3.9, the doubtful places (Claude Opus 5.6 at effort high) to 2.6, the translation (GPT-6.2 Sol at reasoning effort max) to 0.5, and reading the English beside the French (Claude Opus 5.6 at effort high) to 3.8. That is about 18 cents a page, more than four times Landau's price. An agent reads its whole conversation again at every step, and a batch request does not. The batch interface is the cheaper way.
+
 ## Transcription
 
 1. **Find the best scan.** Scans of the same book differ in quality. We compare them on a few hard pages, and we take the original page pictures instead of the compressed PDF. Every page is cut to its printed area and sent as large as the model accepts.
 2. **Settle the form before the first page.** Every kind of thing that the book prints gets one form in LaTeX: headings, footnotes, spaced words, Fraktur letters, sums, tables, figures. These rules go with every request ([transcription.txt](method/transcription.txt)). Without them each page comes back in its own dialect, and two readings cannot be compared.
 3. **Find the cheapest setting that reads correctly.** We had the same thirteen pages read in six settings before we sent a book. That test cost $2.16.
 4. **Add a second reader of another kind.** A smaller model reads every page again for a tenth of the price. It makes more mistakes than the first, but they are different ones.
-5. **Look only at the differences.** A program first makes equal what prints the same, then lists every place where the two readings differ. For each place a model gets an enlarged strip of the page and both readings, without being told which is which, and says what is printed ([differences.txt](method/differences.txt)). In Landau, from page 57 on, there were 1,147 such places on 372 of 896 pages. The first reader was right in 1,026 of them, the second in 80, and neither in 41. So the second reader uncovered 121 mistakes of the first, for a quarter of a cent a page.
+5. **Look only at the differences.** A program first makes equal what prints the same, then lists every place where the two readings differ. For each place a model gets an enlarged strip of the page and both readings, without being told which is which, and says what is printed ([differences.txt](method/differences.txt)). In Landau, from page 57 on, there were 1,147 such places on 372 of 896 pages. The first reader was right in 1,026 of them, the second in 80, and neither in 41. So the second reader uncovered 121 mistakes of the first, for a quarter of a cent a page. For Abel the second reader was a stronger model, Claude Sonnet 5.6 at effort low. The two readings differed in only 161 places, on 76 of 959 pages; about 25 of these were mistakes of the first reader, most of them full stops and commas.
 6. **Keep the misprints.** The original text stays as it was printed. Misprints are marked and listed, and the translation has the corrected reading.
 
 A mistake that both readers make in the same way is not found by this. Where the wording or a formula matters, look at the scan.
@@ -33,7 +35,7 @@ About four pages go into one request, one picture a page for the first reader an
 2. **Large parts.** At reasoning effort max the model spends 38,000 to 57,000 tokens on an answer, almost whatever the length of the text. A part of 50 to 60 printed pages therefore costs half as much a page as a part of 27.
 3. **A glossary goes with every part.** It names the works in English from which each term comes.
 4. **The model also reports.** Besides the translation it lists the terms it had to choose, mistakes it noticed in the original, and places whose meaning it could not settle.
-5. **A second model reads the English beside the original**, paragraph by paragraph, and reports four things only: a changed meaning, a wrong term, a sentence that has to be read twice, and a place where the author speaks and the English merely reports it ([check.txt](method/check.txt)). We tested this reader by planting 28 changes of meaning in 113 paragraphs. It found 27 of them, at low, medium and high effort alike. In Landau's two volumes it improved 117 places, about 30 of them shifts of meaning.
+5. **A second model reads the English beside the original**, paragraph by paragraph, and reports four things only: a changed meaning, a wrong term, a sentence that has to be read twice, and a place where the author speaks and the English merely reports it ([check.txt](method/check.txt)). We tested this reader by planting 28 changes of meaning in 113 paragraphs. It found 27 of them, at low, medium and high effort alike. In Landau's two volumes it improved 117 places, about 30 of them shifts of meaning, and in Abel's two volumes 113 places.
 
 A stronger model did not pay. On 48 pages of Kurt Hensel's *Zahlentheorie*, GPT-6.3 Astra at reasoning effort max cost five times as much as GPT-6.2 Sol. A blind comparison of the 53 passages that differed most came out about even.
 
@@ -92,7 +94,7 @@ The judge is a model too, and these are small numbers. Whether a translation is 
 
 ## Where it is used
 
-All of it in Landau's *Handbuch* (in preparation). The author's voice in Dedekind's *Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*, Hensel's *Zahlentheorie*, and works by Weierstrass, Schottky, Hermite and Lindelöf. For these the original text came from earlier transcriptions, ours or Project Gutenberg's. Each edition says what was done for it.
+All of it in Landau's *Handbuch* and in Abel's *Œuvres complètes*. The author's voice in Dedekind's *Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*, Hensel's *Zahlentheorie*, and works by Weierstrass, Schottky, Hermite and Lindelöf. For these the original text came from earlier transcriptions, ours or Project Gutenberg's. Each edition says what was done for it.
 
 ## Who made this
 
