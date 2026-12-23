@@ -1,0 +1,99 @@
+# How we transcribe and translate old mathematics
+
+This is how our editions of classical mathematics have been made since 23 December 2026: what the models do, what it costs, and how the translation keeps the author's voice. The instructions the models get are in [method/](method/), so that anyone can try them; words between << and >> are filled in for each book. The numbers for whole books come from Edmund Landau's *Handbuch der Lehre von der Verteilung der Primzahlen* (1909, two volumes, 955 pages).
+
+## In short
+
+| Step | Model and setting | Cents a page |
+|---|---|---|
+| First reading of the scan | Claude Opus 5.6 at effort low | 2.4 |
+| Second reading of the scan | Claude Haiku 5.5 at effort high | 0.25 |
+| Every place where the two differ, on an enlarged strip | Claude Opus 5.6 at effort low | 0.35 |
+| Translation: the model returns only the words | GPT-6.2 Sol at reasoning effort max | 0.6 |
+| The translation read beside the original | Claude Opus 5.6 at effort medium | 0.4 |
+
+Together that is about $38 for Landau's two volumes, from the scan to an English text that has been checked once. These are the fees of the batch interfaces of Anthropic and OpenAI. They leave out the work around it, which Claude Opus 5.6 at effort max does in a running session: preparing the pictures, writing the programs and the author's page, deciding doubtful places on the scan, and setting the book. Our earlier transcriptions cost 6 to 10 cents a page for a single reading.
+
+## Transcription
+
+1. **Find the best scan.** Scans of the same book differ in quality. We compare them on a few hard pages, and we take the original page pictures instead of the compressed PDF. Every page is cut to its printed area and sent as large as the model accepts.
+2. **Settle the form before the first page.** Every kind of thing that the book prints gets one form in LaTeX: headings, footnotes, spaced words, Fraktur letters, sums, tables, figures. These rules go with every request ([transcription.txt](method/transcription.txt)). Without them each page comes back in its own dialect, and two readings cannot be compared.
+3. **Find the cheapest setting that reads correctly.** We had the same thirteen pages read in six settings before we sent a book. That test cost $2.16.
+4. **Add a second reader of another kind.** A smaller model reads every page again for a tenth of the price. It makes more mistakes than the first, but they are different ones.
+5. **Look only at the differences.** A program first makes equal what prints the same, then lists every place where the two readings differ. For each place a model gets an enlarged strip of the page and both readings, without being told which is which, and says what is printed ([differences.txt](method/differences.txt)). In Landau, from page 57 on, there were 1,147 such places on 372 of 896 pages. The first reader was right in 1,026 of them, the second in 80, and neither in 41. So the second reader uncovered 121 mistakes of the first, for a quarter of a cent a page.
+6. **Keep the misprints.** The original text stays as it was printed. Misprints are marked and listed, and the translation has the corrected reading.
+
+A mistake that both readers make in the same way is not found by this. Where the wording or a formula matters, look at the scan.
+
+About four pages go into one request, one picture a page for the first reader and two for the second.
+
+## Translation
+
+1. **The program carries the formulas, the model writes the words.** A program cuts the text into numbered units between the displayed formulas. The model reads everything and returns only the units; the displays are put back by the program, and the formulas inside the sentences are compared with the original. This is cheaper, and no sign gets lost in a display.
+2. **Large parts.** At reasoning effort max the model spends 38,000 to 57,000 tokens on an answer, almost whatever the length of the text. A part of 50 to 60 printed pages therefore costs half as much a page as a part of 27.
+3. **A glossary goes with every part.** It names the works in English from which each term comes.
+4. **The model also reports.** Besides the translation it lists the terms it had to choose, mistakes it noticed in the original, and places whose meaning it could not settle.
+5. **A second model reads the English beside the original**, paragraph by paragraph, and reports four things only: a changed meaning, a wrong term, a sentence that has to be read twice, and a place where the author speaks and the English merely reports it ([check.txt](method/check.txt)). We tested this reader by planting 28 changes of meaning in 113 paragraphs. It found 27 of them, at low, medium and high effort alike. In Landau's two volumes it improved 117 places, about 30 of them shifts of meaning.
+
+A stronger model did not pay. On 48 pages of Kurt Hensel's *Zahlentheorie*, GPT-6.3 Astra at reasoning effort max cost five times as much as GPT-6.2 Sol. A blind comparison of the 53 passages that differed most came out about even.
+
+## The author's voice
+
+People read these books for pleasure. They know the theorems, or can look them up; they come for the author. So we ask the translator to imagine the author speaking today. The voice stays the author's, a reader of today understands every sentence at once, and nothing is added. The translator does not pretend to be the author, and does not make the author disappear.
+
+| Original | Our earlier translation | Now |
+|---|---|---|
+| Was beweisbar ist, soll in der Wissenschaft nicht ohne Beweis geglaubt werden. (Dedekind, 1888) | What is capable of proof ought not to be believed in science without proof. | What can be proved shall not, in science, be believed without proof. |
+| Dies gelang mir am 24. November 1858, und wenige Tage darauf theilte ich das Ergebniß meines Nachdenkens meinem theuren Freunde Durège mit ... (Dedekind, 1872) | In this I succeeded on 24 November 1858, and a few days later I communicated the result of my reflections to my dear friend Durège ... | I succeeded on 24 November 1858, and a few days later I told my dear friend Durège the result of my thinking ... |
+
+### What the model gets
+
+1. **A text about the voice.** It is part of the instructions for translating ([from German](method/translation_from_german.txt), [from French](method/translation_from_french.txt)). Its main points:
+   - Read the whole part before you translate a word. How long are the author's sentences, and where do they land? What excites them, what bores them, where are they joking with a straight face?
+   - Before each paragraph, settle what the author is doing in it: telling a story, boasting, warning, teasing, settling an account, or simply working. Then make the English reader feel it.
+   - The voice is what the author chose. The grammar of the language and the manners of the time made everybody write certain things in a certain way; that is not the voice, and it becomes good English. What could have been said differently, and was not, is the author's own.
+   - The small words carry the attitude (*doch*, *freilich*, *übrigens*; *sans doute*, *du reste*). None of them simply disappears.
+   - Do not act. No joke, no warmth and no exclamation mark that the author did not write.
+   - In proofs the voice is the pace: how the author begins, how fast they move, what they call trivial, how they stop.
+   - A list of what makes a translation dead: nouns where English has a verb, "there results", "it is to be remarked that", *thereby* and *whereof*, the word order of the original.
+2. **A page about the author**, made from the original alone before the first word is translated ([method/authors/](method/authors/)). We read the foreword, the introductions, the remarks and some thirty pages of the text, and write down how the author talks: the length and shape of the sentences, "I" and "we", the temper, the humour, and what they never do. Then come about ten of the author's own sentences, each with an English that keeps its effect.
+3. **The prose in whole paragraphs.** Units between formulas cut an author's sentences to pieces. Forewords, introductions, histories and remarks are therefore translated as whole paragraphs, in parts of about 4,000 words.
+
+### What the tests showed
+
+We took 35 passages, about 9,400 words, by Hensel, Weierstrass, Hermite, Dedekind and Landau, and had them translated in several ways. The judge was a model of another maker, Grok 4.7 at reasoning effort high. It was not told which version was which, and every test was run twice.
+
+**Who is speaking?** Names and subjects were masked, and the judge had to say which of the five authors it was hearing.
+
+| Version | All five authors | Hensel, the hardest |
+|---|---|---|
+| the original | 99 % | 94 % |
+| our earlier instruction, which asked for the author's voice in one sentence (one run only) | 97 % | 88 % |
+| the text about the voice, without the author's page | 90 % | 62 % |
+| the text and the author's page | 99 % | 94 % |
+
+So general advice alone makes authors sound more alike, and the page about the author brings them back.
+
+**Which English is best to read?** Read alone, the version with the author's page came first 19 times out of 46, the same version after corrections by a second model 15 times, and our earlier one 12 times. A translation by Claude Opus 5.6 at effort max never came first in its 30 comparisons; the judge mostly found that it sounded like a translation. With the original beside it the judge turned around: it preferred whatever kept every single word. There Claude's translation came first 19 times out of 30, and the version with the author's page only 2 times out of 46. It named 13 errors of meaning in that version and the corrected one. We looked them up one by one: one was an error, and the others were matters of taste.
+
+**A correction can do harm.** The second model had compared the English with the original and made it more exact, but harder to read. Our instruction now says that a correction must read at least as easily as what it replaces.
+
+The judge is a model too, and these are small numbers. Whether a translation is good to read is for its readers to say.
+
+### What goes wrong, and what helps
+
+| What happens | What helps |
+|---|---|
+| The model acts: charm and jokes that are not there. | The rule against acting, and a check that lists every place livelier than the original. |
+| It puts on a costume ("one is wont to"), because the book is old. | The author speaks today. |
+| It takes German word order for voice ("In this I succeeded"). | The voice is what the author chose, not what the grammar required. |
+| The first pages live, and from page 30 on it is a textbook again. | The author's page goes with every part, and the check reads the middle and the end. |
+| It translates what the author wrote in a third language, such as a Greek motto. | Those words stay as they are; their meaning goes into the notes. |
+
+## Where it is used
+
+All of it in Landau's *Handbuch* (in preparation). The author's voice in Dedekind's *Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*, Hensel's *Zahlentheorie*, and works by Weierstrass, Schottky, Hermite and Lindelöf. For these the original text came from earlier transcriptions, ours or Project Gutenberg's. Each edition says what was done for it.
+
+## Who made this
+
+The method was worked out in December 2026 by Claude Opus 5.6 (Anthropic) at effort max, under the coordination of Floris Alderliefste. Letting a program carry the formulas over was first done for our edition of Eisenstein's papers, with GPT-6.2 Sol, and developed further by GPT-6.3 Astra (both OpenAI, at reasoning effort max). That a translation should let you hear the author, as if speaking today, was Floris Alderliefste's idea. This page and the instructions are dedicated to the public domain under CC0 1.0.
