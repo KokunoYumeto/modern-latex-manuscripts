@@ -1,0 +1,45 @@
+% macros.tex: the commands of this book (Claude Opus 5.6 at effort max, 23 Dec 2026)
+\newunicodechar{–}{--}
+\newunicodechar{—}{---}
+\newcommand{\Zeta}{\mathrm{Z}}
+\newcommand{\Chi}{\mathrm{X}}
+\newcommand{\RunIn}[1]{\textit{#1}}
+\newcommand{\Abbr}[2]{\ifnum\pdfstrcmp{\Here}{en}=0 #2\else #1\fi}
+% the place of a formula, for the links: \FA{section-number}
+\newcommand{\FA}[1]{\AtKey{\Here-f-#1}}
+\newcommand{\FR}[2]{\Go{\Here-f-#1}{#2}}
+% many fractions stand in the lines of the text: a little more room between such lines
+\AtBeginDocument{\setlength{\lineskip}{2.4pt}\setlength{\lineskiplimit}{1.6pt}}
+% no space after the text of a note to a displayed formula
+\let\NoteText\footnotetext \renewcommand{\footnotetext}[1]{\NoteText{#1}\ignorespaces}
+% ---- books, parts, chapters and sections: their levels in the bookmarks
+% unit 1 is the preface, 2 and 3 are the chapters of the introduction, 4 to 84 the chapters in books and parts, 85 the sources, 86 the bibliography
+\newcommand{\UnitLevel}[1]{\ifnum#1=1 1\else\ifnum#1<4 2\else\ifnum#1>84 1\else 3\fi\fi\fi}
+\newcommand{\SectLevel}[1]{\ifnum#1<4 3\else 4\fi}
+\newcommand{\CurUnit}{1}
+\newif\ifAfterOpening
+\newcommand{\OpenBook}[4]{\clearpage\Drop{\Here-#1}{1}{#4}\vspace*{16mm}{\centering\color{Ink}\interlinepenalty=10000 {\large\textls[60]{#2}\par}\vskip 12pt{\LARGE #3\par}}\nobreak\vskip 12mm\nobreak\global\AfterOpeningtrue}
+\newcommand{\OpenPart}[4]{\par\ifAfterOpening\nobreak\else\addvspace{40pt plus 6pt minus 4pt}\Needspace{25\baselineskip}\fi\Drop{\Here-#1}{2}{#4}\nobreak{\centering\color{Ink}\interlinepenalty=10000 {\large #2\par}\nobreak\vskip 7pt\nobreak{\Large\bfseries #3\par}}\nobreak\vskip 12pt\nobreak\global\AfterOpeningtrue}
+\makeatletter
+\renewcommand{\PaperStart}[2]{%
+ \ifnum#1=1 \else\par\ifAfterOpening\nobreak\vskip 6pt\nobreak\else\addvspace{30pt plus 3pt minus 3pt}\Needspace{17\baselineskip}\fi\fi\global\AfterOpeningfalse
+ \marks\PaperMarks{#1}\nobreak\gdef\CurUnit{#1}%
+ \begingroup\edef\X{\endgroup\noexpand\Drop{\Here-#1}{\UnitLevel{#1}}}\X{#2}\nobreak
+ \noindent\hbox to\linewidth{\sffamily\small\color{Ochre}\bfseries \UName{#1}\hfil
+ \normalfont\small\sffamily\Go{\Other-#1}{\OtherName\enspace\PageFor{\Other-#1}\enspace\(\rightarrow\)}}\par\nobreak
+ \vskip 4pt\Rule\nobreak\ignorespaces}
+\renewcommand{\Sect}[4]{\par\ifAfterTitle\global\AfterTitlefalse\nobreak\vskip 11pt\nobreak\else\addvspace{19pt plus 3pt minus 2pt}\needspace{6\baselineskip}\fi
+ {\centering\AtKey{\Here-s-#1}\begingroup\edef\X{\endgroup\noexpand\bookmark[dest=\DestPrefix\Here-s-#1,level=\SectLevel{\CurUnit}]}\X{#4}\normalfont\large\bfseries\color{Ink}\interlinepenalty=10000 #2\if\relax\detokenize{#3}\relax\else\par\nobreak\vskip 3pt \normalsize #3\fi\par}\nobreak\vskip 7pt\nobreak\@afterindentfalse\@afterheading}
+% ---- a link in the left margin from a section to Landau's notes on its sources
+\newcommand{\PlaceSource}[4]{\csgappto{Side@#3}{\put(3.5mm,\dimexpr#4sp-\paperheight\relax){\makebox[14.5mm][r]{\normalfont\sffamily\scriptsize\Go{#1-q-#2}{\ifnum\pdfstrcmp{#1}{en}=0 Sources\else Quellen\fi}}}}}
+\newcommand{\SourceMark}[1]{\pdfsavepos\begingroup\edef\X{\endgroup\noexpand\write\noexpand\@auxout{\string\PlaceSource{\Here}{#1}{\noexpand\number\noexpand\c@page}{\noexpand\number\noexpand\pdflastypos}}}\X\ignorespaces}
+% ---- the notes on the sources and the bibliography
+\newcommand{\QHead}[2]{\par\addvspace{11pt plus 2pt}\Needspace{3\baselineskip}\noindent#1{\bfseries #2}\par\nobreak\vskip 2pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\AHead}[1]{\par\addvspace{9pt plus 2pt}\Needspace{3\baselineskip}\noindent{\bfseries\color{Ink}#1}\par\nobreak\vskip 1pt\nobreak}
+\newcommand{\BEntry}[3]{\par\noindent\hangindent=2.3em\hangafter=1\makebox[2.3em][l]{\AtKey{\Here-b-#1}\textbf{#2}}#3\par}
+% ---- contents: books and parts between the chapters
+\newif\ifRowAfterRow
+\newcommand{\ORow}[4]{\par\ifRowAfterRow\nobreak\vskip 9pt\nobreak\else\vskip 0pt plus 1fil\penalty-300\vskip 11pt\Needspace{13\baselineskip}\fi\global\RowAfterRowtrue\noindent
+ \parbox[t]{\linewidth}{\raggedright\ifnum\pdfstrcmp{#1}{B}=0 \large\bfseries\else\normalsize\bfseries\fi\Go{\OrigCode-#2}{\foreignlanguage{\OrigBabel}{\strut#3}}\par\vskip 1pt\Go{en-#2}{\mdseries\itshape\strut#4\strut}}\par\nobreak\vskip 3pt\nobreak\Rule\nobreak}
+\AtBeginDocument{\let\RowOfUnit\URow \renewcommand{\URow}{\global\RowAfterRowfalse\RowOfUnit}}
+\makeatother
