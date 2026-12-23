@@ -28,13 +28,13 @@ Photographs: the copy of the University of California, Berkeley, in the [Interne
 
 Errors may remain. Corrections are welcome through the [issues page](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues).
 
-## Other English translations of single pieces
+## Earlier translations into English
 
-- The pamphlet of 1824 on the equation of the fifth degree, an extract on the binomial series and the problem of mechanics, in D. E. Smith, *A Source Book in Mathematics* (1929).
-- The memoir for the Paris Academy, by John Little (2025).
-- The first part of the *Recherches sur les fonctions elliptiques*, by Barnes.
-- The problem of mechanics, by Igor Podlubny and others ([arXiv:1802.05441](https://arxiv.org/abs/1802.05441)).
-- *Abel on Analysis*, translated by Philip Horowitz (Kendrick Press, 2007): papers on elliptic and Abelian functions and on series, with letters.
+- D. E. Smith, *A Source Book in Mathematics* (1929): the pamphlet of 1824 on the equation of the fifth degree (W. H. Langdon), a part of the paper on the binomial series (Albert A. Bennett) and the problem of mechanics (J. D. Tamarkin).
+- M. E. Barnes, *Studies on Elliptic Functions*, in *Convergence* (Mathematical Association of America, 2007): the first part of the *Recherches sur les fonctions elliptiques*.
+- P. Horowitz, *Abel on Analysis* (Kendrick Press, 2007): papers on elliptic and abelian functions and on series, with letters.
+- I. Podlubny, R. L. Magin and I. Trymorush, *Niels Henrik Abel and the birth of fractional calculus* (2017), [arXiv:1802.05441](https://arxiv.org/abs/1802.05441): the first part of the paper of 1823 on definite integrals and the problem of mechanics.
+- J. Little, [*Memoir on a general property of a very extensive class of transcendental functions*](https://crossworks.holycross.edu/math_fac_scholarship/25) (College of the Holy Cross, 2025): the memoir for the Paris Academy, with a commentary.
 
 This translation was made without them.
 
