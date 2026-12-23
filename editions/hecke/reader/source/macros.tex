@@ -1,0 +1,55 @@
+% macros.tex: the commands of this book (Claude Opus 5.6 at effort max, 23 Dec 2026)
+\newunicodechar{–}{--}
+\newunicodechar{—}{---}
+% capital Greek letters that look like Latin ones
+\providecommand{\Alpha}{\mathrm{A}}
+\providecommand{\Beta}{\mathrm{B}}
+\providecommand{\Epsilon}{\mathrm{E}}
+\providecommand{\Zeta}{\mathrm{Z}}
+\providecommand{\Eta}{\mathrm{H}}
+\providecommand{\Mu}{\mathrm{M}}
+\providecommand{\Chi}{\mathrm{X}}
+\newcommand{\RunIn}[1]{\emph{#1}}
+% the place of a formula, for the links: \FA{key}, \FR{key}{text}
+\newcommand{\FA}[1]{\AtKey{\Here-f-#1}}
+\newcommand{\FR}[2]{\Go{\Here-f-#1}{#2}}
+% many fractions stand in the lines of the text: a little more room between such lines
+\AtBeginDocument{\setlength{\lineskip}{2.4pt}\setlength{\lineskiplimit}{1.6pt}}
+% no space after the text of a note to a displayed formula
+\let\NoteText\footnotetext \renewcommand{\footnotetext}[1]{\NoteText{#1}\ignorespaces}
+% ---- the chapters open above the sections; the level of every part in the bookmarks stands in levels.tex
+\makeatletter
+\newcommand{\UnitLevelIs}[2]{\@namedef{UL@#1}{#2}}
+\input{levels}
+\newif\ifAfterOpening
+% \KOpening{key}{level}{number}{title}{bookmark}
+\newcommand{\KOpening}[5]{\par\ifAfterOpening\nobreak\vskip 11mm\nobreak\else\clearpage\vspace*{10mm}\fi\Drop{\Here-#1}{#2}{#5}%
+ {\centering\color{Ink}\interlinepenalty=10000 {\large #3\par}\nobreak\vskip 9pt\nobreak{\LARGE #4\par}}\nobreak\vskip 9mm\nobreak\global\AfterOpeningtrue\@afterindentfalse\@afterheading}
+\renewcommand{\PaperStart}[2]{%
+ \ifnum#1=1 \else\par\ifAfterOpening\if@nobreak\else\global\AfterOpeningfalse\fi\fi % text between the opening of a chapter and its first section
+ \ifAfterOpening\nobreak\vskip 4pt\nobreak\else\addvspace{26pt plus 4pt minus 3pt}\Needspace{13\baselineskip}\fi\fi\global\AfterOpeningfalse
+ \marks\PaperMarks{#1}\nobreak
+ \begingroup\edef\X{\endgroup\noexpand\Drop{\Here-#1}{\@nameuse{UL@#1}}}\X{#2}\nobreak
+ \noindent\hbox to\linewidth{\sffamily\small\color{Ochre}\bfseries \UName{#1}\hfil
+ \normalfont\small\sffamily\Go{\Other-#1}{\OtherName\enspace\PageFor{\Other-#1}\enspace\(\rightarrow\)}}\par\nobreak
+ \vskip 4pt\Rule\nobreak\ignorespaces}
+% headings of the sections and of the pieces in front and at the end
+\newcommand{\SecTitle}[2]{\par\nobreak\vskip 11pt\nobreak{\centering\normalfont\large\bfseries\color{Ink}\interlinepenalty=10000 #1\enspace#2\par}\nobreak\vskip 8pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\FrontTitle}[1]{\par\nobreak\vskip 14pt\nobreak{\centering\normalfont\LARGE\color{Ink}\interlinepenalty=10000 #1\par}\nobreak\vskip 11pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\DedicTitle}[1]{\par\nobreak\vskip 12mm\nobreak{\centering\normalfont\large\color{Ink}\interlinepenalty=10000 \linespread{1.35}\selectfont #1\par}\nobreak\vskip 10mm}
+% ---- contents: the chapters between the sections; the rows of the sections are smaller than in the other volumes, because there are many
+\newif\ifRowAfterRow
+\newcommand{\ORow}[4]{\par\ifRowAfterRow\nobreak\vskip 7pt\nobreak\else\@ifundefined{JoinRow@#2}{\vskip 0pt plus 1fil\penalty-300\vskip 13pt\Needspace{9\baselineskip}}{\nobreak\vskip 13pt}\fi\global\RowAfterRowtrue\noindent
+ \hbox to\linewidth{\parbox[t]{\dimexpr\linewidth-2\PageCol-4mm\relax}{\raggedright\ifnum\pdfstrcmp{#1}{B}=0 \large\bfseries\else\normalsize\bfseries\fi\Go{\OrigCode-#2}{\foreignlanguage{\OrigBabel}{\strut#3}}\par\vskip 1pt\Go{en-#2}{\mdseries\itshape\strut#4\strut}}\hfil\PagePair{#2}}\par\nobreak\vskip 3pt\nobreak\Rule\nobreak}
+\renewcommand{\URow}[5]{\global\RowAfterRowfalse\par\vfil
+\noindent\hbox to\linewidth{\vtop{\hsize=19mm\raggedright\noindent\sffamily\small\color{Ochre}\bfseries \if\relax\detokenize{#2}\relax\else\strut#2\par\fi{\normalfont\sffamily\scriptsize\color{Ink}\strut p.~#3\par}}%
+\parbox[t]{\TitleCol}{\small\raggedright\Go{\OrigCode-#1}{\foreignlanguage{\OrigBabel}{\strut#4}}\par\Go{en-#1}{\itshape\strut#5\strut}}%
+\hfil\PagePair{#1}}\par\vfil\Rule}
+\makeatother
+% in the contents chapter V follows chapter IV on the same page
+\makeatletter\@namedef{JoinRow@C5}{}\makeatother
+% the chronological table at the end: two columns, as in the print; the list of books: every line after the first is set in
+\newenvironment{KNames}{\setlength{\columnsep}{8mm}\begin{multicols}{2}\raggedright\setlength{\parindent}{0pt}}{\end{multicols}}
+\newenvironment{KBooks}{\par\setlength{\leftskip}{1.8em}\setlength{\parindent}{-1.8em}}{\par}
+% the rows of the list of misprints a little closer than in the style, so that the list ends on its second page
+\renewcommand{\Mis}[5]{\par\noindent\begin{minipage}{\linewidth}\vskip 1.75pt\small\AtKey{sic-#1}\parbox[t]{.085\linewidth}{\sffamily\Go{\OrigCode-p-#2}{p.~#2}}\parbox[t]{.30\linewidth}{\raggedright\strut #3\strut}\hspace{.01\linewidth}\parbox[t]{.30\linewidth}{\raggedright\strut #4\strut}\hfill\parbox[t]{.29\linewidth}{\raggedright\footnotesize\strut #5\strut}\vskip 1.75pt\end{minipage}\par\nointerlineskip\Rule}
