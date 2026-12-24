@@ -13,7 +13,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import typeface as F
 SG = 'äöüéèêëáàâíîïóôúùûçñ'; FR = str.maketrans(SG, 'aoueeeeaaaiiioouuucn')
 def lo(w): return w.lower().replace('ß', 'ss').replace('œ', 'oe').replace('æ', 'ae')
-def nm(w): return re.sub(r'[^a-z]', '', lo(w).translate(FR))
+FS = False                                # settings "fs": true where the print sets ß as long s and s, which a machine reads as fs
+def nm(w): w = re.sub(r'[^a-z]', '', lo(w).translate(FR)); return w.replace('fs', 'ss') if FS else w
 def acc(w): return re.sub('[^a-z%s]' % SG, '', lo(w))
 def where(w): return [c in SG for c in w]
 def parts(w): return [x for x in re.split("(?<=[A-Za-z])['’‘´`](?=[A-Za-zÀ-ÿ])", w) if x]                                        # l'espace: two words, as in the text
@@ -81,7 +82,7 @@ def against(a, src):
             if left: ins.setdefault(i0, []).extend(left)
     return got, ins, full
 def main():
-    arg = [x for x in sys.argv[1:] if not x.startswith('--')]; C = json.load(open(arg[0], encoding='utf8')); only = arg[1:]; t = open(C['text'], encoding='utf8').read(); P = json.load(open(C['pages'], encoding='utf8')); st = [(m[1], m.start()) for m in re.finditer(C['start'], t)]
+    arg = [x for x in sys.argv[1:] if not x.startswith('--')]; C = json.load(open(arg[0], encoding='utf8')); global FS; FS = C.get('fs', False); only = arg[1:]; t = open(C['text'], encoding='utf8').read(); P = json.load(open(C['pages'], encoding='utf8')); st = [(m[1], m.start()) for m in re.finditer(C['start'], t)]
     n = collections.Counter(); out = []; rest = []; DJ = {}; sign = []; know = [0, 0]; VOC = collections.Counter(nm(w[0]) for w in F.words(t) if w[0])
     for k, (u, a0) in enumerate(st):
         U = C['unit'] % int(u)

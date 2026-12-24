@@ -13,11 +13,15 @@ def page(name):
     f, _, h = name.partition('#'); s = open(VO + f + '.md', encoding='utf8').read()
     if h: m = re.search(r'(?ms)^## %s\n(.*?)(?=^## |\Z)' % re.escape(h), s); assert m, name; return m[1].strip()
     return s.split('\n---\n')[1].strip()
-def rules(): return json.load(open(HERE + 'rules.json', encoding='utf8'))
+def rules(): return dict(json.load(open(HERE + 'rules.json', encoding='utf8')), **MORE)
 MORE = {'Latin': {'small': 'quidem, enim, autem, vero, igitur, scilicet, nimirum, plane, sane, tamen',
     'five': 'The author\'s voice is the heart of the work: see THE VOICE below. The first person singular is "I", the plural is "we"; the passive without a subject (videtur, constat, probatur) is whatever he would say today: "one", "you", "we", or an active verb.',
     'names': 'Names of persons stand in the form usual in English (Euclid, Gauss, Legendre, Euler, Viète, Cotes, De Moivre); inside titles and quotations they stay as printed. Titles of books cited by the author stay in their own language. "vir illustrissimus", "clarissimus", "celeberrimus" and the like are the courtesies of the time: "the illustrious", "the famous", as plain as English can bear them, one for one. "art." stays, "p." and "pag." are "p.", "cf." stays, "i. e." and "scilicet" are "that is".',
-    'quant': '"non nisi" only, "quicunque" any, whatever, "unusquisque" each, "alteruter" one or the other, "uterque" both, "ne ... quidem" not even, "saltem" at least, "tantum" only.'}}
+    'quant': '"non nisi" only, "quicunque" any, whatever, "unusquisque" each, "alteruter" one or the other, "uterque" both, "ne ... quidem" not even, "saltem" at least, "tantum" only.'},
+    'Italian': {'small': 'infatti, invero, anzi, appunto, però, pure, dunque, ora, del resto, tuttavia, senonchè, comunque',
+    'five': 'The author\'s voice is the heart of the work: see THE VOICE below. "Io" is "I", "noi" (nearly always only in the ending of the verb) is "we", the impersonal "si" is whatever he would say today: "one", "you", "we", a passive or an active verb.',
+    'names': 'Names of persons stand in the form usual in English (Euclid, Riemann, Noether, Castelnuovo); inside titles and quotations they stay as printed. Numbers with a decimal comma get a decimal point. In English a person\'s theorem is named in the English way: "il teorema di Bertini" is "Bertini\'s theorem". Titles of books and papers cited by the author stay in their own language, and so do the names of the journals; the words and the months around them are translated. "pag." is "p.", "t." is "vol.", "cap." is "Chapter", "cfr." is "cf.", "l. c." is "loc. cit.", "cioè" is "that is" or "i.e.", "p. es." is "for example" or "e.g.", "ecc." is "etc.". Ordinal numbers with a raised letter, such as $4^{\\mathrm{o}}$, $7^\\circ$ or $1^{\\mathrm a}$, become words (fourth, first), without the dollar signs.',
+    'quant': '"al più" at most, "almeno" at least, "se e soltanto se", "allora e allora soltanto" if and only if, "occorre e basta" it is necessary and sufficient, "soltanto", "non ... che" only, "qualunque", "qualsiasi", "qualsivoglia" any or arbitrary, "un solo" only one, "ciascuno" each, "in generale" in general, "di regola" as a rule. False friends: "eventuale" possible, that may be present, "eventualmente" possibly, "attualmente" at present, "sensibilmente" appreciably, "successione" sequence, "dimostrare" to prove, "porta", "importa" it implies, "risulta" it follows or it turns out, "riuscire" to turn out to be or to succeed.'}}
 class Req:
     def __init__(R, name):
         R.B = rv.Book(name); R.C = conv.Conv(R.B); c = R.c = R.B.c; R.S = R.C.chosen(); f = R.B.dir + 'text/titles.tsv'; R.title = {r[0]: r[1] + (' [' + r[2] + ']' if len(r) > 2 and r[2] else '') for r in rows(f)} if os.path.exists(f) else {}
@@ -25,7 +29,7 @@ class Req:
     def rest(R, N):
         """only what has no answer in N yet"""
         R.now = {k[0]: t for k, t in N.items() if k[1] == 0}; R.cutat = R.c.get('rest_context', 330); R.S = [x for x in R.S if x.id not in R.now]; R.c['size'] = R.c.get('rest_size', R.c.get('size', 7500))
-    def speaker(R, x): d = R.c.get('speakers', {}); return d.get('P%04d' % x.id, d.get(x.key, R.c['voice'][0]))
+    def speaker(R, x): d = R.c.get('speakers', {}); return d.get('P%04d' % x.id, d.get(x.key, (R.c['voice'] or [''])[0]))
     def lang(R, x): d = R.c.get('langs', {}); return d.get('P%04d' % x.id, d.get(x.key, R.B.lang))
     def nw(R, x): return x.pw + sum(R.C.words(n[2]) for n in R.C.item(x).notes)
     def parts(R):
@@ -42,7 +46,7 @@ class Req:
         return Q
     def instructions(R, g):
         g, lang = g if isinstance(g, tuple) else (g, R.B.lang); L = rules(); L = {k: ' '.join(L[q][k] for q in lang.split(' and ')) for k in ('small', 'five', 'names', 'quant')}; s = open(HERE + 'instructions_paragraphs.txt', encoding='utf8').read(); gl = '\n'.join('%s -> %s%s' % (a, b, '   (%s)' % c if c.strip() else '') for a, b, c in R.gl)
-        s = s.replace('<<BOOK>>', R.c['about']).replace('<<LANGUAGE>>', lang).replace('<<FIVE>>', L['five']).replace('<<NAMES>>', L['names']).replace('<<QUANT>>', L['quant']).replace('<<ENGLISH>>', open(HERE + 'voice.txt', encoding='utf8').read().strip().replace('<<SMALL>>', L['small'])).replace('<<AUTHOR>>', '\nWHO SPEAKS HERE, AND HOW\n' + '\n\n'.join(page(v) for v in ([g] + [v for v in R.c['voice'] if v != g and R.c.get('all_voices')])) + '\n').replace('<<GLOSSARY>>', gl).replace('<<LANGUAGE>>', lang)
+        s = s.replace('<<BOOK>>', R.c['about']).replace('<<LANGUAGE>>', lang).replace('<<FIVE>>', L['five']).replace('<<NAMES>>', L['names']).replace('<<QUANT>>', L['quant']).replace('<<ENGLISH>>', open(HERE + 'voice.txt', encoding='utf8').read().strip().replace('<<SMALL>>', L['small'])).replace('<<AUTHOR>>', '\nWHO SPEAKS HERE, AND HOW\n' + '\n\n'.join(page(v) for v in ([g] + [v for v in R.c['voice'] if v != g and R.c.get('all_voices')])) + '\n' if g else '').replace('<<GLOSSARY>>', gl).replace('<<LANGUAGE>>', lang)
         a = 'Words inside a display follow it as {{W3: das Product | und}}: translate each of them, in the same order, and write {{W3: the product | and}}.'
         assert s.count(a) == 1; lo = 'Here you translate the paragraphs that hold many formulas; the others have their English already. A line in round brackets shows you that English, often only its beginning and its end, or the head of a paper: read it, so that yours joins on, sounds the same and uses the same words for the same things; do not translate or repeat it.' if R.now else 'Paragraphs that hold hardly anything but formulas are left out; they have their English. A line in round brackets shows you that English, or the head of a paper: read it, so that yours joins on and uses the same words for the same things; do not translate or repeat it.'
         s = s.replace(a, 'Words inside a display are in English already. Words in \\text{...} or \\hbox{...} inside a formula of the running text are translated there; n^{\\text{ten}} is n^{\\text{th}}.\n<<LEFTOUT>>\nMarks inside a paragraph: \\Pg{235} is the beginning of page 235 of the print, \\Br{} the end of a paragraph of the print, {{N1}} the call of a footnote. Each stays exactly once, at the place in the English sentence that corresponds. The text of a footnote follows its paragraph under its own number, such as [P0894.N1], and is translated under that number.').replace('<<LEFTOUT>>', lo)
@@ -65,7 +69,7 @@ class Req:
     def user(R, L):
         u = 'THE TEXT\n'; key = None; last = None; it = R.B.items()
         for x in L:
-            if x.key != key: key = x.key; u += '\n(%s %s: %s)\n' % (R.c.get('unit_name', 'Paper'), key, R.title.get(key, '')); first = next(y.id for y in it if y.key == key); last = first if last is None or it[last - 1].key != key else last
+            if x.key != key: key = x.key; u += '\n(%s%s)\n' % ('%s %s: ' % (R.c.get('unit_name', 'Paper'), key) if key not in R.c.get('bare', []) else '', R.title.get(key, '')); first = next(y.id for y in it if y.key == key); last = first if last is None or it[last - 1].key != key else last
             if x.id > last:
                 t = R.between(last, x.id)
                 if t: u += '\n(%s)\n' % t

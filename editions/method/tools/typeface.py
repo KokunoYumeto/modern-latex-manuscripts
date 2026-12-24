@@ -6,7 +6,7 @@ Words of the text and of the page are matched in order; differences are reported
 import json, sys, re, os, difflib, collections, math
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np, cv2
-EM = {'emph', 'textit', 'srcspaced', 'srcspacedit', 'textsl', 'so', 'textls', 'Sperr'}; NOTE = {'srcfn': 2, 'footnote': 1, 'footnotetext': 1, 'srcfntext': 2, 'NoetherSrcNote': 2, 'PairedNote': 3, 'Fn': 2, 'srcfnnote': 2}
+EM = {'emph', 'textit', 'srcspaced', 'srcspacedit', 'textsl', 'so', 'textls', 'Sperr'}; NOTE = {'srcfn': 2, 'footnote': 1, 'footnotetext': 1, 'srcfntext': 2, 'NoetherSrcNote': 2, 'PairedNote': 3, 'Fn': 2, 'srcfnnote': 2, 'EISFootnote': 2}
 SKIP1 = {'label', 'hyperlink', 'hypertarget', 'phantomsection', 'vspace', 'hspace', 'addtocounter', 'setcounter', 'NFolio', 'begin', 'end', 'tag', 'ref', 'Example', 'srcfnmark', 'textsuperscript', 'input', 'markboth', 'textcolor'}
 def words(t):
     """[(word, flag, note?, position)] of a piece of LaTeX; None between words that a formula parts"""

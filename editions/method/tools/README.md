@@ -32,12 +32,13 @@ The head of `rv.py` says what `book.json` holds. The texts are cut at empty line
 | Compare all formulas and numbers of the new book with the original | `mathdiff.py my_book - 0` | paragraphs in which a sign, a letter or a number of a formula differs: a formula put in twice, a clause lost at the join |
 | Look for what nobody translated | `gaps.py my_book` | blocks without a partner, headings that have gone, paragraphs that became much shorter |
 | Count the notes | `notecount.py original.tex english.tex` | papers in which the number of notes differs |
+| Compare the length of every page | `pagelen.py my_book` | printed pages that are much shorter or longer in the translation than usual |
 | Compare the stressed words | `stresscmp.py my_book` | paragraphs in which one language stresses more words than the other |
 | Commands that are new in the text | `macros.py my_book` | their definitions |
 
 The four comparisons after `put` are for a book that already had a translation. There the new paragraphs go into the older text, and at the joins things get lost that no reader of the paragraphs can notice. After that, look at some fifty printed pages: a comma behind a displayed formula looks right in the source and wrong on the page.
 
-`instructions_paragraphs.txt`, `voice.txt` and `rules.json` are the parts of the instruction; `req.py` puts them together with the glossary and the page about the author from [../authors](../authors). They are for translations into English: change them for another language.
+`instructions_paragraphs.txt`, `voice.txt` and `rules.json` are the parts of the instruction; `req.py` puts them together with the glossary and, if `book.json` names one under `voice`, with a page about the author from [../authors](../authors). With an empty list (`"voice": []`) the general text stands alone; that is how we do it since 24 December 2026. They are for translations into English: change them for another language.
 
 ## The type of the print
 
@@ -56,6 +57,7 @@ The four comparisons after `put` are for a book that already had a translation. 
 | Command | What it lists |
 |---|---|
 | `signs.py my_book/en` | the signs behind displayed formulas: two signs, a sign that stands alone behind a formula, a full stop before a small letter, a comma before a new sentence |
+| `ends.py my_book/en.tex` | displayed formulas without a sign before a new sentence or at the end of a paragraph |
 | `whitespace.py book.pdf` | pages with a large white space inside, or that end early |
 | `divided.py book.pdf 5 243` | the words divided at the ends of lines, to be read through once |
 | `hyphen_th.py original.tex list.tsv` | the right divisions of German words in the old spelling with th |

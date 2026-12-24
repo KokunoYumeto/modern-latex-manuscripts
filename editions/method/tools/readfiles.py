@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """readfiles.py: the new English beside the original, for the readers. Claude Opus 5.6 at effort max, 23 Dec 2026.
    python -I -B -X utf8 readfiles.py BOOK write [N]    read/read_1.txt ... read_N.txt, with planted changes of meaning (key: checks/plant_key.json, not for the readers)
+   python -I -B -X utf8 readfiles.py BOOK write 'E01-E17 E18-E25,E27 E26 E37a E37b,E38'   the same with the parts named by hand: papers, ranges of papers, a and b for the two halves of a long one
    python -I -B -X utf8 readfiles.py BOOK rest FILE.json K [PLANTS]   the paragraphs whose numbers stand in FILE.json into read/read_K.txt (a second batch), key: checks/plant_key_K.json
    python -I -B -X utf8 readfiles.py BOOK score [KEYFILE]   which planted changes the rows in read/rows_K.tsv found"""
 import sys, re, json, random, os
@@ -8,6 +9,23 @@ sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(_
 CH = [(r'\bfor every\b', 'for some'), (r'\buniquely ', ''), (r'\bat most\b', 'at least'), (r'\bat least\b', 'at most'), (r'\binfinitely many\b', 'finitely many'), (r'\bpositive\b', 'negative'), (r'\bonly\b ', ''), (r'\bnot\b ', ''), (r'\bnever\b', 'rarely'), (r'\balways\b', 'often'),
       (r'\bfinite\b', 'infinite'), (r'\bif and only if\b', 'if'), (r'\bcontinuous\b', 'discontinuous'), (r'\bbefore\b', 'after'), (r'\bgreater\b', 'smaller'), (r'\bconstant\b', 'variable'), (r'\bseems to\b', 'is known to'), (r'\bwithout\b', 'with'),
       (r'\barbitrary\b', 'fixed'), (r'\bfirst\b', 'second'), (r'\bnecessary\b', 'sufficient'), (r'\bcan be\b', 'must be'), (r'\bmany\b', 'few'), (r'\bearlier\b', 'later'), (r'\bintegral\b', 'rational'), (r'\bdifferent\b', 'equal'), (r'\blinearly independent\b', 'linearly dependent'), (r'\bdivisible by\b', 'a divisor of'), (r'\bproper ', ''), (r'\birreducible\b', 'reducible'), (r'\bleft\b', 'right'), (r'\bconversely\b', 'accordingly'), (r'\bprime ideals?\b', 'primary ideal')]
+def named(T, spec):
+    """parts named by hand"""
+    keys = []; [keys.append(x.key) for x in T.S if x.key not in keys]; out = []
+    for part in spec.split():
+        L = []
+        for q in part.split(','):
+            if '-' in q: a, b = q.split('-'); L += [x for k in keys[keys.index(a):keys.index(b) + 1] for x in T.S if x.key == k]; continue
+            h = q[-1] if q[-1] in 'ab' and q not in keys else ''; X = [x for x in T.S if x.key == (q[:-1] if h else q)]; assert X, q
+            if h:
+                tot = sum(T.R.nw(x) for x in X); w = 0; cut = len(X)
+                for i, x in enumerate(X):
+                    if w >= tot / 2: cut = i; break
+                    w += T.R.nw(x)
+                X = X[:cut] if h == 'a' else X[cut:]
+            L += X
+        out.append(L)
+    got = [x.id for L in out for x in L]; assert len(got) == len(set(got)) == len(T.S), (len(got), len(set(got)), len(T.S)); return out
 def sets(T, n):
     S = T.S; tot = sum(T.R.nw(x) for x in S); out = [[]]; w = 0
     for x in S:
@@ -19,7 +37,7 @@ if __name__ == '__main__':
     if sys.argv[2] in ('write', 'rest'):
         rest = sys.argv[2] == 'rest'; N = T.N; key = {}
         if rest: ids = set(json.load(open(sys.argv[3]))); K0 = int(sys.argv[4]); plants = int(sys.argv[5]) if len(sys.argv) > 5 else 7; rng = random.Random(1907); parts = [(K0, [x for x in T.S if x.id in ids])]
-        else: n = int(sys.argv[3]) if len(sys.argv) > 3 else 6; plants = 7; rng = random.Random(1882); parts = list(enumerate(sets(T, n), 1))
+        else: q = sys.argv[3] if len(sys.argv) > 3 else '6'; plants = 7; rng = random.Random(1882); parts = list(enumerate(sets(T, int(q)) if q.isdigit() else named(T, q), 1))
         for k, L in parts:
             t = ''; cand = []; last = None
             for x in L:

@@ -25,6 +25,7 @@ class Conv:
         """quotation marks, spaced type, section signs for the eye of the translator"""
         t = re.sub(r'\\leavevmode(?![A-Za-z])\s*', '', t); t = re.sub(r'\\qtext\{((?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*)\}', r'„\1“', t); t = re.sub(r'\\guillemotleft(?:\{\}|\s+|(?![A-Za-z]))', '„', t); t = re.sub(r'\\guillemotright(?:\{\})?', '“', t)
         if orig:
+            if C.by[0] == '«': t = re.sub(r'“\s*([^“„«»]*?)\s*„', r'«\1»', t); t = re.sub(r'«\s+', '«', re.sub(r'\s+»', '»', t))          # Italian: also the marks the other way round, “ ... „
             t = t.replace(C.by[0], '„').replace(C.by[1], '“')
             for w in C.space:
                 out = ''; i = 0
@@ -35,6 +36,9 @@ class Conv:
             t = re.sub(r'\\(?:emph|textit)\{([^{}]*)\}', lambda m: m[1] if m[1].strip() in C.names else m[0], t)
         else: t = t.replace('``', '„').replace("''", '“')
         t = re.sub(r'\\S\\S~?', '§§ ', t); t = re.sub(r'\\S~?(?![A-Za-z])', '§ ', t); t = re.sub(r'(?<!\\)\\,', ' ', t); t = re.sub(r'(?<!\\)\\ ', ' ', t); return ' '.join(t.split())
+    def tidyd(C, t, orig):
+        """a display for the eye of the translator: two primes stay two primes"""
+        return C.tidy(t, orig) if '``' in t else C.tidy(t.replace("''", '\x03'), orig).replace('\x03', "''")
     def cut(C, t, S, D, N, P, X, orig):
         """t with marks; D, N, P, X collect displays, notes, pages, dropped marks of this text"""
         out = []; i = 0; f = []
@@ -65,7 +69,7 @@ class Conv:
             if I.D[k - 1].count(a) < 1: print('displays.tsv: not found P%04d D%d' % (x.id, k), a[:60])
             I.D[k - 1] = I.D[k - 1].replace(a, b)
         I.plain = ' \\Br{} '.join(s for s in g.s if s); I.empty = [k for k, s in enumerate(g.s) if not s]
-        show = lambda s: re.sub(r'\{\{D(\d+)\}\}', lambda m: '{{D%s: %s}}' % (m[1], C.tidy(C.flat(I.D[int(m[1]) - 1]), int(m[1]) - 1 in I.own)), s); I.show = show(I.plain); I.notes = [(k + 1, show(s), s) for k, s in enumerate(g.Nt)]; C._i[x.id] = I; return I
+        show = lambda s: re.sub(r'\{\{D(\d+)\}\}', lambda m: '{{D%s: %s}}' % (m[1], C.tidyd(C.flat(I.D[int(m[1]) - 1]), int(m[1]) - 1 in I.own)), s); I.show = show(I.plain); I.notes = [(k + 1, show(s), s) for k, s in enumerate(g.Nt)]; C._i[x.id] = I; return I
     def own_words(C):
         """corrections/displays.tsv: P0167.D1 TAB words in the display TAB English words (⏎ is a line break)"""
         if not hasattr(C, '_w'):
@@ -83,7 +87,7 @@ class Conv:
             if c and max(c)[0] > .8: out[i] = b[max(c)[1]]; j0 = max(c)[1] + 1
         return out
     # ---- back
-    CLOSE = re.compile(r'(?:(?<!\\)%[^\n]*|\\end\{[a-z*]+\}|\\\\(?:\[[^\]]*\])?|\s|\\right\.|\\tag\*?\{(?:[^{}]|\{[^{}]*\})*\}|\\[,;:!]|\\q?quad|\\footnotemark(?:\[\d+\])?|\\srcfnmark\{[^{}]*\}|\})\Z')
+    CLOSE = re.compile(r'(?:(?<!\\)%[^\n]*|\\end\{(?![a-zA-Z]*matrix)[a-z*]+\}|\\\\(?:\[[^\]]*\])?|\s|\\right\.|\\tag\*?\{(?:[^{}]|\{[^{}]*\})*\}|\\[,;:!]|\\q?quad|\\footnotemark(?:\[\d+\])?|\\srcfnmark\{[^{}]*\}|\})\Z')
     def tail(C, d):
         """the closing sign of a display and the place behind it"""
         t = re.sub(r'\\\]$|\\end\{[a-z*]+\}$', '', d.strip())
@@ -103,6 +107,7 @@ class Conv:
     def setend(C, d, p):
         q, i = C.tail(d); lead = len(d) - len(d.lstrip()); i += lead
         if q == p or (p == '.' and not q and re.search(r'\.\}?\)?$|\.\)\}$', d[:i])): return d
+        if q and p == '.' and re.search(r'\.\}?\)?$', d[:i - 1]): return d[:i - 1] + d[i:]          # "etc." ends with its own full stop
         return d[:i - 1] + p + d[i:] if q else d[:i] + p + d[i:]
     def untidy(C, t): return re.sub(r'§§[ ~]?', r'\\S\\S~', re.sub(r'(?<!§)§[ ~]?(?!§)', r'\\S~', t.replace('„', '``').replace('“', "''").replace('”', "''")))
     def fill(C, I, s, notes, log=None):
@@ -141,6 +146,7 @@ class Conv:
         c = C.B.c; lo, r = c.get('min', 25), c.get('ratio', 4); wh = set(c.get('whole', [])); no = set(c.get('leave', [])); out = []
         for x in C.B.items():
             if x.id in no: continue
+            if c.get('skip') and re.match(r'(?:%%ITEM \S+\s*)?(?:\\Pg\{[^{}]*\}\s*)*(?:' + c['skip'] + ')', x.o.strip()): continue          # skip: headings, which are translated by hand
             I = C.item(x)
             if re.search(r'\\begin\{(?:tabular|landscape|adjustbox|longtable|minipage)|\\TableHead', I.plain if c.get('tables') else x.o): continue          # tables: true where a table inside a paragraph is wrapped as a display
             if re.search(r'\\(?:begin|end)\{center\}|\\Large', I.plain) and x.id not in c.get('take', []): continue          # take: paragraphs with a centered line that belongs to the sentence
