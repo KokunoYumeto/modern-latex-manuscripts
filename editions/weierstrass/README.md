@@ -2,7 +2,7 @@
 
 In the memoir of 1856 Karl Weierstrass (1815–1897) inverts the hyperelliptic integrals of the first kind, for any number of variables, and treats the elliptic functions as the simplest case. The two papers that came before it stand in front: *Beitrag zur Theorie der Abel’schen Integrale* (1849), on relations between the complete integrals that generalize Legendre’s relation, and *Zur Theorie der Abel’schen Functionen* (1854), the announcement of the results with their main formulas. This folder has the three works, complete, in German and in an English translation made by AI.
 
-**Reader, 23 December 2026:** [PDF](reader/Weierstrass_Abelsche_Functionen_1849_1854_1856_German_English_Reader.pdf) (209 pages) · [LaTeX source](reader/source/)
+**Reader, 23 December 2026:** [PDF](reader/Weierstrass_Abelsche_Functionen_1849_1854_1856_German_English_Reader.pdf) (209 pages) · [LaTeX source](reader/source/) · [hexagon:2612.06363](https://hexagonmath.org/2612.06363)
 
 - The contents list the works and their sections in both languages. Where the print gives a section only a number, the description in square brackets is ours.
 - The letters at the top of a page lead to the same part in the other language. The numbers in the margin are the pages of the print: of the journal for the memoir, of volume I of the *Mathematische Werke* for the two papers. Each leads to the same page in the other language.

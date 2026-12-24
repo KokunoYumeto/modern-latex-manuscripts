@@ -2,7 +2,7 @@
 
 Friedrich Schottky (1851–1935) builds in this book the theory of the Abelian functions of three variables on the theta functions, without presupposing the theory of algebraic integrals. Relations between the 28 odd functions lead to a plane curve of the sixth order with seven double points and to the plane curve of the fourth order with its 28 double tangents; the arguments then appear as sums of integrals of the first kind on this curve. A supplement treats the hyperelliptic functions of three variables. This folder has the whole book in German and in an English translation made by AI.
 
-**Reader, 23 December 2026:** [PDF](reader/Schottky_Abelsche_Functionen_1880_German_English_Reader.pdf) (277 pages) · [LaTeX source](reader/source/)
+**Reader, 23 December 2026:** [PDF](reader/Schottky_Abelsche_Functionen_1880_German_English_Reader.pdf) (277 pages) · [LaTeX source](reader/source/) · [hexagon:2612.06364](https://hexagonmath.org/2612.06364)
 
 - The contents list the parts and sections in both languages. The print gives the sections a number only; the titles in square brackets are ours.
 - The letters at the top of a page lead to the same part in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language. References to formulas, sections and pages are links.

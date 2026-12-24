@@ -2,7 +2,7 @@
 
 Kurt Hensel (1861–1941) introduced the p-adic numbers in 1897. His *Zahlentheorie* (Berlin and Leipzig, G. J. Göschen, 1913) builds the elementary theory of numbers on them: congruences, roots of unity, primitive roots, quadratic congruences, the law of quadratic reciprocity, and quadratic forms with Hilbert’s symbol, up to the genera of binary forms. This folder has the whole book in German and in an English translation made by AI.
 
-**Reader, 22 December 2026:** [PDF](reader/Hensel_Zahlentheorie_1913_German_English_Reader.pdf) (437 pages) · [LaTeX source](reader/source/)
+**Reader, 22 December 2026:** [PDF](reader/Hensel_Zahlentheorie_1913_German_English_Reader.pdf) (437 pages) · [LaTeX source](reader/source/) · [hexagon:2612.06360](https://hexagonmath.org/2612.06360)
 
 - The letters at the top of a page lead to the same chapter in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language.
 - References to pages, the author’s table of contents and the index are links. The English index is arranged by the English words.
