@@ -1,8 +1,10 @@
 # Ernst Steinitz · Collected papers
 
-Eighteen works published between 1894 and 1928, with the AI-transcribed German text and AI translations into English and Simplified Chinese. Select a title for its LaTeX files or a language for the reader.
+Twenty-three works published between 1894 and 1928, with the AI-transcribed German text and AI translations into English, eighteen of them also in Simplified Chinese. Select a title for its LaTeX files or a language for the reader.
 
-**Reader in German, English and Chinese, 22 December 2026:** [PDF](reader_german_english_chinese/Steinitz_Mathematical_Papers_German_English_Chinese_Reader.pdf) (1,198 pages) · [LaTeX source](reader_german_english_chinese/source/). All eighteen papers in one volume, with linked contents and page numbers, the figures redrawn in TikZ, a German–English and a German–Chinese glossary with references, guides to the notation, a list of persons, and a list of the misprints of the original printings. The German was read whole against the prints, the English and the Chinese whole against the German ([record of the proofreading](proofreading/README.md)). The Chinese is translated anew from the corrected German. **The texts of this reader supersede the files in the table below**, which are the versions of August 2026, and the [German–English reader](reader_german_english/) of the same day.
+**Reader in German and English, 24 December 2026:** [PDF](reader_german_english/Steinitz_Mathematical_Papers_German_English_Reader.pdf) (945 pages) · [LaTeX source](reader_german_english/source/). Twenty-three papers in one volume. Five of them are new: *Homogene lineare Congruenzen* (1897), the paper of 1903 on the linear transformations of a determinant, *Über die Anziehung hyperboloidischer Schalen* (1905), the article *Konfigurationen der projektiven Geometrie* from the *Encyklopädie der mathematischen Wissenschaften* (1910) and the paper of 1923 on the double points of polygons. The contents and page numbers are linked, the figures are redrawn in TikZ, and an appendix has a glossary with references, a guide to the notation and a list of the misprints of the original printings.
+
+**Reader in German, English and Chinese, 22 December 2026:** [PDF](reader_german_english_chinese/Steinitz_Mathematical_Papers_German_English_Chinese_Reader.pdf) (1,198 pages) · [LaTeX source](reader_german_english_chinese/source/). Papers 1 to 18 in one volume, with linked contents and page numbers, the figures redrawn in TikZ, a German–English and a German–Chinese glossary with references, guides to the notation, a list of persons, and a list of the misprints of the original printings. The German was read whole against the prints, the English and the Chinese whole against the German ([record of the proofreading](proofreading/README.md)). The Chinese is translated anew from the corrected German. **The texts of the two readers supersede the files in the table below**, which are the versions of August 2026.
 
 | Year | Work and source files | Deutsch | English | 简体中文 |
 |---|---|---|---|---|
@@ -24,12 +26,17 @@ Eighteen works published between 1894 and 1928, with the AI-transcribed German t
 | 1922 | [Polyeder und Raumeinteilungen](16_1922_polyeder_und_raumeinteilungen/) | [PDF](16_1922_polyeder_und_raumeinteilungen/de/14_Ernst_Steinitz_1916_1922_Polyeder_und_Raumeinteilungen_German.pdf) | [PDF](16_1922_polyeder_und_raumeinteilungen/en/14_Ernst_Steinitz_1916_1922_Polyhedra_and_Spatial_Subdivisions_English.pdf) | [PDF](16_1922_polyeder_und_raumeinteilungen/zh_hans/14_Ernst_Steinitz_1916_1922_Polyhedra_and_Spatial_Subdivisions_Simplified_Chinese.pdf) |
 | 1927 | [Über isoperimetrische Probleme bei konvexen Polyedern I](17_1927_isoperimetrische_probleme_I/) | [PDF](17_1927_isoperimetrische_probleme_I/de/15_Ernst_Steinitz_1927_Isoperimetrische_Probleme_bei_konvexen_Polyedern_German.pdf) | [PDF](17_1927_isoperimetrische_probleme_I/en/15_Ernst_Steinitz_1927_Isoperimetric_Problems_for_Convex_Polyhedra_English.pdf) | [PDF](17_1927_isoperimetrische_probleme_I/zh_hans/15_Ernst_Steinitz_1927_Isoperimetric_Problems_for_Convex_Polyhedra_Simplified_Chinese.pdf) |
 | 1928 | [Über isoperimetrische Probleme bei konvexen Polyedern II](18_1928_isoperimetrische_probleme_II/) | [PDF](18_1928_isoperimetrische_probleme_II/de/16_Ernst_Steinitz_1928_Isoperimetrische_Probleme_bei_konvexen_Polyedern_II_German.pdf) | [PDF](18_1928_isoperimetrische_probleme_II/en/16_Ernst_Steinitz_1928_Isoperimetric_Problems_for_Convex_Polyhedra_II_English.pdf) | [PDF](18_1928_isoperimetrische_probleme_II/zh_hans/16_Ernst_Steinitz_1928_Isoperimetric_Problems_for_Convex_Polyhedra_II_Simplified_Chinese.pdf) |
+| 1897 | Homogene lineare Congruenzen (paper 19 of the reader) | [reader](reader_german_english/Steinitz_Mathematical_Papers_German_English_Reader.pdf), p. 432 | [reader](reader_german_english/Steinitz_Mathematical_Papers_German_English_Reader.pdf), p. 881 | – |
+| 1903 | Über die linearen Transformationen, welche eine Determinante in sich überführen (paper 20 of the reader) | [reader](reader_german_english/Steinitz_Mathematical_Papers_German_English_Reader.pdf), p. 433 | [reader](reader_german_english/Steinitz_Mathematical_Papers_German_English_Reader.pdf), p. 882 | – |
+| 1905 | Über die Anziehung hyperboloidischer Schalen (paper 21 of the reader) | [reader](reader_german_english/Steinitz_Mathematical_Papers_German_English_Reader.pdf), p. 437 | [reader](reader_german_english/Steinitz_Mathematical_Papers_German_English_Reader.pdf), p. 886 | – |
+| 1910 | Konfigurationen der projektiven Geometrie (paper 22 of the reader) | [reader](reader_german_english/Steinitz_Mathematical_Papers_German_English_Reader.pdf), p. 449 | [reader](reader_german_english/Steinitz_Mathematical_Papers_German_English_Reader.pdf), p. 897 | – |
+| 1923 | Über die Maximalzahl der Doppelpunkte bei ebenen Polygonen von gerader Seitenzahl (paper 23 of the reader) | [reader](reader_german_english/Steinitz_Mathematical_Papers_German_English_Reader.pdf), p. 469 | [reader](reader_german_english/Steinitz_Mathematical_Papers_German_English_Reader.pdf), p. 915 | – |
 
 ## Reading the editions
 
 In *Algebraische Theorie der Körper* the text runs through §24 in each language. The German and English files include the typeset §§1–22 as PDFs and set §§23–24 from editable LaTeX. The Chinese source uses LaTeX throughout. Figures in the four illustrated works are cropped from the printed editions.
 
-The passages of the 1897 paper (p. 294) and of *Stetigkeit und Differentialquotient* (pp. 62–63) that earlier notes marked as doubtful are corrected in the [reader](reader_german_english_chinese/). The single files below still have the earlier readings.
+The passages of the 1897 paper on configurations (p. 294) and of *Stetigkeit und Differentialquotient* (pp. 62–63) that earlier notes marked as doubtful are corrected in the [reader](reader_german_english_chinese/). The single files below still have the earlier readings.
 
 The readers compile with pdfLaTeX, the Chinese included: the shapes of the characters (Noto Serif CJK, SIL Open Font License 1.1) stand in the source. The single files below use pdfLaTeX except for the Chinese texts and the files that load fontspec, which use XeLaTeX. Their Chinese requires CJK fonts. [Bibliography and notes on the texts](#the-works-and-the-checks-each-has-had) · [Earlier German and English editions](../../docs/steinitz-map.md)
 
@@ -57,9 +64,15 @@ been condensed, redrew the figures, translated the
 corrected German anew into Chinese, and made the readers with their glossaries, notation guides and list of misprints. Two further
 runs of Claude Opus 5.6 at effort high read the whole Chinese against the German.
 
+On 23 and 24 December 2026 five more papers were added (19 to 23 in the reader). Claude Opus 5.6 (Anthropic) at effort low
+transcribed the German from the page images, Claude Haiku 5.5 at effort high made a second reading, and the places where the two
+differed were decided on the scan. GPT-6.2 Sol (OpenAI) at reasoning effort max translated them into English. Two runs of Claude
+Opus 5.6 at effort high read the English whole beside the German; fourteen mistakes had been put into it on purpose beforehand, and
+they found all of them. Claude Opus 5.6 at effort max decided on their remarks, drew the fifteen figures and set the papers.
+
 ## The works, and the checks each has had
 
-The table gives the checks of the single files up to 19 December 2026. The later reading of the texts is recorded in [proofreading](proofreading/README.md).
+The table gives the checks of the single files up to 19 December 2026. The later reading of the texts and the checks of papers 19 to 23 are recorded in [proofreading](proofreading/README.md).
 
 | Folder | Year | Work | Checks (August 2026 unless dated otherwise) |
 |---|---|---|---|
@@ -84,7 +97,7 @@ The table gives the checks of the single files up to 19 December 2026. The later
 
 ## Scope
 
-The selection does not include *Homogene lineare Congruenzen* (1897), the 1903 paper on linear transformations of a determinant, *Über die Anziehung hyperboloidischer Schalen* (1905), the 1908 paper on convex polyhedra in the *Archiv der Mathematik und Physik*, *Konfigurationen der projektiven Geometrie* (1910), *Über Konfigurationen* (1910) or the 1923 paper on double points of polygons.
+Two papers of Steinitz are missing, because no scan of them was at hand: *Über diejenigen konvexen Polyeder mit n Grenzflächen, welche nicht durch n−4 ebene Schnitte aus einem Tetraeder abgeleitet werden können* (Archiv der Mathematik und Physik (3) 14 (1908), 1–48) and *Über Konfigurationen* (the same journal, (3) 16 (1910), 289–313). His lectures on polyhedra, edited by H. Rademacher in 1934, are not included either. Whoever has a scan of one of the two papers can help through the issues page.
 
 Corrections are welcome through the [issues page](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues).
 

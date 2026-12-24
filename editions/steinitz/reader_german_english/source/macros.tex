@@ -18,8 +18,9 @@
 % figures: figures.tex holds the drawings, the caption ("Fig. k.", in papers 17 and 18 "Figur k.") is set here
 \makeatletter
 \def\Fig@no#1-#2\relax{#2}\def\Fig@pap#1-#2\relax{#1}
-\newcommand{\FigWord}[1]{\ifnum\Fig@pap#1\relax>16 \iflanguage{ngerman}{Figur}{Figure}\else Fig.\fi}
+\newcommand{\FigWord}[1]{\ifnum\Fig@pap#1\relax>16 \ifnum\Fig@pap#1\relax>18 Fig.\else\iflanguage{ngerman}{Figur}{Figure}\fi\else Fig.\fi}
 \newcommand{\Fig}[2][]{\begin{tabular}[b]{@{}c@{}}\@nameuse{Fig@#2}\\[6pt]{\small\FigWord{#2}~\Fig@no#2\relax.#1}\end{tabular}}
+\newcommand{\FigPlain}[1]{\@nameuse{Fig@#1}}
 \makeatother
 % words inside a drawing: German, translation
 \newcommand{\FigText}[2]{\iflanguage{ngerman}{#1}{#2}}
