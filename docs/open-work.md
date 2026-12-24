@@ -28,6 +28,7 @@ State of 24 December 2026. For every work in this collection: what is complete, 
 | [Hermann Minkowski](../editions/minkowski-geometrie/), *Geometrie der Zahlen* (1896, 1910) | German, English | the foreword and the list of signs and words by Hilbert and Speiser (1910) are left out, since they are still protected |
 | [Minkowski](../editions/minkowski-approximationen/), *Diophantische Approximationen* (1907) | German, English | |
 | [Erich Hecke](../editions/hecke/), *Vorlesungen über die Theorie der algebraischen Zahlen* (1923) | German, English | |
+| [Felix Klein and Robert Fricke](../editions/klein-fricke/), *Vorlesungen über die Theorie der elliptischen Modulfunctionen* I and II (1890, 1892) | German, English | |
 | [Ernst Lindelöf](../editions/lindelof/), *Le calcul des résidus* (1905) | French, English | |
 | [Friedrich Schottky](../editions/schottky/), *Abriss einer Theorie der Abel’schen Functionen von drei Variabeln* (1880) | German, English | |
 | [Karl Weierstrass](../editions/weierstrass/), *Theorie der Abel’schen Functionen* (1849, 1854, 1856) | German, English | his *Werke* are not here |
@@ -67,7 +68,6 @@ State of 24 December 2026. For every work in this collection: what is complete, 
 | --- | --- | --- |
 | [Poincaré](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1), *Œuvres* I | from the opening through the memoir on curves, French and English | Chapters XV and XVI of the memoir, and the end of the volume |
 | [Dedekind](../working-texts/dedekind.zip), *Werke* | I, pp. 1–100, and III, pp. 315–504, German and English. Finished, see above: XII to XIX of I, XXII to XXXIII and XXXVIII to XLIV of II, and all of III but LVI, LVII and LXVII | XI of I; XX, XXI, XXXIV to XXXVII and XLV of II |
-| [Klein and Fricke](../working-texts/klein-fricke.zip), *Elliptische Modulfunctionen* I and II | scan pp. 1–42 of I, German and English. Since 23 December 2026 both volumes are transcribed whole; the edition in German and English is being made | the edition |
 | [Kronecker](../working-texts/kronecker.zip), *Grundzüge* | scan pp. 5–41, German and English | the rest |
 | [Picard](../working-texts/picard.zip), *Traité d'analyse* I | to p. 87, French and English | the rest |
 | [Seki](../working-texts/seki.zip), *Hatsubi sanpō* | images 1–7, notes to image 17 | the rest |

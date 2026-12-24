@@ -1,0 +1,97 @@
+% Commands of this book: signs of the formulas, pieces and sections, notes, marks of misprints.
+\makeatletter
+% ---- signs of the formulas
+\newcommand{\Mod}[1]{\mathchoice{\quad}{\ }{\ }{\ }(\textup{mod.}\ #1)}
+% rows of dots in tables: amsmath's own command fails in some arrays
+\def\hdotsfor#1{\multicolumn{#1}{c}{\leaders\hbox to .55em{\hss.\hss}\hfill\kern0pt}}
+\AtBeginDocument{\predisplaypenalty=1000\binoppenalty=7000\relpenalty=2500\allowdisplaybreaks[1]}
+\setlength{\jot}{4pt}
+\AtBeginDocument{\lineskiplimit=.6pt\lineskip=2.5pt}
+\AtBeginDocument{\abovedisplayskip=7pt plus 3pt minus 4pt\belowdisplayskip=7pt plus 3pt minus 4pt\abovedisplayshortskip=3pt plus 3pt\belowdisplayshortskip=5pt plus 3pt minus 2pt}
+% ---- names of persons, spaced in the print
+\newcommand{\Name}[1]{{\ifdim\fontdimen1\font>0pt \upshape\fi\scshape #1}}
+% ---- words spaced in the print, for stress
+\newcommand{\Sp}[1]{\emph{#1}}
+% ---- parts of the book: \UnitName{language}{unit}{short name for the header}
+\newcommand{\UnitName}[3]{\@namedef{U@#1@#2}{#3}}
+\newcommand{\UName}[1]{\@nameuse{U@\Here @#1}}
+\newcommand{\OtherPage}[1]{{\normalfont\small\sffamily\Go{\Other-#1}{\OtherName\enspace\PageFor{\Other-#1}\enspace\(\rightarrow\)}}}
+% \UnitStart{unit}{level of the bookmark}{title for the bookmark}{1 new page, 0 with a line above, 2 directly under the title of a chapter, 3 the same without a new target line}
+\newcommand{\UnitStart}[4]{\par
+ \ifcase#4\relax \addvspace{20pt plus 4pt minus 4pt}\Needspace{9\baselineskip}\or\clearpage\else\nobreak\fi
+ \setcounter{footnote}{0}\marks\UnitMarks{#1}\nobreak\Drop{\Here-#1}{#2}{#3}\nobreak
+ \ifnum#4<2 \noindent\hbox to\linewidth{\hfil\OtherPage{#1}}\par\nobreak\vskip 3pt\Rule\nobreak\fi\ignorespaces}
+% ---- headings
+\newcommand{\Line@c}[2]{\begingroup\leftskip=8mm plus 1fil\rightskip=8mm plus 1fil\parfillskip=0pt\parindent=0pt\interlinepenalty=10000\leavevmode\color{Ink}#1\NF@use #2\par\endgroup}% the paragraph starts before the colour: a colour in front of it would allow a page break between two headings
+\newcommand{\PartHead}[2]{\par\nobreak\vskip 13pt\Line@c{\Large}{#1}\nobreak\vskip 7pt\Line@c{\fontsize{17}{22}\selectfont\bfseries\boldmath}{#2}\nobreak\vskip 10pt\nobreak}
+\newcommand{\ChapNo}[1]{\par\nobreak\vskip 15pt\Line@c{\large}{#1}\nobreak}
+\newcommand{\ChapTitle}[1]{\par\nobreak\vskip 7pt\Line@c{\fontsize{15.5}{20.5}\selectfont\bfseries\boldmath}{#1}\nobreak\vskip 13pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\SecTitle}[1]{\par\nobreak\vskip 8pt\Line@c{\large\bfseries\boldmath}{#1}\nobreak\vskip 6pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\Head}[1]{\par\addvspace{11pt plus 3pt minus 2pt}\if@nobreak\else\Needspace{6\baselineskip}\fi\Line@c{\bfseries}{#1}\nobreak\vskip 4pt\nobreak\@afterindentfalse\@afterheading}
+% a section: \SecHead{marks}{number}{title}
+\newcommand{\SecHead}[3]{\par\addvspace{15pt plus 4pt minus 3pt}\if@nobreak\else\Needspace{7\baselineskip}\fi\Line@c{\bfseries\boldmath}{#1#2\enspace #3}\nobreak\vskip 5pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\Center}[1]{\par\addvspace{4pt}\Line@c{\color{black}}{#1}\nobreak\vskip 4pt}
+\newcommand{\Right}[1]{\par\addvspace{4pt}\noindent\hspace*{\fill}\NF@use #1\hspace*{8mm}\par\addvspace{2pt}}
+\newcommand{\SecMark}[2]{\AtKey{\Here-#1}\bookmark[dest=KF-\Here-#1,level=4]{#2}}
+% ---- notes. The marks stand in parentheses, so that they are not read as exponents
+\def\@makefnmark{\hbox{\kern.06em\@textsuperscript{\normalfont\sffamily\color{Sea}(\@thefnmark)}}}
+\long\def\@makefntext#1{\parindent1em\noindent\hspace*{1em}\@makefnmark\enspace#1}
+\newcommand{\Fn}[1]{\footnote{#1}}
+\newcommand{\NPar}{\par}
+\newcommand{\FnM}{\footnotemark{}}            % the mark of a note in a display; \FnT{...} behind the display holds its words
+\newcommand{\FnT}[1]{\footnotetext{#1}}
+\newcommand{\FnTn}[2]{{\advance\c@footnote by -#1\relax\footnotetext{#2}}}            % two notes in one display
+\newcommand{\FnAgain}{\footnotemark[\value{footnote}]{}}      % the same note once more
+% ---- quotations in a third language: our English at the foot of the page of the translation, with marks of their own: \Qm{n} the mark, \Qt{n}{text} the note
+\newcommand{\Qm}[1]{\hyperlink{q-#1}{\textcolor{Ochre}{\textsuperscript{\normalfont\sffamily\bfseries Q#1}}}}
+\newcommand{\Q@mark}{\hbox{\textcolor{Ochre}{\@textsuperscript{\normalfont\sffamily\bfseries\@thefnmark}}}}
+\long\def\Qt#1#2{\begingroup\let\@makefnmark\Q@mark\def\@thefnmark{Q#1}\@footnotetext{\raisebox{\baselineskip}[0pt][0pt]{\hypertarget{q-#1}{}}#2}\endgroup}
+% misprints of the print: a small circle that leads to the list
+\newcommand{\Sic}[1]{\hyperlink{sic-#1}{\textcolor{Ochre}{\raisebox{.72ex}{\scalebox{.62}{$\circ$}}}}}
+% ---- a page of the print begins: the position is taken in the line, except before a heading
+\let\NFolioHere\NFolio
+\gdef\NF@wait{}\newcommand{\NF@use}{\leavevmode\NF@wait\gdef\NF@wait{}}
+\renewcommand{\NFolio}[2]{\def\NF@do{\NFolioHere{#1}{#2}}\gdef\NF@later{\NFolioHere{#1}{#2}}\futurelet\NF@next\NF@go}
+\def\NF@go{\ifnum0\ifx\NF@next\ChapNo1\fi\ifx\NF@next\PartHead1\fi\ifx\NF@next\SecHead1\fi\ifx\NF@next\IdxItem1\fi\ifx\NF@next\ChapTitle1\fi\ifx\NF@next\SecTitle1\fi\ifx\NF@next\InnerTitle1\fi\ifx\NF@next\ShortRule1\fi\ifx\NF@next\Head1\fi\ifx\NF@next\Center1\fi\ifx\NF@next\Right1\fi>0 \global\let\NF@wait\NF@later\else\leavevmode\NF@do\fi}
+% ---- a line between two pieces of text
+\newcommand{\ShortRule}{\par\addvspace{9pt}\noindent\hbox to\linewidth{\hfil{\color{Hairline}\vrule height .5pt width 24mm}\hfil}\par\addvspace{9pt}}
+% ---- where a paper was printed; a title inside a paper
+\newcommand{\Source}[1]{\par\nobreak\vskip 5pt{\noindent\raggedright\sffamily\footnotesize\color{Sea}#1\par}\nobreak}
+\newcommand{\InnerTitle}[1]{\par\addvspace{22pt plus 4pt minus 4pt}\if@nobreak\else\Needspace{7\baselineskip}\fi\Line@c{\large\bfseries}{#1}\nobreak\vskip 8pt\nobreak\@afterindentfalse\@afterheading}
+% ---- words of this edition
+\newcommand{\Ours}[1]{{\sffamily\footnotesize\color{Sea}[#1]}}
+% ---- contents in front: \CRow{unit}{label}{German}{English}; \VRow, \PRow: a volume, a part
+\newcommand{\CPages}[1]{\hfil\@for\LC:=\Languages\do{\makebox[\PageCol][r]{\sffamily\small\Go{\LC-#1}{\PageFor{\LC-#1}}}}}
+\newcommand{\CRow}[4]{\par\nointerlineskip\noindent\begin{minipage}{\linewidth}\vskip 1.6pt\noindent\hbox to\linewidth{\makebox[13mm][l]{\sffamily\footnotesize\color{Ink}\strut#2}%
+\parbox[t]{62mm}{\raggedright\small\Go{de-#1}{\strut#3\strut}}\hspace{4mm}\parbox[t]{62mm}{\raggedright\small\itshape\Go{en-#1}{\strut#4\strut}}\CPages{#1}}\vskip 1.6pt\Rule\end{minipage}\par}
+\newcommand{\PRow}[4]{\par\Needspace{5\baselineskip}\nointerlineskip\noindent\begin{minipage}{\linewidth}\vskip 7pt\noindent\hbox to\linewidth{\makebox[13mm][l]{\sffamily\footnotesize\bfseries\color{Ochre}\strut#2}%
+\parbox[t]{62mm}{\raggedright\small\bfseries\Go{de-#1}{\strut#3\strut}}\hspace{4mm}\parbox[t]{62mm}{\raggedright\small\bfseries\itshape\Go{en-#1}{\strut#4\strut}}\CPages{#1}}\vskip 2.4pt\Rule\end{minipage}\par\nobreak}
+\newcommand{\VRow}[2]{\par\addvspace{12pt}\Needspace{8\baselineskip}\noindent\Series{#1}\enspace{\small\color{Ink}#2}\par\nobreak\vskip 3pt\Rule\nobreak}
+% ---- the contents as the book prints them: \TocPart, \TocChap {number}{title}{unit}, \TocSec{number}{title}{page of the print}{anchor}
+\newcommand{\TocPart}[3]{\par\addvspace{12pt}\Needspace{6\baselineskip}\noindent{\bfseries #1\enspace\Go{\Here-#3}{#2}}\par\nobreak\vskip 2pt\nobreak}
+\newcommand{\TocChap}[3]{\par\addvspace{7pt}\Needspace{4\baselineskip}\noindent{\itshape #1\enspace\Go{\Here-#3}{#2}}\par\nobreak\vskip 1pt\nobreak}
+\newcommand{\TocSec}[4]{\par\begingroup\noindent\hangindent=13mm\hangafter=1\rightskip=12mm plus 1fil\relax\parfillskip=-12mm\small\makebox[13mm][l]{#1}#2\nobreak\hskip 1em plus 1fill\relax\Go{\Here-#4}{#3}\par\endgroup}
+% ---- notation: \KSym{page to open}{page as cited}{sign}{explanation}
+\newcommand{\KSym}[4]{\par\addvspace{8pt}\noindent\begin{minipage}{\linewidth}\raggedright
+ \noindent{\color{Ink}\large #3}\hfill{\sffamily\small #2\quad\Go{de-f-#1}{Original}\quad\Go{en-f-#1}{English}}\par\smallskip\leavevmode\strut #4\strut\par\vskip 3.6pt\Rule\end{minipage}\par}
+% ---- misprints: \Mis{mark}{page to open}{page as cited}{print}{read}{note}
+\newcommand{\Mis}[6]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.6pt\small\AtKey{sic-#1}\parbox[t]{.13\linewidth}{\raggedright\sffamily\footnotesize\strut\Go{de-f-#2}{#3}\strut}\parbox[t]{.28\linewidth}{\raggedright\strut #4\strut}\hspace{.01\linewidth}\parbox[t]{.28\linewidth}{\raggedright\strut #5\strut}\hfill\parbox[t]{.28\linewidth}{\raggedright\footnotesize\strut #6\strut}\vskip 2.6pt\end{minipage}\par\nointerlineskip{\color{Hairline}\hrule height .3pt}\penalty0}
+% ---- errors in the mathematics: the mark in the text, the rows of the table \SRow{number}{page}{text}{what is right}
+\newcommand{\Slp}[1]{\Go{slip-#1}{\textsuperscript{\normalfont\sffamily\bfseries S#1}}}
+\newcommand{\SRow}[5]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.6pt\small\AtKey{slip-#1}\parbox[t]{.17\linewidth}{\raggedright\sffamily\textbf{\textcolor{Sea}{S#1}}\enspace{\footnotesize\Go{en-f-#2}{#3}}}\parbox[t]{.30\linewidth}{\raggedright\strut #4\strut}\hfill\parbox[t]{.50\linewidth}{\raggedright\strut #5\strut}\vskip 2.6pt\end{minipage}\par\nointerlineskip{\color{Hairline}\hrule height .3pt}\penalty0}
+% ---- the works they cite: \CAuthor{name}, \CWork{title}{where it stands}{link}{pages of the book}{remark}
+\newcommand{\CAuthor}[1]{\par\addvspace{9pt}\Needspace{4\baselineskip}\noindent{\bfseries\color{Ink}#1}\par\nobreak\vskip 1.5pt\nobreak}
+\newcommand{\CWork}[5]{\par\begingroup\small\raggedright\noindent\hangindent=1.5em\hangafter=1 #1 #2#3\enspace{\sffamily\footnotesize\color{Ink}#4}\ifnum\pdfstrcmp{\detokenize{#5}}{}=0 \else\enspace{\footnotesize\itshape #5}\fi\par\endgroup\vskip 2.5pt}
+% ---- quotations: \QRow{page to open}{page as cited}{first words}{in English}
+\newcommand{\QRow}[4]{\par\addvspace{5pt}\noindent\begin{minipage}{\linewidth}\small\raggedright\noindent{\sffamily\footnotesize\Go{en-f-#1}{#2}}\enspace\emph{#3}\par\noindent\hangindent=1.4em\hangafter=0 #4\par\end{minipage}\par}
+% ---- figures: \Figure{name of the file}{caption}
+\newcommand{\FigLang}{\ifnum\pdfstrcmp{\Here}{en}=0 -en\fi}
+\newsavebox{\FigBox}
+\newcommand{\Figure}[2]{\begin{figure}[!htbp]\centering\AtKey{\Here-fig-#1}\IfFileExists{fig/#1\FigLang.pdf}{\includegraphics{fig/#1\FigLang.pdf}}{\IfFileExists{fig/#1.pdf}{\includegraphics{fig/#1.pdf}}{\fbox{\parbox[c][22mm][c]{60mm}{\centering\sffamily\footnotesize #1}}}}\par\nobreak\vskip 6pt{\small #2}\end{figure}}
+\renewcommand{\topfraction}{.92}\renewcommand{\bottomfraction}{.75}\renewcommand{\textfraction}{.06}\renewcommand{\floatpagefraction}{.72}\setcounter{topnumber}{4}\setcounter{bottomnumber}{3}\setcounter{totalnumber}{6}
+\setlength{\intextsep}{11pt plus 4pt minus 3pt}\setlength{\textfloatsep}{14pt plus 4pt minus 4pt}\setlength{\floatsep}{11pt plus 4pt minus 3pt}
+% ---- the index of the book
+\newcommand{\IdxBegin}{\begin{multicols}{2}\small\raggedright\parindent=0pt}
+\newcommand{\IdxEnd}{\end{multicols}}
+\newcommand{\IdxItem}[1]{\par\hangindent=1.4em\hangafter=1\NF@use #1\par}
+\makeatother
