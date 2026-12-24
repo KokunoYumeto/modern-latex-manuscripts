@@ -4,7 +4,7 @@ Hermann Minkowski (1864–1909) founded the geometry of numbers with this book. 
 
 The first part, pp. 1–240, came out in 1896; the last sheet was found among Minkowski’s papers and published in 1910. The edition contains the whole of his text, with the publisher’s notice of 1893, the announcement of 1896 and the dedication to Charles Hermite. The foreword of 1910 by David Hilbert and Andreas Speiser and their list of signs and words are left out, because Speiser died in 1970 and his share is still protected in the European Union. We know of no earlier English translation of the book.
 
-**Reader, 23 December 2026:** [PDF](reader/Minkowski_Geometrie_der_Zahlen_1910_German_English_Reader.pdf) (315 pages) · [LaTeX source](reader/source/)
+**Reader, 23 December 2026:** [PDF](reader/Minkowski_Geometrie_der_Zahlen_1910_German_English_Reader.pdf) (316 pages) · [LaTeX source](reader/source/)
 
 - The contents list every chapter and section in both languages.
 - The letters at the top of a page lead to the same section in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language. References to formulas and sections are links.
