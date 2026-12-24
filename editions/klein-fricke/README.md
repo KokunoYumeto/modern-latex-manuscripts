@@ -42,7 +42,7 @@ Two of the lists are also here as tables: [glossary](glossary.tsv), [misprints](
 | III, 4 | The modular functions belonging to the normal subgroups of genus $p=0$ | I, 611–650 |
 | III, 5 | On modular functions that can be constructed from the Galois Hauptmoduln | I, 651–691 |
 | III, 6 | The systems of moduli $z_\alpha$ and $A_\gamma$ of level seven\Fn{*}{In content, this chapter and the next largely reproduce Klein's often cited paper: \emph{Über Transformation siebenter Ordnung der elliptischen Functionen,} Math. Ann. vol. 14 (1878). Mr. Klein added the discussion of the curve of order six of the $A_\gamma$ in his paper \emph{“Über Auflösung gewisser Gleichungen vom $7^{\text{ten}}$ und $8^{\text{ten}}$ Grade”,} Math. Ann. vol. 15 (1879). Throughout, it was the \Sp{editor} who first worked out the treatment in the theory of forms.} | I, 692–731 |
-| III, 7 | The Galois problem of degree 168 and its resolvents of degrees 8 and 7.: Closing remarks | I, 732–764 |
+| III, 7 | The Galois problem of degree 168 and its resolvents of degrees 8 and 7. Closing remarks | I, 732–764 |
 | **IV** | **Introduction of division and transformation quantities and their algebraic relations** | | 
 | IV, 1 | The division values of doubly periodic functions and the special division equations | II, 1–35 |
 | IV, 2 | The transformation of order $n$ at level one and the transformation equations at level one | II, 36–82 |
