@@ -1,6 +1,6 @@
 # What is whole, and what is open
 
-State of 23 December 2026. For every work in this collection: what is complete, and what is missing. The links to read are on the [front page](../README.md).
+State of 24 December 2026. For every work in this collection: what is complete, and what is missing. The links to read are on the [front page](../README.md).
 
 "Whole" means that the text runs from the first page of the work to the last. How each text was made and checked is said on its own page. The texts are AI-produced, and no person has checked them unless the page says so.
 
@@ -37,7 +37,7 @@ State of 23 December 2026. For every work in this collection: what is complete, 
 | [Adolf Kneser](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung), *Variationsrechnung* | German, English, Chinese | |
 | [Luigi Bianchi](https://github.com/KokunoYumeto/bianchi-lezioni), *Geometria differenziale* I | Italian, English, Chinese | Volumes II (1903) and III (1909) are not here |
 | [Bianchi](https://github.com/KokunoYumeto/bianchi-lezioni/tree/main/gruppi-continui), *Lezioni sulla teoria dei gruppi continui finiti di trasformazioni* (1903) | Italian, English | the second edition of 1918 has more sections and is not here |
-| [Federigo Enriques](https://github.com/KokunoYumeto/enriques-superficie-algebriche), *Le superficie algebriche* | Italian, English | pages 284–285 are missing from the only scan we have. If you have the book, a photograph of the two pages would complete it |
+| [Federigo Enriques](https://github.com/KokunoYumeto/enriques-superficie-algebriche), *Le superficie algebriche* (1949), with a commentary | Italian, English | |
 | [J. J. Sylvester](../editions/sylvester/), *Collected Mathematical Papers* I | English, with the three French originals | the [Chinese, Japanese and Korean texts](../working-texts/sylvester/) are working texts, the Korean through Paper 41 of 69. Volumes II–IV are not here |
 | [F. G. Frobenius](https://github.com/KokunoYumeto/frobenius-group-characters), ten papers on group characters | German, English | five later papers on the subject, about 85 pages |
 | [Évariste Galois](https://github.com/KokunoYumeto/evariste-galois-fr), *Œuvres mathématiques* (1897) and the *Manuscrits* that Tannery published in 1908 | French, [English](https://github.com/KokunoYumeto/evariste-galois-en) | |
