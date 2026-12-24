@@ -2,6 +2,12 @@
 
 [Choose a language](https://kokunoyumeto.github.io/emmy-noether/) · [Working texts and partial translations](../../working-texts/noether/) · [Notes on differences between editions](https://github.com/KokunoYumeto/emmy-noether#known-differences-between-editions)
 
+## Selected papers, German and English
+
+Thirty-three papers (1–16, 18–31, 33, 35 and 36) in one linked PDF of 636 pages, with a glossary, a guide to the notation and a list of 237 misprints of the print: [PDF](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-24/noether-selected-papers-1907-1930-german-english.pdf) · [LaTeX](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-24/noether-selected-papers-1907-1930-german-english-latex.zip) · [release notes](https://github.com/KokunoYumeto/emmy-noether/releases/tag/noether-selected-2026-12-24).
+
+The first English was accurate, but often stiff. It has been unstiffened and revoiced, so that Emmy Noether's own way of talking comes through. [Before and after, side by side](https://github.com/KokunoYumeto/emmy-noether/releases/download/noether-selected-2026-12-24/noether-before-and-after.pdf) shows passages of her German, the first English and the English now. The collected works below keep the first English.
+
 ## Collected works
 
 The German text and twelve AI translations in ten languages each have two readings. The base text follows the print. The second text incorporates emendations. The links give PDF page counts. Select a language for its LaTeX source files and edition notes.
