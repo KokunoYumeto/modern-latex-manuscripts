@@ -86,6 +86,16 @@ steps:
     setting: "effort max"
     date: "24 December 2026"
     cost: "part of a flat subscription"
+  - what: "61 mathematical remarks worked through (effort high) and cases calculated once more (effort max) for the appendix remarks"
+    model: "Claude Opus 5.6 (Anthropic)"
+    setting: "effort high and max"
+    date: "24 December 2026"
+    cost: "part of a flat subscription"
+  - what: "independent check of all mathematical remarks on the original photographs and by fresh calculation (22 remarks retained after deduplicating F12 p. 27 against misprint f123, and F48 p. 13 English anchor repaired)"
+    model: "Gemini 4 Neon (Google)"
+    setting: "extra high effort"
+    date: "24 December 2026"
+    cost: "part of a flat subscription"
 instructions_transcription: |
   You transcribe scanned pages of a printed German mathematical work of about 1890 to 1930 into LaTeX, for an edition that follows the
   print. The pages of one request follow each other in the same work. Each page comes as one picture.
@@ -394,6 +404,37 @@ refute_misprints: |
   For a QUESTION: `yes` if the print has the wrong form of which the reader speaks; column 4 then gives the piece of our transcription around the place, the printed form and the right form. `no` if the print has what our transcription has.
 
   Your last message gives the numbers of the rows with `no` and `ours`, each with its reason in a few words. Change no other file, start no other agents, send nothing anywhere, use no git.
+
+important_remarks: |
+  # Does one of Frobenius's results fail? (24 December 2026)
+
+  We publish the papers of Georg Frobenius (1871 to 1917) from the first printings, in the original and in English. Misprints with one certain correction stand in a list at the end of the book. Besides them our readers left remarks on places where the mathematics as printed is not right, or needs a condition that is not said. For most of these nothing follows: a trivial exception, a sign that drops out. The question now is which of them touch a result. People rely on these theorems. If a theorem, a formula or a list is false as printed, the reader of our edition has to be told, with the complete reason, and what we say has to be right.
+
+  ## Your material
+
+  `I.md`, 280 KB. It has 61 remarks. In the first part they stand under the page of the first printing they belong to, with the end of the page before and the beginning of the page after it; "the sorter" says why the remark did not go into the list of misprints. In the second part, "Remarks of the readers of the English", they stand under the paragraphs around them. The English in that part comes from a test copy with errors put in on purpose, so go by the German (O:).
+
+  When you need another page of a paper, run this (paper code and page numbers as in the bundle):
+
+      python -X utf8 -I -B tools/pp.py F45 180 181 182
+
+  What a theorem is used for later stands in the following pages and papers; look there before you say that nothing depends on it. Work with few and large calls: read the bundle, note all the pages you want, print them together.
+
+  ## One class for every remark
+
+  - **1, a result is false as printed.** A theorem, a formula that the paper gives as a result, a table, a list or a classification fails. A reader who takes it over as printed gets something false, also after reading it with the silent exceptions that were usual (the identity element left out, n greater than 1, "positive" with zero included when the paper itself allows zero elsewhere).
+  - **2, a proof does not go through as printed,** and it takes an argument to repair it, not only a word or a sign. Say whether the result stands.
+  - **3, nothing follows.** A trivial exception, a manner of speaking, a convention, numbering, an intermediate sign or factor that drops out before the result.
+  - **4, the remark is mistaken,** and the print is right.
+
+  For classes 1 and 2 do the mathematics yourself. Neither the remark nor the sorter's note is evidence. A counterexample is worked out with its numbers, and calculated by a program where that is possible. When you find that a result fails, look whether the author corrects it later (search the papers that follow; he did so more than once) and whether a condition stated earlier in the paper already covers it. When you cannot decide a remark, say what is missing instead of choosing a class.
+
+  ## The answer
+
+  1. `OUT.tsv` in the same folder, UTF-8, no heading, one line for each of the 61 remarks, four columns with TABs: number of the remark; class; page (for example `F45_p185`); the reason, written for this remark, up to 30 words.
+  2. `CASES.md` in the same folder: a section for every remark of class 1 or 2, several remarks on the same place together. Each section has: the paper and page; the statement as printed, quoted in German with its formula; what is wrong, with the complete reason, so that a mathematician can check it without having the paper (the counterexample with its numbers, or the step that fails and why); the statement that is right, with a proof or, where it is a well-known theorem, its name; what in the papers depends on the false statement, with places; whether the author corrects it himself, with the place. Plain English, no judgement on the author, no more words than the matter needs.
+
+  Your last message gives the number of remarks in each class and names the cases of class 1, one sentence each, the most important first. Change no other file, start no other agents, send nothing anywhere, use no git.
 
 last_test: |
   # Twelve pages of Frobenius against the scan, sign by sign

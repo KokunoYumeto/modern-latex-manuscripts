@@ -2,13 +2,13 @@
 
 The papers of Georg Frobenius (1849–1917) in the original and in English, after the first printings, with the letters that Richard Dedekind wrote to him: 2,103 printed pages.
 
-**Reader, 24 December 2026:** [PDF](reader/Frobenius_Mathematical_Papers_1871_1917_Original_English_Reader.pdf) (2,872 pages) · [LaTeX source](reader/source/)
+**Reader, 24 December 2026:** [PDF](reader/Frobenius_Mathematical_Papers_1871_1917_Original_English_Reader.pdf) (2,876 pages) · [LaTeX source](reader/source/)
 
 - **What is in it.** In March 1896 Dedekind told Frobenius of a determinant that he had formed from the elements of a group. Out of the answer grew the theory of group characters and of the representation of groups. The papers on it stand here with all that went before and came after: series and linear differential equations, Pfaff's problem, matrices and bilinear forms, elementary divisors, theta functions and the 28 bitangents of a plane quartic, Sylow's theorem and solvable groups, the prime ideals of a field and the substitutions of its group, hypercomplex quantities, matrices with nonnegative elements, groups of motions, Fermat's theorem, quadratic reciprocity, the Markoff numbers, and his memorial address on Leopold Kronecker.
 - **Where to begin.** The characters begin with the paper of 1896 *On Group Characters* (1896d), and go on with the group determinant (1896e) and the representations (1897). Dedekind's letters at the end tell how it came about. For matrices, begin with *On Linear Substitutions and Bilinear Forms* (1878a) or *On Matrices with Nonnegative Elements* (1912b). The [table below](#the-papers) lists them all.
 - **The original text** has the spelling, the punctuation and the misprints of the print. A small circle marks a misprint and leads to a list with the right reading; the English has the right reading at once.
 - **Finding your way.** The numbers in the margin are the page numbers of the print and lead to the same page in the other language. Where Frobenius refers to a formula, a section or another of his papers, the reference is a link. The contents name the papers by year and by subject.
-- **The appendix** has a glossary of 143 terms with works in English that use them, a guide to the notation, the list of 776 misprints, and notes on the text and its sources.
+- **The appendix** has a glossary of 143 terms with works in English that use them, a guide to the notation, the list of 776 misprints, 22 remarks on places where a theorem, a formula or a proof does not hold as printed, and notes on the text and its sources.
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 
@@ -137,6 +137,7 @@ AI-transcribed, AI-translated and AI-edited from 22 to 24 December 2026.
 - **Calculation.** The tables of group characters were tested by the orthogonality relations. All of them pass.
 - **English.** OpenAI GPT-6.2 Sol at reasoning effort max (Batch API) translated somewhat more than half of the text, Claude Opus 5.6 at effort high the rest, with the same instructions and the same glossary; Dedekind's letters were translated by Claude Opus 5.6 at effort extra high. A program carried the formulas over from the original. Claude Opus 5.6 at effort medium, in 32 separate runs, then read the whole translation beside the original, paragraph by paragraph. Into its text 163 false changes had been put, to see how well it reads: it found 160. Claude Opus 5.6 at effort max looked at every remark. Programs compared the formulas, the page marks, the notes and the amount of text of both languages.
 - **Misprints.** The readers of the photographs, the translators and the readers of the translation noted what seemed wrong in the print. Claude Opus 5.6 at effort high looked each place up on the photographs, and in 16 further runs tried to refute every correction, by calculation where that was possible. Of 818 places 54 fell, and in six the error was in our transcription. No mathematician has checked the list so far.
+- **Remarks on some theorems.** In 22 places where a theorem, a formula or a proof does not hold as printed, the texts are left as they are and a small diamond leads to a remark in the appendix with the full reason, a counterexample or the failing step, and the statement that holds. Claude Opus 5.6 worked the remarks out at effort high and calculated them once more at effort max; Gemini 4 Neon (Google) at extra high effort checked every remark independently on the photographs and by calculation. No mathematician has checked them so far.
 
 The instructions in full, the costs, and what this book taught us are in [how_it_was_made.yaml](how_it_was_made.yaml). The method is described in [METHOD.md](../METHOD.md).
 
