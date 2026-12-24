@@ -2,7 +2,7 @@
 
 In this book Charles Hermite (1822–1901) solves Lamé’s differential equation for every value of its constant, with theta functions and exponentials. He applies the solutions to the rotation of a rigid body about a fixed point, to the equilibrium shape of an elastic rod and to the spherical pendulum. This folder has the whole book in French and in an English translation made by AI.
 
-**Reader, 23 December 2026:** [PDF](reader/Hermite_Fonctions_elliptiques_1885_French_English_Reader.pdf) (223 pages) · [LaTeX source](reader/source/)
+**Reader, 24 December 2026:** [PDF](reader/Hermite_Fonctions_elliptiques_1885_French_English_Reader.pdf) (223 pages) · [LaTeX source](reader/source/)
 
 - The contents list the 52 sections in both languages. The print gives them a number only; the descriptions in square brackets are ours.
 - The letters at the top of a page lead to the same section in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language.
@@ -13,9 +13,9 @@ To set the reader, run pdfLaTeX on `main.tex` in the source folder until the ref
 
 ## How it was made
 
-The French text goes back to the LaTeX transcription that K. F. Greiner, Joshua Hutchinson and the Online Distributed Proofreading Team made for [Project Gutenberg](https://www.gutenberg.org/ebooks/25227) in 2008, from page images of the Cornell University Library. For this edition the whole of it was compared with a [scan of the print](https://archive.org/details/surquelquesappl00hermgoog), page by page, and 45 errors were corrected.
+The French text goes back to the LaTeX transcription that K. F. Greiner, Joshua Hutchinson and the Online Distributed Proofreading Team made for [Project Gutenberg](https://www.gutenberg.org/ebooks/25227) in 2008, from page images of the Cornell University Library. For this edition the whole of it was compared with a [scan of the print](https://archive.org/details/surquelquesappl00hermgoog), page by page, and 44 errors were corrected.
 
-OpenAI GPT-6.2 Sol at reasoning effort max translated the book in December 2026. On 22 December 2026 Claude Opus 5.6 (Anthropic) at effort high compared the French with the print, page by page, judged the findings on the scan, recalculated the supposed misprints, and compared the English with the French, sentence by sentence. Claude Opus 5.6 at effort max looked at the doubtful places and corrected both texts. The printed glossary, the notation guide and the reader were made by Claude Opus 5.6 at effort high. On 23 December 2026 GPT-6.2 Sol translated the prose in which the author speaks anew (the opening, the history and the remarks between the calculations, 44 paragraphs), with a description of the author’s way of writing; Claude Opus 5.6 at effort xhigh read it beside the French. The [record of the proofreading](proofreading/) has the tables.
+OpenAI GPT-6.2 Sol at reasoning effort max translated the book in December 2026. On 22 December 2026 Claude Opus 5.6 (Anthropic) at effort high compared the French with the print, page by page, judged the findings on the scan, recalculated the supposed misprints, and compared the English with the French, sentence by sentence. Claude Opus 5.6 at effort max looked at the doubtful places and corrected both texts. The printed glossary, the notation guide and the reader were made by Claude Opus 5.6 at effort high. On 23 December 2026 GPT-6.2 Sol translated the prose in which the author speaks anew (the opening, the history and the remarks between the calculations, 44 paragraphs), with a description of the author’s way of writing; Claude Opus 5.6 at effort xhigh read it beside the French. On 24 December 2026 it translated all other paragraphs anew too, 258 in number, with later instructions, and three readers, Claude Opus 5.6 at effort medium, read them beside the French. So the whole English text is the second translation. The [record of the proofreading](proofreading/) has the tables.
 
 Errors may remain. Corrections are welcome through the [issues page](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues).
 
