@@ -63,11 +63,11 @@ For Volume IX, open the `volume_IX/english` or `volume_IX/german` directory and 
 
 ## Ernst Steinitz
 
-**[Eighteen papers in one reader, in German, English and Chinese](editions/steinitz/reader_german_english_chinese/Steinitz_Mathematical_Papers_German_English_Chinese_Reader.pdf)** (1,198 pages, 22 December 2026) · [LaTeX source](editions/steinitz/reader_german_english_chinese/source/) · [All files and the record of the proofreading](editions/steinitz/) · [Earlier German and English readers](reader-pdfs/steinitz/)
+**[Twenty-three papers in one reader, in German and English](editions/steinitz/reader_german_english/Steinitz_Mathematical_Papers_German_English_Reader.pdf)** (945 pages, 24 December 2026) · [LaTeX source](editions/steinitz/reader_german_english/source/) · [Eighteen of them in German, English and Chinese](editions/steinitz/reader_german_english_chinese/Steinitz_Mathematical_Papers_German_English_Chinese_Reader.pdf) (1,198 pages, 22 December 2026) · [All files and the record of the proofreading](editions/steinitz/) · [Earlier German and English readers](reader-pdfs/steinitz/)
 
-The collection spans the 1894 dissertation, the 1910 field theory, the article on polyhedra from the *Encyklopädie der mathematischen Wissenschaften*, the three papers on conditionally convergent series and the two papers of 1927–28 on isoperimetric problems. In the reader, *Algebraische Theorie der Körper* begins on PDF page 117 in German, 539 in English and 928 in Chinese. The single files of August 2026 remain in the [folder of the edition](editions/steinitz/).
+The collection spans the 1894 dissertation, the 1910 field theory, the article on polyhedra from the *Encyklopädie der mathematischen Wissenschaften*, the three papers on conditionally convergent series and the two papers of 1927–28 on isoperimetric problems. New on 24 December are the papers of 1897 on linear congruences, of 1903 on determinants, of 1905 on the attraction of hyperboloidal shells and of 1923 on the double points of polygons, and the article of 1910 on configurations. *Algebraische Theorie der Körper* begins on page 118 in German and 585 in English in the newer reader, and on page 117 in German, 539 in English and 928 in Chinese in the other. The single files of August 2026 remain in the [folder of the edition](editions/steinitz/).
 
-[Editable working sections](working-texts/steinitz/fields.zip) include another German text through §24 and German and English passages for comparison. Seven other publications are identified in the [scope of the collection](editions/steinitz/).
+[Editable working sections](working-texts/steinitz/fields.zip) include another German text through §24 and German and English passages for comparison. Two papers are missing, because no scan of them was found ([scope of the collection](editions/steinitz/)).
 
 ## Authors and works
 
