@@ -14,6 +14,7 @@ For a local copy, run git from the root of this repository, for example `git sub
 | [Al-Battānī](https://github.com/KokunoYumeto/al-battani) | `al-battani` |
 | [Al-Khwārizmī](https://github.com/KokunoYumeto/al-khwarizmi-public) | `al-khwarizmi-public` |
 | [Bernhard Riemann](https://github.com/KokunoYumeto/riemann-collected-works) | `riemann-collected-works` |
+| [Brahmagupta](https://github.com/KokunoYumeto/brahmagupta) | `brahmagupta` |
 | [Carl Friedrich Gauss](https://github.com/KokunoYumeto/gauss-collected-works) | `gauss-collected-works` |
 | [Chinese mathematical classics](https://github.com/KokunoYumeto/chinese-mathematical-classics) | `chinese-mathematical-classics` |
 | [Évariste Galois · English](https://github.com/KokunoYumeto/evariste-galois-en) | `evariste-galois-en` |

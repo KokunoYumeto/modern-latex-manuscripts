@@ -1,6 +1,6 @@
 # What is whole, and what is open
 
-State of 24 December 2026. For every work in this collection: what is complete, and what is missing. The links to read are on the [front page](../README.md).
+State of 25 December 2026. For every work in this collection: what is complete, and what is missing. The links to read are on the [front page](../README.md).
 
 "Whole" means that the text runs from the first page of the work to the last. How each text was made and checked is said on its own page. The texts are AI-produced, and no person has checked them unless the page says so.
 
@@ -46,6 +46,7 @@ State of 24 December 2026. For every work in this collection: what is complete, 
 | [al-Battānī](https://github.com/KokunoYumeto/al-battani), *Zīj* | Arabic, Latin, English, Chinese | |
 | [al-Khwārizmī](https://github.com/KokunoYumeto/al-khwarizmi-public) | by work, see the table there | Rosen's Arabic text of the *Algebra* |
 | [Chinese classics](https://github.com/KokunoYumeto/chinese-mathematical-classics): *Nine Chapters*, *Sea Mirror*, *Nine Sections*, *Sunzi* | Chinese, English | |
+| [Brahmagupta](https://github.com/KokunoYumeto/brahmagupta), *Brāhmasphuṭasiddhānta* (Chapters 1–24 and D, 1,099 verses) | Sanskrit, English | typeset LaTeX book build, 6 Chapter 20 reading proposals and 16.31 numeral fix pending; 33 open doubts noted |
 | [I. M. Gelfand's seminar](https://github.com/KokunoYumeto/gelfand-seminar-russian-diplomatic), the 1,527 frames of the archive | Russian, English | working transcriptions; the archive has no scan for two of its records and for one part of chapter 29 |
 
 ## Grothendieck and the French school
