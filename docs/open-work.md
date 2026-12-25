@@ -46,7 +46,7 @@ State of 25 December 2026. For every work in this collection: what is complete, 
 | [al-Battānī](https://github.com/KokunoYumeto/al-battani), *Zīj* | Arabic, Latin, English, Chinese | |
 | [al-Khwārizmī](https://github.com/KokunoYumeto/al-khwarizmi-public) | by work, see the table there | Rosen's Arabic text of the *Algebra* |
 | [Chinese classics](https://github.com/KokunoYumeto/chinese-mathematical-classics): *Nine Chapters*, *Sea Mirror*, *Nine Sections*, *Sunzi* | Chinese, English | |
-| [Brahmagupta](https://github.com/KokunoYumeto/brahmagupta), *Brāhmasphuṭasiddhānta* (Chapters 1–24 and D, 1,099 verses) | Sanskrit, English | submitted to Hexagon ([`hexagon:2612.07900`](https://hexagonmath.org/abs/2612.07900), 255 pp. `pdfLaTeX` bilingual edition, under review) and synced to GitHub (218 pp. bilingual & 92 pp. English PDFs); 8 final text fixes (`12.16`, `16.31`, 6 Ch. 20 readings) applied; 33 open doubts and 4 unmetrical verses noted |
+| [Brahmagupta](https://github.com/KokunoYumeto/brahmagupta), *Brāhmasphuṭasiddhānta* (Chapters 1–24 and D, 1,099 verses) | Sanskrit, English | AI-transcribed from 1902 print and collated against 1497 MS and 1966 edition; `hexagon:2612.07900` held for revision (title/cover revised locally, awaiting approval before resubmission); GitHub synced (218 pp. bilingual & 92 pp. English PDFs); 33 open doubts and 4 unmetrical verses noted |
 | [I. M. Gelfand's seminar](https://github.com/KokunoYumeto/gelfand-seminar-russian-diplomatic), the 1,527 frames of the archive | Russian, English | working transcriptions; the archive has no scan for two of its records and for one part of chapter 29 |
 
 ## Grothendieck and the French school
