@@ -1,0 +1,96 @@
+% Reader navigation, common to both texts (after the layout of the Klein and Fricke edition).
+\usepackage{bookmark}
+\usepackage{etoolbox}
+\definecolor{Ink}{HTML}{182D3E}
+\definecolor{Sea}{HTML}{185966}
+\definecolor{Ochre}{HTML}{88471F}
+\definecolor{Hairline}{HTML}{A8BCC0}
+\hypersetup{pdflinkmargin=0pt,pdfdisplaydoctitle=true,pdfstartview=FitH,linkcolor=Sea,urlcolor=Sea}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\renewcommand*{\HyperDestNameFilter}[1]{\BookTag-#1}
+\makeatletter
+\newcommand{\AtKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}\zref@labelbyprops{#1}{abspage}}
+\newcommand{\PageFor}[1]{\zref@extractdefault{#1}{abspage}{--}}
+\interfootnotelinepenalty=1800
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=\BookTag-#1,level=#2]{#3}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
+\newcommand{\Banner}[2]{\par\noindent\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\noindent #2\par}\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\Subhead}[1]{\par\addvspace{12pt}\Needspace{5\baselineskip}\noindent{\large\bfseries\color{Ink}#1\strut}\par\nobreak\vskip 1pt}
+% ---- the two languages, o (original) and e (English)
+\newmarks\UnitMarks
+\newcommand{\Here}{o}\newcommand{\Other}{e}
+% the links at the head of a page stand in the language of the page
+\newcommand{\HeadWords}[3]{\def\HW@c{#1}\def\HW@g{#2}\def\HW@m{#3}}
+\HeadWords{Contents}{Glossary}{Misprints}
+\newcommand{\EnterLanguage}[3]{\ifnum\pdfstrcmp{#1}{o}=0 \expandafter\HeadWords\HeadO\fi\renewcommand{\Here}{#1}\renewcommand{\Other}{#2}\selectlanguage{#3}\setcounter{footnote}{0}\setcounter{equation}{0}}
+\newcommand{\UnitName}[4]{\@namedef{U@#1@#2}{#3}\@namedef{B@#1@#2}{#4}}% language, unit, words of the header, words of the bookmark
+\newcommand{\Lang@one}[2]{\ifnum\pdfstrcmp{#1}{\Here}=0 {\bfseries #2}\else\Go{#1-\Current}{#2}\fi}
+\newcommand{\HeadLinks}{\Go{list-1}{\HW@c}\quad\Go{glossary}{\HW@g}\quad\Go{misprints}{\HW@m}}
+\newcommand{\ReadHeader}{\begingroup\normalfont\sffamily\footnotesize\color{Ink}\edef\Current{\firstmarks\UnitMarks}%
+ \vbox{\hbox to\textwidth{\Go{cover}{\bfseries\BookShort}\quad\ifx\Current\@empty\else\@nameuse{U@\Here @\Current}\fi
+ \hfil\HeadLinks\ifx\Current\@empty\else\qquad\Lang@one{o}{\CodeO}\hskip.6em\Lang@one{e}{ENGLISH}\fi}\kern4pt\Rule}\endgroup}
+\newcommand{\GuideHeader}{\vbox{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\Go{cover}{\bfseries\BookShort}\quad Editorial appendix\hfil\HeadLinks\quad\Go{edition}{Text and credits}}\kern4pt\Rule}}
+\def\ps@reading{\def\@oddhead{\ReadHeader}\let\@evenhead\@oddhead\def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+\def\ps@guide{\def\@oddhead{\GuideHeader}\let\@evenhead\@oddhead\def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+% ---- units of the text: \Unit{key} a paper, chapter or section with a place in the contents, \Sect{key} a division inside it
+% ---- headc: a heading that stays with the text after it; \Joined: a part that begins under such a heading; \Vanish: an ornament that gives way at the foot of a page
+\newif\ifJoined \newcommand{\Joined}{\global\Joinedtrue}
+\newenvironment{headc}{\@endparpenalty\@M\center}{\endcenter}
+\newenvironment{headu}{\@beginparpenalty\@M\@endparpenalty\@M\center}{\endcenter}% a heading under a heading
+\newenvironment{quoteu}{\@beginparpenalty\@M\quote}{\endquote}% an indented block under a heading
+\newcommand{\Vanish}[1]{\par\begingroup\setbox\z@\vbox{\vskip 9pt\hbox to\hsize{\hfil#1\hfil}\vskip 9pt}\dimen@\dimexpr\ht\z@+\dp\z@+.1pt\relax\cleaders\box\z@\vskip\dimen@\endgroup}
+\newcommand{\ChapHead}[2]{\begin{headc}{\Large #1}\par\vskip 8pt{\large #2\par}\vskip 9pt\rule{18mm}{.4pt}\end{headc}}
+\newcommand{\Stmt}{\par\addvspace{6pt plus 2pt minus 1pt}}% before and after a theorem, before a remark
+\newcommand{\Para}[1]{\par\addvspace{9pt plus 2pt minus 1pt}\textbf{#1}}
+\newcommand{\Unit}[1]{\par\addvspace{20pt plus 5pt minus 4pt}\if@nobreak\else\ifJoined\else\Needspace{11\baselineskip}\fi\fi\global\Joinedfalse\marks\UnitMarks{#1}\Drop{\Here-#1}{1}{\@nameuse{B@\Here @#1}}\nobreak}
+\newcommand{\Sect}[1]{\par\addvspace{12pt plus 4pt minus 3pt}\if@nobreak\else\Needspace{8\baselineskip}\fi\Drop{\Here-#1}{2}{\@nameuse{B@\Here @#1}}\nobreak}
+% ---- \Folio{n}: page n of the print begins here. Its number stands in the margin and opens the same page in the other language
+\newcommand{\PlacePrint}[4]{\csgappto{PrintSide@#3}{\put(192mm,\dimexpr#4sp-\paperheight\relax){\makebox[15mm][l]{\normalfont\sffamily\footnotesize\Go{#1-f-#2}{\FolioName{#2}}}}}}
+\AddToHook{shipout/foreground}{\csname PrintSide@\number\c@page\endcsname}
+\newcommand{\FolioHere}[1]{\AtKey{\Here-f-#1}\pdfsavepos\begingroup\edef\X{\endgroup\noexpand\write\noexpand\@auxout{\string\PlacePrint{\Other}{#1}{\noexpand\number\noexpand\c@page}{\noexpand\number\noexpand\pdflastypos}}}\X}
+\newcommand{\Folio}[1]{\ifvmode\AddToHookNext{para/begin}{\FolioHere{#1}}\else\FolioHere{#1}\fi}% between two paragraphs the mark waits for the first line of the next one
+% ---- the printed contents inside the texts
+\newcommand{\TocLine}[4]{\par\begingroup\noindent\hangindent=13mm\hangafter=1\rightskip=12mm plus 1fil\relax\parfillskip=-12mm\makebox[13mm][l]{\Go{\Here-#1}{#2}}#3\nobreak\hskip 1em plus 1fill\relax\Go{\Here-#1}{#4}\par\endgroup}
+% ---- notes, misprints, remarks
+\def\@makefnmark{\hbox{\kern.06em\@textsuperscript{\normalfont\sffamily\color{Sea}(\@thefnmark)}}}
+\long\def\@makefntext#1{\parindent1em\noindent\hspace*{1em}\@makefnmark\enspace#1}
+\newcommand{\Sic}[1]{\hyperlink{sic-#1}{\textcolor{Ochre}{\raisebox{.72ex}{\scalebox{.62}{$\circ$}}}}}
+\newcommand{\Slp}[1]{\hyperlink{slip-#1}{\textcolor{Ochre}{\raisebox{.62ex}{\scalebox{.62}{$\bullet$}}}}}
+\newcommand{\Related}[2]{\par\nobreak\noindent\hfil{\small\sffamily\Go{#2}{#1}}\hfil\par\nobreak}
+% ---- contents in front, in both languages
+\newlength{\PageCol}\setlength{\PageCol}{14mm}
+\newcommand{\THead}{\noindent\hbox to\linewidth{\sffamily\footnotesize\bfseries\color{Ink}\hfil\makebox[\PageCol][r]{\NameO}\makebox[\PageCol][r]{English}}\par\vskip 6pt\Rule}
+\newcommand{\CPages}[1]{\hfil\makebox[\PageCol][r]{\sffamily\small\Go{o-#1}{\PageFor{o-#1}}}\makebox[\PageCol][r]{\sffamily\small\Go{e-#1}{\PageFor{e-#1}}}}
+\newcommand{\CRow}[4]{\par\nointerlineskip\noindent\begin{minipage}{\linewidth}\vskip 1.2pt\noindent\hbox to\linewidth{\makebox[13mm][l]{\sffamily\footnotesize\color{Ink}\strut#2}%
+\parbox[t]{61mm}{\raggedright\small\Go{o-#1}{\strut#3\strut}}\hspace{4mm}\parbox[t]{61mm}{\raggedright\small\itshape\Go{e-#1}{\strut#4\strut}}\CPages{#1}}\vskip 1.2pt\Rule\end{minipage}\par}
+\newcommand{\PHead}[1]{\par\addvspace{13pt}\Needspace{8\baselineskip}\noindent\Series{#1}\par\nobreak\vskip 4pt\Rule\nobreak}
+\newcommand{\ContentsFoot}{\par\nobreak\nointerlineskip\vbox to\z@{\vskip 12pt\noindent\hbox to\linewidth{\sffamily\small\strut\Go{cover}{Title}\hfill\Go{glossary}{Glossary}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Text and credits}}\vss}\par}% takes no room, so that it never goes to a page of its own
+% ---- appendix
+\newcommand{\TermHeading}{\noindent{\small\sffamily\bfseries\color{Ochre}\makebox[.045\linewidth][l]{No.}\makebox[.375\linewidth][l]{Term of the original}English\hfill\makebox[.082\linewidth][r]{\NameO}\makebox[.091\linewidth][r]{English}}\par\smallskip\Rule}
+\newcommand{\TermRow}[5]{\par\nointerlineskip\noindent\begin{minipage}{\linewidth}\vspace*{4pt}\noindent\AtKey{g-#1}\makebox[.045\linewidth][l]{\strut\sffamily\footnotesize\color{Ochre}#1}\parbox[t]{.36\linewidth}{\raggedright\Go{o-#4}{\bfseries\boldmath\strut#2\strut}}\hspace{.015\linewidth}\parbox[t]{.39\linewidth}{\raggedright\Go{e-#4}{\itshape\strut#3\strut}}\hfill\makebox[.082\linewidth][r]{\sffamily\Go{o-#4}{\PageFor{o-#4}}}\makebox[.091\linewidth][r]{\sffamily\Go{e-#4}{\PageFor{e-#4}}}\par
+\ifnum\pdfstrcmp{\detokenize{#5}}{}=0 \else\vskip 1pt\begingroup\raggedright\leftskip=.045\linewidth\small\color{Ink}\noindent\strut #5\strut\par\endgroup\fi\vskip 4pt\Rule\end{minipage}\par\penalty0}
+\newcommand{\MisHeading}{\noindent{\small\sffamily\bfseries\color{Ochre}\makebox[.11\linewidth][l]{Page}\makebox[.30\linewidth][l]{Print}\makebox[.29\linewidth][l]{Read}\hfill\makebox[.28\linewidth][l]{Note}}\par\smallskip\Rule}
+\newcommand{\Mis}[6]{\par\nointerlineskip\noindent\begin{minipage}{\linewidth}\vskip 2.8pt\small\AtKey{sic-#1}\parbox[t]{.10\linewidth}{\raggedright\sffamily\footnotesize\strut\Go{o-#2}{#3}\strut}\hspace{.01\linewidth}\parbox[t]{.29\linewidth}{\raggedright\strut #4\strut}\hspace{.01\linewidth}\parbox[t]{.28\linewidth}{\raggedright\strut #5\strut}\hfill\parbox[t]{.28\linewidth}{\raggedright\footnotesize\strut #6\strut}\vskip 2.8pt\Rule\end{minipage}\par\penalty0}
+\newcommand{\Rem}[5]{\par\nointerlineskip\noindent\begin{minipage}{\linewidth}\vskip 2.8pt\small\AtKey{slip-#1}\parbox[t]{.10\linewidth}{\raggedright\sffamily\footnotesize\strut\Go{e-#2}{#3}\strut}\hspace{.01\linewidth}\ifnum\pdfstrcmp{\detokenize{#4}}{}=0 \parbox[t]{.88\linewidth}{\raggedright\strut #5\strut}\hfil\else\parbox[t]{.31\linewidth}{\raggedright\strut #4\strut}\hfill\parbox[t]{.56\linewidth}{\raggedright\strut #5\strut}\fi\vskip 2.8pt\Rule\end{minipage}\par\penalty0}
+\newcommand{\GRef}[2]{\par\addvspace{5pt}\noindent\AtKey{ref-#1}\hangindent=9mm\hangafter=1\makebox[9mm][l]{\sffamily\small\bfseries\color{Ochre}[#1]}{\small\raggedright #2\par}}
+\newcommand{\RefTo}[1]{\Go{ref-#1}{[#1]}}
+% ---- notation: \KSym{page of the print}{sign}{explanation}
+\newcommand{\KSym}[3]{\par\addvspace{8pt}\noindent\begin{minipage}{\linewidth}\raggedright
+ \noindent{\color{Ink}\large #2}\hfill{\sffamily\small p.~\FolioName{#1}\quad\Go{o-f-#1}{\NameO}\quad\Go{e-f-#1}{English}}\par\smallskip\leavevmode\strut #3\strut\par\vskip 3.6pt\Rule\end{minipage}\par}
+% ---- cover
+\newcommand{\ReadingChoice}[3]{\par\vskip 6pt\noindent\Go{#1}{\hbox to\linewidth{\vbox{\hbox{\fontsize{18}{22}\selectfont #2}\kern 4pt\hbox{\large\color{Ink}#3}}\hfil\raisebox{10pt}{\large\sffamily PDF p.~\PageFor{#1}\enspace{\Large\(\longrightarrow\)}}}}\par\vskip 6pt\Rule}
+\newcommand{\Place}[2]{\Go{#1}{#2}\par\smallskip}
+\newcommand{\Coord}[1]{\vskip 3mm\Rule\vskip 3mm\noindent{\sffamily\small\color{Ink}Generated under the coordination of Floris Alderliefste}\par\vskip 1.2mm\noindent{\sffamily\scriptsize\color{Ink}\raggedright #1\par}}
+\makeatother
+\AtBeginDocument{\allowdisplaybreaks[1]\lineskiplimit=.6pt\lineskip=2.5pt\abovedisplayskip=7pt plus 3pt minus 4pt\belowdisplayskip=7pt plus 3pt minus 4pt\abovedisplayshortskip=3pt plus 3pt\belowdisplayshortskip=5pt plus 3pt minus 2pt}
+\setlength\parindent{1.35em}
+\setlength\emergencystretch{3em}
+\setlength{\skip\footins}{12pt plus 3pt minus 3pt}
+\widowpenalty=3000 \clubpenalty=3000 \displaywidowpenalty=3000 \brokenpenalty=2500
+\raggedbottom
+\setlength{\jot}{5pt}% room between the lines of a formula in several lines
+\pagestyle{empty}

@@ -1,0 +1,52 @@
+% Steps, lists of products, leaves of the print, kanji numerals: the forms that belong to this book
+\makeatletter
+\newcommand{\FootNo}{\thepage}
+\def\ps@reading{\def\@oddhead{\ReadHeader}\let\@evenhead\@oddhead\def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\FootNo}\hfil}\let\@evenfoot\@oddfoot}
+\newcommand{\KanjiDigit}[1]{\ifcase#1\or 一\or 二\or 三\or 四\or 五\or 六\or 七\or 八\or 九\fi}
+\newcommand{\KanjiNo}[1]{\begingroup\count@=#1\relax\divide\count@10\relax\ifnum\count@>1 \KanjiDigit\count@\fi\ifnum\count@>0 十\fi\multiply\count@-10\relax\advance\count@#1\relax\KanjiDigit\count@\endgroup}
+% the number of a leaf in the margin: 8r, 8v in the English, in kanji beside the kanbun (names.tex)
+\newcommand{\LeafName}[2]{\ifcsname Lf@#1@#2\endcsname\csname Lf@#1@#2\endcsname\else\FolioName{#2}\fi}
+\renewcommand{\PlacePrint}[4]{\csgappto{PrintSide@#3}{\put(192mm,\dimexpr#4sp-\paperheight\relax){\makebox[15mm][l]{\normalfont\sffamily\footnotesize\Go{#1-f-#2}{\LeafName{#1}{#2}}}}}}
+\newlength{\StepIn}\newlength{\Cell}
+\newcommand{\KanbunBody}{\fontsize{12.4}{21.6}\selectfont\parindent=0pt \StepIn=1.4em \Cell=\dimexpr.5\linewidth-.5\StepIn-5mm\relax}
+\newcommand{\EnglishBody}{\fontsize{11}{14.9}\selectfont\parindent=0pt \StepIn=1.5em }
+% headings
+\newcommand{\CoverHead}[1]{\begin{headc}{\LARGE\color{Ink}#1\par}\end{headc}}
+\newcommand{\BookHead}[1]{\begin{headc}{\large\bfseries\color{Ink}#1\par}\end{headc}}
+\newcommand{\GateHead}[1]{\begin{headc}{\large\bfseries\color{Ink}#1\par}\end{headc}}
+\newcommand{\NumBox}[1]{\par\nobreak\vskip 3pt{\centering\setlength{\fboxsep}{3.6pt}\color{Ink}\fbox{\strut\hskip.2em #1\hskip.2em}\par}\nobreak\vskip 5pt}
+\newcommand{\Figure}[1]{\par\nobreak\vskip 4pt\begingroup\centering\small\leavevmode #1\par\endgroup\nobreak\vskip 7pt}
+\newcommand{\Gate}[2]{\par\noindent\hskip 2em\Go{\Here-#1}{#2}\par}
+\newcommand{\Signed}[1]{\par\addvspace{5pt}{\raggedleft #1\par}}
+\newcommand{\Lead}[1]{{\itshape\color{Ink}#1}}
+% the circle that opens a step of a procedure leads to the same step in the other language
+\newcommand{\Step}[1]{\AtKey{\Here-st-#1}\Go{\Other-st-#1}{○}\nobreak}
+\newcommand{\Hang}[1]{\ifnum\pdfstrcmp{#1}{}=0 \else\llap{\hbox to\StepIn{\Step{#1}\hfil}}\fi}
+\newcommand{\Speak}[1]{\par\addvspace{4pt plus 1pt}\noindent #1\par}
+\newcommand{\Quest}[1]{\par\addvspace{5pt plus 1pt}\begingroup\clubpenalty10000 \widowpenalty10000 \noindent #1\par\endgroup}
+\newcommand{\StepLine}[2]{\par\addvspace{4pt plus 1pt minus .5pt}\begingroup\leftskip=\StepIn\noindent\Hang{#1}\ignorespaces #2\par\endgroup}
+\newcommand{\Plain}[1]{\par\addvspace{4pt plus 1pt minus .5pt}\begingroup\leftskip=\StepIn\noindent #1\par\endgroup}
+% products: in the kanbun two in a row, read from left to right; the number of times stands small at the end, as in the print
+\newenvironment{Products}{\par\addvspace{4pt plus 1pt minus .5pt}\ifnum\pdfstrcmp{\Here}{o}=0 \baselineskip=19.6pt\relax\fi}{\par}
+\newcommand{\Dan}[1]{{\fontsize{9.8}{12}\selectfont #1}}
+\newcommand{\Prod}[2]{\setbox\@tempboxa\hbox{#1\hskip 1em\Dan{#2}}\ifdim\wd\@tempboxa>\Cell \box\@tempboxa\else\hbox to\Cell{#1\hfil\Dan{#2}}\fi}
+\newcommand{\Pair}[5]{\par\noindent\hskip\StepIn\Hang{#1}\hbox to\Cell{#2\hfil\Dan{#3}}\hskip 10mm\hbox to\Cell{#4\hfil\Dan{#5}}\par}
+\newcommand{\Single}[3]{\par\noindent\hskip\StepIn\Hang{#1}\Prod{#2}{#3}\par}
+\newcommand{\Item}[2]{\par\addvspace{1.8pt plus .4pt}\begingroup\leftskip=2\StepIn\noindent\hskip-\StepIn\Hang{#1}#2\par\endgroup}
+% between a Japanese or Chinese sign and a comma, a footnote mark or the mark of a misprint the line does not break
+\renewcommand\GS@after[1]{\ifnum\GS@class{#1}=2 \nobreak\else\hskip\GS@glue\fi}
+\DeclareRobustCommand\GS@@char[1]{\ifmmode\text{\GS@set{#1}}\else\GS@set{#1}\expandafter\GS@peek\fi}
+\renewcommand\GS@look{\ifx\GS@next,\unskip\else\ifx\GS@next.\unskip\else\ifx\GS@next;\unskip\else\ifx\GS@next:\unskip\else\ifx\GS@next?\unskip\else\ifx\GS@next)\unskip\else\ifx\GS@next\footnote\unskip\else\ifx\GS@next\Sic\unskip\else\ifx\GS@next\Slp\unskip\fi\fi\fi\fi\fi\fi\fi\fi\fi}
+\newcommand{\NoteL}{\leavevmode\kern-.45em }
+\newcommand{\NoteR}{\kern-.45em }
+% notation, the problems today, words from older books, an older translation
+\renewcommand{\KSym}[3]{\par\addvspace{8pt}\noindent\begin{minipage}{\linewidth}\raggedright
+ \noindent{\color{Ink}\large #2}\hfill{\sffamily\small leaf \FolioName{#1}\quad\Go{o-f-#1}{\NameO}\quad\Go{e-f-#1}{English}}\par\smallskip\leavevmode\strut #3\strut\par\vskip 3.6pt\Rule\end{minipage}\par}
+\newcommand{\Prob}[5]{\par\nointerlineskip\noindent\begin{minipage}{\linewidth}\vskip 4.5pt\small\parbox[t]{.045\linewidth}{\Go{e-n#1}{\bfseries\strut #1}}\parbox[t]{.425\linewidth}{\raggedright\strut #2\strut}\hfill\parbox[t]{.155\linewidth}{\raggedright\strut #3\strut}\hfill\parbox[t]{.055\linewidth}{\raggedleft\strut #4\strut}\hfill\parbox[t]{.275\linewidth}{\raggedright\strut #5\strut}\vskip 4.5pt\Rule\end{minipage}\par\penalty0}
+\newcommand{\Echo}[5]{\par\nointerlineskip\noindent\begin{minipage}{\linewidth}\vskip 6pt\parbox[t]{.25\linewidth}{\raggedright\strut{\large\color{Ink}#2}\par\vskip 2pt{\sffamily\footnotesize\Go{o-f-#1}{leaf \FolioName{#1}}}\strut}\hfill\parbox[t]{.72\linewidth}{\raggedright\strut #3\par\vskip 2pt{\small #4}\ifnum\pdfstrcmp{\detokenize{#5}}{}=0 \else\par\vskip 3pt{\small\color{Ink}#5}\fi\strut}\vskip 6pt\Rule\end{minipage}\par\penalty0}
+\newcommand{\OlderHead}[2]{\par\addvspace{12pt}\Needspace{8\baselineskip}\noindent\AtKey{sm-n#1}{\large\bfseries\color{Ink}Problem \Go{e-n#1}{#1}}\hfill{\sffamily\small #2}\par\nobreak\vskip 3pt\Rule\nobreak}
+\newcommand{\OlderRow}[2]{\par\nointerlineskip\noindent\begin{minipage}{\linewidth}\vskip 4.5pt\small\parbox[t]{.48\linewidth}{\raggedright\strut #1\strut}\hfill\parbox[t]{.48\linewidth}{\raggedright\strut #2\strut}\vskip 4.5pt\Rule\end{minipage}\par\penalty0}
+\newcommand{\HanHead}[1]{\par\addvspace{10pt}\Needspace{4\baselineskip}\noindent{\bfseries\color{Ink}#1}\par\nobreak\vskip 2pt}
+\newcommand{\Han}[2]{\par\addvspace{2pt}\noindent\hangindent=2.2em\hangafter=1\hbox to2.2em{#1\hfil}#2\par}
+\newcommand{\HanAt}[3]{\par\addvspace{2pt}\noindent\hangindent=8.8em\hangafter=1\hbox to8.8em{\Go{o-f-#1}{#2}\hfil}#3\par}
+\makeatother

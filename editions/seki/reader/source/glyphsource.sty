@@ -1,0 +1,119 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{glyphsource}[2026/12/27 Characters outside pdfLaTeX's fonts, drawn from outlines in the source]
+% The outlines of the characters are part of the LaTeX source (files *-glyphs.tex). Each character is set as a small
+% form that shows one glyph as text, with its Unicode value, so the page can be searched and copied.
+\newbox\GS@box
+\newif\ifGS@keepspaces
+% face, part, font name, box, ascender, descender, widths that are not a full em
+\newcommand\GlyphSourceBegin[7]{\gdef\GS@name{#1}\gdef\GS@part{#2}\gdef\GS@ps{#3}\gdef\GS@bbox{#4}\gdef\GS@asc{#5}\gdef\GS@desc{#6}\gdef\GS@w{#7}\gdef\GS@data{}}
+\newcommand\GlyphSourceData[1]{\g@addto@macro\GS@data{#1}}
+\newcommand\GlyphSourceMap[1]{%
+  \immediate\pdfobj stream{#1}\xdef\GS@tou{\the\pdflastobj}}
+\newcommand\GlyphSourceEnd{%
+  \begingroup\pdfcompresslevel=0
+  \immediate\pdfobj stream attr{/Subtype /CIDFontType0C /Filter [/ASCIIHexDecode /FlateDecode]}{\GS@data>}\xdef\GS@file{\the\pdflastobj}\endgroup
+  \immediate\pdfobj{<< /Type /FontDescriptor /FontName /\GS@ps\space /Flags 4 /FontBBox [\GS@bbox] /ItalicAngle 0 /Ascent \GS@asc\space /Descent \GS@desc\space /CapHeight 730 /StemV 90 /FontFile3 \GS@file\space 0 R >>}\xdef\GS@fd{\the\pdflastobj}%
+  \immediate\pdfobj{<< /Type /Font /Subtype /CIDFontType0 /BaseFont /\GS@ps\space /CIDSystemInfo << /Registry (Adobe) /Ordering (Identity) /Supplement 0 >> /FontDescriptor \GS@fd\space 0 R /DW 1000 \ifx\GS@w\@empty\else/W [\GS@w]\fi >>}\xdef\GS@cid{\the\pdflastobj}%
+  \immediate\pdfobj{<< /Type /Font /Subtype /Type0 /BaseFont /\GS@ps-Identity-H /Encoding /Identity-H /DescendantFonts [\GS@cid\space 0 R] /ToUnicode \GS@tou\space 0 R >>}%
+  \expandafter\xdef\csname GS@font@\GS@name @\GS@part\endcsname{\the\pdflastobj}\global\let\GS@data\@empty}
+% \GC{Unicode}{glyph}{width}: one character of the face being read
+\newcommand\GC[3]{\expandafter\xdef\csname GS@g@\GS@name @#1\endcsname{{#2}{#3}{\GS@part}}%
+  \ifcsname GS@decl@#1\endcsname\else\expandafter\global\expandafter\let\csname GS@decl@#1\endcsname\@empty\DeclareUnicodeCharacter{#1}{\GS@char{#1}}\fi}
+\newcommand\GlyphFace[1]{\def\GS@face{#1}}
+\newcommand\GS@char{\protect\GS@@char}
+\DeclareRobustCommand\GS@@char[1]{\ifmmode\text{\GS@set{#1}}\else\GS@set{#1}\fi}
+\def\GS@bold{b}\def\GS@boldx{bx}
+% one form per character, size and weight, made when first needed
+\newcommand\GS@set[1]{\leavevmode
+  \edef\GS@key{GS@f@\GS@face @\f@size @\ifx\f@series\GS@boldx b\else\ifx\f@series\GS@bold b\fi\fi @#1}%
+  \ifcsname\GS@key\endcsname\else\GS@make{#1}\fi
+  \GS@before{#1}\csname\GS@key\endcsname\GS@after{#1}}
+\newcommand\GS@make[1]{%
+  \ifcsname GS@g@\GS@face @#1\endcsname\expandafter\expandafter\expandafter\GS@make@\csname GS@g@\GS@face @#1\endcsname\else\GS@none{#1}\fi}
+\newcommand\GS@none[1]{\PackageError{glyphsource}{Character U+#1 is not in face \GS@face}{}}
+\newdimen\GS@size
+\newcommand\GS@make@[3]{\begingroup
+  \GS@size=\f@size\p@ \GS@size=.99626\GS@size % size in PDF units
+  \setbox\GS@box\hbox{\vrule\@width\z@\@height.86\dimexpr\f@size\p@\relax\@depth.14\dimexpr\f@size\p@\relax
+    \pdfliteral{BT \ifx\f@series\GS@boldx 2 Tr .32 w \else\ifx\f@series\GS@bold 2 Tr .32 w \fi\fi /G \strip@pt\GS@size\space Tf <#1> Tj ET}}%
+  \wd\GS@box=\dimexpr\f@size\p@*#2/1000\relax
+  \immediate\pdfxform resources{/Font << /G \csname GS@font@\GS@face @#3\endcsname\space 0 R >>}\GS@box
+  \expandafter\xdef\csname\GS@key\endcsname{\noexpand\pdfrefxform\the\pdflastxform\relax}\endgroup}
+% line breaking: no break before closing marks, none after opening marks
+\newcommand\GS@class[1]{\ifcsname GS@c@#1\endcsname\csname GS@c@#1\endcsname\else0\fi}
+\def\GS@decl#1#2{\@for\GS@x:=#2\do{\expandafter\gdef\csname GS@c@\GS@x\endcsname{#1}}}
+\GS@decl1{3001,3002,FF0C,FF0E,FF1A,FF1B,FF1F,FF01,FF09,300D,300F,3011,3015,3009,300B,FF3D,FF5D,30FC,30FB,3005,30C3,3063,30E3,30E5,30E7,3083,3085,3087}
+\GS@decl2{FF08,300C,300E,3010,3014,3008,300A,FF3B,FF5B}
+\newskip\GS@glue
+\newcommand\GS@setglue{\GS@glue=0pt plus .0501em minus .0101em\relax}
+\newcommand\GS@before[1]{\GS@setglue\ifnum\GS@class{#1}=1 \ifdim\lastskip=\z@\ifdim\gluestretch\lastskip>\z@\unskip\nobreak\hskip\GS@glue\fi\fi\fi}
+\newcommand\GS@after[1]{\ifnum\GS@class{#1}=2 \nobreak\else\hskip\GS@glue\fi\ifGS@keepspaces\else\expandafter\GS@peek\fi}
+% a space or line end between two characters of the script is dropped; towards Latin text or mathematics it becomes a quarter space
+\newcommand\GS@peek{\futurelet\GS@next\GS@look}
+\newcommand\GS@look{\ifx\GS@next\@sptoken\expandafter\GS@eat\fi}
+\@ifdefinable\GS@eat{}
+\begingroup\lccode`\~=`\ \lowercase{\endgroup\def\GS@spacetoken{ }}
+\expandafter\def\expandafter\GS@eat\GS@spacetoken{\futurelet\GS@next\GS@look@}
+% the first bytes E3 to E9 and EF begin the characters of the scripts concerned
+\def\GS@do#1{\begingroup\lccode`\~="#1\lowercase{\endgroup\let\GS@tmp=~}\expandafter\let\csname GS@lead#1\endcsname\GS@tmp}
+\GS@do{E3}\GS@do{E4}\GS@do{E5}\GS@do{E6}\GS@do{E7}\GS@do{E8}\GS@do{E9}\GS@do{EF}
+\newif\ifGS@script
+\newcommand\GS@look@{\GS@scriptfalse
+  \@for\GS@x:=E3,E4,E5,E6,E7,E8,E9,EF\do{\expandafter\ifx\csname GS@lead\GS@x\endcsname\GS@next\GS@scripttrue\fi}%
+  \ifGS@script\else\ifx\GS@next\par\else\unskip\hskip.22em plus .1em minus .06em\relax\fi\fi}
+\newcommand\KeepSpaces{\GS@keepspacestrue}
+
+% ---- Arabic and Persian: letters are collected into words; each word was joined beforehand and is set as one form, right to left
+\newcommand\GlyphSourceEndTrueType[1]{%
+  \begingroup\pdfcompresslevel=0
+  \immediate\pdfobj stream attr{/Length1 #1 /Filter [/ASCIIHexDecode /FlateDecode]}{\GS@data>}\xdef\GS@file{\the\pdflastobj}\endgroup
+  \immediate\pdfobj{<< /Type /FontDescriptor /FontName /\GS@ps\space /Flags 4 /FontBBox [\GS@bbox] /ItalicAngle 0 /Ascent \GS@asc\space /Descent \GS@desc\space /CapHeight 700 /StemV 80 /FontFile2 \GS@file\space 0 R >>}\xdef\GS@fd{\the\pdflastobj}%
+  \immediate\pdfobj{<< /Type /Font /Subtype /CIDFontType2 /BaseFont /\GS@ps\space /CIDSystemInfo << /Registry (Adobe) /Ordering (Identity) /Supplement 0 >> /FontDescriptor \GS@fd\space 0 R /CIDToGIDMap /Identity /DW 1000 /W [\GS@w] >>}\xdef\GS@cid{\the\pdflastobj}%
+  \immediate\pdfobj{<< /Type /Font /Subtype /Type0 /BaseFont /\GS@ps\space /Encoding /Identity-H /DescendantFonts [\GS@cid\space 0 R] /ToUnicode \GS@tou\space 0 R >>}%
+  \expandafter\xdef\csname GS@font@\GS@name @\GS@part\endcsname{\the\pdflastobj}\global\let\GS@data\@empty}
+% \GA{codes}{width}{text}{glyph run}
+\newcommand\GA[4]{\expandafter\gdef\csname GS@a@\GS@name @#1\endcsname{{#2}{#3}{#4}}}
+% \GL{..}: letters and marks, joined into words; \GN{..}: digits, joined into numbers; \GP{..}: single signs
+\newcommand\GL[1]{\DeclareUnicodeCharacter{#1}{\GS@letter{#1}}}
+\newcommand\GN[1]{\DeclareUnicodeCharacter{#1}{\GS@digit{#1}}}
+\newcommand\GP[1]{\DeclareUnicodeCharacter{#1}{\GS@single{#1}}}
+\newcommand\GS@letter{\protect\GS@@letter}\newcommand\GS@single{\protect\GS@@single}
+\let\GS@word\@empty
+\newcommand\GS@digit{\protect\GS@@digit}\newcommand\GS@kind{}
+\DeclareRobustCommand\GS@@letter[1]{\leavevmode\ifx\GS@kind\GS@num\GS@flush\fi\let\GS@kind\@empty\edef\GS@word{\GS@word#1}\futurelet\GS@next\GS@arlook}
+\DeclareRobustCommand\GS@@digit[1]{\leavevmode\ifx\GS@kind\GS@num\else\GS@flush\fi\let\GS@kind\GS@num\edef\GS@word{\GS@word#1}\futurelet\GS@next\GS@arlook}
+\def\GS@num{n}
+\DeclareRobustCommand\GS@@single[1]{\leavevmode\GS@flush\def\GS@word{#1}\GS@flush}
+\def\GS@do#1{\begingroup\lccode`\~="#1\lowercase{\endgroup\let\GS@tmp=~}\expandafter\let\csname GS@lead#1\endcsname\GS@tmp}
+\GS@do{D8}\GS@do{D9}\GS@do{DA}\GS@do{DB}\GS@do{E2}
+\newcommand\GS@arlook{\GS@scriptfalse\@for\GS@x:=D8,D9,DA,DB\do{\expandafter\ifx\csname GS@lead\GS@x\endcsname\GS@next\GS@scripttrue\fi}%
+  \ifGS@script\else\expandafter\ifx\csname GS@leadE2\endcsname\GS@next\expandafter\expandafter\expandafter\GS@joiner\else\GS@flush\fi\fi}
+\newcommand\GS@joiner[3]{\def\GS@tmp{#1#2#3}\ifx\GS@tmp\GS@zwnj\else\GS@flush\fi#1#2#3}
+\def\GS@zwnj{‌}
+\newcommand\GS@flush{\ifx\GS@word\@empty\else
+  \xdef\GS@key{GS@w@\GS@face @\f@size @\ifx\f@series\GS@boldx b\else\ifx\f@series\GS@bold b\fi\fi @\GS@word}%
+  \ifcsname\GS@key\endcsname\else\ifcsname GS@a@\GS@face @\GS@word\endcsname\expandafter\expandafter\expandafter\GS@makeword\csname GS@a@\GS@face @\GS@word\endcsname
+    \else\PackageError{glyphsource}{Word \GS@word\space is not in face \GS@face}{Run make_arabic_source.py on the text again.}\expandafter\gdef\csname\GS@key\endcsname{?}\fi\fi
+  \csname\GS@key\endcsname\let\GS@word\@empty\fi}
+% the form is drawn with a margin on every side, because tails and marks reach beyond the word's own width
+\newdimen\GS@margin
+\newcommand\GS@makeword[3]{\begingroup
+  \GS@margin=.9\dimexpr\f@size\p@\relax
+  \setbox\GS@box\hbox{\kern\GS@margin\vrule\@width\z@\@height1.5\dimexpr\f@size\p@\relax\@depth.9\dimexpr\f@size\p@\relax
+    \pdfliteral{q \GS@scale 0 0 \GS@scale 0 0 cm /Span << /ActualText <FEFF#2> >> BDC BT \ifx\f@series\GS@boldx 2 Tr 30 w \else\ifx\f@series\GS@bold 2 Tr 30 w \fi\fi /G 1000 Tf #3 ET EMC Q}\kern\GS@margin}%
+  \GS@size=\dimexpr\f@size\p@*#1/1000+2\GS@margin\relax\wd\GS@box=\GS@size
+  \immediate\pdfxform resources{/Font << /G \csname GS@font@\GS@face @0\endcsname\space 0 R >>}\GS@box
+  \expandafter\xdef\csname\GS@key\endcsname{\noexpand\GS@word@box{\the\pdflastxform}{\the\GS@size}}\endgroup}
+% pdfTeX shifts a form by its own width when its box is turned round in right-to-left text; the two outer kerns take that back
+\newif\ifGS@rtl
+\newcommand\GS@word@box[2]{\setbox\GS@box\hbox{\ifGS@rtl\kern#2\relax\fi\kern-.9\dimexpr\f@size\p@\relax\pdfrefxform#1\relax\kern-.9\dimexpr\f@size\p@\relax\ifGS@rtl\kern-#2\relax\fi}%
+  \ht\GS@box=.8\dimexpr\f@size\p@\relax\dp\GS@box=.3\dimexpr\f@size\p@\relax\box\GS@box}
+\def\GS@scale{\strip@pt\dimexpr\f@size\p@*996/1000000\relax\space}
+% paragraphs from right to left; Latin text and numbers inside them from left to right
+\newcommand\LR[1]{\GS@flush\beginL{\GS@rtlfalse#1}\endL}
+% the box of the indentation of a paragraph has a register of its own: \multirow holds its text in box 0 while a paragraph begins
+\newbox\GS@parbox
+\newenvironment{RightToLeft}[1]{\par\TeXXeTstate=1 \GS@rtltrue\GlyphFace{#1}\AddToHookNext{para/begin}{}%
+  \everypar\expandafter{\the\everypar}\def\GS@rpar{\setbox\GS@parbox\lastbox\beginR\ifvoid\GS@parbox\else\box\GS@parbox\fi}\AddToHook{para/begin}[glyphsource]{\GS@rpar}}{\par}
+\def\GS@rpar{}
+\endinput

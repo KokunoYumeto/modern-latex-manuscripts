@@ -1,6 +1,6 @@
 # What is whole, and what is open
 
-State of 27 December 2026. For every work in this collection: what is complete, and what is missing. The links to read are on the [front page](../README.md).
+State of 28 December 2026. For every work in this collection: what is complete, and what is missing. The links to read are on the [front page](../README.md).
 
 "Whole" means that the text runs from the first page of the work to the last. How each text was made and checked is said on its own page. The texts are AI-produced, and no person has checked them unless the page says so.
 
@@ -31,9 +31,10 @@ State of 27 December 2026. For every work in this collection: what is complete, 
 | [Felix Klein and Robert Fricke](../editions/klein-fricke/), *Vorlesungen über die Theorie der elliptischen Modulfunctionen* I and II (1890, 1892) | German, English | |
 | [Leopold Kronecker](../editions/kronecker/), *Grundzüge einer arithmetischen Theorie der algebraischen Grössen* (1882) with *De unitatibus complexis* (1845) | German, Latin, English | his *Werke* are not here |
 | [Émile Picard](../editions/picard/), *Traité d’analyse* I (1891) | French, English | Volumes II and III are not here |
-| [Henri Poincaré](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1), *Œuvres* I (1928), the papers on differential equations | French, English | some lines of a note on p. 336 and nine footnotes signed R. G. are left out, since they are or may be protected; the other volumes are not here |
+| [Henri Poincaré](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1), *Œuvres* I (1928), the papers on differential equations | French, English | some lines of a note on p. 336, after N. E. Nörlund, are left out, since they are still protected; the other volumes are not here |
 | [Ernst Lindelöf](../editions/lindelof/), *Le calcul des résidus* (1905) | French, English | |
 | [Friedrich Schottky](../editions/schottky/), *Abriss einer Theorie der Abel’schen Functionen von drei Variabeln* (1880) | German, English | |
+| [Seki Takakazu](../editions/seki/), *Hatsubi sanpō* (1674) | Kanbun, English | the small reading marks between the columns are left out; the writings that were printed after his death are not here |
 | [Karl Weierstrass](../editions/weierstrass/), *Theorie der Abel’schen Functionen* (1849, 1854, 1856) | German, English | his *Werke* are not here |
 | [James Clerk Maxwell](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism), *A Treatise on Electricity and Magnetism* I and II (1873) | English | |
 | [J. Willard Gibbs](https://github.com/KokunoYumeto/gibbs-scientific-papers), *Scientific Papers* I and II (1906) | English | |
@@ -71,7 +72,6 @@ State of 27 December 2026. For every work in this collection: what is complete, 
 | Work | Here | Missing |
 | --- | --- | --- |
 | [Dedekind](../working-texts/dedekind.zip), *Werke* | I, pp. 1–100, and III, pp. 315–504, German and English. Finished, see above: XII to XIX of I, XXII to XXXIII and XXXVIII to XLIV of II, and all of III but LVI, LVII and LXVII | XI of I; XX, XXI, XXXIV to XXXVII and XLV of II |
-| [Seki](../working-texts/seki.zip), *Hatsubi sanpō* | images 1–7, notes to image 17 | the rest |
 | [Early German texts](../working-texts/early/) | Kummer in part; German only. Hecke, Hensel, Landau and Minkowski are finished, see above | the rest, a comparison with the print, a translation |
 
 ## Drafts not to rely on
