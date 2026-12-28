@@ -2,7 +2,7 @@
 
 [Catalogue](../README.md) · [Published reader PDFs](../reader-pdfs/) · [Source collections](../sources/) · [Noether by language](noether/) · [Early drafts by author](early/)
 
-**Finished editions** exist for Dedekind’s two works on numbers, Dirichlet, Eisenstein, Klein and Fricke, Kronecker, Lie and Engel (II and III), Picard (I), Seki, Steinitz, Sylvester and Weber: the rows link them, and the texts here are the drafts that came before. [What is whole, and what is open](../docs/open-work.md) lists the rest.
+**Finished editions** exist for Dedekind’s two works on numbers, Dirichlet, Eisenstein, Klein and Fricke, Kronecker, Kummer (the papers on the theory of numbers), Lie and Engel (II and III), Picard (I), Seki, Steinitz, Sylvester and Weber: the rows link them, and the texts here are the drafts that came before. [What is whole, and what is open](../docs/open-work.md) lists the rest.
 
 **Dirichlet and Dedekind.** The working texts are suitable for following the arguments. They include paraphrases, omissions and changes to mathematical notation. Check the original printing before quoting or relying on a formula. The [Dirichlet guide](../docs/dirichlet-map.md) and [Dedekind guide](../docs/dedekind-map.md) distinguish the readings and their limits.
 

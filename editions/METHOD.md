@@ -28,7 +28,7 @@ That is four to seven times Landau's price. Half of the difference is the discou
 
 ## Transcription
 
-1. **Find the best scan.** Scans of the same book differ in quality. We compare them on a few hard pages, and we take the original page pictures instead of the compressed PDF. Every page is cut to its printed area and sent as large as the model accepts.
+1. **Find the best scan.** Scans of the same book differ in quality. We compare them on a few hard pages, and we take the original page pictures instead of the compressed PDF. Every page is cut to its printed area and sent as large as the model accepts. Before the first reading a program compares the page number at the head of every picture with the page it is meant to be, because within one scanned volume the distance between the two can change. For Kummer four stretches were off by two to five pages.
 2. **Settle the form before the first page.** Every kind of thing that the book prints gets one form in LaTeX: headings, footnotes, spaced words, Fraktur letters, sums, tables, figures. These rules go with every request ([transcription.txt](method/transcription.txt)). Without them each page comes back in its own dialect, and two readings cannot be compared.
 3. **Find the cheapest setting that reads correctly.** We had the same thirteen pages read in six settings before we sent a book. That test cost $2.16.
 4. **Add a second reader of another kind.** A smaller model reads every page again for a tenth of the price. It makes more mistakes than the first, but they are different ones.
@@ -52,6 +52,10 @@ Letters that look alike are another such kind: *a* and α, *p* and ϱ, *n* and �
 A list of misprints and errors has several sources. For Volumes II to IV of Sylvester's *Collected Mathematical Papers* a model went through every formula and calculated what looked doubtful, and that gave most of the list. The translator noted 349 places as wrong; 182 of them were not in the list, and 127 turned out to be real. The readers of the finished translation gave 37 more. Writing the notes on later work gave another ten, because a general statement of 1880 can be compared with the tables and theorems of today. A table that can be calculated is calculated whole. The claims are tested as well: a second, separate run received 644 of them, with 33 false ones among them that a program had made, and recognized all 33.
 
 A passage in another language passes all these checks, since they compare the text with the print, and there it agrees. Seven letters and quotations in French stood in Sylvester's English papers without a translation. A program now counts the small words of each language, paragraph by paragraph and note by note, before a book counts as translated.
+
+Pen can pass for print. In the volumes of *Crelle*'s Journal at Göttingen a former reader has corrected some twenty-five places in Kummer's papers by hand, and at nine of them both our readers had typed what the pen had made of the print. For these papers there is a facsimile that was made from other copies. A program ([tools/ink.py](method/tools/ink.py)) laid our pictures of 799 pages over it, bent them until the lines met, and listed the ink that only one of the two has. That took about two seconds a page. In the copies behind the facsimile another hand had corrected seventeen places. Fifteen of them stood in our list of misprints already, which tests the list as well.
+
+The literature is asked, too. For a list of errors we look up what others have found: the handbooks and reports that name the author, later editions, later calculations of his tables. In Kummer's memoir of 1857 twenty-eight runs through all formulas had missed four gaps that H. S. Vandiver described in 1920 and 1922. Dickson's *History of the Theory of Numbers* led us to them.
 
 About four pages go into one request, one picture a page for the first reader and two for the second.
 
@@ -128,7 +132,7 @@ The new paragraphs go back into the older text, and at the joins things get lost
 
 ## Where it is used
 
-All of it in Landau's *Handbuch*, in Abel's *Œuvres complètes*, in Hausdorff's *Grundzüge der Mengenlehre*, in Bianchi's *Gruppi continui*, in the papers of Cantor, in the *Manuscrits* of Galois, in Dedekind's writings on ideals, fields and modules and in Volumes II to IV of Sylvester's *Collected Mathematical Papers*. The author's voice in the running text of Riemann's *Gesammelte mathematische Werke* and of thirty-three papers by Emmy Noether, in Galois's *Œuvres mathématiques*, Dedekind's *Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*, Hensel's *Zahlentheorie*, and works by Weierstrass, Schottky, Hermite and Lindelöf. For these the original text came from earlier transcriptions, ours or Project Gutenberg's. Each edition says what was done for it.
+All of it in Landau's *Handbuch*, in Abel's *Œuvres complètes*, in Hausdorff's *Grundzüge der Mengenlehre*, in Bianchi's *Gruppi continui*, in the papers of Cantor, in the *Manuscrits* of Galois, in Dedekind's writings on ideals, fields and modules, in Volumes II to IV of Sylvester's *Collected Mathematical Papers* and in Kummer's papers on the theory of numbers. The author's voice in the running text of Riemann's *Gesammelte mathematische Werke* and of thirty-three papers by Emmy Noether, in Galois's *Œuvres mathématiques*, Dedekind's *Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*, Hensel's *Zahlentheorie*, and works by Weierstrass, Schottky, Hermite and Lindelöf. For these the original text came from earlier transcriptions, ours or Project Gutenberg's. Each edition says what was done for it.
 
 ## Who made this
 

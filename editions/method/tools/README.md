@@ -1,6 +1,6 @@
 # The programs
 
-These are the programs with which the running text of a book is translated again from its LaTeX, as we use them ourselves: small, dense, and written for our own files. They make no network calls and send nothing; you send the batch file yourself. Python 3.10 or later; `typeface.py`, `typesheet.py`, `wstrip.py`, `wordwidth.py` and `tworead.py` also need OpenCV, NumPy and Pillow, and Tesseract for the word boxes; `whitespace.py` and `divided.py` need PyMuPDF, `hyphen_th.py` needs pdfLaTeX. Written by Claude Opus 5.6 (Anthropic) at effort max in December 2026. Public domain (CC0 1.0).
+These are the programs with which the running text of a book is translated again from its LaTeX, as we use them ourselves: small, dense, and written for our own files. They make no network calls and send nothing; you send the batch file yourself. Python 3.10 or later; `typeface.py`, `typesheet.py`, `wstrip.py`, `wordwidth.py` and `tworead.py` also need OpenCV, NumPy and Pillow, and Tesseract for the word boxes; `ink.py` needs OpenCV and NumPy; `whitespace.py` and `divided.py` need PyMuPDF, `hyphen_th.py` needs pdfLaTeX. Written by Claude Opus 5.6 (Anthropic) at effort max in December 2026. Public domain (CC0 1.0).
 
 ## A book is a folder
 
@@ -51,6 +51,10 @@ The four comparisons after `put` are for a book that already had a translation. 
 `tworead.py` compares the words of a finished text with two machine readings of the same pages: Tesseract's, and the one that the Internet Archive keeps beside its scan (the file that ends in `_djvu.xml`), or Tesseract's reading of a second copy. Either of them alone differs from a correct text in thousands of places, because machine readings of old print are poor. But the two make different mistakes. The program lists only the words where both read something else and agree with each other, words that neither has, words that both have and the text lacks, and umlauts and accents that nothing bears out. In the second volume of Dirichlet's *Werke* that left about 200 places out of 91,480 words, and four of them were mistakes in our text. Look at each place on the page with `wstrip.py`. The program says nothing about formulas, full stops and commas.
 
 `firstprint.py` compares a paper in collected works with its first printing, for example the volume of the journal that the Internet Archive has with its machine-read text. It finds the paper in the volume by itself and lists the places where the first printing has another real word, one more or one less. For sixteen papers of Dirichlet this showed which misprints are new in the collected edition and which the first printing has too.
+
+## Pen or print
+
+`ink.py OURS OTHER OUT` lays the pages of one copy of a book over the same pages of another copy, or of a facsimile, and lists the ink that only one of them has: corrections that a former reader made with a pen, letters that have fallen out of the type, specks. It takes about two seconds a page and writes a sheet for each page with the largest pieces side by side. In Kummer's papers (799 pages) it showed nine places where two readings had taken a correction in ink for print. A stroke added to a sign of level strokes, which turns = into the sign of congruence, hides between the others; such signs are looked at separately.
 
 ## The finished book
 

@@ -31,6 +31,7 @@ State of 28 December 2026. For every work in this collection: what is complete, 
 | [Erich Hecke](../editions/hecke/), *Vorlesungen über die Theorie der algebraischen Zahlen* (1923) | German, English | |
 | [Felix Klein and Robert Fricke](../editions/klein-fricke/), *Vorlesungen über die Theorie der elliptischen Modulfunctionen* I and II (1890, 1892) | German, English | |
 | [Leopold Kronecker](../editions/kronecker/), *Grundzüge einer arithmetischen Theorie der algebraischen Grössen* (1882) with *De unitatibus complexis* (1845) | German, Latin, English | his *Werke* are not here |
+| [Ernst Eduard Kummer](../editions/kummer/), the papers on the theory of numbers (1837–1874) and the letters to Kronecker | German, Latin, French, English | his papers on functions, geometry and optics are not here |
 | [Émile Picard](../editions/picard/), *Traité d’analyse* I (1891) | French, English | Volumes II and III are not here |
 | [Henri Poincaré](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1), *Œuvres* I (1928), the papers on differential equations | French, English | some lines of a note on p. 336, after N. E. Nörlund, are left out, since they are still protected; the other volumes are not here |
 | [Ernst Lindelöf](../editions/lindelof/), *Le calcul des résidus* (1905) | French, English | |
@@ -67,12 +68,6 @@ State of 28 December 2026. For every work in this collection: what is complete, 
 | Illusie, [*Complexe cotangent* I–II](https://github.com/KokunoYumeto/illusie-cotangent-complex-editions) | French, English | checked against the print to p. 188 of Volume I (355 pages) |
 | [Deligne](https://github.com/KokunoYumeto/pierre-deligne): Hodge I–III, Weil I–II | French, English | |
 | Tôhoku, FAC, GAGA, Verdier | French, English; Verdier also Chinese and Japanese | |
-
-## Parts of a work
-
-| Work | Here | Missing |
-| --- | --- | --- |
-| [Early German texts](../working-texts/early/) | Kummer in part; German only. Hecke, Hensel, Landau and Minkowski are finished, see above | the rest, a comparison with the print, a translation |
 
 ## Drafts not to rely on
 
