@@ -1,6 +1,6 @@
 # What the translating model was given
 
-These 34 lists went with the text to the model that translated it: the word of the original (several forms divided by semicolons), the English to use, and a note where the word is easily misunderstood. Each request held the instruction, the part of this list whose words occur in the text, and the text.
+These 37 lists went with the text to the model that translated it: the word of the original (several forms divided by semicolons), the English to use, and a note where the word is easily misunderstood. Each request held the instruction, the part of this list whose words occur in the text, and the text.
 
 The glossaries printed in the books give the page and works in English as well. They are in the [index of all glossaries](../).
 
@@ -29,6 +29,7 @@ The glossaries printed in the books give the page and works in English as well. 
 | [Hermite, *Fonctions elliptiques*](hermite.tsv) | 45 |
 | [Klein and Fricke, *Modulfunctionen*](klein_fricke.tsv) | 71 |
 | [Kneser, *Variationsrechnung*](kneser.tsv) | 110 |
+| [Kummer, *Papers on the Theory of Numbers*](kummer.tsv) | 147 |
 | [Landau, *Primzahlen*](landau_handbuch.tsv) | 92 |
 | [Landau, *Algebraische Zahlen*](landau_einfuehrung.tsv) | 32 |
 | [Lie and Engel, *Transformationsgruppen*](lie_engel.tsv) | 111 |

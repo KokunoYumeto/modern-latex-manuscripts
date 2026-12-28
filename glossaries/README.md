@@ -2,7 +2,7 @@
 
 For each of our translations we write down which English word stands for which word of the original, where it occurs, and which works in English use that word. The lists are printed at the end of the books. Here they are as tables, so that one can search them, correct them and use them for other translations.
 
-**All of them in one table:** [all_terms.tsv](all_terms.tsv), 7,166 lines from 58 glossaries with 6,781 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
+**All of them in one table:** [all_terms.tsv](all_terms.tsv), 7,248 lines from 59 glossaries with 6,863 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
 
 [Arabic, Sanskrit, Chinese and Japanese](#arabic-sanskrit-chinese-and-japanese) · [Latin, Italian, French and German](#latin-italian-french-and-german) · [Emmy Noether](#emmy-noether) · [Grothendieck and his school](#grothendieck-and-his-school) · [Open Logic](#open-logic) · [Stacks project](#stacks-project) · [Courses in Indonesian](#courses-in-indonesian) · [Words explained in their own language](#words-explained-in-their-own-language) · [What the translator gets](#what-the-translator-gets) · [How a glossary is made](#how-a-glossary-is-made)
 
@@ -62,6 +62,7 @@ All into English.
 | Felix Klein and Robert Fricke | *Elliptische Modulfunctionen* I, II | German | 113 | [glossary](../editions/klein-fricke/glossary.tsv) |
 | Adolf Kneser | *Lehrbuch der Variationsrechnung*, with Chinese | German | 72 | [glossary](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung/blob/main/glossary.tsv) |
 | Leopold Kronecker | *Grundzüge einer arithmetischen Theorie der algebraischen Grössen*, *De unitatibus complexis* | German, Latin | 55 | [glossary](../editions/kronecker/glossary.tsv) |
+| Ernst Eduard Kummer | *Papers on the Theory of Numbers*, 1837–1874, with his letters to Kronecker | German, Latin, French | 82 | [glossary](../editions/kummer/glossary.tsv) |
 | Edmund Landau | *Handbuch der Lehre von der Verteilung der Primzahlen* | German | 163 | [glossary](../editions/landau/glossary.tsv) |
 | Edmund Landau | *Einführung in die … Theorie der algebraischen Zahlen und der Ideale* | German | 45 | [glossary](../editions/landau-einfuehrung/glossary.tsv) |
 | Sophus Lie and Friedrich Engel | *Theorie der Transformationsgruppen* II, III | German | 231 | [glossary](https://github.com/KokunoYumeto/lie-engel-transformationsgruppen/blob/main/terms/glossary.tsv) |
