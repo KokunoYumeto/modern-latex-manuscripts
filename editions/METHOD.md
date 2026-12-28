@@ -49,6 +49,10 @@ There is one kind of mistake where both readers do go wrong together: a printed 
 
 Letters that look alike are another such kind: *a* and α, *p* and ϱ, *n* and η. Both readers write the letter that the mathematics needs, and neither notices that the page has the other one. In Dedekind's early papers this happened at two places, both misprints of the journal. So a program now picks out the pages where such letters stand together and exchanges some of them, and readers look at nothing but these letters. For Dedekind that was 61 of 190 pages. The 30 exchanged letters were all found, and nothing else came to light. The test cost $10 at list prices.
 
+A list of misprints and errors has several sources. For Volumes II to IV of Sylvester's *Collected Mathematical Papers* a model went through every formula and calculated what looked doubtful, and that gave most of the list. The translator noted 349 places as wrong; 182 of them were not in the list, and 127 turned out to be real. The readers of the finished translation gave 37 more. Writing the notes on later work gave another ten, because a general statement of 1880 can be compared with the tables and theorems of today. A table that can be calculated is calculated whole. The claims are tested as well: a second, separate run received 644 of them, with 33 false ones among them that a program had made, and recognized all 33.
+
+A passage in another language passes all these checks, since they compare the text with the print, and there it agrees. Seven letters and quotations in French stood in Sylvester's English papers without a translation. A program now counts the small words of each language, paragraph by paragraph and note by note, before a book counts as translated.
+
 About four pages go into one request, one picture a page for the first reader and two for the second.
 
 ## Translation
@@ -124,7 +128,7 @@ The new paragraphs go back into the older text, and at the joins things get lost
 
 ## Where it is used
 
-All of it in Landau's *Handbuch*, in Abel's *Œuvres complètes*, in Hausdorff's *Grundzüge der Mengenlehre*, in Bianchi's *Gruppi continui*, in the papers of Cantor, in the *Manuscrits* of Galois and in Dedekind's writings on ideals, fields and modules. The author's voice in the running text of Riemann's *Gesammelte mathematische Werke* and of thirty-three papers by Emmy Noether, in Galois's *Œuvres mathématiques*, Dedekind's *Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*, Hensel's *Zahlentheorie*, and works by Weierstrass, Schottky, Hermite and Lindelöf. For these the original text came from earlier transcriptions, ours or Project Gutenberg's. Each edition says what was done for it.
+All of it in Landau's *Handbuch*, in Abel's *Œuvres complètes*, in Hausdorff's *Grundzüge der Mengenlehre*, in Bianchi's *Gruppi continui*, in the papers of Cantor, in the *Manuscrits* of Galois, in Dedekind's writings on ideals, fields and modules and in Volumes II to IV of Sylvester's *Collected Mathematical Papers*. The author's voice in the running text of Riemann's *Gesammelte mathematische Werke* and of thirty-three papers by Emmy Noether, in Galois's *Œuvres mathématiques*, Dedekind's *Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*, Hensel's *Zahlentheorie*, and works by Weierstrass, Schottky, Hermite and Lindelöf. For these the original text came from earlier transcriptions, ours or Project Gutenberg's. Each edition says what was done for it.
 
 ## Who made this
 

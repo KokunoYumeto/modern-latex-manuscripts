@@ -1,0 +1,68 @@
+% Reader navigation.
+\usepackage{bookmark}
+\usepackage{etoolbox}
+\definecolor{Ink}{HTML}{182D3E}
+\definecolor{Sea}{HTML}{185966}
+\definecolor{Ochre}{HTML}{88471F}
+\definecolor{Hairline}{HTML}{A8BCC0}
+\hypersetup{pdflinkmargin=0pt,pdftitle={The Collected Mathematical Papers of James Joseph Sylvester, Volume IV (1882--1897). The French papers with an AI translation into English},
+pdfsubject={The papers of this volume in English; the papers that he published in French, in the original and with a translation into English. Generated under the coordination of Floris Alderliefste.},
+pdfauthor={James Joseph Sylvester},pdfdisplaydoctitle=true,pdfstartview=FitH,linkcolor=Sea,urlcolor=Sea}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\renewcommand*{\HyperDestNameFilter}[1]{Sylvester-4-#1}
+\makeatletter
+\newcommand{\AtKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}\zref@labelbyprops{#1}{abspage}}
+\newcommand{\PageFor}[1]{\zref@extractdefault{#1}{abspage}{--}}
+\interfootnotelinepenalty=1800
+% long notes: they may take nearly the whole page (the standard height of 578 pt left pages almost empty), and a second note may follow a divided one on the next page
+\AtBeginDocument{\dimen\footins=690pt\relax}
+\newcommand{\NoteDisplays}{\abovedisplayskip=5pt plus 2pt\belowdisplayskip=5pt plus 2pt\abovedisplayshortskip=2pt plus 2pt\belowdisplayshortskip=3pt plus 2pt\relax}
+\makeatletter\AtBeginDocument{\patchcmd{\@footnotetext}{\footnotesize}{\footnotesize\NoteDisplays}{\typeout{NOTES: displays set}}{\patchcmd{\H@@footnotetext}{\footnotesize}{\footnotesize\NoteDisplays}{\typeout{NOTES: displays set (hyperref)}}{\typeout{NOTES: displays NOT set}}}}\makeatother
+\makeatletter\AtBeginDocument{\patchcmd{\@footnotetext}{\floatingpenalty\@MM}{\floatingpenalty900 }{\typeout{NOTES: floating penalty changed}}{\patchcmd{\H@@footnotetext}{\floatingpenalty\@MM}{\floatingpenalty900 }{\typeout{NOTES: floating penalty changed (hyperref)}}{\typeout{NOTES: floating penalty NOT changed}}}}\makeatother
+\makeatother
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=Sylvester-4-#1,level=#2]{#3}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
+\newcommand{\Banner}[2]{\par\noindent\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\noindent #2\par}\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\Subhead}[1]{\par\addvspace{12pt}\Needspace{5\baselineskip}\noindent{\large\bfseries\color{Ink}#1}\par\nobreak\smallskip}
+\newmarks\UnitMarks
+\newcommand{\TopID}{\firstmarks\UnitMarks}
+% ---- the two parts: \EnterLanguage{code}{code of the other}{name}{name of the other}
+\newcommand{\Here}{en}
+\newcommand{\Other}{fr}
+\newcommand{\HereName}{English}
+\newcommand{\OtherName}{French original}
+\newcommand{\EnterLanguage}[4]{\renewcommand{\Here}{#1}\renewcommand{\Other}{#2}\renewcommand{\HereName}{#3}\renewcommand{\OtherName}{#4}\setcounter{footnote}{0}}
+\makeatletter
+\newcommand{\HeadLinks}{\Go{list-1}{Contents}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}}
+\newcommand{\ReadHeader}{%
+ \begingroup\normalfont\sffamily\footnotesize\color{Ink}\edef\Current{\TopID}%
+ \vbox{\hbox to\textwidth{\Go{cover}{\bfseries Sylvester IV}\quad\ifx\Current\@empty\else\UName{\Current}\fi
+ \hfil\ifx\Current\@empty\else\IfKey{\Other-\Current}{\Go{\Other-\Current}{\OtherName\ \(\rightarrow\)}\qquad}{}\fi\HeadLinks}\kern4pt\Rule}\endgroup}
+\newcommand{\GuideHeader}{\vbox{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\Go{cover}{\bfseries Sylvester IV}\quad Editorial appendix\hfil
+ \HeadLinks\quad\Go{edition}{Edition}}\kern4pt\Rule}}
+\def\ps@reading{\def\@oddhead{\ReadHeader}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+\def\ps@guide{\def\@oddhead{\GuideHeader}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+\newcommand{\THead}{\noindent\hbox to\linewidth{\sffamily\footnotesize\bfseries\color{Ink}\makebox[11mm][l]{No.}Title and first publication\hfil\makebox[18mm][r]{Print}\makebox[14mm][r]{Page}}\par\vskip 6pt\Rule}
+\newcommand{\ContentsFoot}{\vskip 12pt\par\noindent{\sffamily\small\Go{cover}{Title}\hfill \Go{list-1}{1--11}\quad\Go{list-2}{12--24}\quad\Go{list-3}{25--37}\quad\Go{list-4}{38--51}\quad\Go{list-5}{52--63}\quad\Go{list-6}{64--75}\hfill\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}\hfill\thepage}\par}
+% \NFolio{volume}{page}: a page of the print begins here. Its number stands in the margin and opens the same page in the other language, where there is one
+\newcommand{\PlacePrint}[5]{\csgappto{PrintSide@#4}{\put(192mm,\dimexpr#5sp-\paperheight\relax){%
+ \makebox[13mm][l]{\normalfont\sffamily\footnotesize\IfKey{#1-f-#2-#3}{\Go{#1-f-#2-#3}{#3}}{\textcolor{Ochre}{#3}}}}}}
+\AddToHook{shipout/foreground}{\csname PrintSide@\number\c@page\endcsname}
+\newcommand{\NFolio}[2]{\AtKey{\Here-f-#1-#2}\pdfsavepos
+ \begingroup\edef\X{\endgroup\noexpand\write\noexpand\@auxout{\string\PlacePrint{\Other}{#1}{#2}{\noexpand\number\noexpand\c@page}{\noexpand\number\noexpand\pdflastypos}}}\X}
+\makeatother
+\setlength\parindent{1.35em}
+\setlength\emergencystretch{3em}
+\setlength{\skip\footins}{12pt plus 3pt minus 3pt}
+\widowpenalty=3000 \clubpenalty=3000 \displaywidowpenalty=3000
+\brokenpenalty=2500
+\raggedbottom
+\pagestyle{empty}
+\input{sylvester}
+\input{names}

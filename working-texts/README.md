@@ -2,7 +2,7 @@
 
 [Catalogue](../README.md) · [Published reader PDFs](../reader-pdfs/) · [Source collections](../sources/) · [Noether by language](noether/) · [Early drafts by author](early/)
 
-**Finished editions** exist for Dedekind’s two works on numbers, Dirichlet, Eisenstein, Klein and Fricke, Kronecker, Lie and Engel (II and III), Picard (I), Seki, Steinitz, Sylvester I and Weber: the rows link them, and the texts here are the drafts that came before. [What is whole, and what is open](../docs/open-work.md) lists the rest.
+**Finished editions** exist for Dedekind’s two works on numbers, Dirichlet, Eisenstein, Klein and Fricke, Kronecker, Lie and Engel (II and III), Picard (I), Seki, Steinitz, Sylvester and Weber: the rows link them, and the texts here are the drafts that came before. [What is whole, and what is open](../docs/open-work.md) lists the rest.
 
 **Dirichlet and Dedekind.** The working texts are suitable for following the arguments. They include paraphrases, omissions and changes to mathematical notation. Check the original printing before quoting or relying on a formula. The [Dirichlet guide](../docs/dirichlet-map.md) and [Dedekind guide](../docs/dedekind-map.md) distinguish the readings and their limits.
 
@@ -25,7 +25,7 @@ These are editable texts for readers who want to compare passages or continue an
 | Émile Picard, *Traité d’analyse* I | Finished: [the whole volume](../editions/picard/). Draft: French and English. Scan leaves 1–107, through printed p. 87. | [LaTeX and TikZ](picard.zip) |
 | Seki Takakazu, *Hatsubi sanpō* (1674) | Finished: [the whole book](../editions/seki/). Draft: bilingual text through image 7, notes and readings to image 17, into the second 平形斜積門 problem. | [Text, tables and drawings](seki.zip) |
 | Ernst Steinitz, *Algebraische Theorie der Körper* | Finished: [eighteen works in three languages](../editions/steinitz/). Draft: German working text through §24. German and English sections overlap the [reading edition](../editions/steinitz/). Compare §§13–14 and 17–19 separately. | [LaTeX](steinitz/fields.zip) |
-| James Joseph Sylvester, *Collected Mathematical Papers* I | Korean through p. 264 with drafts to p. 283. Japanese and Simplified Chinese selections, a second Japanese text of Paper 41 and the English originals of Papers 61–68. The whole English volume is in [editions/sylvester](../editions/sylvester/). | [Texts and page ranges](sylvester/) |
+| James Joseph Sylvester, *Collected Mathematical Papers* I | Korean through p. 264 with drafts to p. 283. Japanese and Simplified Chinese selections, a second Japanese text of Paper 41 and the English originals of Papers 61–68. The whole volume in English, with Volumes II to IV, is in [editions/sylvester](../editions/sylvester/). | [Texts and page ranges](sylvester/) |
 | Heinrich Weber, *Lehrbuch der Algebra* | Finished: [all three volumes](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra). Drafts: [Three German readings of I](early/weber.zip). English selections from the preface of II to §194, with gaps. | [English II](early/weber-II.zip) |
 | al-Battānī, *Zīj* | 206 entries and a guide to Chinese notation. The earlier trilingual selection contains summaries in Chinese. | [Terminology](al-battani/) |
 

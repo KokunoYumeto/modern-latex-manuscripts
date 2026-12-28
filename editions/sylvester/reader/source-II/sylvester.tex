@@ -1,0 +1,130 @@
+% Commands of this book: signs of the formulas, papers and sections, notes, marks of misprints, drawings.
+\makeatletter
+% ---- the additions of the editor of 1908 to 1912 (H. F. Baker): one switch prints them or leaves them out
+\newif\ifEdMatter \EdMattertrue
+% ---- signs of the formulas
+% equal to or greater (less) than: the two strokes stand above the sign
+\newcommand{\Elt}{\mathrel{\mathpalette\Eqq@{<}}}
+\newcommand{\Egt}{\mathrel{\mathpalette\Eqq@{>}}}
+\newcommand{\Eqq@}[2]{\vcenter{\offinterlineskip\ialign{\hfil$\m@th#1##$\hfil\cr=\cr\noalign{\vskip-.35ex}#2\cr}}}
+% Cayley's bracket between the coefficients and the variables of a form
+\DeclareRobustCommand{\Qbr}{\mathrel{\mathchoice{\Qbr@{1.25}}{\Qbr@{1.25}}{\Qbr@{.9}}{\Qbr@{.7}}}}
+\newcommand{\Qbr@}[1]{\raisebox{-.02ex}{\scalebox{#1}{$\between$}}}
+% denumerant: a D turned round;  the sign of p. 222 of Volume IV: an E turned round
+\newcommand{\Dnm}{\mathord{\reflectbox{$D$}}}
+\newcommand{\Etu}{\mathord{\rotatebox[origin=c]{180}{$E$}}}
+% Herschel's fraction with a double line
+\newcommand{\DFrac}[2]{\mathchoice{\DFrac@{\textstyle}{#1}{#2}}{\DFrac@{\scriptstyle}{#1}{#2}}{\DFrac@{\scriptscriptstyle}{#1}{#2}}{\DFrac@{\scriptscriptstyle}{#1}{#2}}}
+\newcommand{\DFrac@}[3]{\vcenter{\offinterlineskip\ialign{\hfil$\m@th#1\;##\;$\hfil\cr#2\cr\noalign{\vskip1.8pt\hrule height.4pt\vskip1.3pt\hrule height.4pt\vskip1.8pt}#3\cr}}}
+% a sum with its index and, above and below the index, the bounds
+\newcommand{\SumS}[3]{\Sigma\vcenter{\hbox{$\begin{smallmatrix}\scriptscriptstyle #1\\\scriptstyle #2\\\scriptscriptstyle #3\end{smallmatrix}$}}\,}
+% an imaginary root of the order i;  the thread between two figures that crosses itself
+\newcommand{\Rt}[1]{{}^{#1}\kern-.3em\surd}
+\newcommand{\Crx}{\mathbin{\tikz[baseline=-.62ex,line width=.45pt]{\draw(-.42ex,-1.05ex)..controls(-.1ex,-.3ex)..(.42ex,1.05ex);\draw(.42ex,-1.05ex)..controls(.1ex,-.3ex)..(-.42ex,1.05ex);}}}
+% dots, strokes and stars above a number
+\newcommand{\Mk}[2]{\overset{\smash{\text{\Mk@#1\relax}}}{#2}}
+\newcommand{\Mk@}[1]{\ifx#1\relax\else\ifx#1.\raisebox{.12ex}{\tiny$\m@th\bullet$}\else\ifx#1/\scalebox{.62}{/}\else\ifx#1*\raisebox{-.35ex}{\scriptsize*}\else#1\fi\fi\fi\kern.05em\expandafter\Mk@\fi}
+\newcommand{\Ast}{\mathord{\scalebox{1.55}{$\ast$}}}
+\newsavebox{\RefmarkBox}\AtBeginDocument{\sbox{\RefmarkBox}{\begin{tikzpicture}[baseline=-.62ex,line width=.4pt]\draw(-.7ex,-.7ex)--(.7ex,.7ex);\draw(-.7ex,.7ex)--(.7ex,-.7ex);\fill(.78ex,0)circle(.13ex);\fill(-.78ex,0)circle(.13ex);\fill(0,.78ex)circle(.13ex);\fill(0,-.78ex)circle(.13ex);\end{tikzpicture}}}
+\DeclareRobustCommand{\Refmark}{\mathbin{\hbox{\usebox{\RefmarkBox}}}}
+\newcommand{\Hand}{\ding{43}\ }
+\input{hebrew}
+\newcommand{\Fac}[1]{\underline{|#1}}
+% rows of dots in tables: amsmath's own command fails in some arrays
+\def\hdotsfor#1{\multicolumn{#1}{c}{\leaders\hbox to .55em{\hss.\hss}\hfill\kern0pt}}
+\allowdisplaybreaks[1]
+\AtBeginDocument{\predisplaypenalty=1000\binoppenalty=7000\relpenalty=2500\setcounter{MaxMatrixCols}{50}}
+\setlength{\jot}{4pt}
+\AtBeginDocument{\lineskiplimit=.6pt\lineskip=2.5pt}
+\AtBeginDocument{\abovedisplayskip=7pt plus 3pt minus 4pt\belowdisplayskip=7pt plus 3pt minus 4pt\abovedisplayshortskip=3pt plus 3pt\belowdisplayshortskip=5pt plus 3pt minus 2pt}
+% a display that is wider than the page is set in a smaller type: \Wide{size}{space between columns}{display}
+\newcommand{\Wide}[3]{\begingroup#1\arraycolsep=#2\relax #3\endgroup}
+% ---- pieces of the book: \UnitName{language}{piece}{short name for the header}
+\newcommand{\UnitName}[3]{\@namedef{U@#1@#2}{#3}}
+\newcommand{\UName}[1]{\@ifundefined{U@\Here @#1}{}{\@nameuse{U@\Here @#1}}}
+\newcommand{\IfKey}[3]{\zref@ifrefundefined{#1}{#3}{#2}}
+\newcommand{\OtherPage}[1]{\IfKey{\Other-#1}{{\normalfont\small\sffamily\Go{\Other-#1}{\OtherName\enspace\PageFor{\Other-#1}\enspace\(\rightarrow\)}}}{}}
+% \UnitStart{piece}{what stands at the left}{title for the bookmark}: a paper begins, on the same page when there is room
+\newcommand{\UnitStart}[3]{\par\ifnum\lastnodetype=0 \else\addvspace{26pt plus 6pt minus 4pt}\fi\Needspace{11\baselineskip}\setcounter{footnote}{0}\marks\UnitMarks{#1}\nobreak\Drop{\Here-#1}{1}{#3}\nobreak
+ \noindent\hbox to\linewidth{\Series{#2}\hfil\OtherPage{#1}}\par\nobreak\vskip 3pt\Rule\nobreak}
+% ---- French passages inside the English papers: \QHere{key} leads to the French, \QHead{key}{place}{what it is} heads it there
+\newcommand{\QHere}[1]{\par\addvspace{4pt}\Needspace{4\baselineskip}\noindent\AtKey{\Here-#1}\hfill\OtherPage{#1}\par\nobreak\vskip-1pt\nobreak}
+\newcommand{\QMark}[1]{\AtKey{\Here-#1} (\OtherPage{#1})}
+\newcommand{\QIntro}{{\par\noindent\small\selectlanguage{english}At these places Sylvester prints in French what others had written. In the English part of this edition the passages stand in English. His own footnotes to them are in English and stand there.\par}}
+\newcommand{\QHead}[3]{\par\addvspace{20pt plus 4pt minus 4pt}\Needspace{7\baselineskip}\setcounter{footnote}{0}\Drop{\Here-#1}{2}{#3}\noindent\hbox to\linewidth{{\normalfont\small\sffamily\bfseries\color{Ink}#3}{\normalfont\small\sffamily\color{Sea}\quad #2}\hfil\OtherPage{#1}}\par\nobreak\vskip 5pt\nobreak\@afterindentfalse\@afterheading}
+% ---- headings
+\newcommand{\Line@c}[2]{\begingroup\leftskip=8mm plus 1fil\rightskip=8mm plus 1fil\parfillskip=0pt\parindent=0pt\interlinepenalty=10000\leavevmode\color{Ink}#1\NF@use #2\par\endgroup}% the paragraph starts before the colour: a colour in front of it would allow a page break between two headings
+\newcommand{\PaperTitle}[1]{\par\nobreak\vskip 11pt\Line@c{\fontsize{14.5}{19}\selectfont\bfseries\boldmath}{#1}\nobreak\vskip 5pt\nobreak}
+\newcommand{\SourceLine}[1]{\par\nobreak{\leftskip=8mm plus 1fil\rightskip=8mm plus 1fil\parfillskip=0pt\parindent=0pt\leavevmode\sffamily\footnotesize\color{Sea}#1\par}\nobreak\vskip 9pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\Head}[1]{\par\addvspace{11pt plus 3pt minus 2pt}\if@nobreak\else\Needspace{5\baselineskip}\fi\Line@c{\normalsize}{#1}\nobreak\vskip 5pt\nobreak\@afterindenttrue\@afterheading}
+\newcommand{\Center}[1]{\par\addvspace{4pt}\Line@c{\color{black}}{#1}\nobreak\vskip 4pt}
+\newcommand{\Right}[1]{\par\addvspace{4pt}\noindent\hspace*{\fill}\NF@use #1\hspace*{8mm}\par\addvspace{4pt}}
+\newcommand{\Printer}[1]{\par\enlargethispage{22pt}\nobreak\vskip 7pt\Line@c{\color{black}\footnotesize}{#1}}% the printer's line at the end of a volume
+\newcommand{\InnerTitle}[1]{\par\addvspace{16pt plus 4pt minus 4pt}\if@nobreak\else\Needspace{7\baselineskip}\fi\Line@c{\large\bfseries}{#1}\nobreak\vskip 7pt\nobreak\@afterindentfalse\@afterheading}
+\newcommand{\VerseB}[1]{\par\addvspace{5pt}{\leftskip=22mm\rightskip=8mm\parindent=0pt\interlinepenalty=5000\small\NF@use #1\par}\addvspace{5pt}}
+% ---- notes. The marks stand in parentheses, so that they are not read as exponents
+\def\@makefnmark{\hbox{\kern.06em\@textsuperscript{\normalfont\sffamily\color{Sea}(\@thefnmark)}}}
+\long\def\@makefntext#1{\parindent1em\noindent\hspace*{1em}\@makefnmark\enspace#1}
+\newcommand{\Fn}[1]{\footnote{#1}}
+\newcommand{\NPar}{\par}
+% the mark of a note in a display or in another note; its words follow behind: \FnM{key} ... \FnT{key}{text}
+\newcommand{\FnM}[1]{\stepcounter{footnote}\expandafter\xdef\csname fnn@#1\endcsname{\number\value{footnote}}\footnotemark[\value{footnote}]}
+\newcommand{\FnT}[2]{\footnotetext[\csname fnn@#1\endcsname]{#2}}
+\newcommand{\FnAgain}{\footnotemark[\value{footnote}]{}}      % the same note once more
+% notes, references and changed page numbers of the editor of 1908 to 1912, in square brackets
+\newcommand{\EdNote}[1]{\ifEdMatter\footnote{[#1]}\fi}
+\newcommand{\EdM}[1]{\ifEdMatter\FnM{#1}\fi}
+\newcommand{\EdT}[2]{\ifEdMatter\FnT{#1}{[#2]}\fi}
+\newcommand{\EdRef}[1]{\ifEdMatter[#1]\else\unskip\fi}
+\newcommand{\EdPage}[1]{[#1]}
+\newcommand{\Pp}[2]{\Go{en-f-#1}{#2}}                         % a page of this volume
+% ---- misprints of the print: a small circle that leads to the list
+\newcommand{\Sic@}[1]{\hyperlink{sic-#1}{\textcolor{Ochre}{\raisebox{.72ex}{\scalebox{.62}{$\circ$}}}}}
+\DeclareRobustCommand{\Sic}[1]{\ifmmode\mathclose{}\hbox{\normalsize\Sic@{#1}}\else\Sic@{#1}\fi}
+% ---- errors in the mathematics
+\DeclareRobustCommand{\Slp}[1]{\ifmmode\mathclose{}\hbox{\normalsize\Slp@{#1}}\else\Slp@{#1}\fi}\newcommand{\Slp@}[1]{\Go{slip-#1}{\textsuperscript{\normalfont\sffamily\bfseries S#1}}}
+% ---- a page of the print begins: the position is taken in the line, except before a heading
+\let\NFolioHere\NFolio
+\gdef\NF@wait{}\newcommand{\NF@use}{\leavevmode\NF@wait\gdef\NF@wait{}}
+\renewcommand{\NFolio}[2]{\def\NF@do{\NFolioHere{#1}{#2}}\gdef\NF@later{\NFolioHere{#1}{#2}}\futurelet\NF@next\NF@go}
+\def\NF@go{\ifnum0\ifx\NF@next\PaperTitle1\fi\ifx\NF@next\InnerTitle1\fi\ifx\NF@next\ShortRule1\fi\ifx\NF@next\Head1\fi\ifx\NF@next\Center1\fi\ifx\NF@next\Right1\fi\ifx\NF@next\VerseB1\fi>0 \global\let\NF@wait\NF@later\else\leavevmode\NF@do\fi}
+% ---- a year in the margin of the biographical notice
+\newcommand{\Margin}[1]{\leavevmode\vadjust{\vskip-\dp\strutbox\vtop to\dp\strutbox{\baselineskip\dp\strutbox\vss\llap{\normalfont\sffamily\footnotesize\color{Ochre}#1\kern 3mm}\null}}}
+% ---- a line between two pieces of text
+\newcommand{\ShortRule}{\par\addvspace{9pt}\noindent\hbox to\linewidth{\hfil{\color{Hairline}\vrule height .5pt width 24mm}\hfil}\par\addvspace{9pt}}
+% ---- the indexes: \Idx{level}{text}
+\newcommand{\Idx}[2]{\par{\parindent=0pt\leftskip=\dimexpr1.1em*#1+.4em\relax\parindent=-1.1em\rightskip=0pt plus 3em\small #2\par}}
+% ---- drawings: \DefFig{name}{TikZ code}, \Fig{name}{caption}, \FigLine{one or several \Fig}; \FigW is the width of the printed page
+\newlength{\FigW}\setlength{\FigW}{186mm}\newlength{\FigM}\setlength{\FigM}{.001\FigW}
+\tikzset{sylf/.style={line cap=round,line join=round,line width=.55pt,every node/.style={inner sep=0pt}}}
+\newcommand{\FigL}[2]{\csname FigL@#1\endcsname{#2}}
+\newcommand{\FigL@sf}[1]{{\sffamily\small #1}}\newcommand{\FigL@it}[1]{{\small\itshape #1}}\newcommand{\FigL@rm}[1]{{\small #1}}\newcommand{\FigL@bf}[1]{{\small\bfseries #1}}
+\newcommand{\DefFig}[2]{\@namedef{Fig@#1}{#2}}
+\newcommand{\Fig}[2]{\begin{tabular}[b]{@{}c@{}}\@nameuse{Fig@#1}\if\relax\detokenize{#2}\relax\else\\[7pt]{\small #2}\fi\end{tabular}}
+\newcommand{\FigLine}[1]{\par\addvspace{9pt}\noindent\hbox to\linewidth{\hfil#1\hfil}\par\addvspace{9pt}}
+% ---- the wrong part of an excerpt in the lists, and its reading
+\newcommand{\Hl}[1]{\ifmmode\mathcolor{Ochre}{#1}\else\textcolor{Ochre}{#1}\fi}
+% the words stand above the first two drawings of p. 301 of Volume IV
+\newcommand{\FigT}[2]{\begin{tabular}[b]{@{}c@{}}{\small #2}\\[7pt]\csname Fig@#1\endcsname\end{tabular}}
+\newcommand{\Medal}{\FigLine{\includegraphics[width=52mm]{medal}}}
+\input{figures}
+% ---- words of this edition
+\newcommand{\Ours}[1]{{\sffamily\footnotesize\color{Sea}[#1]}}
+% ---- contents in front: \URow{paper}{number}{title}{where it was printed}{pages of the print}{title of the French original}
+\newcommand{\URow}[6]{\par\nointerlineskip\noindent\begin{minipage}{\linewidth}\vskip 2.2pt
+\noindent\hbox to\linewidth{\makebox[11mm][l]{\sffamily\small\bfseries\color{Ochre}\strut#2}%
+\parbox[t]{128mm}{\raggedright\small\Go{en-#1}{\strut#3}\strut\if\relax\detokenize{#6}\relax\else\par\itshape\footnotesize\Go{fr-#1}{\strut#6}\normalfont\sffamily\enspace\Go{fr-#1}{\PageFor{fr-#1}}\strut\fi\if\relax\detokenize{#4}\relax\else\par\sffamily\scriptsize\color{Sea}\strut#4\strut\fi}%
+\hfil\makebox[18mm][r]{\sffamily\footnotesize #5}\makebox[14mm][r]{\sffamily\small\bfseries\Go{en-#1}{\PageFor{en-#1}}}}\vskip 2.2pt\Rule\end{minipage}\par}
+% ---- notation: \KSym{page to open}{page as cited}{sign}{explanation}
+\newcommand{\KSym}[4]{\par\addvspace{8pt}\noindent\begin{minipage}{\linewidth}\raggedright
+ \noindent{\color{Ink}\large #3}\hfill{\sffamily\small\Go{en-f-#1}{#2}}\par\smallskip\leavevmode\strut #4\strut\par\vskip 3.6pt\Rule\end{minipage}\par}
+% ---- misprints: \Mis{number}{anchor of the page}{page}{print}{read}{note};  \MisW the same for wide pieces, one below the other
+\newcommand{\ListRule}{\par\nointerlineskip{\color{Hairline}\hrule height .3pt}\penalty0}
+\newcommand{\Mis}[6]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.2pt\footnotesize\AtKey{sic-#1}\parbox[t]{.075\linewidth}{\raggedright\sffamily\footnotesize\strut\Go{#2}{#3}\strut}\parbox[t]{.31\linewidth}{\raggedright\strut #4\strut}\hspace{.01\linewidth}\parbox[t]{.31\linewidth}{\raggedright\strut #5\strut}\hfill\parbox[t]{.28\linewidth}{\raggedright\scriptsize\strut #6\strut}\vskip 2.2pt\end{minipage}\ListRule}
+\newcommand{\MisW}[6]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.2pt\footnotesize\AtKey{sic-#1}\parbox[t]{.075\linewidth}{\raggedright\sffamily\footnotesize\strut\Go{#2}{#3}\strut}\parbox[t]{.925\linewidth}{\raggedright\strut #4\strut\par\vskip 1.5pt\makebox[8mm][l]{\textcolor{Sea}{\sffamily\scriptsize read}}\parbox[t]{\dimexpr\linewidth-8mm}{\raggedright\strut #5\strut}\if\relax\detokenize{#6}\relax\else\par\vskip 1.5pt{\scriptsize\strut #6\strut\par}\fi}\vskip 2.2pt\end{minipage}\ListRule}
+% ---- errors in the mathematics: \SRow{number}{anchor}{page}{print}{read}{explanation};  \SRowW for wide pieces
+\newcommand{\SRow}[6]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.4pt\footnotesize\AtKey{slip-#1}\parbox[t]{.13\linewidth}{\raggedright\sffamily\textbf{\textcolor{Sea}{S#1}}\enspace\footnotesize\Go{#2}{#3}}\parbox[t]{.40\linewidth}{\raggedright\strut #4\strut\if\relax\detokenize{#5}\relax\else\par\vskip 1.5pt\textcolor{Sea}{\sffamily\scriptsize read}\enspace #5\strut\fi}\hfill\parbox[t]{.45\linewidth}{\raggedright\strut #6\strut}\vskip 2.4pt\end{minipage}\ListRule}
+\newcommand{\SRowW}[6]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.4pt\footnotesize\AtKey{slip-#1}\parbox[t]{.13\linewidth}{\raggedright\sffamily\textbf{\textcolor{Sea}{S#1}}\enspace\footnotesize\Go{#2}{#3}}\parbox[t]{.87\linewidth}{\raggedright\strut #4\strut\if\relax\detokenize{#5}\relax\else\par\vskip 1.5pt\makebox[8mm][l]{\textcolor{Sea}{\sffamily\scriptsize read}}\parbox[t]{\dimexpr\linewidth-8mm}{\raggedright\strut #5\strut}\fi\par\vskip 1.5pt\strut #6\strut}\vskip 2.4pt\end{minipage}\ListRule}
+% ---- glossary: \GRow{number}{French}{English}{places and sources}
+\newcommand{\GRow}[4]{\par\noindent\begin{minipage}{\linewidth}\vskip 2.2pt\small\AtKey{g-#1}\parbox[t]{.293\linewidth}{\raggedright\strut\emph{#2}\strut}\hspace{.017\linewidth}\parbox[t]{.273\linewidth}{\raggedright\strut #3\strut}\hfill\parbox[t]{.40\linewidth}{\raggedright\footnotesize\strut #4\strut}\vskip 2.2pt\end{minipage}\par\nointerlineskip{\color{Hairline}\hrule height .3pt}\penalty0}
+\makeatother
