@@ -47,6 +47,8 @@ But how good is such a check itself? For Dedekind a program first spoiled the te
 
 There is one kind of mistake where both readers do go wrong together: a printed sign that has lost a part. In Minkowski's [*Geometrie der Zahlen*](minkowski-geometrie/) the bars under some of the signs ≤ and ≥ are broken down to a few specks. Both readers had written < or >. A program then picked out the plain signs of the book on the scan by their shape, and we looked at 918 of the 938. Sixteen were ≤ or ≥ in print, one of them in a triangle inequality. At 17 other places nothing of the bar is left, and only the sense shows that it was meant; those go into the list of misprints. The other books get the same check.
 
+Letters that look alike are another such kind: *a* and α, *p* and ϱ, *n* and η. Both readers write the letter that the mathematics needs, and neither notices that the page has the other one. In Dedekind's early papers this happened at two places, both misprints of the journal. So a program now picks out the pages where such letters stand together and exchanges some of them, and readers look at nothing but these letters. For Dedekind that was 61 of 190 pages. The 30 exchanged letters were all found, and nothing else came to light. The test cost $10 at list prices.
+
 About four pages go into one request, one picture a page for the first reader and two for the second.
 
 ## Translation

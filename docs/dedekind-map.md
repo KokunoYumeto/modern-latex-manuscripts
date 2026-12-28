@@ -4,6 +4,8 @@
 
 **Finished, 23 December 2026:** [*Ideals, Fields and Modules*](../editions/dedekind-ideals/), the writings of 1863 to 1905 on algebraic numbers and what grew out of them, 39 pieces from the first printings. In the collected works these are XII and XV to XIX of volume I, XXII to XXXIII and XXXVIII to XLIV of volume II, and XLVI to XLIX, LII to LV, LVIII, LIX, LXI and LXIV of volume III. Sections 164 to 170 of the supplement of 1871, which the collected works leave out, are there too.
 
+**Finished, 28 December 2026:** [*Papers and Reviews*, 1852 to 1912](../editions/dedekind-papers/), the remaining 19 pieces: I to XI of volume I of the collected works (VII and VIII are one paper), XX, XXI and XXXIV to XXXVII of volume II, and LVI, LVII and LXVII of volume III. With these three editions and the letters to Frobenius (XLV, [with his papers](../editions/frobenius/)) nearly everything in the collected works is here, read against the print. Missing are the sections of the supplement of 1879 (XLIX) other than §§ 170 to 173.
+
 ## Gesammelte mathematische Werke: working texts
 
 [German and English readers](../reader-pdfs/dedekind/) · [Source collection](../sources/dedekind/)

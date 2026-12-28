@@ -12,7 +12,7 @@ What Dedekind wrote on algebraic numbers and on what grew out of them, in the or
 - The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same section. Where Dedekind refers to a page or section of his own that is in this volume, the reference is a link. A small circle marks a misprint and leads to the list; a raised S with a number marks an error in the mathematics.
 - The appendix has a glossary of 91 terms with works in English that use them, a guide to the notation, a list of 175 misprints, a table of 21 places where the mathematics itself is not right or not quite, and notes on what became of the questions that Dedekind left open.
 
-*Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?* are in [another volume](../dedekind/).
+*Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?* are in [another volume](../dedekind/), and his early papers and reviews in [a third one](../dedekind-papers/).
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 
@@ -66,7 +66,7 @@ The last two columns give the page of the reader. The Roman numbers are those of
 
 ## What is left out
 
-The early papers of 1855 to 1862 are not in this volume; there are German and English [working texts](../../docs/dedekind-map.md) of them. Left out too are the other sections of the supplement of 1879, the two papers on complex quantities of 1885 and 1887, the paper of 1912 on a proof of the law of reciprocity, the reviews of books by others, three pieces from his papers on spaces and mappings (XXXV to XXXVII of the collected works) and the letters to Frobenius. The notes of the editors of the collected works, Robert Fricke, Emmy Noether and Øystein Ore, are not reproduced. At the end of the piece on quaternion fields (XXXIX) the editor had joined a calculation together in words of his own; a note tells its result instead.
+The early papers of 1852 to 1861, the two papers on complex quantities of 1885 and 1887, the paper of 1912 on a proof of the law of reciprocity, the reviews of books by others and three pieces from his papers on spaces and mappings (XXXV to XXXVII of the collected works) are in [another volume](../dedekind-papers/). The letters to Frobenius are [with his papers](../frobenius/). Left out are the other sections of the supplement of 1879. The notes of the editors of the collected works, Robert Fricke, Emmy Noether and Øystein Ore, are not reproduced. At the end of the piece on quaternion fields (XXXIX) the editor had joined a calculation together in words of his own; a note tells its result instead.
 
 ## How it was made
 
