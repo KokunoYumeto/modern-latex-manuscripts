@@ -7,7 +7,7 @@ In this book Charles Hermite (1822–1901) solves Lamé’s differential equatio
 - The contents list the 52 sections in both languages. The print gives them a number only; the descriptions in square brackets are ours.
 - The letters at the top of a page lead to the same section in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language.
 - The French keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 150 with the reading that is meant. The English has the corrected reading.
-- An appendix gives a French–English glossary with the works the English terms are taken from, and a guide to Hermite’s notation.
+- An appendix gives a French–English glossary with the works the English terms are taken from, and a guide to Hermite’s notation. The glossary is also here as a table: [glossary.tsv](glossary.tsv).
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 

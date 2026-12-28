@@ -9,7 +9,7 @@ The edition contains the whole book. Its fourteen figures are drawn again after 
 - The contents list every chapter and section in both languages.
 - The letters at the top of a page lead to the same section in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language. References to formulas, sections, definitions, theorems and figures are links.
 - The German keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 5 with the reading that is meant. The English has the corrected reading. For readers who cannot see the figures, the source and the PDF hold a description of each of them in both languages.
-- The appendix gives a German–English glossary with the works the English terms are taken from, and a guide to Landau’s notation.
+- The appendix gives a German–English glossary with the works the English terms are taken from, and a guide to Landau’s notation. The glossary is also here as a table: [glossary.tsv](glossary.tsv).
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 

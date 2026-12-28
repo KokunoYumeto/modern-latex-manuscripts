@@ -9,7 +9,7 @@ Both volumes of the edition of Ludwig Sylow and Sophus Lie, whole, in French and
 - The French has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. A small circle marks a misprint and leads to the list; a raised S with a number marks an error in the mathematics.
 - The English is a new translation, made from this French text.
 - The letters at the head of a page lead to the same paper in the other language. The page numbers in the margin lead to the same page.
-- The appendix has a glossary of 55 terms with works in English that use them, a guide to the notation, a list of 330 misprints, a table of 54 places where the mathematics itself is wrong, and twelve places in the letters where Abel's own Norwegian says more than the French of 1881.
+- The appendix has a glossary of 55 terms with works in English that use them, a guide to the notation, a list of 330 misprints, a table of 54 places where the mathematics itself is wrong, and twelve places in the letters where Abel's own Norwegian says more than the French of 1881. The glossary is also here as a table: [glossary.tsv](glossary.tsv).
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 

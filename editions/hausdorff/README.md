@@ -9,7 +9,7 @@ The whole book of 1914, in German and in English. As far as we know, no other co
 - The English is a new translation, made from this German text. Its title is *Principles of Set Theory*.
 - The letters at the head of a page lead to the same section in the other language. The page numbers in the margin lead to the same page.
 - All 53 figures are new drawings in TikZ. Wilhelm Blaschke, who drew most of those in the print, died only in 1962.
-- The appendix has a glossary of 101 terms with works in English that use them, a guide to the notation, a list of 47 misprints, a table of 15 places where the mathematics itself is not right, and notes: where Hausdorff's quotations come from, and what became of the questions that he left open.
+- The appendix has a glossary of 101 terms with works in English that use them, a guide to the notation, a list of 47 misprints, a table of 15 places where the mathematics itself is not right, and notes: where Hausdorff's quotations come from, and what became of the questions that he left open. The glossary is also here as a table: [glossary.tsv](glossary.tsv).
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 

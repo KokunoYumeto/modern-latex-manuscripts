@@ -9,7 +9,7 @@ Alexander Axer, one of the listeners, wrote the lectures up and added the last c
 - The contents list every chapter and section in both languages.
 - The letters at the top of a page lead to the same section in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language. References to formulas, sections, numbered theorems and figures are links.
 - The German keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 28 with the reading that is meant. The English has the corrected reading. The drawings are cut from the scan and cleaned of spots. For readers who cannot see them, the source and the PDF hold a description of each drawing in both languages.
-- The appendix gives a German–English glossary with the works the English terms are taken from, and a guide to Minkowski’s notation.
+- The appendix gives a German–English glossary with the works the English terms are taken from, and a guide to Minkowski’s notation. The glossary is also here as a table: [glossary.tsv](glossary.tsv).
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 

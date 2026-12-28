@@ -1,10 +1,10 @@
 # Mathematical manuscripts in LaTeX
 
-[Authors and works](#authors-and-works) · [Grothendieck and the French school](#grothendieck-and-the-french-school) · [Older collections](#older-collections) · [Working texts](working-texts/) · [Sources](#source-files) · [What is whole, and what is open](docs/open-work.md)
+[Authors and works](#authors-and-works) · [Grothendieck and the French school](#grothendieck-and-the-french-school) · [Older collections](#older-collections) · [Working texts](working-texts/) · [Glossaries](glossaries/) · [Sources](#source-files) · [What is whole, and what is open](docs/open-work.md)
 
 Open a title for its editions, credits and source files. The language links in the tables open PDFs. **Working texts** include partial translations, alternative readings and sections that are available only in LaTeX. Their guides give page ranges and identify gaps.
 
-Most transcriptions and translations are AI-produced. The edition notes distinguish inherited translations and editorial contributions. Check important arguments and formulas against the original printing, especially where a text is abridged or a symbol is unclear. How we work since December 2026, with the instructions for the models and the costs: [How we transcribe and translate old mathematics](editions/METHOD.md).
+Most transcriptions and translations are AI-produced. The edition notes distinguish inherited translations and editorial contributions. Check important arguments and formulas against the original printing, especially where a text is abridged or a symbol is unclear. How we work since December 2026, with the instructions for the models and the costs: [How we transcribe and translate old mathematics](editions/METHOD.md). What we ask of the translating model: [The two prompts](editions/method/prompts.md). The words we use, for all books in one place: [Glossaries](glossaries/).
 
 ## Emmy Noether
 

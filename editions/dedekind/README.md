@@ -29,7 +29,7 @@ How to use the reader:
 
 - The numbers in the margin are the page numbers of the prints. They and the letters at the head of a page lead to the same place in the other language.
 - In the second work and in the second definition of the finite the references to numbered articles are links.
-- The appendix has a glossary of 110 terms with works in English that use them, a guide to the notation and a list of the misprints of the prints.
+- The appendix has a glossary of 110 terms with works in English that use them, a guide to the notation and a list of the misprints of the prints. The glossary is also here as a table: [glossary.tsv](glossary.tsv).
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 

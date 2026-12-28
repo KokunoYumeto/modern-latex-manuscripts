@@ -7,7 +7,7 @@ Friedrich Schottky (1851–1935) builds in this book the theory of the Abelian f
 - The contents list the parts and sections in both languages. The print gives the sections a number only; the titles in square brackets are ours.
 - The letters at the top of a page lead to the same part in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language. References to formulas, sections and pages are links.
 - The German keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 128 with the reading that is meant. The English has the corrected reading. The author’s own list of errata stands in both languages.
-- An appendix gives a German–English glossary with the works the English terms are taken from, and a guide to Schottky’s notation.
+- An appendix gives a German–English glossary with the works the English terms are taken from, and a guide to Schottky’s notation. The glossary is also here as a table: [glossary.tsv](glossary.tsv).
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 

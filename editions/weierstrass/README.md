@@ -7,7 +7,7 @@ In the memoir of 1856 Karl Weierstrass (1815–1897) inverts the hyperelliptic i
 - The contents list the works and their sections in both languages. Where the print gives a section only a number, the description in square brackets is ours.
 - The letters at the top of a page lead to the same part in the other language. The numbers in the margin are the pages of the print: of the journal for the memoir, of volume I of the *Mathematische Werke* for the two papers. Each leads to the same page in the other language.
 - The German keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 103 with the reading that is meant. The English has the corrected reading.
-- An appendix gives a German–English glossary with the works the English terms are taken from, and a guide to the notation of each work.
+- An appendix gives a German–English glossary with the works the English terms are taken from, and a guide to the notation of each work. The glossary is also here as a table: [glossary.tsv](glossary.tsv).
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 

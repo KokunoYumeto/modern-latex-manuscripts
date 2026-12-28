@@ -7,7 +7,7 @@ Kurt Hensel (1861–1941) introduced the p-adic numbers in 1897. His *Zahlentheo
 - The letters at the top of a page lead to the same chapter in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language.
 - References to pages, the author’s table of contents and the index are links. The English index is arranged by the English words.
 - The German keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 116 with the reading that is meant. The English has the corrected reading.
-- An appendix gives a German–English glossary with the works the English terms are taken from, and a guide to Hensel’s notation.
+- An appendix gives a German–English glossary with the works the English terms are taken from, and a guide to Hensel’s notation. The glossary is also here as a table: [glossary.tsv](glossary.tsv).
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 

@@ -7,7 +7,7 @@ Edmund Landau (1877–1938) set out in these two volumes, with complete proofs, 
 - The contents list every chapter and section in both languages.
 - The letters at the top of a page lead to the same chapter in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language. References to formulas, sections, numbered theorems and works in the bibliography are links. The word “Sources” beside the heading of a section leads to Landau’s note on where its theorems come from.
 - The German keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 64 with the reading that is meant. The English has the corrected reading.
-- An appendix gives a German–English glossary with the works the English terms are taken from, and a guide to Landau’s notation.
+- An appendix gives a German–English glossary with the works the English terms are taken from, and a guide to Landau’s notation. The glossary is also here as a table: [glossary.tsv](glossary.tsv).
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 

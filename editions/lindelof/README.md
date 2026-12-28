@@ -7,7 +7,7 @@ In this short monograph Ernst Lindelöf (1870–1946) shows how far Cauchy’s c
 - The letters at the top of a page lead to the same chapter in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language.
 - References to formulas, articles and pages, and the author’s table of contents, are links. The four figures are drawn anew after the print.
 - The French keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 10 with the reading that is meant. The English has the corrected reading.
-- An appendix gives a French–English glossary with the works the English terms are taken from, and a guide to Lindelöf’s notation.
+- An appendix gives a French–English glossary with the works the English terms are taken from, and a guide to Lindelöf’s notation. The glossary is also here as a table: [glossary.tsv](glossary.tsv).
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 
