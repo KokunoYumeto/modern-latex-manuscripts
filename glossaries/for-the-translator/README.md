@@ -1,0 +1,46 @@
+# What the translating model was given
+
+These 34 lists went with the text to the model that translated it: the word of the original (several forms divided by semicolons), the English to use, and a note where the word is easily misunderstood. Each request held the instruction, the part of this list whose words occur in the text, and the text.
+
+The glossaries printed in the books give the page and works in English as well. They are in the [index of all glossaries](../).
+
+| List | Lines |
+|---|---:|
+| [Abel, *Œuvres complètes*](abel.tsv) | 71 |
+| [Bianchi, *Lezioni di geometria differenziale* III](bianchi_differential_geometry.tsv) | 121 |
+| [Bianchi, *Gruppi continui*](bianchi_continuous_groups.tsv) | 118 |
+| [Cantor, the papers](cantor.tsv) | 84 |
+| [Clebsch and Gordan, *Abelsche Functionen*](clebsch_gordan.tsv) | 109 |
+| [Dedekind, *Ideals, Fields and Modules*](dedekind_ideals.tsv) | 79 |
+| [Dirichlet, *Werke* I](dirichlet_1.tsv) | 179 |
+| [Dirichlet, *Werke* II](dirichlet_2.tsv) | 168 |
+| [Eisenstein, the papers](eisenstein.tsv) | 87 |
+| [Enriques, *Le superficie algebriche*](enriques.tsv) | 117 |
+| [Frobenius, the papers](frobenius.tsv) | 83 |
+| [Frobenius, ten papers on group characters](frobenius_group_characters.tsv) | 70 |
+| [Gordan, *Invariantentheorie* I](gordan_invariants_1.tsv) | 115 |
+| [Gordan, *Invariantentheorie* II](gordan_invariants_2.tsv) | 206 |
+| [Gordan, the short works](gordan_short_works.tsv) | 93 |
+| [Hausdorff, *Mengenlehre*](hausdorff.tsv) | 112 |
+| [Hecke, *Algebraische Zahlen*](hecke.tsv) | 50 |
+| [Hensel, *Zahlentheorie*](hensel.tsv) | 89 |
+| [Hermite, *Fonctions elliptiques*](hermite.tsv) | 45 |
+| [Klein and Fricke, *Modulfunctionen*](klein_fricke.tsv) | 71 |
+| [Kneser, *Variationsrechnung*](kneser.tsv) | 110 |
+| [Landau, *Primzahlen*](landau_handbuch.tsv) | 92 |
+| [Landau, *Algebraische Zahlen*](landau_einfuehrung.tsv) | 32 |
+| [Lie and Engel, *Transformationsgruppen*](lie_engel.tsv) | 111 |
+| [Lindelöf, *Calcul des résidus*](lindelof.tsv) | 64 |
+| [Minkowski, *Diophantische Approximationen*](minkowski_approximationen.tsv) | 55 |
+| [Minkowski, *Geometrie der Zahlen*](minkowski_geometrie.tsv) | 66 |
+| [Emmy Noether, selected papers](noether.tsv) | 190 |
+| [Riemann, *Werke*](riemann.tsv) | 349 |
+| [Schottky, *Drei Variabeln*](schottky.tsv) | 42 |
+| [Weber, *Algebra*](weber.tsv) | 200 |
+| [Weierstrass, 1849](weierstrass_1849.tsv) | 43 |
+| [Weierstrass, 1854](weierstrass_1854.tsv) | 43 |
+| [Weierstrass, 1856](weierstrass_1856.tsv) | 43 |
+
+For Kronecker, Picard, Poincaré, Seki, the Chinese classics, al-Khwārizmī, al-Battānī, Gauss and Brahmagupta the list stands inside the complete request, which the page [The two prompts](../../editions/method/prompts.md) links to.
+
+The lists were made in December 2026 by Claude Opus 5.6 (Anthropic) at effort max, some of them from the glossary that the edition already had. Under the coordination of Floris Alderliefste. Dedicated to the public domain under CC0 1.0.
