@@ -21,7 +21,7 @@ The number of a paper is that of the *Collected Mathematical Papers*. The last c
 | 13 | Introduction to an Essay on the Amount and Distribution of the Multiplicity of the Roots of an Algebraic Equation | Philosophical Magazine, XVIII. (1841), pp. 136–139 | 66–68 | 57 |
 | 14 | A New and More General Theory of Multiple Roots | Philosophical Magazine, XVIII. (1841), pp. 249–254 | 69–74 | 59 |
 | 15 | On a Linear Method of Eliminating between Double, Treble, and other Systems of Algebraic Equations | Philosophical Magazine, XVIII. (1841), pp. 425–435 | 75–85 | 63 |
-| 16 | Memoir on the Dialytic Method of Elimination. Part I | Philosophical Magazine, XXI. (1842), pp. 534–539\footnotemark{} | 86–90 | 71 |
+| 16 | Memoir on the Dialytic Method of Elimination. Part I | Philosophical Magazine, XXI. (1842), pp. 534–539 | 86–90 | 71 |
 | 17 | Elementary Researches in the Analysis of Combinatorial Aggregation | Philosophical Magazine, XXIV. (1844), pp. 285–296 | 91–102 | 74 |
 | 18 | On the Existence of Absolute Criteria for Determining the Roots of Numerical Equations | Philosophical Magazine, XXV. (1844), pp. 442–445 | 103–106 | 82 |
 | 19 | An Account of a Discovery in the Theory of Numbers Relative to the Equation $Ax^3+By^3+Cz^3=Dxyz$ | Philosophical Magazine, XXXI. (1847), pp. 189–191 | 107–109 | 84 |
@@ -58,14 +58,14 @@ The number of a paper is that of the *Collected Mathematical Papers*. The last c
 | 50 | On the Expressions for the Quotients which Appear in the Application of Sturm's Method to the Discovery of the Real Roots of an Equation | Hull British Association Report (1853), Part II., pp. 1–3 | 396–398 | 282 |
 | 51 | On a Theorem concerning the Combination of Determinants | Cambridge and Dublin Mathematical Journal, VIII. (1853), pp. 60–62 | 399–401 | 284 |
 | 52 | Note on the Calculus of Forms | Cambridge and Dublin Mathematical Journal, VIII. (1853), pp. 62–64 | 402, 403 | 286 |
-| 53 | On the Relation between the Volume of a Tetrahedron and the Product of the {\normalfont\itshape Sixteen} Algebraical Values of its Superficies | Cambridge and Dublin Mathematical Journal, VIII. (1853), pp. 171–178 | 404–410 | 287 |
+| 53 | On the Relation between the Volume of a Tetrahedron and the Product of the Sixteen Algebraical Values of its Superficies | Cambridge and Dublin Mathematical Journal, VIII. (1853), pp. 171–178 | 404–410 | 287 |
 | 54 | On the Calculus of Forms, otherwise the Theory of Invariants | Cambridge and Dublin Mathematical Journal, VIII. (1853), pp. 256–269 | 411–422 | 292 |
 | 55 | Theorem on the Limits of the Real Roots of Algebraic Equations (*Théorème sur les limites des racines réelles des équations algébriques*) | Nouvelles Annales de Mathématiques, XII. (1853), pp. 286–287 | 423 | 301, 469 |
 | 56 | A New Method for Finding an Upper and a Lower Limit of the Real Roots of Any Algebraic Equation (*Nouvelle méthode pour trouver une limite supérieure et une limite inférieure des racines réelles d’une équation algébrique quelconque*) | Nouvelles Annales de Mathématiques, XII. (1853), pp. 329–336 | 424–428 | 301, 469 |
-| 57 | On a Theory of the Syzygetic\footnotemark{} Relations of Two Rational Integral Functions, comprising an Application to the Theory of Sturm's Functions, and that of the Greatest Algebraical Common Measure | Philosophical Transactions of the Royal Society of London, CXLIII. (1853), Part III., pp. 407–548 | 429–586 | 304 |
+| 57 | On a Theory of the Syzygetic Relations of Two Rational Integral Functions, comprising an Application to the Theory of Sturm's Functions, and that of the Greatest Algebraical Common Measure | Philosophical Transactions of the Royal Society of London, CXLIII. (1853), Part III., pp. 407–548 | 429–586 | 304 |
 | 58 | On the Conditions Necessary and Sufficient to be Satisfied in order that a Function of any Number of Variables may be Linearly Equivalent to a Function of any Less Number of Variables | Philosophical Magazine, V. (1853), pp. 119–126 | 587–594 | 421 |
 | 59 | On Mr Cayley's Impromptu Demonstration of the Rule for Determining at Sight the Degree of any Symmetrical Function of the Roots of an Equation Expressed in Terms of the Coefficients | Philosophical Magazine, V. (1853), pp. 199–202 | 595–598 | 426 |
-| 60 | A Proof that all the Invariants\footnotemark{} to a Cubic Ternary Form are Rational Functions of Aronhold's Invariants and of a Cognate Theorem for Biquadratic Binary Forms | Philosophical Magazine, V. (1853), pp. 299–303, 367–372 | 599–608 | 428 |
+| 60 | A Proof that all the Invariants to a Cubic Ternary Form are Rational Functions of Aronhold's Invariants and of a Cognate Theorem for Biquadratic Binary Forms | Philosophical Magazine, V. (1853), pp. 299–303, 367–372 | 599–608 | 428 |
 | 61 | On a remarkable Modification of Sturm's Theorem | Philosophical Magazine, V. (1853), pp. 446–456 | 609–619 | 435 |
 | 62 | Note on a Remarkable Modification of Sturm's Theorem, and on a New Rule for Finding Superior and Inferior Limits to the Roots of an Equation | Philosophical Magazine, VI. (1853), pp. 14–20 | 620–626 | 444 |
 | 63 | On the New Rule for Finding Superior and Inferior Limits to the Real Roots of any Algebraical Equation | Philosophical Magazine, VI. (1853), pp. 138–140 | 627–629 | 449 |
