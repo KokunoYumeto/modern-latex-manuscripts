@@ -2,7 +2,7 @@
 
 For each of our translations we write down which English word stands for which word of the original, where it occurs, and which works in English use that word. The lists are printed at the end of the books. Here they are as tables, so that one can search them, correct them and use them for other translations.
 
-**All of them in one table:** [all_terms.tsv](all_terms.tsv), 7,098 lines from 57 glossaries with 6,713 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
+**All of them in one table:** [all_terms.tsv](all_terms.tsv), 7,166 lines from 58 glossaries with 6,781 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
 
 [Arabic, Sanskrit, Chinese and Japanese](#arabic-sanskrit-chinese-and-japanese) · [Latin, Italian, French and German](#latin-italian-french-and-german) · [Emmy Noether](#emmy-noether) · [Grothendieck and his school](#grothendieck-and-his-school) · [Open Logic](#open-logic) · [Stacks project](#stacks-project) · [Courses in Indonesian](#courses-in-indonesian) · [Words explained in their own language](#words-explained-in-their-own-language) · [What the translator gets](#what-the-translator-gets) · [How a glossary is made](#how-a-glossary-is-made)
 
@@ -44,6 +44,7 @@ All into English.
 | Richard Dedekind | *Stetigkeit und irrationale Zahlen*, *Was sind und was sollen die Zahlen?* | German | 110 | [glossary](../editions/dedekind/glossary.tsv) |
 | Richard Dedekind | *Ideals, Fields and Modules* | German, French | 91 | [glossary](../editions/dedekind-ideals/glossary.tsv) |
 | Richard Dedekind | *Papers and Reviews*, 1852–1912 | German | 63 | [glossary](../editions/dedekind-papers/glossary.tsv) |
+| James Joseph Sylvester | *Collected Mathematical Papers* II to IV, the French papers, 1854–1897 | French | 68 | [glossary](../editions/sylvester/glossary.tsv) |
 | P. G. Lejeune Dirichlet | *Werke* I | French, German, Latin | 339 | [glossary](https://github.com/KokunoYumeto/dirichlet-collected-works/blob/main/volume-1/glossary.tsv) |
 | P. G. Lejeune Dirichlet | *Werke* II | German, French | 260 | [glossary](https://github.com/KokunoYumeto/dirichlet-collected-works/blob/main/volume-2/glossary.tsv) |
 | Gotthold Eisenstein | the papers in Crelle’s journal | German, French, Latin | 136 | [glossary](https://github.com/KokunoYumeto/eisenstein-mathematical-papers/blob/main/glossary.tsv) |
