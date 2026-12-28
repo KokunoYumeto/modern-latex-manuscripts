@@ -10,7 +10,7 @@ State of 28 December 2026. For every work in this collection: what is complete, 
 | --- | --- | --- |
 | [Niels Henrik Abel](../editions/abel/), *Œuvres complètes* I and II (1881) | French, English | |
 | [Emmy Noether](https://github.com/KokunoYumeto/emmy-noether), Papers 1–43, the lectures of 1929/30 and the supplements | German and ten translations | Corrections of 22 December to Papers 23–31, 33, 35 and 36 are in the [selected papers](https://github.com/KokunoYumeto/emmy-noether#selected-papers-19071930) and not yet in the collected editions. Partial: Arabic and Persian (Works 1–8, part of 9), Indonesian (Papers 1–18, part of 19, and 36), Turkish (Paper 36) |
-| [Carl Friedrich Gauss](https://github.com/KokunoYumeto/gauss-collected-works), *Werke*, fourteen books | the original languages and English; twelve also in modern German | the facsimile of the diary in X.1 is transcribed in part |
+| [Carl Friedrich Gauss](https://github.com/KokunoYumeto/gauss-collected-works), *Werke*, fourteen books | the original languages and English; twelve also in modern German | |
 | [Heinrich Weber](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra), *Lehrbuch der Algebra* I–III | German, English | |
 | [P. G. L. Dirichlet](https://github.com/KokunoYumeto/dirichlet-collected-works), *Werke* I and II | the original languages, English | |
 | [Richard Dedekind](../editions/dedekind/), *Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*, with the lecture of 1854, two posthumous pieces, letters to Lipschitz and Weber, the letter to Borchardt (1877) and the explanations of two fragments of Riemann (1892) | German, English | two recollections of Felix Bernstein are left out, since they are still protected |
@@ -38,9 +38,9 @@ State of 28 December 2026. For every work in this collection: what is complete, 
 | [Karl Weierstrass](../editions/weierstrass/), *Theorie der Abel’schen Functionen* (1849, 1854, 1856) | German, English | his *Werke* are not here |
 | [James Clerk Maxwell](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism), *A Treatise on Electricity and Magnetism* I and II (1873) | English | |
 | [J. Willard Gibbs](https://github.com/KokunoYumeto/gibbs-scientific-papers), *Scientific Papers* I and II (1906) | English | |
-| [Ernst Steinitz](../editions/steinitz/), eighteen works | German, English, Chinese | seven other publications, 152 pages, are listed there and not transcribed |
+| [Ernst Steinitz](../editions/steinitz/), twenty-three papers | German, English; eighteen also in Chinese | two papers in the *Archiv der Mathematik und Physik* (1908 and 1910, 73 pages) are not here, because no scan of them was at hand |
 | [Adolf Kneser](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung), *Variationsrechnung* | German, English, Chinese | |
-| [Luigi Bianchi](https://github.com/KokunoYumeto/bianchi-lezioni), *Geometria differenziale* I | Italian, English, Chinese | Volumes II (1903) and III (1909) are not here |
+| [Luigi Bianchi](https://github.com/KokunoYumeto/bianchi-lezioni), *Lezioni di geometria differenziale* I–III (1902, 1903, 1909) | Italian, English; Volume I also in Chinese | |
 | [Bianchi](https://github.com/KokunoYumeto/bianchi-lezioni/tree/main/gruppi-continui), *Lezioni sulla teoria dei gruppi continui finiti di trasformazioni* (1903) | Italian, English | the second edition of 1918 has more sections and is not here |
 | [Federigo Enriques](https://github.com/KokunoYumeto/enriques-superficie-algebriche), *Le superficie algebriche* (1949), with a commentary | Italian, English | |
 | [J. J. Sylvester](../editions/sylvester/), *Collected Mathematical Papers* I | English, with the three French originals | the [Chinese, Japanese and Korean texts](../working-texts/sylvester/) are working texts, the Korean through Paper 41 of 69. Volumes II–IV are not here |
@@ -50,17 +50,17 @@ State of 28 December 2026. For every work in this collection: what is complete, 
 | [al-Battānī](https://github.com/KokunoYumeto/al-battani), *Zīj* | Arabic, Latin, English, Chinese | |
 | [al-Khwārizmī](https://github.com/KokunoYumeto/al-khwarizmi-public) | by work, see the table there | Rosen's Arabic text of the *Algebra* |
 | [Chinese classics](https://github.com/KokunoYumeto/chinese-mathematical-classics): *Nine Chapters*, *Sea Mirror*, *Nine Sections*, *Sunzi* | Chinese, English | |
-| [Brahmagupta](https://github.com/KokunoYumeto/brahmagupta), *Brāhmasphuṭasiddhānta* (Chapters 1–24 and D, 1,099 verses) | Sanskrit, English | AI-transcribed from 1902 print and collated against 1497 MS and 1966 edition; `hexagon:2612.07900` held for revision (title/cover revised locally, awaiting approval before resubmission); GitHub synced (218 pp. bilingual & 92 pp. English PDFs); 33 open doubts and 4 unmetrical verses noted |
+| [Brahmagupta](https://github.com/KokunoYumeto/brahmagupta), *Brāhmasphuṭasiddhānta* (1,099 verses) and *Khaṇḍakhādyaka* (248 verses) | Sanskrit, English | doubtful readings are noted in the edition |
 | [I. M. Gelfand's seminar](https://github.com/KokunoYumeto/gelfand-seminar-russian-diplomatic), the 1,527 frames of the archive | Russian, English | working transcriptions; the archive has no scan for two of its records and for one part of chapter 29 |
 
 ## Grothendieck and the French school
 
 | Work | Whole | Open |
 | --- | --- | --- |
-| EGA | [French](https://github.com/KokunoYumeto/ega-fr), checked against the print; [English](https://github.com/KokunoYumeto/ega-en) | [Korean](https://github.com/KokunoYumeto/ega-ko) and [Chinese](https://github.com/KokunoYumeto/ega-zh-hans-cn): of EGA IV only Chapter 0, §§ 14–23, and Chapter IV, § 1. [Spanish](https://github.com/KokunoYumeto/ega-fga-es): without EGA I, IV-2 and most of IV-1. [Portuguese](https://github.com/KokunoYumeto/ega-fga-sga-pt-br) and [Vietnamese](https://github.com/KokunoYumeto/ega-fga-sga-vi): parts |
+| EGA | [French](https://github.com/KokunoYumeto/ega-fr), checked against the print; [English](https://github.com/KokunoYumeto/ega-en); [Spanish](https://github.com/KokunoYumeto/ega-fga-es); [Brazilian Portuguese](https://github.com/KokunoYumeto/ega-fga-sga-pt-br) | [Korean](https://github.com/KokunoYumeto/ega-ko) and [Chinese](https://github.com/KokunoYumeto/ega-zh-hans-cn): of EGA IV only Chapter 0, §§ 14–23, and Chapter IV, § 1. [Vietnamese](https://github.com/KokunoYumeto/ega-fga-sga-vi): of EGA IV only a part of Chapter 0 |
 | FGA | all seven languages | |
 | SGA | [French](https://github.com/KokunoYumeto/sga-fr) (4, 4½, 5, 6, 7), checked against the print; [English](https://github.com/KokunoYumeto/sga-en); [Spanish](https://github.com/KokunoYumeto/sga-es) | Portuguese: 4½, 5 and two exposés of 3. Vietnamese: none |
-| [Manuscripts of the Montpellier archive](https://github.com/KokunoYumeto/grothendieck-montpellier-archive) | transcription and English of every book | Books III–VI: pages read only once and doubtful places still to be decided on the scans, counted there |
+| [Manuscripts of the Montpellier archive](https://github.com/KokunoYumeto/grothendieck-montpellier-archive) | transcription and English of every book, every page read twice | minor doubtful places in Books IV, V and VI, counted there |
 | [*La Longue Marche*](https://github.com/KokunoYumeto/grothendieck-longue-marche) | French, English; newest text in Book III of the archive | |
 | [*Les Dérivateurs*](https://github.com/KokunoYumeto/grothendieck-derivateurs) | French, English, companion | twenty doubtful places in the French |
 | Illusie, [*Complexe cotangent* I–II](https://github.com/KokunoYumeto/illusie-cotangent-complex-editions) | French, English | checked against the print to p. 188 of Volume I (355 pages) |
