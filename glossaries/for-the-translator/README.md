@@ -12,6 +12,7 @@ The glossaries printed in the books give the page and works in English as well. 
 | [Cantor, the papers](cantor.tsv) | 84 |
 | [Clebsch and Gordan, *Abelsche Functionen*](clebsch_gordan.tsv) | 109 |
 | [Dedekind, *Ideals, Fields and Modules*](dedekind_ideals.tsv) | 79 |
+| [Dedekind, *Papers and Reviews*](dedekind_papers.tsv) | 31 |
 | [Dirichlet, *Werke* I](dirichlet_1.tsv) | 179 |
 | [Dirichlet, *Werke* II](dirichlet_2.tsv) | 168 |
 | [Eisenstein, the papers](eisenstein.tsv) | 87 |
