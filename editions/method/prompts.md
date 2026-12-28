@@ -60,11 +60,13 @@ Each link leads to the request as it was sent, with the glossary of the book.
 
 | Book | |
 |---|---|
+| al-Ṭūsī, *On the Cutting Figure* | [request](https://github.com/KokunoYumeto/arabic-mathematical-classics/blob/main/tusi-cutting-figure/translation-20261228/instruction.txt) |
 | Brahmagupta, *Khaṇḍakhādyaka* | [request](https://github.com/KokunoYumeto/brahmagupta/blob/main/khandakhadyaka/method/request.md) |
 | Li Ye | [request](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/ceyuan-haijing/translation-20261224/spoken-voice/request.txt) |
 | Master Sun | [request](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/sunzi-suanjing/translation-20261224/spoken-voice/request.txt) |
 | The *Nine Chapters* | [request](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/jiuzhang-suanshu/translation-20261224/spoken-voice/request.txt) |
 | Qin Jiushao | [request](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/shushu-jiuzhang/translation-20261224/spoken-voice/request.txt) |
+| Zhu Shijie, *Introduction to Mathematical Studies* | [request](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/suanxue-qimeng/translation-20261228/instruction.txt) |
 
 The four Chinese classics were first translated with the first prompt and then, on the same evening, once more with the second; the printed English follows the second translation. In the accounts of an edition (the files `how_it_was_made.yaml`) the request stands under `instructions` and `rules_of_translation`. 
 
