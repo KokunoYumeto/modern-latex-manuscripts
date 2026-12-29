@@ -32,7 +32,7 @@ State of 29 December 2026. For every work in this collection: what is complete, 
 | [Hermann Minkowski](../editions/minkowski-geometrie/), *Geometrie der Zahlen* (1896, 1910) | German, English | the foreword and the list of signs and words by Hilbert and Speiser (1910) are left out, since they are still protected |
 | [Minkowski](../editions/minkowski-approximationen/), *Diophantische Approximationen* (1907) | German, English | |
 | [Erich Hecke](../editions/hecke/), *Vorlesungen über die Theorie der algebraischen Zahlen* (1923) | German, English | |
-| [Hecke](../editions/hecke-papers/), twelve papers on zeta functions and modular forms (1917–1928) | German, English | four papers from the *Abhandlungen* of the Hamburg seminar (1926 to 1930) are not here, because no scan of them was at hand; nor are his papers after 1928 |
+| [Hecke](../editions/hecke-papers/), twelve papers on zeta functions and modular forms (1917–1928) | German, English | the selection omits, among others, six papers in the Hamburg *Abhandlungen*, the Göttingen paper of 1921 on class numbers, the paper on Riemann’s functional equation in *Math. Z.* 16, and everything after 1928 |
 | [Felix Klein and Robert Fricke](../editions/klein-fricke/), *Vorlesungen über die Theorie der elliptischen Modulfunctionen* I and II (1890, 1892) | German, English | |
 | [Leopold Kronecker](../editions/kronecker/), *Grundzüge einer arithmetischen Theorie der algebraischen Grössen* (1882) with *De unitatibus complexis* (1845) | German, Latin, English | his *Werke* are not here |
 | [Ernst Eduard Kummer](../editions/kummer/), the papers on the theory of numbers (1837–1874) and the letters to Kronecker | German, Latin, French, English | his papers on functions, geometry and optics are not here |
