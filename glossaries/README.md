@@ -2,7 +2,7 @@
 
 For each of our translations we write down which English word stands for which word of the original, where it occurs, and which works in English use that word. The lists are printed at the end of the books. Here they are as tables, so that one can search them, correct them and use them for other translations.
 
-**All of them in one table:** [all_terms.tsv](all_terms.tsv), 8,713 lines from 71 glossaries with 8,328 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
+**All of them in one table:** [all_terms.tsv](all_terms.tsv), 8,721 lines from 71 glossaries with 8,336 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
 
 **Side by side:** the lists belong together. One page for each of the old languages shows where the same word stands in several books, what each has for it, and why, where they differ: [Sanskrit](side-by-side/sanskrit.md) · [Chinese, with the Korean and the Japanese book](side-by-side/chinese.md) · [Arabic](side-by-side/arabic.md). Whoever knows these languages is invited to check them: nobody here is an expert, and an [issue](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues) with one line is enough.
 
@@ -22,7 +22,7 @@ All into English.
 | al-Battānī | *Zīj*, with Nallino’s Latin | Arabic | 380 | [glossary](https://github.com/KokunoYumeto/al-battani/blob/main/EN/glossary.tsv) |
 | al-Battānī | the commentary on the *Zīj* | Arabic | 43 | [glossary](https://github.com/KokunoYumeto/al-battani/blob/main/EN/commentary/glossary.tsv) |
 | al-Ṭūsī | كتاب الشكل القطاع *On the Cutting Figure* | Arabic | 70 | [glossary](https://github.com/KokunoYumeto/arabic-mathematical-classics/blob/main/tusi-cutting-figure/glossary.tsv) |
-| Brahmagupta | *Brāhmasphuṭasiddhānta* | Sanskrit | 80 | [glossary](https://github.com/KokunoYumeto/brahmagupta/blob/main/translation/glossary_cited.tsv) |
+| Brahmagupta | *Brāhmasphuṭasiddhānta* | Sanskrit | 87 | [glossary](https://github.com/KokunoYumeto/brahmagupta/blob/main/translation/glossary_cited.tsv) |
 | Brahmagupta | *Khaṇḍakhādyaka*, with what the old commentators say | Sanskrit | 39 | [words](https://github.com/KokunoYumeto/brahmagupta/blob/main/khandakhadyaka/read/appendices/words.md) |
 | Nīlakaṇṭha | आर्यभटीयभाष्यम् *Commentary on the Āryabhaṭīya* | Sanskrit | 103 | [glossary](https://github.com/KokunoYumeto/nilakantha/blob/main/glossary.tsv) |
 | Nīlakaṇṭha | the words of his world, with what he and other Sanskrit authors say of them | Sanskrit | 53 | [words](https://github.com/KokunoYumeto/nilakantha/blob/main/glossary/words.tsv) |
@@ -31,7 +31,7 @@ All into English.
 | Li Ye | 測圓海鏡 *Sea Mirror of Circle Measurements* | Chinese | 70 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/ceyuan-haijing/glossary.tsv) |
 | Qin Jiushao | 數書九章 *Nine Sections* | Chinese | 81 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/shushu-jiuzhang/glossary.tsv) |
 | Zhu Shijie | 算學啓蒙 *Introduction to Mathematical Studies* | Chinese | 184 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/suanxue-qimeng/glossary.tsv) |
-| Choi Seok-jeong | 九數略 *Outline of the Nine Numbers*, from Korea | Chinese | 161 | [glossary](https://github.com/KokunoYumeto/gusuryak/blob/main/glossary.tsv) |
+| Choi Seok-jeong | 九數略 *Outline of the Nine Numbers*, from Korea | Chinese | 162 | [glossary](https://github.com/KokunoYumeto/gusuryak/blob/main/glossary.tsv) |
 | Seki Takakazu | 發微算法 *Hatsubi sanpō* | Chinese (kanbun) | 55 | [glossary](../editions/seki/glossary.tsv) |
 | Yoshio Mikami | *The Development of Mathematics in China and Japan*: its terms and titles in characters | Chinese, Japanese | 747 | [glossary](https://github.com/KokunoYumeto/mikami-development-of-mathematics-in-china-and-japan/blob/main/appendix-20261223/glossary_en.tsv) |
 
@@ -204,7 +204,7 @@ Some words of old books have no English counterpart, and the customary ones brin
 | Chinese | words of the prefaces of the four classics, with English | 47 | [table](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/jiuzhang-suanshu/translation-20261224/old-readers.tsv) |
 | Chinese | words of the *Introduction to Mathematical Studies*, with English | 25 | [table](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/suanxue-qimeng/quotations.tsv) |
 | Chinese | words of the *Outline of the Nine Numbers*, with English | 50 | [table](https://github.com/KokunoYumeto/gusuryak/blob/main/quotations.tsv) |
-| Sanskrit | words of the *Brāhmasphuṭasiddhānta*, with English | 118 | [table](https://github.com/KokunoYumeto/brahmagupta/blob/main/translation/old_readers.tsv) |
+| Sanskrit | words of the *Brāhmasphuṭasiddhānta*, with English | 124 | [table](https://github.com/KokunoYumeto/brahmagupta/blob/main/translation/old_readers.tsv) |
 | Sanskrit | words of Nīlakaṇṭha's *Commentary on the Āryabhaṭīya*, with English | 210 | [table](https://github.com/KokunoYumeto/nilakantha/blob/main/glossary/witnesses.tsv) |
 | Sanskrit | words of the *Khaṇḍakhādyaka*, with what its old commentators say | | [page](https://github.com/KokunoYumeto/brahmagupta/blob/main/khandakhadyaka/read/appendices/words.md) |
 
@@ -218,7 +218,7 @@ The model that translates gets a shorter list, with notes on what it must watch:
 
 1. **Collect.** The technical words of the book, the words it stresses, and the words in which the author speaks for himself, in the preface above all.
 2. **Look up.** For every technical word a work in English that uses the English term. If there is none, the remark says that the word is ours.
-3. **Look at the old translations with care.** Words for peoples, religions and institutions often came in through missionaries or colonial officials. What the word means is looked up in the text itself and in the writings of its own tradition.
+3. **Look at the old translations with care.** Words for peoples, religions and institutions often came in through missionaries or colonial officials. What the word means is looked up in the text itself and in the writings of its own tradition. A word is not wrong because an older translator used it: where the text bears it out, it stays, and the one who coined it is named. [An example with the pages, for Sanskrit astronomy](https://github.com/KokunoYumeto/nilakantha/blob/main/OLDER_WORKS.md).
 4. **Explain in the original language** what no English word covers (above).
 5. **Send the list with every part of the text,** and read the finished translation against it. The page in the last list is one where the word stands in both texts.
 
