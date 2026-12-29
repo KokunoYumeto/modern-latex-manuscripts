@@ -18,6 +18,8 @@ Sylvester's collected papers (Cambridge University Press, 1904 to 1912, edited b
 - **III.** Linkages; the address on Commemoration Day at Johns Hopkins (1877); the fundamental theorem on invariants of binary forms and the tables of irreducible forms; chemistry and algebra, with the word *graph* (1878); ternary cubic equations and sums of two cubes; cyclotomic functions; compound determinants; Tchebycheff's limits for the prime numbers; subinvariants; nonions.
 - **IV.** The constructive theory of partitions; matrices and quaternions, with the equation *px* = *xq*; the lecture at Oxford (1885) and the thirty-four lectures on reciprocants; Hamilton's numbers, with James Hammond; perfect numbers; Dirichlet's theorem for the differences 8 and 12; the reduction of a bilinear form by two orthogonal substitutions, now the singular value decomposition; Buffon's needle; arithmetical series and the prime numbers (1892); Goldbach's theorem (1896).
 
+**The words, side by side.** The glossary of this book is not a list for it alone: [the French words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/french.md) shows where the same word occurs in several of our books, what each has for it, and why, where they differ. Since 29 December 2026 that table is also the common list from which our translations start: one English word for one meaning, and the authors' own words kept with a note.
+
 ## Using the readers
 
 - The numbers in the margin are the pages of the *Collected Mathematical Papers*. In the French papers they lead to the same page in the other language. Baker's references to other pages are links.

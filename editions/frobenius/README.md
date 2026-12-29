@@ -10,6 +10,8 @@ The papers of Georg Frobenius (1849–1917) in the original and in English, afte
 - **Finding your way.** The numbers in the margin are the page numbers of the print and lead to the same page in the other language. Where Frobenius refers to a formula, a section or another of his papers, the reference is a link. The contents name the papers by year and by subject.
 - **The appendix** has a glossary of 143 terms with works in English that use them, a guide to the notation, the list of 776 misprints, 22 remarks on places where a theorem, a formula or a proof does not hold as printed, and notes on the text and its sources.
 
+**The words, side by side.** The glossary of this book is not a list for it alone: [the German words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/german.md) shows where the same word occurs in several of our books, what each has for it, and why, where they differ. Since 29 December 2026 that table is also the common list from which our translations start: one English word for one meaning, and the authors' own words kept with a note.
+
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 
 Two of the lists are also here as tables: [glossary](glossary.tsv), [misprints](proofreading/misprints.tsv).

@@ -11,6 +11,8 @@ The first part, pp. 1–240, came out in 1896; the last sheet was found among Mi
 - The German keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 97 with the reading that is meant. The English has the corrected reading. In the part printed in 1896 the bar under many signs is worn away. Where the print shows < and ≤ is meant, the place is in the list of misprints.
 - The appendix gives a German–English glossary with the works the English terms are taken from, and a guide to Minkowski’s notation. The glossary is also here as a table: [glossary.tsv](glossary.tsv).
 
+**The words, side by side.** The glossary of this book is not a list for it alone: [the German words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/german.md) shows where the same word occurs in several of our books, what each has for it, and why, where they differ. Since 29 December 2026 that table is also the common list from which our translations start: one English word for one meaning, and the authors' own words kept with a note. Where this book has another English word for the same meaning, its next version takes the common one: 2 words (Punktmenge: point set; obere Grenze: least upper bound).
+
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 
 ## How it was made

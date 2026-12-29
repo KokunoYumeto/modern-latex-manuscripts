@@ -11,6 +11,8 @@ The whole book of 1914, in German and in English. As far as we know, no other co
 - All 53 figures are new drawings in TikZ. Wilhelm Blaschke, who drew most of those in the print, died only in 1962.
 - The appendix has a glossary of 101 terms with works in English that use them, a guide to the notation, a list of 47 misprints, a table of 15 places where the mathematics itself is not right, and notes: where Hausdorff's quotations come from, and what became of the questions that he left open. The glossary is also here as a table: [glossary.tsv](glossary.tsv).
 
+**The words, side by side.** The glossary of this book is not a list for it alone: [the German words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/german.md) shows where the same word occurs in several of our books, what each has for it, and why, where they differ. Since 29 December 2026 that table is also the common list from which our translations start: one English word for one meaning, and the authors' own words kept with a note. Where this book has another English word for the same meaning, its next version takes the common one: 2 words (Abschnitt: segment; Querschnitt: cross-cut).
+
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 
 ## How it was made

@@ -9,6 +9,8 @@ In this short monograph Ernst Lindelöf (1870–1946) shows how far Cauchy’s c
 - The French keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 10 with the reading that is meant. The English has the corrected reading.
 - An appendix gives a French–English glossary with the works the English terms are taken from, and a guide to Lindelöf’s notation. The glossary is also here as a table: [glossary.tsv](glossary.tsv).
 
+**The words, side by side.** The glossary of this book is not a list for it alone: [the French words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/french.md) shows where the same word occurs in several of our books, what each has for it, and why, where they differ. Since 29 December 2026 that table is also the common list from which our translations start: one English word for one meaning, and the authors' own words kept with a note.
+
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 
 ## How it was made

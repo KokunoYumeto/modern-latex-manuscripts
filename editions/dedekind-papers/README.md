@@ -13,6 +13,8 @@ What Dedekind wrote apart from his theory of ideals and his two books on numbers
 - The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same piece. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
 - The appendix has a glossary of 63 terms with works in English that use them, a guide to the notation, a list of 57 misprints, a table of 14 places where the mathematics itself is not right or not quite, and notes on what became of the results.
 
+**The words, side by side.** The glossary of this book is not a list for it alone: [the German words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/german.md) shows where the same word occurs in several of our books, what each has for it, and why, where they differ. Since 29 December 2026 that table is also the common list from which our translations start: one English word for one meaning, and the authors' own words kept with a note. Where this book has another English word for the same meaning, its next version takes the common one: 1 word (Nichtrest: nonresidue).
+
 His writings on [ideals, fields and modules](../dedekind-ideals/) and the two books on numbers, [*Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*](../dedekind/), are in two other volumes. The letters to Frobenius are [with Frobenius's papers](../frobenius/).
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.

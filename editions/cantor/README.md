@@ -13,6 +13,8 @@ The papers in which set theory was made, in the original language and in English
 - Cantor quotes in Latin, French, Greek and Italian. In the translation these quotations stay as they are, and an English version stands at the foot of the page.
 - The appendix has a glossary of 91 terms with works in English that use them, a guide to the notation, a list of 382 misprints, a table of 44 places where the mathematics itself is not right or not quite, and notes: where quotations come from, who some of the people are, and what became of the questions that Cantor left open.
 
+**The words, side by side.** The glossary of this book is not a list for it alone: the German and French words of all our books side by side ([German](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/german.md) · [French](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/french.md)) show where the same word occurs in several of our books, what each has for it, and why, where they differ. Since 29 December 2026 those tables are also the common lists from which our translations start: one English word for one meaning, and the authors' own words kept with a note.
+
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 
 The lists are also here as tables: [glossary](glossary.tsv), [misprints of the first printings](proofreading/misprints_of_the_first_printings.tsv), [errors in the mathematics](proofreading/errors_in_the_mathematics.tsv).

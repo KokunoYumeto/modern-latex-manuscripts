@@ -10,6 +10,8 @@
 - **Finding your way.** The numbers in the margin are the page numbers of the print and lead to the same page in the other language. The words at the top of a page lead to the same section.
 - **The appendix** has a glossary of 71 terms with works in English that use them, a guide to the notation, the list of 92 misprints, four remarks, the sources and the credits.
 
+**The words, side by side.** The glossary of this book is not a list for it alone: [the French words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/french.md) shows where the same word occurs in several of our books, what each has for it, and why, where they differ. Since 29 December 2026 that table is also the common list from which our translations start: one English word for one meaning, and the authors' own words kept with a note. Where this book has another English word for the same meaning, its next version takes the common one: 3 words (module (d’une fonction elliptique): absolute value; premier membre: left-hand side; second membre: right-hand side).
+
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 
 Some of the lists are also here as tables: [glossary](glossary.tsv), [misprints](proofreading/misprints.tsv), [remarks](proofreading/remarks.tsv).
