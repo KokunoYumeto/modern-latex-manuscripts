@@ -2,7 +2,7 @@
 
 For each of our translations we write down which English word stands for which word of the original, where it occurs, and which works in English use that word. The lists are printed at the end of the books. Here they are as tables, so that one can search them, correct them and use them for other translations.
 
-**All of them in one table:** [all_terms.tsv](all_terms.tsv), 7,861 lines from 65 glossaries with 7,476 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
+**All of them in one table:** [all_terms.tsv](all_terms.tsv), 8,020 lines from 66 glossaries with 7,635 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
 
 **Side by side:** the lists belong together. One page for each language shows where the same word stands in several books, what each has for it, and why, where they differ: [Sanskrit](side-by-side/sanskrit.md) · [Chinese, with the Korean and the Japanese book](side-by-side/chinese.md) · [Arabic](side-by-side/arabic.md) · [German](side-by-side/german.md) · [French](side-by-side/french.md) · [Latin](side-by-side/latin.md) · [Italian](side-by-side/italian.md). For German, French, Latin and Italian the table is also the common list from which every new translation starts: one English word for one meaning in all our books, and the authors' own words kept with a note (29 December 2026). Whoever knows these languages is invited to check them: nobody here is an expert, and an [issue](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues) with one line is enough.
 
@@ -63,6 +63,7 @@ All into English.
 | Felix Hausdorff | *Grundzüge der Mengenlehre* | German | 101 | [glossary](../editions/hausdorff/glossary.tsv) |
 | Erich Hecke | *Theorie der algebraischen Zahlen* | German | 119 | [glossary](../editions/hecke/glossary.tsv) |
 | Kurt Hensel | *Zahlentheorie* | German | 82 | [glossary](../editions/hensel/glossary.tsv) |
+| Kurt Hensel | *Papers on p-adic Numbers* and *Theorie der algebraischen Zahlen* (1897–1908) | German | 159 | [glossary](../editions/hensel-papers/glossary.tsv) |
 | Charles Hermite | *Sur quelques applications des fonctions elliptiques* | French | 72 | [glossary](../editions/hermite/glossary.tsv) |
 | Felix Klein and Robert Fricke | *Elliptische Modulfunctionen* I, II | German | 113 | [glossary](../editions/klein-fricke/glossary.tsv) |
 | Adolf Kneser | *Lehrbuch der Variationsrechnung*, with Chinese | German | 72 | [glossary](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung/blob/main/glossary.tsv) |
