@@ -2,21 +2,23 @@
 
 The glossaries were made for one book each, before it was translated. They are one piece of work all the same: the same word ought to
 have the same English in all books, or there ought to be a reason. This page has every Latin word that stands in the lists of two or more of
-our books (61 rows, one for each meaning), with its English, the books that use it, the English books the word comes from, and why,
+our books (64 rows, one for each meaning), with its English, the books that use it, the English books the word comes from, and why,
 where the books differ. [`latin.tsv`](latin.tsv) beside it is the same table, from which every new translation starts.
 
 On 29 December 2026 the lists were made to agree. 0 words had different English in different books for the same meaning; one word was
-chosen for each, and those books change in their next versions. 12 words have different English because they mean different
+chosen for each, and those books change in their next versions: [`latin_changes.tsv`](latin_changes.tsv) lists them book by
+book, with the number of places where the book's present English word stands in its reader (an upper bound where that word has other uses
+as well). 12 words have different English because they mean different
 things, or because an author used them in his own way; each keeps its own English, and the last column says why.
 
 | Book | List |
 |---|---|
 | P. G. Lejeune Dirichlet, *Werke I* | [9 words](https://github.com/KokunoYumeto/dirichlet-collected-works/blob/main/volume-1/glossary.tsv) |
-| Carl Friedrich Gauss, *Werke: the parts translated anew in December 2026* | [19 words](https://github.com/KokunoYumeto/gauss-collected-works/blob/main/reading-editions/new-english/glossary.tsv) |
-| Paul Gordan, *dissertation, theta functions, Formensystem* | [15 words](https://github.com/KokunoYumeto/paul-gordan/blob/main/short-works/glossary.tsv) |
-| Leopold Kronecker, *Grundzüge einer arithmetischen Theorie der algebraischen Grössen, De unitatibus complexis* | [3 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/kronecker/glossary.tsv) |
-| Ernst Eduard Kummer, *Papers on the Theory of Numbers, 1837–1874, with his letters to Kronecker* | [12 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/kummer/glossary.tsv) |
-| Bernhard Riemann, *Gesammelte mathematische Werke* | [3 words](https://github.com/KokunoYumeto/riemann-collected-works/blob/main/glossary.tsv) |
+| Carl Friedrich Gauss, *Werke: the parts translated anew in December 2026* | [32 words](https://github.com/KokunoYumeto/gauss-collected-works/blob/main/reading-editions/new-english/glossary.tsv) |
+| Paul Gordan, *dissertation, theta functions, Formensystem* | [21 words](https://github.com/KokunoYumeto/paul-gordan/blob/main/short-works/glossary.tsv) |
+| Leopold Kronecker, *Grundzüge einer arithmetischen Theorie der algebraischen Grössen, De unitatibus complexis* | [5 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/kronecker/glossary.tsv) |
+| Ernst Eduard Kummer, *Papers on the Theory of Numbers, 1837–1874, with his letters to Kronecker* | [19 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/kummer/glossary.tsv) |
+| Bernhard Riemann, *Gesammelte mathematische Werke* | [6 words](https://github.com/KokunoYumeto/riemann-collected-works/blob/main/glossary.tsv) |
 | al-Battānī, *Zīj* | [400 words](https://github.com/KokunoYumeto/al-battani/blob/main/EN/glossary.tsv) |
 | al-Khwārizmī, *Algebra in the Latin of Gerard of Cremona* | [31 words](https://github.com/KokunoYumeto/al-khwarizmi-public/blob/main/algebra_gerard/glossary.tsv) |
 | al-Khwārizmī, *Algebra, Arithmetic, astronomical tables* | [103 words](https://github.com/KokunoYumeto/al-khwarizmi-public/blob/main/book/glossary.tsv) |
@@ -91,7 +93,9 @@ book that we ought to know. A line is enough.
 | pars |  | part | al-Khwārizmī, al-Khwārizmī, Arithmetic, al-Battānī (Nallino) | kasr. a part below the unit (pl. *kusūr* in *Algebra* pp. 3, 50; *Mafātīḥ*, p. 220); *pars ex xiii.*, a part of thirteen, is one thirteenth; al-juzʾ. a 360th of the circle; al-Battānī says these parts are also called degrees. al-Battānī (~900), al-Zīj |  |
 | periodus |  | period | Gordan, short works, Kronecker, Kummer | Cayley, arts. 26, 27, p. 12; Smith; Smith, art. 43; Mathews, p. 194 |  |
 | pretium | siʿr | rate; price | al-Khwārizmī, al-Khwārizmī, Gerard's Latin | Karpinski, p. 163 | to be decided; to be settled with session 9dec2224 |
+| quantitas |  | quantity | Gauss, Kummer | 5, p. 107 |  |
 | radix |  | root | al-Khwārizmī, al-Khwārizmī, Gerard's Latin, al-Khwārizmī, Arithmetic, al-Battānī (Nallino) | jidhr. any quantity multiplied by itself, whether the algebraic unknown $x$ or a numerical square root (al-Kha; the unknown, as the root of the square; *unum est radix uniuersi numeri*, one is the root of every number; al-jidhr. the square root. al-Battānī (~900), al-Zīj al-Ṣābiʾ, Ch. 2, pp. 10–11;  |  |
+| radix primitiva |  | primitive root | Gauss, Kronecker, Kummer | Smith, Mathews, Reid; Smith, art. 13; Mathews, p. 18 |  |
 | regula | qiyās: a rule, a working model | rule; example | al-Khwārizmī |  | different meanings; the meaning follows the Arabic word it renders (see the Arabic list) |
 | regula | al-misṭara: the ruler of an instrument | the ruler | al-Battānī (Nallino) |  | different meanings; the meaning follows the Arabic word it renders (see the Arabic list) |
 | reintegrare | ikmāl, takmīl | complete; make whole | al-Khwārizmī, al-Khwārizmī, Gerard's Latin | Karpinski, p. 162 | to be decided; the Arabic list has 'complete', Gerard's Latin the image 'make whole'; to be settled with session 9dec2224 |
@@ -103,3 +107,4 @@ book that we ought to know. A line is enough.
 | surda, surda (radix) |  | mute; surd | al-Khwārizmī, al-Khwārizmī, Gerard's Latin | aṣamm. an incommensurable root, or a prime fraction without a single Arabic name (*Algebra* pp. 19–20; *Mafātī; a root that is not a rational number |  |
 | tercium |  | third | al-Khwārizmī, al-Khwārizmī, Arithmetic | daqīqa, thāniya, thālitha. successive sixtieths (*Mafātīḥ*, p. 221; al-Battānī *Zīj* Ch. 2, p. 8); sixtieths, sixtieths of sixtieths, and so on; not only of a degree or an hour |  |
 | triangulum |  | triangle | al-Battānī (Nallino), Gauss | al-muthallatha. geometric triangle (e.g., shadow triangle ch. 10, eclipse triangle ch. 43) |  |
+| unitas complexa |  | complex unit | Kronecker, Kummer | Smith; Smith, art. 42 |  |

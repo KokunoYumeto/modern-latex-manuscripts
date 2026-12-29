@@ -2,42 +2,44 @@
 
 The glossaries were made for one book each, before it was translated. They are one piece of work all the same: the same word ought to
 have the same English in all books, or there ought to be a reason. This page has every German word that stands in the lists of two or more of
-our books (627 rows, one for each meaning), with its English, the books that use it, the English books the word comes from, and why,
+our books (619 rows, one for each meaning), with its English, the books that use it, the English books the word comes from, and why,
 where the books differ. [`german.tsv`](german.tsv) beside it is the same table, from which every new translation starts.
 
 On 29 December 2026 the lists were made to agree. 56 words had different English in different books for the same meaning; one word was
-chosen for each, and those books change in their next versions. 60 words have different English because they mean different
+chosen for each, and those books change in their next versions: [`german_changes.tsv`](german_changes.tsv) lists them book by
+book, with the number of places where the book's present English word stands in its reader (an upper bound where that word has other uses
+as well). 59 words have different English because they mean different
 things, or because an author used them in his own way; each keeps its own English, and the last column says why.
 
 | Book | List |
 |---|---|
-| Georg Cantor, *the papers* | [116 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/glossary.tsv) |
-| Richard Dedekind, *Ideals, Fields and Modules* | [121 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/dedekind-ideals/glossary.tsv) |
+| Georg Cantor, *the papers* | [115 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/glossary.tsv) |
+| Richard Dedekind, *Ideals, Fields and Modules* | [120 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/dedekind-ideals/glossary.tsv) |
 | Richard Dedekind, *Papers and Reviews, 1852–1912* | [80 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/dedekind-papers/glossary.tsv) |
 | Richard Dedekind, *Stetigkeit und irrationale Zahlen, Was sind und was sollen die Zahlen?* | [122 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/dedekind/glossary.tsv) |
-| P. G. Lejeune Dirichlet, *Werke I* | [180 words](https://github.com/KokunoYumeto/dirichlet-collected-works/blob/main/volume-1/glossary.tsv) |
-| P. G. Lejeune Dirichlet, *Werke II* | [232 words](https://github.com/KokunoYumeto/dirichlet-collected-works/blob/main/volume-2/glossary.tsv) |
-| Gotthold Eisenstein, *the papers in Crelle’s journal* | [114 words](https://github.com/KokunoYumeto/eisenstein-mathematical-papers/blob/main/glossary.tsv) |
+| P. G. Lejeune Dirichlet, *Werke I* | [174 words](https://github.com/KokunoYumeto/dirichlet-collected-works/blob/main/volume-1/glossary.tsv) |
+| P. G. Lejeune Dirichlet, *Werke II* | [230 words](https://github.com/KokunoYumeto/dirichlet-collected-works/blob/main/volume-2/glossary.tsv) |
+| Gotthold Eisenstein, *the papers in Crelle’s journal* | [109 words](https://github.com/KokunoYumeto/eisenstein-mathematical-papers/blob/main/glossary.tsv) |
 | Sophus Lie and Friedrich Engel, *Theorie der Transformationsgruppen II, III* | [265 words](https://github.com/KokunoYumeto/lie-engel-transformationsgruppen/blob/main/terms/glossary.tsv) |
 | Felix Klein and Robert Fricke, *Elliptische Modulfunctionen I, II* | [158 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/klein-fricke/glossary.tsv) |
 | Georg Frobenius, *the papers* | [170 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/frobenius/glossary.tsv) |
-| Carl Friedrich Gauss, *Werke: the parts translated anew in December 2026* | [399 words](https://github.com/KokunoYumeto/gauss-collected-works/blob/main/reading-editions/new-english/glossary.tsv) |
+| Carl Friedrich Gauss, *Werke: the parts translated anew in December 2026* | [386 words](https://github.com/KokunoYumeto/gauss-collected-works/blob/main/reading-editions/new-english/glossary.tsv) |
 | Alfred Clebsch and Paul Gordan, *Theorie der Abelschen Functionen* | [78 words](https://github.com/KokunoYumeto/paul-gordan/blob/main/abelsche-functionen/glossary.tsv) |
 | Paul Gordan, *Vorlesungen über Invariantentheorie I* | [76 words](https://github.com/KokunoYumeto/paul-gordan/blob/main/vorlesungen/translation/glossary_I.tsv) |
 | Paul Gordan, *Vorlesungen über Invariantentheorie II* | [95 words](https://github.com/KokunoYumeto/paul-gordan/blob/main/vorlesungen/translation/glossary_II.tsv) |
-| Paul Gordan, *dissertation, theta functions, Formensystem* | [77 words](https://github.com/KokunoYumeto/paul-gordan/blob/main/short-works/glossary.tsv) |
+| Paul Gordan, *dissertation, theta functions, Formensystem* | [71 words](https://github.com/KokunoYumeto/paul-gordan/blob/main/short-works/glossary.tsv) |
 | Felix Hausdorff, *Grundzüge der Mengenlehre* | [162 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/hausdorff/glossary.tsv) |
 | Erich Hecke, *Theorie der algebraischen Zahlen* | [120 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/hecke/glossary.tsv) |
 | Kurt Hensel, *Zahlentheorie* | [171 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/hensel/glossary.tsv) |
 | Adolf Kneser, *Lehrbuch der Variationsrechnung* | [72 words](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung/blob/main/glossary.tsv) |
-| Leopold Kronecker, *Grundzüge einer arithmetischen Theorie der algebraischen Grössen, De unitatibus complexis* | [58 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/kronecker/glossary.tsv) |
-| Ernst Eduard Kummer, *Papers on the Theory of Numbers, 1837–1874, with his letters to Kronecker* | [227 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/kummer/glossary.tsv) |
+| Leopold Kronecker, *Grundzüge einer arithmetischen Theorie der algebraischen Grössen, De unitatibus complexis* | [56 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/kronecker/glossary.tsv) |
+| Ernst Eduard Kummer, *Papers on the Theory of Numbers, 1837–1874, with his letters to Kronecker* | [217 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/kummer/glossary.tsv) |
 | Edmund Landau, *Einführung in die … Theorie der algebraischen Zahlen und der Ideale* | [45 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/landau-einfuehrung/glossary.tsv) |
 | Edmund Landau, *Handbuch der Lehre von der Verteilung der Primzahlen* | [184 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/landau/glossary.tsv) |
 | Hermann Minkowski, *Diophantische Approximationen* | [72 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/minkowski-approximationen/glossary.tsv) |
 | Hermann Minkowski, *Geometrie der Zahlen* | [104 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/minkowski-geometrie/glossary.tsv) |
 | Emmy Noether, *Selected papers, German–English* | [109 words](https://github.com/KokunoYumeto/emmy-noether/blob/main/glossary/german_english.tsv) |
-| Bernhard Riemann, *Gesammelte mathematische Werke* | [268 words](https://github.com/KokunoYumeto/riemann-collected-works/blob/main/glossary.tsv) |
+| Bernhard Riemann, *Gesammelte mathematische Werke* | [265 words](https://github.com/KokunoYumeto/riemann-collected-works/blob/main/glossary.tsv) |
 | Friedrich Schottky, *Abel’sche Functionen von drei Variabeln* | [99 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/schottky/glossary.tsv) |
 | Ernst Steinitz, *the papers* | [90 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/steinitz/glossary.tsv) |
 | Heinrich Weber, *Lehrbuch der Algebra I–III* | [201 words](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra/blob/main/proofreading/glossary.tsv) |
@@ -194,7 +196,6 @@ book that we ought to know. A line is enough.
 | Exponent, Exponent (eines Charakters) |  | exponent | Cantor, Dedekind, Stetigkeit and Zahlen, Dedekind, Ideals | Cantor, tr. Jourdain, p. 187; Beman, p. 104; Our own rendering |  |
 | Exponentensystem |  | system of exponents | Hensel, Weber | in common use; the exponents that express a unit through independent units |  |
 | Extremale |  | extremal | Gauss, Kneser | Bolza, p. 27 |  |
-| facteur premier |  | prime factor | Dirichlet II, Eisenstein |  |  |
 | Facultäten |  | factorials | Dirichlet II, Weierstrass | Whittaker–Watson, Chrystal; our rendering; no established English word was found; the subject of an earlier memoir by Weierstrass |  |
 | Factorgruppe, Faktorgruppe |  | factor group | Frobenius, Hecke | Burnside, p. 39; Miller, Blichfeldt, Dickson, p. 34 (quotient group); Neukirch |  |
 | Faltung |  | convolution | Gordan, Invariantentheorie II, Gordan, short works | Grace and Young, § 42, p. 40 |  |
@@ -238,7 +239,6 @@ book that we ought to know. A line is enough.
 | Gefährte, Gefährte (socius) |  | companion | Dedekind, Stetigkeit and Zahlen, Dedekind, Ideals, Riemann | Gauss's socius, Disquisitiones, art. 77 | **made one**; Reid, p. 223, has 'associate', which today means a number that differs by a unit |
 | Gemeinheit |  | community | Dedekind, Stetigkeit and Zahlen, Dedekind, Papers | Beman, p. 48; Open Logic Text, p. 31 (intersection); Our own rendering |  |
 | Gemeintheil, Gemeinteil |  | common part | Dedekind, Stetigkeit and Zahlen, Dedekind, Papers | Beman, p. 49; Our own rendering |  |
-| genre |  | genus | Dirichlet I, Eisenstein |  |  |
 | genres |  | genera | Dirichlet I, Dirichlet II | Smith, Mathews |  |
 | genus, Genus |  | genus | Dirichlet II, Eisenstein, Kummer | Smith, Mathews; Smith, art. 98 |  |
 | geodätische Linie |  | geodesic line | Dirichlet II, Gauss, Kneser | Smith | **made one**; Gauss's linea geodetica; today 'geodesic' |
@@ -308,7 +308,7 @@ book that we ought to know. A line is enough.
 | imprimitiv |  | imprimitive | Lie and Engel, Weber | Merker, vol. I, ch. 13, § 60; William Burnside, Theory of Groups of Finite Order, Cambridge University Press 1897, Project Gutenberg eBook 4 |  |
 | in den kleinsten Theilen ähnlich |  | similar in the smallest parts | Gauss, Riemann |  | **made one**; Gauss's phrase for conformal |
 | Inbegriff |  | totality | Cantor, Dedekind, Stetigkeit and Zahlen, Dedekind, Ideals, Lie and Engel | Cantor, tr. Jourdain, p. 38 | **made one**; Beman: aggregate; Open Logic Text: collection |
-| Index, index |  | index | Dedekind, Ideals, Dirichlet I, Eisenstein, Hensel, Klein and Fricke, Kummer, Landau, Handbuch, Minkowski, Geometrie der Zahlen, Schottky | Gouvêa and Webster; Smith, Mathews; Reid, Smith; index divisor: our rendering; Smith, art. 13; Mathews, p. 18; Mathews, Reid; Reid; Schottky’s name for a characteristic of halves; in the works cited here “characteristic” is used for it |  |
+| Index |  | index | Dedekind, Ideals, Dirichlet I, Eisenstein, Hensel, Klein and Fricke, Kummer, Landau, Handbuch, Minkowski, Geometrie der Zahlen, Schottky | Gouvêa and Webster; Smith, Mathews; Reid, Smith; index divisor: our rendering; Smith, art. 13; Mathews, p. 18; Mathews, Reid; Reid; Schottky’s name for a characteristic of halves; in the works cited here “characteristic” is used for it |  |
 | Indexsystem |  | system of indices | Hensel, Landau, Handbuch | Dickson; Reid | **made one** |
 | Indices |  | indices | Dirichlet I, Kummer, Schottky | Smith, art. 13; Mathews, p. 18; Schottky’s name for a characteristic of halves; in the works cited here “characteristic” is used for it |  |
 | infiniment petit |  | infinitely small | Dirichlet I, Dirichlet II |  |  |
@@ -338,7 +338,7 @@ book that we ought to know. A line is enough.
 | Kette |  | chain | Dedekind, Stetigkeit and Zahlen, Dedekind, Ideals, Minkowski, Geometrie der Zahlen | Beman, p. 56; Russell 1903, p. 246; Open Logic Text, p. 99 (closed set); Our own rendering; our rendering; no established English word was found; of the extreme parallelograms, and of the substitutions  |  |
 | Kettenbruch |  | continued fraction | Dirichlet I, Dirichlet II, Eisenstein, Gauss, Gordan, Invariantentheorie I, Gordan, short works, Hausdorff, Minkowski, Geometrie der Zahlen, Weber | Smith, Mathews; Chrystal, ch. XXXII, § 1, p. 423; Blumberg, p. 128; Encyclopedia of Mathematics, Reid; George Chrystal, Algebra, an Elementary Text-Book for the Higher Classes of Secondary Schools and for Colleges |  |
 | Klammerfactor |  | bracket factor | Gordan, Invariantentheorie II, Gordan, short works | Grace and Young, § 17, p. 14 (factors of the type \((\alpha\beta)\)) |  |
-| Classe, Klasse, classe |  | class | Dedekind, Stetigkeit and Zahlen, Dirichlet I, Dirichlet II, Eisenstein, Frobenius, Gauss, Hensel, Kummer, Landau, Handbuch, Riemann | Beman, p. 6; In this passage the two classes distinguish the biquadratic relationships with the fixed prime; Smith, Mathews; Forsyth, Pfaff’s Problem, p. 290; of forms; Smith, art. 48; Reid, p. 433; Mathews, Smith |  |
+| Classe, Klasse |  | class | Dedekind, Stetigkeit and Zahlen, Dirichlet I, Dirichlet II, Eisenstein, Frobenius, Gauss, Hensel, Kummer, Landau, Handbuch, Riemann | Beman, p. 6; In this passage the two classes distinguish the biquadratic relationships with the fixed prime; Smith, Mathews; Forsyth, Pfaff’s Problem, p. 290; of forms; Smith, art. 48; Reid, p. 433; Mathews, Smith |  |
 | Classenanzahl, Klassenanzahl |  | class number | Dirichlet II, Klein and Fricke, Kummer | Mathews, p. 239 | **made one**; 'number of classes' for the phrase Anzahl der Klassen |
 | Klassenkörper |  | class field | Hecke, Weber | Encyclopedia of Mathematics; for the discriminant D of an order; today: ring class field |  |
 | Klassenzahl, Classenzahl |  | class number | Hecke, Kummer, Landau, Handbuch, Landau, Einführung, Weber | Mathews 1911, Encyclopedia of Mathematics; Mathews, p. 239; Smith, art. 50 (number of classes). “Class number” stands for the single word, “number of cla; Mathews, Reid; James S. Milne, Algebraic Number Theory, version 3.08, July 2020. p. 10 |  |
@@ -387,7 +387,6 @@ book that we ought to know. A line is enough.
 | lebendige Kraft |  | vis viva | Dirichlet II, Kneser | Lamb, Whittaker; Routh, p. 109 |  |
 | Limes |  | limit | Landau, Handbuch | Hardy and Riesz; Titchmarsh | different meanings |
 | Limes | of a sequence of sets | upper, lower limit | Hausdorff | Blumberg, p. 125 | different meanings |
-| limite |  | limit | Dirichlet II, Kummer | Whittaker–Watson, Chrystal; Whittaker and Watson, p. 12 (limit) |  |
 | linear unabhängig |  | linearly independent | Gordan, Invariantentheorie I, Schottky, Steinitz | Bôcher, § 12, Definition 2, p. 35; Baker, Harkness–Morley 1893; Bôcher, § 12, p. 35 |  |
 | lineare Form |  | linear form | Landau, Einführung, Minkowski, Geometrie der Zahlen | Smith, Encyclopedia of Mathematics; Encyclopedia of Mathematics, Reid |  |
 | lineare Substitution |  | linear substitution | Klein and Fricke, Weber | Today a Möbius transformation; Leonard Eugene Dickson, Linear Groups with an Exposition of the Galois Field Theory, B. G. Teubner, Leipzig 19 |  |
@@ -407,7 +406,6 @@ book that we ought to know. A line is enough.
 | Modul, Modul (einer Kongruenz), Modul (Zahlensystem) | of a linear substitution: its determinant | modulus | Gordan, Invariantentheorie I | Scott, ch. II, art. 4 | different meanings; as in the English invariant theory of the time |
 | Modul, Modul (einer Kongruenz), Modul (Zahlensystem) | of a complex number | absolute value | Gordan, short works | Harkness and Morley, § 2, p. 2 | different meanings; British books say 'modulus', which here would clash with the other meanings |
 | Modulargleichung |  | modular equation | Dedekind, Stetigkeit and Zahlen, Dirichlet II, Eisenstein, Gordan, Invariantentheorie II, Klein and Fricke, Weber | Milne, Modular Functions, p. 87; Smith, Dickson II; Cayley, ch. VIII, arts. 274–281, pp. 195–200; Alfred George Greenhill, The Applications of Elliptic Functions, Macmillan, London and New York 1892. p. 305 |  |
-| module | French in a German-French list: see the French list | module; modulus | Dedekind, Ideals, Dirichlet I, Kummer |  | not a technical word |
 | Modulfunction, Modulfunktion |  | modular function | Dedekind, Stetigkeit and Zahlen, Gauss, Weber | Milne, Modular Functions, p. 48; James S. Milne, Modular Functions and Modular Forms, version 1.31, March 2017. p. 7 |  |
 | Moduln |  | moduli | Klein and Fricke, Riemann, Schottky | At first Legendre’s \(k\); then every modular function that serves as a variable, such as \(J\), \(\lambda\) o; Hancock, Harkness–Morley 1893; the quotients $\frac{c_{\kappa\lambda\mu}}{c_0}$ |  |
 | Modulsystem | Kronecker's | modular system | Kronecker | Macaulay; Hancock 1931 | the author's own word; today a system of generators of an ideal |
@@ -497,10 +495,7 @@ book that we ought to know. A line is enough.
 | quadratische Form |  | quadratic form | Eisenstein, Gordan, Invariantentheorie II, Kummer, Minkowski, Geometrie der Zahlen, Minkowski, Approximationen, Schottky | Smith, Mathews; Grace and Young, § 85, p. 86; Smith, art. 96; Mathews, p. 90; Encyclopedia of Mathematics, Mathews 1911; Baker, Smith |  |
 | quadratischer Rest |  | quadratic residue | Dedekind, Papers, Dirichlet II, Eisenstein, Gauss, Hensel, Klein and Fricke, Landau, Handbuch, Weber | Reid, p. 121; Mathews, p. 33; Smith, Mathews; Smith, Reid; Carmichael, Mathews; George Ballard Mathews, Theory of Numbers, part I, Deighton, Bell and Co., Cambridge 1892. p. 32 |  |
 | Quadratur |  | quadrature | Dirichlet II, Lie and Engel, Riemann | Whittaker–Watson, Chrystal; Merker, vol. I, ch. 25, § 133 |  |
-| quantitas |  | quantity | Gauss, Kummer | 5, p. 107 |  |
 | Querschnitt |  | cross-cut | Hausdorff, Klein and Fricke, Riemann |  |  |
-| racine primitive |  | primitive root | Eisenstein, Kummer | Smith, art. 13; Mathews, p. 18 |  |
-| radix primitiva |  | primitive root | Gauss, Kronecker, Kummer | Smith, Mathews, Reid; Smith, art. 13; Mathews, p. 18 |  |
 | Rand |  | boundary | Landau, Handbuch | Titchmarsh | different meanings |
 | Rand | Hausdorff's: the points of the set that are not interior | border | Hausdorff | Blumberg, p. 124 (brink) | the author's own word; kept apart from his Begrenzung (boundary) |
 | Rang |  | rank | Cantor, Gauss, Lie and Engel, Schottky, Steinitz | Hobson, p. 2; Cantor, tr. Jourdain, p. 110; Eisenhart, § 40; Harkness–Morley 1893; Schottky uses Rang, Weierstrass’s word; Harkness and Morley name “deficiency, rank, genu; Ensenbach, p. 2 |  |
@@ -614,7 +609,6 @@ book that we ought to know. A line is enough.
 | unendliche Reihe |  | infinite series | Eisenstein, Kummer, Landau, Handbuch | Whittaker–Watson, Chrystal; Whittaker and Watson, p. 12 (limit); Hardy–Riesz, Whittaker–Watson |  |
 | unendliches Product, unendliches Produkt |  | infinite product | Eisenstein, Landau, Handbuch | Whittaker–Watson, Chrystal; Whittaker–Watson, Goursat II |  |
 | unimodular |  | unimodular | Hecke, Steinitz | Encyclopedia of Mathematics; Bôcher, p. 83 |  |
-| unitas complexa |  | complex unit | Kronecker, Kummer | Smith; Smith, art. 42 |  |
 | Unstetigkeitspunct, Unstetigkeitspunkt |  | point of discontinuity | Clebsch and Gordan, Klein and Fricke | Forsyth, p. 16 (infinity); A point of discontinuity is in general a pole of today |  |
 | Unterbrechung der Stetigkeit |  | discontinuity | Dirichlet I, Dirichlet II |  | **made one** |
 | Unterdeterminante, Unterdeterminante (Minor) |  | minor | Clebsch and Gordan, Dedekind, Ideals, Gordan, Invariantentheorie I, Gordan, short works, Lie and Engel, Minkowski, Approximationen, Weber | Sylvester's word; Scott, p. 28; Bôcher, p. 23; Encyclopedia of Mathematics | **made one**; literally 'subdeterminant' |

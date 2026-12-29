@@ -6,7 +6,9 @@ our books (11 rows, one for each meaning), with its English, the books that use 
 where the books differ. [`italian.tsv`](italian.tsv) beside it is the same table, from which every new translation starts.
 
 On 29 December 2026 the lists were made to agree. 1 words had different English in different books for the same meaning; one word was
-chosen for each, and those books change in their next versions. 3 words have different English because they mean different
+chosen for each, and those books change in their next versions: [`italian_changes.tsv`](italian_changes.tsv) lists them book by
+book, with the number of places where the book's present English word stands in its reader (an upper bound where that word has other uses
+as well). 3 words have different English because they mean different
 things, or because an author used them in his own way; each keeps its own English, and the last column says why.
 
 | Book | List |

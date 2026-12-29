@@ -2,25 +2,27 @@
 
 The glossaries were made for one book each, before it was translated. They are one piece of work all the same: the same word ought to
 have the same English in all books, or there ought to be a reason. This page has every French word that stands in the lists of two or more of
-our books (120 rows, one for each meaning), with its English, the books that use it, the English books the word comes from, and why,
+our books (126 rows, one for each meaning), with its English, the books that use it, the English books the word comes from, and why,
 where the books differ. [`french.tsv`](french.tsv) beside it is the same table, from which every new translation starts.
 
 On 29 December 2026 the lists were made to agree. 9 words had different English in different books for the same meaning; one word was
-chosen for each, and those books change in their next versions. 12 words have different English because they mean different
+chosen for each, and those books change in their next versions: [`french_changes.tsv`](french_changes.tsv) lists them book by
+book, with the number of places where the book's present English word stands in its reader (an upper bound where that word has other uses
+as well). 13 words have different English because they mean different
 things, or because an author used them in his own way; each keeps its own English, and the last column says why.
 
 | Book | List |
 |---|---|
 | Niels Henrik Abel, *Œuvres complètes* | [67 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/abel/glossary.tsv) |
-| Georg Cantor, *the papers* | [10 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/glossary.tsv) |
-| Richard Dedekind, *Ideals, Fields and Modules* | [15 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/dedekind-ideals/glossary.tsv) |
-| P. G. Lejeune Dirichlet, *Werke I* | [125 words](https://github.com/KokunoYumeto/dirichlet-collected-works/blob/main/volume-1/glossary.tsv) |
-| P. G. Lejeune Dirichlet, *Werke II* | [25 words](https://github.com/KokunoYumeto/dirichlet-collected-works/blob/main/volume-2/glossary.tsv) |
-| Gotthold Eisenstein, *the papers in Crelle’s journal* | [19 words](https://github.com/KokunoYumeto/eisenstein-mathematical-papers/blob/main/glossary.tsv) |
+| Georg Cantor, *the papers* | [11 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/glossary.tsv) |
+| Richard Dedekind, *Ideals, Fields and Modules* | [16 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/dedekind-ideals/glossary.tsv) |
+| P. G. Lejeune Dirichlet, *Werke I* | [131 words](https://github.com/KokunoYumeto/dirichlet-collected-works/blob/main/volume-1/glossary.tsv) |
+| P. G. Lejeune Dirichlet, *Werke II* | [28 words](https://github.com/KokunoYumeto/dirichlet-collected-works/blob/main/volume-2/glossary.tsv) |
+| Gotthold Eisenstein, *the papers in Crelle’s journal* | [25 words](https://github.com/KokunoYumeto/eisenstein-mathematical-papers/blob/main/glossary.tsv) |
 | Évariste Galois, *Œuvres mathématiques, Manuscrits* | [69 words](https://github.com/KokunoYumeto/evariste-galois-en/blob/main/reader_french_english/glossary.tsv) |
 | Carl Friedrich Gauss, *Werke: the parts translated anew in December 2026* | [6 words](https://github.com/KokunoYumeto/gauss-collected-works/blob/main/reading-editions/new-english/glossary.tsv) |
 | Charles Hermite, *Sur quelques applications des fonctions elliptiques* | [86 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/hermite/glossary.tsv) |
-| Ernst Eduard Kummer, *Papers on the Theory of Numbers, 1837–1874, with his letters to Kronecker* | [44 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/kummer/glossary.tsv) |
+| Ernst Eduard Kummer, *Papers on the Theory of Numbers, 1837–1874, with his letters to Kronecker* | [49 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/kummer/glossary.tsv) |
 | Ernst Lindelöf, *Le calcul des résidus* | [95 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/lindelof/glossary.tsv) |
 | Émile Picard, *Traité d’analyse I* | [89 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/picard/glossary.tsv) |
 | Henri Poincaré, *Œuvres I* | [97 words](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1/blob/main/glossary.tsv) |
@@ -53,6 +55,7 @@ book that we ought to know. A line is enough.
 | Arithmétique transcendante, arithmétique transcendante |  | transcendental arithmetic | Dirichlet I, Dirichlet II, Eisenstein | Dickson III | **made one**; Gauss's name for the theory of numbers |
 | caractère |  | character | Sylvester, Kummer | Smith, art. 98 |  |
 | caractéristique |  | characteristic | Picard, Poincaré | Eisenhart. the curve in which a surface of the family touches the envelope; usual. a curve that satisfies the differential equation |  |
+| classe |  | class | Dirichlet II, Eisenstein, Kummer | Smith, art. 48; Reid, p. 433 |  |
 | coefficient différentiel |  | derivative | Dirichlet I, Dirichlet II |  |  |
 | corps, corps (commutatif) |  | field | Dedekind, Ideals, EGA and SGA | Dickson, History, p. 86; Reid, p. 42 (realm); our English standard of 19 Nov (SGA unified glossary) |  |
 | de troisième espèce |  | of the third kind | Hermite, Picard | Forsyth, Hancock; adding a period gives a constant factor (second kind) or an exponential factor (third kind);; Hancock, Whittaker–Watson, Greenhill; Harkness–Morley 1893, Goursat II |  |
@@ -66,6 +69,7 @@ book that we ought to know. A line is enough.
 | développement |  | expansion | Sylvester, Lindelöf | Whittaker–Watson, Goursat I |  |
 | enveloppe |  | envelope | Lindelöf, Picard | Goursat I; Goursat I, Eisenhart, Jessop |  |
 | facteur (qui rend intégrable), facteur |  | factor | Abel, Sylvester | Boole, Equations, p. 201 (integrating factor) |  |
+| facteur premier |  | prime factor | Dirichlet II, Eisenstein |  |  |
 | fonction abélienne |  | Abelian function | Hermite, Poincaré | Forsyth, Harkness–Morley 1893, Baker; Harkness–Morley 1893, Klein, Forsyth 1893 |  |
 | fonction doublement périodique |  | doubly periodic function | Hermite, Poincaré | Goursat II, Hancock, Harkness–Morley 1893; Goursat II, Harkness–Morley 1893, Hancock 1910 |  |
 | fonction elliptique |  | elliptic function | Abel, Hermite | Cayley, p. 172; Hancock, Whittaker–Watson |  |
@@ -82,6 +86,7 @@ book that we ought to know. A line is enough.
 | fraction continue |  | continued fraction | Abel, Sylvester, Hermite | Mathews, p. 81; in common use |  |
 | fraction continue périodique |  | periodic continued fraction | Dirichlet I, Galois | Chrystal, p. 453 (recurring continued fraction) |  |
 | fractions simples |  | partial fractions | Hermite, Picard | Goursat I, Whittaker–Watson, Greenhill; Greenhill, Goursat I, Goursat II |  |
+| genre |  | genus | Dirichlet I, Eisenstein, Poincaré | Ford. of a surface: the number of its holes |  |
 | groupe fondamental, groupe fondamental (étale) | Dirichlet's: a group of solutions of the associated indeterminate equation | fundamental group | Dirichlet I |  | the author's own word |
 | groupe fondamental, groupe fondamental (étale) |  | étale fundamental group | EGA and SGA | SGA unified glossary | different meanings |
 | groupe partiel |  | part of the group | Dirichlet I |  | different meanings |
@@ -102,13 +107,16 @@ book that we ought to know. A line is enough.
 | intégration par parties |  | integration by parts | Dirichlet II, Lindelöf | Goursat I, Harkness–Morley 1893 |  |
 | irréductible | Sylvester's, of forms | irreducible | Sylvester |  | the author's own word; he keeps fundamental, irreducible and elementary apart |
 | irréductible | of a fraction | in lowest terms | Dirichlet II |  | different meanings; of an equation: irreducible |
+| limite, limite (que l’on ne dépasse pas) | of a sequence or a function | limit | Dirichlet II, Kummer | Whittaker and Watson, p. 12 | different meanings |
+| limite, limite (que l’on ne dépasse pas) | a value that is not exceeded | bound | Lindelöf | Whittaker and Watson | different meanings; 'limit' where a quantity tends to it |
 | limite supérieure | of an integral | upper limit | Lindelöf, Picard | Goursat I; Whittaker and Watson | different meanings |
 | limite supérieure | of a set of values: the supremum | least upper bound | Lindelöf, Picard | as in the German list | **made one**; 'upper bound' alone is any bound today; Lindelöf and Picard: where the supremum is meant |
 | limite supérieure | Sylvester's, of the roots of an equation | superior limit | Sylvester | his own English | the author's own word; any bound above the roots |
 | loi de réciprocité |  | law of reciprocity | Sylvester, Dirichlet I, Eisenstein, Kummer | Smith, Report, art. 54; Mathews, p. 38 | **made one**; as in the German list |
 | membre (premier |  | left-hand side | Abel, Lindelöf | Goursat I | an entry split at a comma |
 | module (d’une fonction elliptique), module (d’une quantité imaginaire), module, module (d’une congruence) | of elliptic functions | modulus | Abel, Galois, Hermite | Cayley, p. 168; Hancock; Greenhill | different meanings; the constant k |
-| module (d’une fonction elliptique), module (d’une quantité imaginaire), module, module (d’une congruence) | of a congruence | modulus | Galois | Mathews, p. 7 | different meanings |
+| module (d’une fonction elliptique), module (d’une quantité imaginaire), module, module (d’une congruence) | of a congruence | modulus | Galois, Dirichlet I, Kummer | Mathews, p. 7; Smith | different meanings |
+| module (d’une fonction elliptique), module (d’une quantité imaginaire), module, module (d’une congruence) | Dedekind's: a system of numbers closed under addition and subtraction | module | Dedekind, Ideals | Encyclopedia of Mathematics, "Module" | different meanings; as in the German list |
 | module (d’une fonction elliptique), module (d’une quantité imaginaire), module, module (d’une congruence) | of a complex number | absolute value | Lindelöf, Picard | Whittaker and Watson, p. 8; Goursat II; Harkness and Morley 1893 | **made one**; as in the German list; 'modulus' would clash with the modulus of the elliptic functions in the same texts. Abel and Hermite: where a complex number is meant |
 | module (d’une fonction elliptique), module (d’une quantité imaginaire), module, module (d’une congruence) |  | modulus | Sylvester |  | different meanings |
 | multiplicateur |  | multiplier | Hermite, Kummer | Forsyth, Greenhill, Hancock; the factor that a function takes with a period; Smith, art. 48 |  |
@@ -120,7 +128,7 @@ book that we ought to know. A line is enough.
 | nombre primaire |  | primary number | Dirichlet I, Kummer | Smith, art. 52 |  |
 | nombres de Bernoulli |  | Bernoulli numbers | Kummer, Lindelöf | Dickson I, p. 274. $B_1=\frac16$, $B_2=\frac1{30}$, $B_3=\frac1{42}$, $\ldots$, all positive: his $B_n$ is now; Hancock |  |
 | non-résidu |  | nonresidue | Dirichlet I, Eisenstein |  |  |
-| ordre, ordre (d’une substitution) |  | order | Sylvester, Galois | Netto, p. 35 |  |
+| ordre, ordre (d’une substitution) |  | order | Sylvester, Eisenstein, Galois | Netto, p. 35 |  |
 | partie réelle |  | real part | Dirichlet I, Hermite, Lindelöf | Goursat II, Whittaker–Watson; Whittaker–Watson, Forsyth |  |
 | permutation |  | permutation | Abel, Galois | Smith, p. 280; Netto, p. 12 |  |
 | le plus grand commun diviseur, plus grand commun diviseur |  | greatest common divisor | Cantor, Dedekind, Ideals, Sylvester | Hobson, p. 73; Reid, p. 36 |  |
@@ -136,7 +144,7 @@ book that we ought to know. A line is enough.
 | pôle |  | pole | Hermite, Lindelöf | Goursat II, Whittaker–Watson |  |
 | racine de l'unité |  | root of unity | Dedekind, Ideals, Sylvester, Kummer | Mathews, p. 185; Reid, p. 221; Smith, art. 41 (roots of unity); Mathews, p. 185 (roots of unity) |  |
 | racine de l’unité |  | root of unity | Abel, Galois | Dickson, p. 43; Mathews, p. 184 |  |
-| racine primitive |  | primitive root | Abel, Sylvester, Galois | Mathews, p. 19; Mathews, p. 20; Dickson 1901, p. 13 |  |
+| racine primitive |  | primitive root | Abel, Sylvester, Eisenstein, Galois, Kummer | Mathews, p. 19; Mathews, p. 20; Dickson 1901, p. 13; Smith, art. 13; Mathews, p. 18 |  |
 | rayon de courbure |  | radius of curvature | Hermite, Picard | Goursat I; Goursat I, Eisenhart |  |
 | reste |  | remainder | Sylvester, Lindelöf | Goursat I, Whittaker–Watson |  |
 | réduite | of a continued fraction | convergent | Sylvester, Dirichlet II, Hermite | Chrystal | different meanings; Sylvester also 'reduced generating fraction', his own |
