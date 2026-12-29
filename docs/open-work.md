@@ -31,6 +31,7 @@ State of 29 December 2026. For every work in this collection: what is complete, 
 | [Landau](../editions/landau-papers/), four papers of 1903, 1912 and 1918 | German, English | his other papers are not here |
 | [Hermann Minkowski](../editions/minkowski-geometrie/), *Geometrie der Zahlen* (1896, 1910) | German, English | the foreword and the list of signs and words by Hilbert and Speiser (1910) are left out, since they are still protected |
 | [Minkowski](../editions/minkowski-approximationen/), *Diophantische Approximationen* (1907) | German, English | |
+| [Minkowski](../editions/minkowski-papers/), twenty papers of 1891 to 1911 | German, French, English | his other papers on quadratic forms and those on physics are not here |
 | [Erich Hecke](../editions/hecke/), *Vorlesungen über die Theorie der algebraischen Zahlen* (1923) | German, English | |
 | [Hecke](../editions/hecke-papers/), twelve papers on zeta functions and modular forms (1917–1928) | German, English | the selection omits, among others, six papers in the Hamburg *Abhandlungen*, the Göttingen paper of 1921 on class numbers, the paper on Riemann’s functional equation in *Math. Z.* 16, and everything after 1928 |
 | [Felix Klein and Robert Fricke](../editions/klein-fricke/), *Vorlesungen über die Theorie der elliptischen Modulfunctionen* I and II (1890, 1892) | German, English | |
@@ -42,6 +43,7 @@ State of 29 December 2026. For every work in this collection: what is complete, 
 | [Ernst Lindelöf](../editions/lindelof/), *Le calcul des résidus* (1905) | French, English | |
 | [Lindelöf](../editions/lindelof-papers/), three papers of 1894 and 1908, one of them with Edvard Phragmén | French, English | his other papers are not here |
 | [Friedrich Schottky](../editions/schottky/), *Abriss einer Theorie der Abel’schen Functionen von drei Variabeln* (1880) | German, English | |
+| [Schottky and Jung](../editions/schottky-papers/), eight papers of 1877 to 1912 | German, English | his other papers are not here |
 | [Seki Takakazu](../editions/seki/), *Hatsubi sanpō* (1674) | Kanbun, English | the small reading marks between the columns are left out; the writings that were printed after his death are not here |
 | [Karl Weierstrass](../editions/weierstrass/), *Theorie der Abel’schen Functionen* (1849, 1854, 1856) | German, English | his *Werke* are not here |
 | [James Clerk Maxwell](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism), *A Treatise on Electricity and Magnetism* I and II (1873) | English | |
