@@ -4,6 +4,8 @@ Kurt Hensel (1861–1941) introduced the p-adic numbers in 1897. His *Zahlentheo
 
 **Reader, 24 December 2026:** [PDF](reader/Hensel_Zahlentheorie_1913_German_English_Reader.pdf) (439 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hensel_Number_Theory_1913_original_and_English.epub) (EPUB, 1.3 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hensel_Number_Theory_1913_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - The letters at the top of a page lead to the same chapter in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language.
 - References to pages, the author’s table of contents and the index are links. The English index is arranged by the English words.
 - The German keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 116 with the reading that is meant. The English has the corrected reading.

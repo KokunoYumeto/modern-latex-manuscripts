@@ -4,6 +4,8 @@ What Dedekind wrote apart from his theory of ideals and his two books on numbers
 
 **Reader, 28 December 2026:** [PDF](reader/Dedekind_Papers_and_Reviews_1852-1912_German_English_Reader.pdf) (247 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Dedekind_Papers_and_Reviews_1852-1912_original_and_English.epub) (EPUB, 0.6 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Dedekind_Papers_and_Reviews_1852-1912_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - **Polynomials modulo a prime number (1857).** Their factorization, the number of irreducible ones of each degree, and the law of quadratic reciprocity for polynomials. E. Artin set out from this paper in 1924. The next paper in the same volume of the journal proves that the cyclotomic equations are irreducible.
 - **The liquid ellipsoid (1861).** The theorem of reciprocity between two motions, which Dedekind added to the paper that Dirichlet left behind. Ellipsoids that keep their place while the liquid moves inside them now have his name.
 - **The young Dedekind.** The dissertation on Eulerian integrals, written under Gauss at the age of twenty (1852), a short proof of one of its formulas (1853), probability and the errors of observation (1855, 1860), coordinate systems with three axes (1855), spherical harmonics and the involutes of the circle (1859), maxima and minima (1860).

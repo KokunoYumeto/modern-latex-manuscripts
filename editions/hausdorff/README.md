@@ -4,6 +4,8 @@ The whole book of 1914, in German and in English. As far as we know, no other co
 
 **Reader, 23 December 2026:** [PDF](reader/Hausdorff_Grundzuege_der_Mengenlehre_1914_German_English_Reader.pdf) (667 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hausdorff_Set_Theory_1914_original_and_English.epub) (EPUB, 1.8 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hausdorff_Set_Theory_1914_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - The book is a textbook for "anyone who has some power of abstract thought". It begins with sets, functions and cardinal numbers and goes through ordered sets and ordinal numbers. From Chapter VII on it is about space: the neighborhood axioms, connectedness, metric spaces, Jordan's theorem, continuous mappings, content, measure and the integral. In the appendix Hausdorff shows that half of a sphere and a third of it can be congruent.
 - The German has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. A small circle marks a misprint and leads to the list; a raised S with a number marks an error in the mathematics.
 - The English is a new translation, made from this German text. Its title is *Principles of Set Theory*.

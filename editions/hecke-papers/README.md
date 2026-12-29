@@ -4,6 +4,8 @@ Twelve papers by Erich Hecke (1887–1947), from the proof that the zeta functio
 
 **Reader, 29 December 2026:** [PDF](reader/Hecke_Papers_on_Zeta_Functions_and_Modular_Forms_1917-1928_Original_and_English.pdf) (310 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hecke_Zeta_Functions_and_Modular_Forms_original_and_English.epub) (EPUB, 0.9 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hecke_Zeta_Functions_and_Modular_Forms_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - **Zeta and L-functions (1917).** Four papers: the functional equation for every number field, the class fields, Dirichlet’s theorem for ideals, and Kronecker’s limit formula for real quadratic fields.
 - **Größencharaktere (1918, 1920).** Characters that depend on the magnitudes of the conjugates, and with them the prime numbers in every angle.
 - **The law of reciprocity (1919).** Quadratic reciprocity in real quadratic fields from Gauss sums and theta functions.

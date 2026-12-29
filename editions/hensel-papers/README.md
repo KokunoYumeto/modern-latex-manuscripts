@@ -4,6 +4,8 @@ The writings in which Kurt Hensel (1861–1941) founded the p-adic numbers: the 
 
 **Reader, 29 December 2026:** [PDF](reader/Hensel_Papers_on_p-adic_Numbers_and_Theory_of_Algebraic_Numbers_1897-1908_Original_and_English.pdf) (617 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hensel_p-adic_Numbers_original_and_English.epub) (EPUB, 1.5 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hensel_p-adic_Numbers_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - **The first six pages (1897).** Algebraic numbers are expanded in powers of a prime number, as functions are expanded in powers of *x* − *a*.
 - **Expansion in power series (1901).** The expansions at a prime divisor, also where it divides the discriminant.
 - **New foundations of arithmetic (1904).** The field of the p-adic numbers, equations in it, and the theorem now called Hensel’s lemma.

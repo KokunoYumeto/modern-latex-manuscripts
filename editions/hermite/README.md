@@ -4,6 +4,8 @@ In this book Charles Hermite (1822–1901) solves Lamé’s differential equatio
 
 **Reader, 24 December 2026:** [PDF](reader/Hermite_Fonctions_elliptiques_1885_French_English_Reader.pdf) (223 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hermite_Applications_of_Elliptic_Functions_original_and_English.epub) (EPUB, 0.7 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hermite_Applications_of_Elliptic_Functions_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - The contents list the 52 sections in both languages. The print gives them a number only; the descriptions in square brackets are ours.
 - The letters at the top of a page lead to the same section in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language.
 - The French keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 150 with the reading that is meant. The English has the corrected reading.

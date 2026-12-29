@@ -6,6 +6,8 @@ Alexander Axer, one of the listeners, wrote the lectures up and added the last c
 
 **Reader, 23 December 2026:** [PDF](reader/Minkowski_Diophantische_Approximationen_1907_German_English_Reader.pdf) (358 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Minkowski_Diophantine_Approximation_1907_original_and_English.epub) (EPUB, 2.1 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Minkowski_Diophantine_Approximation_1907_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - The contents list every chapter and section in both languages.
 - The letters at the top of a page lead to the same section in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language. References to formulas, sections, numbered theorems and figures are links.
 - The German keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 28 with the reading that is meant. The English has the corrected reading. The drawings are cut from the scan and cleaned of spots. For readers who cannot see them, the source and the PDF hold a description of each drawing in both languages.

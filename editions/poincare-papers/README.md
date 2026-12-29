@@ -4,6 +4,8 @@ Seven papers in which Henri Poincaré (1854–1912) opens a subject, thinking al
 
 **Reader, 29 December 2026:** [PDF](reader/Poincare_Papers_on_Fuchsian_Functions_and_the_Arithmetic_of_Curves_1887-1912_Original_and_English.pdf) (496 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Poincare_Seven_Papers_original_and_English.epub) (EPUB, 1.4 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Poincare_Seven_Papers_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - **Fuchsian functions and arithmetic (1887).** The first arithmetic groups that come from quadratic forms, and the reason why their functions satisfy algebraic equations like the modular equation.
 - **The equation Δu = eᵘ (1898).** Its solution on a closed surface, and with it the uniformization of algebraic curves.
 - **Rational points on curves (1901).** The secants and tangents of a cubic, the rank, and the question which values it can have.

@@ -4,6 +4,8 @@ In this short monograph Ernst Lindelöf (1870–1946) shows how far Cauchy’s c
 
 **Reader, 24 December 2026:** [PDF](reader/Lindelof_Calcul_des_residus_1905_French_English_Reader.pdf) (184 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Lindelof_Calculus_of_Residues_1905_original_and_English.epub) (EPUB, 0.6 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Lindelof_Calculus_of_Residues_1905_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - The letters at the top of a page lead to the same chapter in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language.
 - References to formulas, articles and pages, and the author’s table of contents, are links. The four figures are drawn anew after the print.
 - The French keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 10 with the reading that is meant. The English has the corrected reading.

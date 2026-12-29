@@ -4,6 +4,8 @@ The two works in which Dedekind founds arithmetic, whole, and what he said and w
 
 **Reader, 23 December 2026:** [PDF](reader/Dedekind_Stetigkeit_1872_Zahlen_1888_German_English_Reader.pdf) (219 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Dedekind_Continuity_and_Numbers_original_and_English.epub) (EPUB, 0.4 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Dedekind_Continuity_and_Numbers_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 **On Hexagon:** [hexagon:2612.06352](https://hexagonmath.org/2612.06352), the two works of 1872 and 1888 alone, with glossary, notation and list of misprints (103 pages)
 
 **The words, side by side.** The glossary of this book is not a list for it alone: [the German words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/german.md) shows where the same word occurs in several of our books, what each has for it, and why, where they differ. Since 29 December 2026 that table is also the common list from which our translations start: one English word for one meaning, and the authors' own words kept with a note. Where this book has another English word for the same meaning, its next version takes the common one: 6 words (Gefährte: companion; Grenzwerth: limit; Inbegriff: totality, and others).

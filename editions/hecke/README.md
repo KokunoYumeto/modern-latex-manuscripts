@@ -6,6 +6,8 @@ The edition contains the whole book, with the preface, the chronological table a
 
 **Reader, 23 December 2026:** [PDF](reader/Hecke_Vorlesungen_Theorie_der_algebraischen_Zahlen_1923_German_English_Reader.pdf) (375 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hecke_Algebraic_Numbers_1923_original_and_English.epub) (EPUB, 1.2 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hecke_Algebraic_Numbers_1923_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - The contents list every chapter and section in both languages.
 - The letters at the top of a page lead to the same section in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language. References to formulas, sections and numbered theorems are links.
 - The German keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 88 with the reading that is meant. The English has the corrected reading. The printed book has many small misprints in its formulas.

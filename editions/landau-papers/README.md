@@ -4,6 +4,8 @@ Four papers by Edmund Landau (1877–1938): the short proof of the prime number 
 
 **Reader, 29 December 2026:** [PDF](reader/Landau_Papers_on_Prime_Numbers_and_Class_Numbers_1903-1918_Original_and_English.pdf) (110 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Landau_Four_Papers_original_and_English.epub) (EPUB, 0.3 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Landau_Four_Papers_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - **The prime ideal theorem (1903).** A proof that needs the zeta function only a little to the left of the line σ = 1. So it holds for every number field, of whose zeta function nothing more was known then.
 - **Solved and unsolved problems (1912).** What was known about the distribution of the prime numbers, and four questions that Landau held to be out of reach.
 - **Class numbers (1918).** Remak’s remark on real zeros close to 1, and Hecke’s theorem on the size of the class number, which Landau gives with a proof.

@@ -4,6 +4,8 @@ Three papers by Ernst Lindelöf (1870–1946): the short proof of 1894 that a di
 
 **Reader, 29 December 2026:** [PDF](reader/Lindelof_Three_Papers_1894-1908_Original_and_English.pdf) (80 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Lindelof_Three_Papers_original_and_English.epub) (EPUB, 0.4 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Lindelof_Three_Papers_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - **Successive approximations (1894).** Existence and uniqueness for systems of differential equations, with a better interval than before.
 - **The principle of Phragmén and Lindelöf (1908).** An analytic function that is bounded on the sides of an angle is bounded inside, or it grows very fast.
 - **The growth of ζ(s) (1908).** How fast the zeta function grows on a line, and the question whether it stays bounded to the right of the middle line.

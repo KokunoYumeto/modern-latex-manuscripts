@@ -4,6 +4,8 @@ What Dedekind wrote on algebraic numbers and on what grew out of them, in the or
 
 **Reader, 23 December 2026:** [PDF](reader/Dedekind_Ideals_Fields_Modules_1863-1905_Original_English_Reader.pdf) (1,263 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Dedekind_Ideals_Fields_Modules_1863-1905_original_and_English.epub) (EPUB, 2.8 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Dedekind_Ideals_Fields_Modules_1863-1905_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - **The theory of ideals.** Dedekind published four accounts of it. Three of them are here whole: the first, at the end of Dirichlet's lectures on number theory in 1871; the French memoir of 1876 and 1877, told at leisure and for readers abroad; and the great supplement of 1894, which gave the theory its last form. Of the account of 1879 there are the four sections in which the multiplication of ideals got a new foundation.
 - **What grew out of it:** orders and their classes (1877), higher congruences (1878), algebraic functions with Heinrich Weber (1882), discriminants (1882), groups all of whose subgroups are normal (1897), dual groups, which are now called lattices (1897 and 1900), pure cubic fields (1900), the permutations of the algebraic numbers (1901) and the composition of quadratic forms (1905).
 - **To hear him speak:** the forewords to the four editions of Dirichlet's lectures, his own announcements of two of them, a sharp little answer to Sylvester (1880), and his memories of Gauss in the lecture room (1901).

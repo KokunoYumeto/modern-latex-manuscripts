@@ -4,6 +4,8 @@ In the memoir of 1856 Karl Weierstrass (1815–1897) inverts the hyperelliptic i
 
 **Reader, 24 December 2026:** [PDF](reader/Weierstrass_Abelsche_Functionen_1849_1854_1856_German_English_Reader.pdf) (212 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Weierstrass_Abelian_Functions_original_and_English.epub) (EPUB, 0.6 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Weierstrass_Abelian_Functions_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - The contents list the works and their sections in both languages. Where the print gives a section only a number, the description in square brackets is ours.
 - The letters at the top of a page lead to the same part in the other language. The numbers in the margin are the pages of the print: of the journal for the memoir, of volume I of the *Mathematische Werke* for the two papers. Each leads to the same page in the other language.
 - The German keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 103 with the reading that is meant. The English has the corrected reading.

@@ -4,6 +4,8 @@
 
 **Reader, 28 December 2026:** [PDF](reader/Klein_Fricke_Elliptische_Modulfunctionen_1890_1892_German_English_Reader.pdf) (1,880 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Klein_Fricke_Elliptic_Modular_Functions_original_and_English.epub) (EPUB, 15.3 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Klein_Fricke_Elliptic_Modular_Functions_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - **What the book is about.** A half-plane is covered with circular triangles, each the mirror image of its neighbors. The functions that take the same value at corresponding points of all the triangles are the subject of the book. It finds their groups from the tessellation, turns each subgroup into a closed surface, and shows what the functions on these surfaces give for the transformation and division of elliptic functions, for equations of the fifth and seventh degree, for the class numbers of quadratic forms and for algebraic curves. The ideas are Klein's; Robert Fricke worked them out and wrote the book.
 - **Where to begin.** Volume I needs little more than a first course in the theory of functions. The preface to volume II tells which chapters to read first and which can wait.
 - **The German text** has the spelling, the punctuation and the misprints of the print. A small circle marks a misprint and leads to a list with the right reading; the English has the right reading at once.

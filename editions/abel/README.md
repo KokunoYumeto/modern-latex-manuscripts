@@ -4,6 +4,8 @@ Both volumes of the edition of Ludwig Sylow and Sophus Lie, whole, in French and
 
 **Reader, 23 December 2026:** [PDF](reader/Abel_Oeuvres_completes_1881_French_English_Reader.pdf) (1,383 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Abel_Complete_Works_original_and_English.epub) (EPUB, 2.4 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Abel_Complete_Works_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - **Volume I** has the 29 papers that Abel published: among them the equation of the fifth degree (1824 and 1826), the binomial series (1826), the memoir for the Paris Academy (1826) with the theorem that bears his name, the *Recherches sur les fonctions elliptiques* (1827 and 1828) and the equations now called abelian (1829).
 - **Volume II** has 19 papers that he left, his letters to Holmboe, Hansteen, Crelle and Legendre, a survey of his manuscripts, and the notes of the editors on both volumes.
 - The French has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. A small circle marks a misprint and leads to the list; a raised S with a number marks an error in the mathematics.

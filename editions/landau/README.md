@@ -4,6 +4,8 @@ Edmund Landau (1877–1938) set out in these two volumes, with complete proofs, 
 
 **Reader, 23 December 2026:** [PDF](reader/Landau_Handbuch_Verteilung_der_Primzahlen_1909_German_English_Reader.pdf) (1,526 pages), corrected the same day · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Landau_Distribution_of_Primes_1909_original_and_English.epub) (EPUB, 2.1 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Landau_Distribution_of_Primes_1909_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - The contents list every chapter and section in both languages.
 - The letters at the top of a page lead to the same chapter in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language. References to formulas, sections, numbered theorems and works in the bibliography are links. The word “Sources” beside the heading of a section leads to Landau’s note on where its theorems come from.
 - The German keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 64 with the reading that is meant. The English has the corrected reading.

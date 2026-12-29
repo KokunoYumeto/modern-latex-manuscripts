@@ -4,6 +4,8 @@ Kummer's papers on the theory of numbers and his letters to his pupil Kronecker,
 
 **Reader, 28 December 2026:** [PDF](reader/Kummer_Papers_on_the_Theory_of_Numbers_1837-1874_Original_and_English.pdf) (1,080 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Kummer_Papers_on_the_Theory_of_Numbers_original_and_English.epub) (EPUB, 2.5 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Kummer_Papers_on_the_Theory_of_Numbers_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - **Ideal numbers (1844–1847).** The Latin paper of 1844 shows that among the numbers formed from the 23rd roots of unity a prime number need not have the factors one expects. Two years later eight pages announce the ideal factors that repair this, and the long paper of 1847 carries the theory out.
 - **Fermat's theorem (1847, 1850, 1857).** The letter to Dirichlet with the first proof for a whole kind of prime exponents, the proof printed in 1850, and the memoir that reaches the exponents 37, 59 and 67 and with them all below one hundred.
 - **Class numbers (1850–1874).** The formula with its two factors, the criterion by means of the Bernoulli numbers, and the tables: for the prime numbers below 100, for all numbers up to 100, and for the prime numbers from 101 to 163.

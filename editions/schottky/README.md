@@ -4,6 +4,8 @@ Friedrich Schottky (1851–1935) builds in this book the theory of the Abelian f
 
 **Reader, 24 December 2026:** [PDF](reader/Schottky_Abelsche_Functionen_1880_German_English_Reader.pdf) (280 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Schottky_Abelian_Functions_of_Three_Variables_original_and_English.epub) (EPUB, 0.8 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Schottky_Abelian_Functions_of_Three_Variables_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - The contents list the parts and sections in both languages. The print gives the sections a number only; the titles in square brackets are ours.
 - The letters at the top of a page lead to the same part in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language. References to formulas, sections and pages are links.
 - The German keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 128 with the reading that is meant. The English has the corrected reading. The author’s own list of errata stands in both languages.

@@ -4,6 +4,8 @@ The papers in which set theory was made, in the original language and in English
 
 **Reader, 28 December 2026:** [PDF](reader/Cantor_Papers_1867-1899_Original_English_Reader.pdf) (682 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Cantor_Papers_1867-1899_original_and_English.epub) (EPUB, 1.4 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Cantor_Papers_1867-1899_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - It starts with trigonometric series: to say at which points such a series may be left unexamined, Cantor takes the limit points of a set, the limit points of those, and so on, until he has to count beyond the infinite. In 1874 he proves that the real numbers cannot be counted, in 1878 that a line has as many points as space, in 1883 he builds the infinite whole numbers, in 1892 he finds the diagonal argument, and in 1895 and 1897 he sums up the theory.
 - Between these stand the essays and letters in which he defends the actual infinite against philosophers, theologians and mathematicians, a talk on the history of probability, and his reviews of Hermann Cohen and Gottlob Frege.
 - The thesis of 1867 stands here as it was printed, with the title page, the dedication, the account of his youth that Cantor added at the end, and the three theses that he defended. The *Grundlagen* of 1883 have the title and the foreword of the separate edition.

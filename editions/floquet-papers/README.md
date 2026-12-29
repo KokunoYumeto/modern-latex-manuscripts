@@ -4,6 +4,8 @@ The two papers in which Gaston Floquet (1847–1920) found what the solutions of
 
 **Reader, 29 December 2026:** [PDF](reader/Floquet_Papers_on_Differential_Equations_with_Periodic_Coefficients_1883-1884_Original_and_English.pdf) (130 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Floquet_Periodic_Coefficients_original_and_English.epub) (EPUB, 0.5 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Floquet_Periodic_Coefficients_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - **Periodic coefficients (1883).** Adding the period multiplies suitable solutions by constants, or makes polynomials of them whose coefficients behave in this way. The whole system falls into groups, which are the blocks of Jordan’s normal form.
 - **Doubly periodic coefficients (1884).** The same question for two periods, after Hermite’s work on Lamé’s equation and a theorem of Picard.
 - **Addition to a memoir (1884).** When a differential expression cannot be decomposed into factors of the first order.

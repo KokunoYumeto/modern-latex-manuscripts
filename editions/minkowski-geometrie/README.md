@@ -6,6 +6,8 @@ The first part, pp. 1–240, came out in 1896; the last sheet was found among Mi
 
 **Reader, 23 December 2026:** [PDF](reader/Minkowski_Geometrie_der_Zahlen_1910_German_English_Reader.pdf) (316 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Minkowski_Geometry_of_Numbers_1910_original_and_English.epub) (EPUB, 1.0 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Minkowski_Geometry_of_Numbers_1910_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - The contents list every chapter and section in both languages.
 - The letters at the top of a page lead to the same section in the other language. The numbers in the margin are the pages of the print; each leads to the same page in the other language. References to formulas and sections are links.
 - The German keeps the spelling, the notation and the misprints of the print. A small circle marks a misprint and leads to a list of 97 with the reading that is meant. The English has the corrected reading. In the part printed in 1896 the bar under many signs is worn away. Where the print shows < and ≤ is meant, the place is in the list of misprints.
