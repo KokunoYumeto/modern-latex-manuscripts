@@ -1,0 +1,76 @@
+% Reader navigation, common to both texts.
+\usepackage{bookmark}
+\usepackage{etoolbox}
+\definecolor{Ink}{HTML}{182D3E}
+\definecolor{Sea}{HTML}{185966}
+\definecolor{Ochre}{HTML}{88471F}
+\definecolor{Hairline}{HTML}{A8BCC0}
+\hypersetup{pdflinkmargin=0pt,pdftitle={Kurt Hensel, Papers on p-adic Numbers, 1897–1904, and Theory of Algebraic Numbers, 1908. Original text with an AI translation into English},
+pdfsubject={The writings in which Kurt Hensel founded the p-adic numbers: his papers of 1897, 1901 and 1904 and the book Theorie der algebraischen Zahlen of 1908, with the expansion of algebraic numbers in power series, Hensel's lemma, prime divisors, the discriminant of a field and its inessential divisors, in German with a translation into English. Generated under the coordination of Floris Alderliefste.},
+pdfauthor={Kurt Hensel},pdfdisplaydoctitle=true,pdfstartview=FitH,linkcolor=Sea,urlcolor=Sea}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\renewcommand*{\HyperDestNameFilter}[1]{Hensel-#1}
+\makeatletter
+\newcommand{\AtKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}\zref@labelbyprops{#1}{abspage}}
+\newcommand{\PageFor}[1]{\zref@extractdefault{#1}{abspage}{--}}
+\interfootnotelinepenalty=1800
+\makeatother
+% long notes with displays: more of them on a page, less air around their displays, and a note may begin on the page of its mark
+\AtBeginDocument{\dimen\footins=690pt\relax}
+\newcommand{\NoteDisplays}{\abovedisplayskip=5pt plus 2pt\belowdisplayskip=5pt plus 2pt\abovedisplayshortskip=2pt plus 2pt\belowdisplayshortskip=3pt plus 2pt\relax}
+\makeatletter\AtBeginDocument{\patchcmd{\@footnotetext}{\footnotesize}{\footnotesize\NoteDisplays}{\typeout{NOTES: displays set}}{\patchcmd{\H@@footnotetext}{\footnotesize}{\footnotesize\NoteDisplays}{\typeout{NOTES: displays set (hyperref)}}{\typeout{NOTES: displays NOT set}}}}\makeatother
+\makeatletter\AtBeginDocument{\patchcmd{\@footnotetext}{\floatingpenalty\@MM}{\floatingpenalty900 }{\typeout{NOTES: floating penalty changed}}{\patchcmd{\H@@footnotetext}{\floatingpenalty\@MM}{\floatingpenalty900 }{\typeout{NOTES: floating penalty changed (hyperref)}}{\typeout{NOTES: floating penalty NOT changed}}}}\makeatother
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=Hensel-#1,level=#2]{#3}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
+\newcommand{\Banner}[2]{\par\noindent\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\noindent #2\par}\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\Subhead}[1]{\par\addvspace{12pt}\Needspace{5\baselineskip}\noindent{\large\bfseries\boldmath\color{Ink}#1}\par\nobreak\smallskip}
+\newmarks\UnitMarks
+\newcommand{\TopID}{\firstmarks\UnitMarks}
+% ---- the two texts: \EnterLanguage{code}{code of the other}{name}{name of the other}
+\newcommand{\Here}{or}
+\newcommand{\Other}{en}
+\newcommand{\HereName}{Original}
+\newcommand{\OtherName}{English}
+\newcommand{\Languages}{or,en}
+\csdef{L@or@code}{ORIGINAL}\csdef{L@en@code}{ENGLISH}
+\newcommand{\EnterLanguage}[4]{\renewcommand{\Here}{#1}\renewcommand{\Other}{#2}\renewcommand{\HereName}{#3}\renewcommand{\OtherName}{#4}\setcounter{footnote}{0}}
+\makeatletter
+\newcommand{\LangCodes}{\@for\LC:=\Languages\do{%
+ \ifnum\pdfstrcmp{\LC}{\Here}=0 {\bfseries\csname L@\LC @code\endcsname}\else\Go{\LC-\Current}{\csname L@\LC @code\endcsname}\fi\hskip.5em\relax}\unskip}
+\newcommand{\ReadHeader}{%
+ \begingroup\normalfont\sffamily\footnotesize\color{Ink}\edef\Current{\TopID}%
+ \vbox{\hbox to\textwidth{\Go{cover}{\bfseries Hensel}\quad\ifx\Current\@empty\else\UName{\Current}\fi
+ \hfil\Go{list-1}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\qquad\LangCodes}\kern4pt\Rule}\endgroup}
+\newcommand{\GuideHeader}{\vbox{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\Go{cover}{\bfseries Hensel}\quad Editorial appendix\hfil
+ \Go{list-1}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}}\kern4pt\Rule}}
+\def\ps@reading{\def\@oddhead{\ReadHeader}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+\def\ps@guide{\def\@oddhead{\GuideHeader}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+% contents in front: every part in both languages
+\newlength{\PageCol}\setlength{\PageCol}{13mm}
+\newcommand{\THead}{\noindent\hbox to\linewidth{\hfil\sffamily\footnotesize\bfseries\color{Ink}\makebox[\PageCol][r]{Original}\makebox[\PageCol][r]{English}}\par\vskip 5pt\Rule}
+\newcommand{\ContentsFoot}{\vskip 12pt\par\noindent{\sffamily\small\Go{cover}{Title}\hfill\Go{list-1}{Contents}\hfill\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}\hfill\thepage}\par}
+% \NFolio{volume}{page}: a page of the print begins here. Its number stands in the margin and opens the same page in the other language; \NFolioR: where it begins in the right one of two facing columns
+
+\newcommand{\PlacePrint}[6]{\csgappto{PrintSide@#4}{\put(192mm,\dimexpr#5sp-\paperheight\relax){%
+ \makebox[14mm][l]{\normalfont\sffamily\footnotesize\Go{#1-f-#2-#3#6}{\ifcsname Vol@#2\endcsname{\scriptsize\csname Vol@#2\endcsname}\,\fi#3}}}}}
+\AddToHook{shipout/foreground}{\csname PrintSide@\number\c@page\endcsname}
+\newcommand{\NF@place}[3]{\AtKey{\Here-f-#1-#2#3}\pdfsavepos
+ \begingroup\edef\X{\endgroup\noexpand\write\noexpand\@auxout{\string\PlacePrint{\Other}{#1}{#2}{\noexpand\number\noexpand\c@page}{\noexpand\number\noexpand\pdflastypos}{#3}}}\X}
+\newcommand{\NFolio}[2]{\NF@place{#1}{#2}{}}
+\newcommand{\NFolioR}[2]{\leavevmode\NF@place{#1}{#2}{r}}
+\makeatother
+\setlength\parindent{1.35em}
+\setlength\emergencystretch{3em}
+\setlength{\skip\footins}{12pt plus 3pt minus 3pt}
+\widowpenalty=3000 \clubpenalty=3000 \displaywidowpenalty=3000
+\brokenpenalty=2500
+\raggedbottom
+\pagestyle{empty}
+\input{book}
+\input{names}
