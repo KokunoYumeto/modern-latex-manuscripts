@@ -2,7 +2,7 @@
 
 For each of our translations we write down which English word stands for which word of the original, where it occurs, and which works in English use that word. The lists are printed at the end of the books. Here they are as tables, so that one can search them, correct them and use them for other translations.
 
-**All of them in one table:** [all_terms.tsv](all_terms.tsv), 7,248 lines from 59 glossaries with 6,863 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
+**All of them in one table:** [all_terms.tsv](all_terms.tsv), 7,520 lines from 61 glossaries with 7,135 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
 
 [Arabic, Sanskrit, Chinese and Japanese](#arabic-sanskrit-chinese-and-japanese) · [Latin, Italian, French and German](#latin-italian-french-and-german) · [Emmy Noether](#emmy-noether) · [Grothendieck and his school](#grothendieck-and-his-school) · [Open Logic](#open-logic) · [Stacks project](#stacks-project) · [Courses in Indonesian](#courses-in-indonesian) · [Words explained in their own language](#words-explained-in-their-own-language) · [What the translator gets](#what-the-translator-gets) · [How a glossary is made](#how-a-glossary-is-made)
 
@@ -22,11 +22,13 @@ All into English.
 | al-Ṭūsī | كتاب الشكل القطاع *On the Cutting Figure* | Arabic | 70 | [glossary](https://github.com/KokunoYumeto/arabic-mathematical-classics/blob/main/tusi-cutting-figure/glossary.tsv) |
 | Brahmagupta | *Brāhmasphuṭasiddhānta* | Sanskrit | 68 | [glossary](https://github.com/KokunoYumeto/brahmagupta/blob/main/translation/glossary_cited.tsv) |
 | Brahmagupta | *Khaṇḍakhādyaka*, with what the old commentators say | Sanskrit | 39 | [words](https://github.com/KokunoYumeto/brahmagupta/blob/main/khandakhadyaka/read/appendices/words.md) |
+| Nīlakaṇṭha | आर्यभटीयभाष्यम् *Commentary on the Āryabhaṭīya* | Sanskrit | 111 | [glossary](https://github.com/KokunoYumeto/nilakantha/blob/main/glossary.tsv) |
 | Master Sun | 孫子算經 | Chinese | 65 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/sunzi-suanjing/glossary.tsv) |
 |  | 九章算術 *The Nine Chapters*, with Liu Hui’s commentary | Chinese | 92 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/jiuzhang-suanshu/glossary.tsv) |
 | Li Ye | 測圓海鏡 *Sea Mirror of Circle Measurements* | Chinese | 70 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/ceyuan-haijing/glossary.tsv) |
 | Qin Jiushao | 數書九章 *Nine Sections* | Chinese | 81 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/shushu-jiuzhang/glossary.tsv) |
 | Zhu Shijie | 算學啓蒙 *Introduction to Mathematical Studies* | Chinese | 184 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/suanxue-qimeng/glossary.tsv) |
+| Choi Seok-jeong | 九數略 *Outline of the Nine Numbers*, from Korea | Chinese | 161 | [glossary](https://github.com/KokunoYumeto/gusuryak/blob/main/glossary.tsv) |
 | Seki Takakazu | 發微算法 *Hatsubi sanpō* | Chinese (kanbun) | 55 | [glossary](../editions/seki/glossary.tsv) |
 | Yoshio Mikami | *The Development of Mathematics in China and Japan*: its terms and titles in characters | Chinese, Japanese | 747 | [glossary](https://github.com/KokunoYumeto/mikami-development-of-mathematics-in-china-and-japan/blob/main/appendix-20261223/glossary_en.tsv) |
 
@@ -189,7 +191,9 @@ Some words of old books have no English counterpart, and the customary ones brin
 | Arabic | words of al-Ṭūsī's *On the Cutting Figure*, with English | 33 | [table](https://github.com/KokunoYumeto/arabic-mathematical-classics/blob/main/tusi-cutting-figure/quotations.tsv) |
 | Chinese | words of the prefaces of the four classics, with English | 47 | [table](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/jiuzhang-suanshu/translation-20261224/old-readers.tsv) |
 | Chinese | words of the *Introduction to Mathematical Studies*, with English | 25 | [table](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/suanxue-qimeng/quotations.tsv) |
+| Chinese | words of the *Outline of the Nine Numbers*, with English | 50 | [table](https://github.com/KokunoYumeto/gusuryak/blob/main/quotations.tsv) |
 | Sanskrit | words of the *Brāhmasphuṭasiddhānta* | 73 | [table](https://github.com/KokunoYumeto/brahmagupta/blob/main/translation/old_readers.tsv) |
+| Sanskrit | words of Nīlakaṇṭha's *Commentary on the Āryabhaṭīya*, with English | 35 | [table](https://github.com/KokunoYumeto/nilakantha/blob/main/quotations.tsv) |
 | Sanskrit | words of the *Khaṇḍakhādyaka*, with what its old commentators say | | [page](https://github.com/KokunoYumeto/brahmagupta/blob/main/khandakhadyaka/read/appendices/words.md) |
 
 The large Arabic table contains the two of the single works.
