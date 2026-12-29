@@ -1,14 +1,14 @@
 # Jacob Steiner, *Gesammelte Werke* (Collected Works), two volumes, 1881 and 1882, in the original languages and in English
 
-All that Jacob Steiner (1796–1863) published, and three pieces printed after his death: sixty-three papers in journals, the *Systematic Development* of 1832 and the *Geometrical Constructions* of 1833, after the edition by Karl Weierstrass. German, French and Italian with English in one reader, and all 275 figures drawn anew. In English there had been the *Constructions* and two short pieces.
+Karl Weierstrass’s edition of Jacob Steiner (1796–1863) brings together his journal papers, the *Systematic Development* of 1832, the *Geometrical Constructions* of 1833 and three pieces printed after Steiner’s death. German, French and Italian with English in one reader, and all 275 figures drawn anew. Earlier English translations include the *Constructions* by [Marion Elizabeth Stark](https://archive.org/details/geometricalconst0000jaco), edited by Raymond Clare Archibald (1950), and the paper on dividing the plane and space by [Justin Heavilin](https://digitalcommons.usu.edu/mathsci_facpub/255/) (2019). Both were consulted after the English in this edition was written.
 
-**Reader, 29 December 2026:** [PDF](reader/Steiner_Collected_Works_1826-1868_Original_and_English.pdf) (1,476 pages) · [LaTeX source](reader/source/)
+**Reader, 29 December 2026:** [PDF](reader/Steiner_Collected_Works_1826-1868_Original_and_English.pdf) (1,478 pages) · [LaTeX source](reader/source/)
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Steiner_Collected_Works_original_and_English.epub) (EPUB, 4.7 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Steiner_Collected_Works_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
 - **Circles (1826).** The power of a point, the centers of similitude, and Malfatti’s problem.
 - **The Systematic Development (1832).** How lines, pencils of rays and pencils of planes are related to one another, and how the conic sections and the ruled surfaces of the second degree arise from them. The theorems that correspond to each other stand side by side, as in the print.
-- **Ruler and one circle (1833).** Every construction of Euclid with the ruler alone, when one circle and its center are given.
+- **Ruler and one circle (1833).** Steiner shows how to carry out Euclid’s constructions with a ruler once a circle and its center are given.
 - **The greatest and the least (1838–1842).** The isoperimetric theorems, proved in several ways, with the symmetrization that bears his name.
 - **Curves and surfaces (1840–1868).** The center of gravity of curvature, parallel surfaces, polars and kernel curves, bitangents, and the twenty-seven lines on the surface of the third degree.
 - **Problems and theorems.** Hundreds of theorems that he only stated, for others to prove.
@@ -30,8 +30,8 @@ The last two columns give the page of the reader.
 | --- | --- | --- | ---: | ---: |
 |  | Editor's Preface (*Vorrede des Herausgebers*) | Weierstrass, preface to volume I, 1881 | 7 | 750 |
 | 1 | Some Geometric Theorems (*Einige geometrische Sätze*) | J. reine angew. Math. 1 (1826), pp. 38–52 | 8 | 750 |
-| 2 | Some Geometric Considerations (*Einige geometrische Betrachtungen*) | J. reine angew. Math. 1 (1826), pp. 161–184 and 252–288 | 19 | 761 |
-| 3 | Some Laws on the Division of the Plane and of Space (*Einige Gesetze über die Theilung der Ebene und des Raumes*) | J. reine angew. Math. 1 (1826), pp. 349–364 | 68 | 807 |
+| 2 | Some Geometric Considerations (*Einige geometrische Betrachtungen*) | J. reine angew. Math. 1 (1826), pp. 161–184 and 252–288. J. D. Gergonne’s French adaptation, Annales 17 (1827), pp. 285–315 | 19 | 761 |
+| 3 | Some Laws on the Division of the Plane and of Space (*Einige Gesetze über die Theilung der Ebene und des Raumes*) | J. reine angew. Math. 1 (1826), pp. 349–364. English by Justin Heavilin (2019), see the note on p. 79 of vol. I | 68 | 807 |
 | 4 | An Easy Proof of a Theorem of Euler in Solid Geometry, with an Addition to Proposition X on Page 12 (*Leichter Beweis eines stereometrischen Satzes von Euler, nebst einem Zusatze zu Satz X. auf Seite 12*) | J. reine angew. Math. 1 (1826), pp. 364–367 | 80 | 818 |
 | 5 | Transformation and Division of Spherical Figures by Construction (*Verwandlung und Theilung sphärischer Figuren durch Construction*) | J. reine angew. Math. 2 (1827), pp. 45–63 | 83 | 821 |
 | 6 | Solution of a Geometrical Problem from Gergonne's Annales de Mathém., vol. XVII, p. 284 (*Auflösung einer geometrischen Aufgabe aus Gergonne's Annales de Mathém. t. XVII. p. 284*) | J. reine angew. Math. 2 (1827), pp. 64–65 | 98 | 836 |
@@ -46,9 +46,9 @@ The last two columns give the page of the reader.
 | 15 | Proof of Some Theorems in Geometry (*Démonstration de quelques théorèmes de géométrie*) | Annales de Math\'ematiques 19 (1828), pp. 1–8 | 127 | 863 |
 | 16 | Development of a Series of Theorems on Conic Sections (*Développement d'une série de théorèmes relatifs aux sections coniques*) | Annales de Math\'ematiques 19 (1828), pp. 37–64 | 131 | 867 |
 | 17 | An Investigation of the Relations between the Radii of Circles Touching Three Given Lines in a Plane and between the Radii of Spheres Touching Four Given Planes in Space (*Recherche des relations entre les rayons des cercles qui touchent trois droites données sur un plan et entre les rayons des sphères qui touchent quatre plans donnés dans l'espace*) | Annales de Math\'ematiques 19 (1828), pp. 85–96 | 146 | 882 |
-| 18 | Theorems to Prove and Problems to Solve (*Théorèmes à démontrer et problèmes à résoudre*) | Annales de Math\'ematiques (Gergonne) 18, pp. 302–304, 339–340, 378–380, and 19, pp. 36, 96, 128 (1828) | 152 | 887 |
-| 19 | Systematic Development of the Dependence of Geometric Figures on One Another (*Systematische Entwickelung der Abhängigkeit geometrischer Gestalten von einander*) | Book, Berlin: Fincke, 1832 | 155 | 890 |
-| 20 | Geometrical Constructions Carried Out by Means of the Straight Line and One Fixed Circle, as a Subject of Instruction in Higher Schools and for Practical Use (*Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises, als Lehrgegenstand auf höheren Unterrichts-Anstalten und zur practischen Benutzung*) | Book, Berlin: Dümmler, 1833 | 301 | 1022 |
+| 18 | Theorems to Prove and Problems to Solve (*Théorèmes à démontrer et problèmes à résoudre*) | Annales de Math\'ematiques (Gergonne) 18, pp. 302–304, 339–340, 378–380, and 19, pp. 36, 96, 128 (1828). Ten theorems on pp. 223–224 in English by Jean-Pierre Ehrmann (2004) | 152 | 887 |
+| 19 | Systematic Development of the Dependence of Geometric Figures on One Another (*Systematische Entwickelung der Abhängigkeit geometrischer Gestalten von einander*) | Book, Berlin: Fincke, 1832. English excerpts from the preface by way of MacTutor and from the footnote on p. 438 by Arnold Emch (1929) | 156 | 890 |
+| 20 | Geometrical Constructions Carried Out by Means of the Straight Line and One Fixed Circle, as a Subject of Instruction in Higher Schools and for Practical Use (*Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises, als Lehrgegenstand auf höheren Unterrichts-Anstalten und zur practischen Benutzung*) | Book, Berlin: Dümmler, 1833. English by Marion Elizabeth Stark, edited by R. C. Archibald (1950) | 301 | 1022 |
 | 21 | Notes on the Papers in the First Volume (*Anmerkungen zu den Abhandlungen des ersten Bandes*) | Weierstrass and his helpers, 1881 | 346 | 1062 |
 |  | Preface (*Vorrede*) | Weierstrass, preface to volume II, 1882 | 350 | 1066 |
 | 1 | Geometrical Proof of a Theorem on the Attraction Exerted by an Ellipsoidal Shell on an Exterior Point (*Démonstration géométrique d'un théorème relatif à l'attraction d'une couche ellipsoïdique sur un point extérieur*) | J. reine angew. Math. 12 (1834), pp. 141–143 | 351 | 1067 |
@@ -60,43 +60,43 @@ The last two columns give the page of the reader.
 | 7 | Problems and Theorems (*Aufgaben und Lehrsätze*) | J. reine angew. Math. 16 (1837), pp. 86–94 | 367 | 1082 |
 | 8 | Maximum and Minimum of the Arc of an Arbitrary Curve in Relation to the Corresponding Abscissa or Ordinate (*Maximum und Minimum des Bogens einer beliebigen Curve im Verhältniss zur zugehörigen Abscisse oder Ordinate*) | J. reine angew. Math. 17 (1837), pp. 83–91 | 372 | 1086 |
 | 9 | Problems and Theorems (*Aufgaben und Lehrsätze*) | J. reine angew. Math. 18 (1838), pp. 278–280 and 369–375 | 380 | 1093 |
-| 10 | Simple Proofs of the Main Isoperimetric Theorems (*Einfache Beweise der isoperimetrischen Hauptsätze*) | J. reine angew. Math. 18 (1838), pp. 281–296 | 387 | 1100 |
+| 10 | Simple Proofs of the Main Isoperimetric Theorems (*Einfache Beweise der isoperimetrischen Hauptsätze*) | J. reine angew. Math. 18 (1838), pp. 281–296. Opening passage in English in K. Holman (2022), p. 42 | 387 | 1100 |
 | 11 | On the Point of Least Distance (*Ueber den Punct der kleinsten Entfernung*) | Monatsbericht der Akademie der Wissenschaften zu Berlin (1837), p. 144 | 397 | 1109 |
-| 12 | On the Center of Gravity of Curvature of Plane Curves (*Von dem Krümmungs-Schwerpuncte ebener Curven*) | J. reine angew. Math. 21 (1840), pp. 33–63 and 101–133 | 398 | 1109 |
+| 12 | On the Center of Gravity of Curvature of Plane Curves (*Von dem Krümmungs-Schwerpuncte ebener Curven*) | J. reine angew. Math. 21 (1840), pp. 33–63 and 101–133. Italian by Ludwig Schl\"afli, Giornale arcadico 101 (1844), p. 257 ff | 398 | 1109 |
 | 13 | On Some General Properties of Curves of Double Curvature (*Ueber einige allgemeine Eigenschaften der Curven von doppelter Krümmung*) | Monatsbericht der Akademie der Wissenschaften zu Berlin (1839), pp. 76–80 | 442 | 1150 |
 | 14 | On a Simple Principle for the Quadrature of Various Curves (*Ueber ein einfaches Princip zum Quadriren verschiedener Curven*) | Monatsbericht der Akademie der Wissenschaften zu Berlin (1840), pp. 46, 47 | 444 | 1152 |
 | 15 | On Parallel Surfaces (*Ueber parallele Flächen*) | Monatsbericht der Akademie der Wissenschaften zu Berlin (1840), pp. 114–118 | 445 | 1153 |
-| 16 | On Maximum and Minimum of Figures in the Plane, on the Sphere, and in Space in General (*Ueber Maximum und Minimum bei den Figuren in der Ebene, auf der Kugelfläche und im Raume überhaupt*) | Laid before the Paris Academy in 1841. German text first in these Works, 1882; in French in J. reine angew. Math. 24 (1842), pp. 93–162, and in J. Math. Pures Appl. 6 (1841), pp. 105–170 | 448 | 1155 |
+| 16 | On Maximum and Minimum of Figures in the Plane, on the Sphere, and in Space in General (*Ueber Maximum und Minimum bei den Figuren in der Ebene, auf der Kugelfläche und im Raume überhaupt*) | Laid before the Paris Academy in 1841. German text first in these Works, 1882; in French in J. reine angew. Math. 24 (1842), pp. 93–162, and in J. Math. Pures Appl. 6 (1841), pp. 105–170. French translation in the latter by Dr. Wertheim | 448 | 1155 |
 | 17 | On Maximum and Minimum of Figures in the Plane, on the Surface of the Sphere, and in Space in General (*Ueber Maximum und Minimum bei den Figuren in der Ebene, auf der Kugelfläche und im Raume überhaupt*) | Laid before the Paris Academy in 1841. German text first in these Works, 1882; in French in J. reine angew. Math. 24 (1842), pp. 189–250 | 491 | 1195 |
 | 18 | On Some Theorems in Solid Geometry (*Ueber einige stereometrische Sätze*) | J. reine angew. Math. 23 (1842), pp. 275–284 | 536 | 1237 |
 | 19 | An Elementary Solution of a Problem on the Plane and the Spherical Triangle (*Elementare Lösung einer Aufgabe über das ebene und das sphärische Dreieck*) | J. reine angew. Math. 28 (1844), pp. 375–379 | 542 | 1243 |
-| 20 | Theorems on Inscribed and Circumscribed Conics (*Teoremi relativi alle coniche inscritte e circoscritte*) | J. reine angew. Math. 30 (1846), pp. 97–106; Giornale arcadico di Roma 99, pp. 147–161 | 547 | 1247 |
+| 20 | Theorems on Inscribed and Circumscribed Conics (*Teoremi relativi alle coniche inscritte e circoscritte*) | J. reine angew. Math. 30 (1846), pp. 97–106. First printed in Giornale arcadico di Roma 99 (1844), pp. 147–161. Italian attributed to C. G. J. Jacobi with D. Chelini by E. Beltrami, cited by M. A. Vaccaro, note 14 | 547 | 1247 |
 | 21 | On a Property of the Radii of Curvature of Conic Sections (*Ueber eine Eigenschaft der Krümmungshalbmesser der Kegelschnitte*) | J. reine angew. Math. 30 (1846), pp. 271–272 | 553 | 1253 |
 | 22 | Theorems and Problems (*Lehrsätze und Aufgaben*) | J. reine angew. Math. 30 (1846), pp. 273–276 | 554 | 1254 |
 | 23 | On a Property of the Focal Radii of Conic Sections (*Ueber eine Eigenschaft der Leitstrahlen der Kegelschnitte*) | J. reine angew. Math. 30 (1846), pp. 337–340 | 556 | 1256 |
 | 24 | Geometrical Theorems and Problems (*Geometrische Lehrsätze und Aufgaben*) | J. reine angew. Math. 31 (1846), pp. 90–92 | 558 | 1258 |
 | 25 | On Theorems of Which the Familiar Theorems on Parallel Curves Are Special Cases (*Ueber Lehrsätze, von welchen die bekannten Sätze über parallele Curven besondere Fälle sind*) | J. reine angew. Math. 32 (1846), pp. 75–79 | 560 | 1260 |
-| 26 | Geometrical Theorems (*Geometrische Lehrsätze*) | J. reine angew. Math. 32 (1846), pp. 182–184 | 563 | 1262 |
+| 26 | Geometrical Theorems (*Geometrische Lehrsätze*) | J. reine angew. Math. 32 (1846), pp. 182–184. French in J. Math. Pures Appl. 11 (1846), pp. 468–470 | 563 | 1262 |
 | 27 | Propositions on Curves of the Second and Third Orders (*Sätze über Curven zweiter und dritter Ordnung*) | J. reine angew. Math. 32 (1846), pp. 300–304 | 564 | 1264 |
 | 28 | On the Quadrilateral Circumscribed about a Circle (*Ueber das dem Kreise umschriebene Viereck*) | J. reine angew. Math. 32 (1846), pp. 305–310 | 567 | 1266 |
 | 29 | An Elementary Solution of a Geometrical Problem, and on Some Related Properties of Conic Sections (*Elementare Lösung einer geometrischen Aufgabe, und über einige damit in Beziehung stehende Eigenschaften der Kegelschnitte*) | J. reine angew. Math. 37 (1848), pp. 161–192 | 573 | 1271 |
 | 30 | On the Greatest Product of the Parts or Summands of Any Number (*Ueber das grösste Product der Theile oder Summanden jeder Zahl*) | J. reine angew. Math. 40 (1850), p. 208 | 592 | 1289 |
-| 31a | Theorems (*Lehrsätze*) | J. reine angew. Math. 44 (1852), pp. 275–276 | 593 | 1290 |
+| 31a | Theorems (*Lehrsätze*) | J. reine angew. Math. 44 (1852), pp. 275–276. French in Nouvelles Annales 14 (1855), pp. 141–142 | 593 | 1290 |
 | 31b | Theorems (*Lehrsätze*) | J. reine angew. Math. 45 (1853), pp. 177–180 | 594 | 1291 |
 | 32 | A Combinatorial Problem (*Combinatorische Aufgabe*) | J. reine angew. Math. 45 (1853), pp. 181–182 | 596 | 1293 |
 | 33 | Problems and Theorems (*Aufgaben und Lehrsätze*) | J. reine angew. Math. 45 (1853), pp. 183–185 | 597 | 1294 |
 | 34 | On Some New Ways of Defining Curves of the Second Order, Together with New Properties of These Curves That Follow from Them (*Ueber einige neue Bestimmungs-Arten der Curven zweiter Ordnung nebst daraus folgenden neuen Eigenschaften derselben Curven*) | J. reine angew. Math. 45 (1853), pp. 189–211 | 598 | 1295 |
 | 35 | A General Consideration of Conic Sections That Touch Each Other Doubly (*Allgemeine Betrachtung über einander doppelt berührende Kegelschnitte*) | J. reine angew. Math. 45 (1853), pp. 212–224 | 613 | 1308 |
 | 36 | Problems and Theorems (*Aufgaben und Lehrsätze*) | J. reine angew. Math. 45 (1853), pp. 375–380 | 620 | 1315 |
-| 37 | General Properties of Algebraic Curves (*Allgemeine Eigenschaften der algebraischen Curven*) | J. reine angew. Math. 47 (1854), pp. 1–6 | 623 | 1317 |
-| 38 | On Algebraic Curves That Have a Center, on Related Properties of Curves in General, and on Straight-Line Transversals of the Latter (*Ueber solche algebraische Curven, welche einen Mittelpunct haben, und über darauf bezügliche Eigenschaften allgemeiner Curven, sowie über geradlinige Transversalen der letzteren*) | J. reine angew. Math. 47 (1854), pp. 7–105 | 626 | 1321 |
+| 37 | General Properties of Algebraic Curves (*Allgemeine Eigenschaften der algebraischen Curven*) | J. reine angew. Math. 47 (1854), pp. 1–6. French extracts by F. Woepcke, J. Math. Pures Appl. 18 (1853), pp. 309–356 | 623 | 1317 |
+| 38 | On Algebraic Curves That Have a Center, on Related Properties of Curves in General, and on Straight-Line Transversals of the Latter (*Ueber solche algebraische Curven, welche einen Mittelpunct haben, und über darauf bezügliche Eigenschaften allgemeiner Curven, sowie über geradlinige Transversalen der letzteren*) | J. reine angew. Math. 47 (1854), pp. 7–105. French extracts by F. Woepcke, J. Math. Pures Appl. 18 (1853), pp. 309–356 | 626 | 1321 |
 | 39 | Problems and Propositions Relating to the Preceding Paper (*Aufgaben und Sätze, bezüglich auf die vorstehende Abhandlung*) | J. reine angew. Math. 47 (1854), pp. 106–108 | 679 | 1369 |
-| 40 | Properties of Curves of the Fourth Degree Concerning Their Bitangents (*Eigenschaften der Curven vierten Grades rücksichtlich ihrer Doppeltangenten*) | J. reine angew. Math. 49 (1855), pp. 265–272 | 680 | 1370 |
-| 41 | Problems and Theorems (*Aufgaben und Lehrsätze*) | J. reine angew. Math. 49 (1855), pp. 273–278 | 685 | 1374 |
-| 42 | On Algebraic Curves and Surfaces (*Ueber algebraische Curven und Flächen*) | J. reine angew. Math. 49 (1855), pp. 333–348 | 688 | 1377 |
+| 40 | Properties of Curves of the Fourth Degree Concerning Their Bitangents (*Eigenschaften der Curven vierten Grades rücksichtlich ihrer Doppeltangenten*) | J. reine angew. Math. 49 (1855), pp. 265–272. French in Nouvelles Annales (2) 6 (1867), pp. 241–252 | 680 | 1370 |
+| 41 | Problems and Theorems (*Aufgaben und Lehrsätze*) | J. reine angew. Math. 49 (1855), pp. 273–278. French in Nouvelles Annales (2) 6 (1867), pp. 193–200 | 685 | 1374 |
+| 42 | On Algebraic Curves and Surfaces (*Ueber algebraische Curven und Flächen*) | J. reine angew. Math. 49 (1855), pp. 333–348. French by de Horn, J. Math. Pures Appl. 20 (1855), pp. 36–53, with a short extract in Nouvelles Annales 14, pp. 232–233 | 688 | 1377 |
 | 43 | On a Particular Curve of the Third Class (and Fourth Degree) (*Ueber eine besondere Curve dritter Classe (und vierten Grades)*) | J. reine angew. Math. 53 (1857), pp. 231–237 | 696 | 1384 |
 | 44 | On Surfaces of the Third Degree (*Ueber die Flächen dritten Grades*) | J. reine angew. Math. 53 (1857), pp. 133–141 | 699 | 1387 |
-| 45 | Miscellaneous Propositions and Problems (*Vermischte Sätze und Aufgaben*) | J. reine angew. Math. 55 (1858), pp. 356–378 | 704 | 1391 |
+| 45 | Miscellaneous Propositions and Problems (*Vermischte Sätze und Aufgaben*) | J. reine angew. Math. 55 (1858), pp. 356–378. French extracts in Nouvelles Annales 17 (1858), pp. 443–446 and 18 (1859), pp. 61–64 | 704 | 1391 |
 | 46 | Geometric Considerations and Theorems (*Geometrische Betrachtungen und Lehrsätze*) | J. reine angew. Math. 66 (1866), pp. 237–266 | 716 | 1403 |
 | 47 | Construction of the Surface of the Second Degree Passing Through Nine Given Points (*Construction der durch neun gegebene Puncte gehenden Fläche zweiten Grades*) | J. reine angew. Math. 68 (1868), pp. 191–192 | 732 | 1418 |
 | 48 | Two Special Surfaces of the Fourth Order (*Zwei specielle Flächen vierter Ordnung*) | After what he told Weierstrass, 1882 | 733 | 1419 |
@@ -121,9 +121,12 @@ Errors may remain. Corrections are welcome through the [issues page](https://git
 
 ## Other editions
 
-- The text follows the *Gesammelte Werke* and not the first printings; Weierstrass and his helpers had corrected mistakes without saying so.
-- *Jacob Steiner’s Geometrical Constructions with a Ruler, Given a Fixed Circle with Its Center*, translated by Marion Elizabeth Stark, edited by Raymond Clare Archibald (New York: Scripta Mathematica, 1950). We have not seen it.
-- Jean-Pierre Ehrmann translated the note on the complete quadrilateral and proved its ten theorems (*Forum Geometricorum* 4 (2004), 35–52). Arnold Emch translated a footnote of the book of 1832 in D. E. Smith, *A Source Book in Mathematics* (1929), pp. 475–476.
+- The text follows the *Gesammelte Werke*. The editors had already corrected some first printings. The notes compare selected passages with the periodicals.
+- Marion Elizabeth Stark translated [*Jacob Steiner’s Geometrical Constructions with a Ruler, Given a Fixed Circle with Its Center*](https://archive.org/details/geometricalconst0000jaco) from the 1833 edition. Raymond Clare Archibald edited it and supplied the introduction and notes (*Scripta Mathematica* 14, 1948, and New York, 1950). The 1950 volume was compared throughout with I, 20. In the sixth problem, p. 503, Steiner first asks for a segment of a given length. He treats a prescribed direction separately on pp. 504–505.
+- [Justin Heavilin](https://digitalcommons.usu.edu/mathsci_facpub/255/) translated the paper on dividing the plane and space (Utah State University, 2019). His version explains the groups of circles in no. 6 as concentric. In I, 3, no. 18, p. 92, Steiner removes the last plane to count the regions cut out by groups of spheres. The eleven-page translation repeats the cases corresponding to nos. 19 and 20 on its last two pages and has no separate passage for this argument.
+- [Jean-Pierre Ehrmann](https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/forum-geometricorum-all-volumes.pdf#page=661) translates the ten theorems on the complete quadrilateral in I, 18, pp. 223–224, and gives proofs and annotations (*Forum Geometricorum* 4, 2004, pp. 35–52). [Arnold Emch](https://archive.org/details/sourcebookinmath1929smit/page/476/mode/1up) translates the end of the footnote on p. 438 of I, 19, in D. E. Smith, *A Source Book in Mathematics* (1929), p. 476.
+- [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Steiner/) quotes part of the preface to I, 19, p. 233, in English. [Kimberly Holman](https://etd.auburn.edu/handle/10415/8207) reports using Google Translate and quotes part of the opening of II, 10, p. 77, in her thesis (Auburn University, 2022, Appendix A).
+- OpenAI GPT-6.3 Astra at reasoning effort ultra compared the English with Heavilin and other earlier versions and proposed editorial corrections. The English translation was made by GPT-6.2 Sol at reasoning effort max.
 
 ## Rights
 
