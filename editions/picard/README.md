@@ -2,7 +2,7 @@
 
 *Traité d’analyse*, tome I: simple and multiple integrals, Laplace’s equation and its applications, expansions in series, geometric applications of infinitesimal calculus. The first edition, whole, in French and in English, with the 21 figures.
 
-**Reader, 27 December 2026:** [PDF](reader/Picard_Traite_d_analyse_I_1891_French_English_Reader.pdf) (574 pages) · [LaTeX source](reader/source/)
+**Reader, 27 December 2026, corrected on 29 December:** [PDF](reader/Picard_Traite_d_analyse_I_1891_French_English_Reader.pdf) (574 pages) · [LaTeX source](reader/source/)
 
 - **What the book is about.** The volume grew out of Picard’s lectures at the Paris Faculty of Sciences. It begins with the definite integral, goes on to curvilinear, surface and multiple integrals, and applies them to Laplace’s equation and the potential. Then come power series, trigonometric series and multiple series, and at the end a course on the geometry of curves and surfaces.
 - **Where to begin.** The [introduction](reader/Picard_Traite_d_analyse_I_1891_French_English_Reader.pdf#page=288) says what Picard wants with the book. The text asks for nothing beyond the elements of differential calculus, and the third part can be read by itself.
@@ -10,7 +10,7 @@
 - **Finding your way.** The numbers in the margin are the page numbers of the print and lead to the same page in the other language. The words at the top of a page lead to the same section.
 - **The appendix** has a glossary of 71 terms with works in English that use them, a guide to the notation, the list of 92 misprints, four remarks, the sources and the credits.
 
-**The words, side by side.** The glossary of this book is not a list for it alone: [the French words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/french.md) shows where the same word occurs in several of our books, what each has for it, and why, where they differ. Since 29 December 2026 that table is also the common list from which our translations start: one English word for one meaning, and the authors' own words kept with a note. Where this book has another English word for the same meaning, its next version takes the common one: 3 words (module (d’une fonction elliptique): absolute value; premier membre: left-hand side; second membre: right-hand side).
+**The words, side by side.** The glossary of this book is not a list for it alone: [the French words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/french.md) shows where the same word occurs in several of our books, what each has for it, and why, where they differ. Since 29 December 2026 that table is also the common list from which our translations start: one English word for one meaning, and the authors' own words kept with a note. Where this book has another English word for the same meaning, its next version takes the common one: 3 words (module (d’une quantité imaginaire): absolute value; premier membre: left-hand side; second membre: right-hand side).
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 
@@ -125,7 +125,7 @@ The review covers the wording, the formulas and the navigation. It does not cert
 
 ## Other editions
 
-- We found no English translation of the book.
+- An earlier English translation of all three volumes: Émile Picard, *Treatise on Analysis*, translated by Chlee, on Scribd: [Volume I](https://www.scribd.com/document/962782804/Traite-Danalyse-Picard-2) (28 August 2025), [Volume II](https://www.scribd.com/document/962782806/Traite-Danalyse-Picard-1) (19 October 2025), [Volume III](https://www.scribd.com/document/962782787/Traite-Danalyse-Picard) (19 November 2025). We did not know of it when this edition was made. The translation here was made from the French and is independent of it.
 - The *Traité* went on with two more volumes, on the theory of functions and on differential equations. They are not in this edition. Later editions of the first volume were revised.
 
 ## Rights
