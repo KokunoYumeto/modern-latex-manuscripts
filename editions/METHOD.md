@@ -130,9 +130,21 @@ Some of our earlier translations were accurate, but often stiff, and they did no
 
 The new paragraphs go back into the older text, and at the joins things get lost: a clause that the older version had moved into a formula, a heading, a note on a title. A reader who checks paragraph by paragraph does not see this. Programs therefore compare all formulas, numbers, notes, headings and stressed words of the finished book with the original ([tools](method/tools)), and we look at some fifty printed pages.
 
+## Who translated it before us
+
+Before a translation begins we look for earlier ones into the same language. We learned this late. On 29 December 2026 we found that Hausdorff's book of 1914, which our edition had called untranslated, was put into English by Chlee in 2024, and Kneser's *Variationsrechnung* by D. H. Delphenich. For single papers by Frobenius, Cantor, Steiner, Poincaré and Minkowski there were earlier translations too. Library catalogues have few of these. They stand on Scribd, on the pages of one translator, in theses and in books of extracts.
+
+- We search by author and title in both languages in OpenAlex, Crossref, Open Library, the Internet Archive, GitHub, Zenodo, Source Library, Scribd and zbMATH, and on the web, and write down the date and the places.
+- Where a complete translation can be read, we make none and link to it.
+- Where ours is there already, passages of the two are compared, and the other one is named on the title page and at the top of the page on GitHub. That no earlier translation was found is said only with the date and the places searched.
+
+## Figures
+
+Every figure is drawn anew in TikZ. A program fits lines and circles to the ink of the scan, and a model decides what meets what. Where the text gives the construction, the figure is calculated from it. The original text has them black, as in the print. In Steiner, Poincaré and Minkowski, and in Klein and Fricke, the English text has them in color, and the color marks the lines that the text speaks of. OpenAI GPT-6.3 Astra at reasoning effort ultra gave the figures of the first three their colors. It worked with the text beside each drawing, and that brought out mistakes of the first drawings: in 59 of the 313 a line ended beside the point where it should meet another. They are mended in both languages.
+
 ## Where it is used
 
-All of it in Landau's *Handbuch*, in Abel's *Œuvres complètes*, in Hausdorff's *Grundzüge der Mengenlehre*, in Bianchi's *Gruppi continui*, in the papers of Cantor, in the *Manuscrits* of Galois, in Dedekind's writings on ideals, fields and modules, in Volumes II to IV of Sylvester's *Collected Mathematical Papers*, in Kummer's papers on the theory of numbers, in Steiner's *Gesammelte Werke* and in volumes of papers by Poincaré, Hensel, Hecke, Floquet, Landau and Lindelöf. The author's voice in the running text of Riemann's *Gesammelte mathematische Werke* and of thirty-three papers by Emmy Noether, in Galois's *Œuvres mathématiques*, Dedekind's *Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*, Hensel's *Zahlentheorie*, and works by Weierstrass, Schottky, Hermite and Lindelöf. For these the original text came from earlier transcriptions, ours or Project Gutenberg's. Each edition says what was done for it.
+All of it in Landau's *Handbuch*, in Abel's *Œuvres complètes*, in Hausdorff's *Grundzüge der Mengenlehre*, in Bianchi's *Gruppi continui*, in the papers of Cantor, in the *Manuscrits* of Galois, in Dedekind's writings on ideals, fields and modules, in Volumes II to IV of Sylvester's *Collected Mathematical Papers*, in Kummer's papers on the theory of numbers, in Steiner's *Gesammelte Werke* and in volumes of papers by Poincaré, Hensel, Hecke, Floquet, Landau, Lindelöf, Minkowski and Schottky. The author's voice in the running text of Riemann's *Gesammelte mathematische Werke* and of thirty-three papers by Emmy Noether, in Galois's *Œuvres mathématiques*, Dedekind's *Stetigkeit und irrationale Zahlen* and *Was sind und was sollen die Zahlen?*, Hensel's *Zahlentheorie*, and works by Weierstrass, Schottky, Hermite and Lindelöf. For these the original text came from earlier transcriptions, ours or Project Gutenberg's. Each edition says what was done for it.
 
 ## Who made this
 
