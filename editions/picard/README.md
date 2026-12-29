@@ -4,6 +4,8 @@
 
 **Reader, 27 December 2026, corrected on 29 December:** [PDF](reader/Picard_Traite_d_analyse_I_1891_French_English_Reader.pdf) (574 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Picard_Treatise_on_Analysis_I_original_and_English.epub) (EPUB, 1.3 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Picard_Treatise_on_Analysis_I_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - **What the book is about.** The volume grew out of Picard’s lectures at the Paris Faculty of Sciences. It begins with the definite integral, goes on to curvilinear, surface and multiple integrals, and applies them to Laplace’s equation and the potential. Then come power series, trigonometric series and multiple series, and at the end a course on the geometry of curves and surfaces.
 - **Where to begin.** The [introduction](reader/Picard_Traite_d_analyse_I_1891_French_English_Reader.pdf#page=288) says what Picard wants with the book. The text asks for nothing beyond the elements of differential calculus, and the third part can be read by itself.
 - **The original text** has the spelling, the punctuation and the misprints of the print. A small circle marks a misprint and leads to a list with the right reading; the English has the right reading at once.

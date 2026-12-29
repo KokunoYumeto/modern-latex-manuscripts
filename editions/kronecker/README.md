@@ -4,6 +4,8 @@
 
 **Reader, 27 December 2026:** [PDF](reader/Kronecker_Grundzuege_De_unitatibus_complexis_1882_German_Latin_English_Reader.pdf) (226 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Kronecker_Arithmetic_Theory_of_Algebraic_Quantities_original_and_English.epub) (EPUB, 0.8 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Kronecker_Arithmetic_Theory_of_Algebraic_Quantities_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - **What the book is about.** Algebraic numbers and algebraic functions are treated together, as quantities that arise from a domain of given elements. The first part is about these domains of rationality, about genera and discriminants, elimination and Galois’s principle. The second finds a greatest common divisor for any integral algebraic quantities. Where Kummer has ideal numbers and Dedekind ideals, Kronecker takes forms with indeterminate coefficients.
 - **The dissertation**, approved when Kronecker was twenty-one, studies the units among the numbers that are made from the periods of the roots of unity.
 - **Where to begin.** With the [introduction and § 1](reader/Kronecker_Grundzuege_De_unitatibus_complexis_1882_German_Latin_English_Reader.pdf#page=115), where Kronecker says what a domain of rationality is and why he needs it.
