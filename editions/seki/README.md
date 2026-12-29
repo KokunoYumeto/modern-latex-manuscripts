@@ -2,7 +2,7 @@
 
 *Mathematical Methods for Revealing the Subtle*, the only book that Seki published himself, in the original kanbun and in English. [日本語の説明](#日本語)
 
-**Reader, 28 December 2026:** [PDF](reader/Seki_Hatsubi_sanpo_1674_Kanbun_English_Reader.pdf) (69 pages) · [LaTeX source](reader/source/)
+**Reader, 29 December 2026:** [PDF](reader/Seki_Hatsubi_sanpo_1674_Kanbun_English_Reader.pdf) (69 pages) · [LaTeX source](reader/source/)
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Seki_Hatsubi_Sanpo_1674_Kanbun_and_English.epub) (EPUB, 0.4 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Seki_Hatsubi_Sanpo_1674_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
@@ -10,7 +10,7 @@
 - **Where to begin.** With [problem 1](reader/Seki_Hatsubi_sanpo_1674_Kanbun_English_Reader.pdf#page=26), three circles in a circle. The appendix explains [how a procedure is written](reader/Seki_Hatsubi_sanpo_1674_Kanbun_English_Reader.pdf#page=57), with problem 2 written out in today’s notation, and has a [table of the fifteen problems](reader/Seki_Hatsubi_sanpo_1674_Kanbun_English_Reader.pdf#page=59) with their answers.
 - **The original text** follows the first printing, in the copy of the Japan Academy. It keeps the forms of the signs and the misprints. A small circle marks a misprint and leads to a list with the right reading; the English has the right reading at once. Left out are the reading marks between the columns, the titles at the fold of the leaves and the marks of owners.
 - **Finding your way.** The numbers in the margin count the leaves of the print and lead to the same leaf in the other language. The words at the top of a page lead to the same problem, and the circle ○ before a step leads to the same step.
-- **The appendix** has a glossary of 55 terms with works in English that use them, a page on the notation, the problems in today’s notation, the two misprints and four remarks, the old books from which words of the preface come, the translation of 1914 by Smith and Mikami beside ours, the sources and the credits.
+- **The appendix** has a glossary of 59 terms with works in English that use them, a page on the notation, the problems in today’s notation, the two misprints and four remarks, the old books from which words of the preface come, the translation of 1914 by Smith and Mikami beside ours, the sources and the credits.
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle. No Japanese font is needed; the signs are drawn from `glyphs.tex`.
 
@@ -49,12 +49,12 @@ Seki gives the problems no titles. The English titles are ours.
 
 ## How it was made
 
-AI-transcribed, AI-translated and AI-edited, on 27 and 28 December 2026.
+AI-transcribed, AI-translated and AI-edited, on 27 and 28 December 2026. On 29 December the English was read beside the earlier translations of parts of the book and changed in 146 places.
 
 - **Kanbun text.** ChatGPT made a first transcription as far as problem 13 in June 2026; the model was not recorded. OpenAI GPT-6.2 Sol at reasoning effort max corrected and completed it from the photographs on 27 December 2026, in seven parts. Claude Opus 5.5 at effort high read it beside the photographs, column by column, in three separate runs. A program had put 44 errors into the text that it read, and it found 43. Claude Opus 5.6 at effort high looked at doubtful signs on enlarged photographs. 126 signs were corrected, most of them other forms of the same sign: the edition keeps the forms of the print, such as 筭 beside 算. A few errors may remain.
 - **English.** GPT-6.2 Sol at reasoning effort max translated the whole book anew in the same seven runs. The cost was not recorded.
 - **The author’s voice.** The translator was told to imagine the author speaking today: the same person, with the same temper and pace, in an English that a reader takes in at the first reading. The author’s images stay, the English is as formal as the author meant to sound, and nothing is added. The instructions name what makes a translation dead.
-- **The check of the English.** Claude Opus 5.5 at effort high read the English beside the kanbun, paragraph by paragraph, and Claude Opus 5.6 at effort max read it once more. Changes of meaning had been put in for both readings, 5 and 24, and all were found. The words of the preface that come from the Chinese classics were looked up there; the appendix prints the old sentences.
+- **The check of the English.** Claude Opus 5.5 at effort high read the English beside the kanbun, paragraph by paragraph, and Claude Opus 5.6 at effort max read it once more. Changes of meaning had been put in for both readings, 5 and 24, and all were found. The words of the preface that come from the Chinese classics were looked up there; the appendix prints the old sentences. On 29 December 2026 Claude Opus 5.6 at effort max laid the older English translations of parts of the book beside ours and changed 146 places after them; the products of the lists, the leaf marks and the steps of the two languages were then compared by program once more.
 - **The calculation.** A program read the 256 products of the lists out of the kanbun and out of the English, and they agree. The other steps were entered by hand, following the text, and the procedures were carried out with exact polynomials, except that of problem 14, of which the book has only a sketch. In problem 5 the print adds a term that has to be subtracted, and in problem 15 seven signs are missing. Takebe has the right words in both places. The equation of problem 7, of degree 52, belongs to a condition other than the one in the question; the question leads to the degree 36, and a later state of the print has this. The answers to all fifteen problems were calculated from their conditions. No mathematician has checked these results.
 - **Figures.** GPT-6.2 Sol drew the 14 figures anew after the print. In problems 9 and 11 they stand at the head of the problem, not after the question.
 - **What we tried, and what changed.** The instructions had “copies” for 段, the number of times that a product is taken, and “method of inversion” for 飜法. In long lists the first read badly, and to a mathematician the second says something else. They became “times”, in about three hundred places, and “reversal method”. For some expressions, such as 就分, the literature has more than one explanation, or none; the glossary says so. For problem 14 we first took the answers from the literature. Our own calculation showed that three of the six lengths given there belong to another value of one condition. What we tried in all our books stands in how_it_was_made.yaml.
@@ -70,7 +70,9 @@ The review covers the wording, the procedures and the navigation. No mathematici
 
 - We found no complete English translation. David Eugene Smith and Yoshio Mikami translated problem 1 with its procedure and gave problems 12 and 14 in modern notation ([*A History of Japanese Mathematics*](https://archive.org/details/historyofjapanes00smitiala/page/96/mode/2up), 1914, pp. 96–101).
 - A passage of the preface is in Annick Horiuchi, *Japanese Mathematics in the Edo Period (1600–1868)*, translated from the French by Silke Wimmer-Zagier (Basel: Birkhäuser, 2010), p. 140. Silke Wimmer-Zagier and Don Zagier translate the question of problem 4 and discuss Seki’s procedure ([*Some questions and observations around the mathematics of Seki Takakazu*](https://people.mpim-bonn.mpg.de/zagier/files/seki/fulltext.pdf), 2013).
+- These passages were read beside ours on 29 December 2026, and our wording was changed where theirs was better. The glossary gives other words of theirs beside ours.
 - In modern Japanese: 小川束, 関孝和「発微算法」現代語訳と解説 (1994), and the [collected works of 2023](https://ndlsearch.ndl.go.jp/books/R100000002-I033080751).
+- Problem 14 with 60.8 in place of 60.08 was solved by 木村欣司, 平野照比古 and 横山和弘 ([関孝和の問題を解く](https://www.jssac.org/Editor/Suushiki/V11/No3/V11N3,4_105.pdf), 2005); our table has the same six lengths. The appendix names the other studies of the book that we found.
 
 ## Rights
 
