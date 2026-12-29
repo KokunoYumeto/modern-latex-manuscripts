@@ -158,9 +158,9 @@ def main():
     title = args.title or args.input.name
     lines = [
         f"# PRE-TRANSLATION THREE-PLANE GLOSSARY FOR: {title} ({args.lang.upper()})",
-        "# Generated from the verified Three-Plane Master Glossary before translation.",
-        "# Follow each frame-specific rendering below; read the primary source-language definition first",
-        "# so neither 19th-century missionary/colonial defaults nor invented root-etymologies enter the translation.",
+        "# Selected senses with source references from the Three-Plane Master Glossary.",
+        "# Digital quotation segments were checked against the named digital texts; scan-cited rows record page references from edition witness lists.",
+        "# Follow each frame-specific rendering below; read the primary source-language definition in context first.",
         "",
     ]
     for r, hits, locs in matched:

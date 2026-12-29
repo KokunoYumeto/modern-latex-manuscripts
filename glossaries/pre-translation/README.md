@@ -1,8 +1,8 @@
 # Three-Plane Pre-Translation Glossaries & Compact Book Integration
 
-**793 Three-Plane master entries · 421 verbatim primary-language witnesses (`0` unverified) · 6 pre-translation prompt bundles for queued works**
+**793 Three-Plane master entries · 421 primary-language witness records (`328` digital-corpus segment/page verified, `93` scan-cited edition references, `0` unverified) · 6 pre-translation prompt bundles**
 
-When a model translates Sanskrit, Classical Arabic, or Classical Chinese mathematical and astronomical texts into English without an explicit pre-translation glossary in context, it defaults to the highest-frequency English pairings in nineteenth-century colonial and missionary lexicons (*satyāṃ devatām* → `"the only true god"`, *codanā / vidhi* → `"command"`, *yajña* → `"sacrifice"`, *ʿuqr* → `"dowry"`, *al-ḥanīf* → `"pagan"`, *shénmíng* 神明 → `"spirits"`, *xìngmìng* 性命 → `"destiny"`), or over-corrects into invented root-etymologies (*deva* → `"the shining ones"`).
+When a model translates Sanskrit, Classical Arabic, or Classical Chinese mathematical and astronomical texts into English without an explicit pre-translation glossary in context, it frequently defaults to nineteenth-century colonial and missionary dictionary glosses (*satyāṃ devatām* → `"the only true god"`, *codanā / vidhi* → `"command"`, *yajña* → `"sacrifice"`, *ʿuqr* → `"dowry"`, *al-ḥanīf* → `"pagan"`, *shénmíng* 神明 → `"spirits"`, *xìngmìng* 性命 → `"destiny"`), or over-corrects into invented root-etymologies (*deva* → `"the shining ones"`).
 
 This directory provides the unified **pre-translation glossary pipeline** and **compact book-appendix formatter** so that:
 1. **Translation starts from settled, frame-disambiguated terms** anchored in original-language definitions *before* any chapter request is sent to a model.
