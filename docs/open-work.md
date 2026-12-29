@@ -1,6 +1,6 @@
 # What is whole, and what is open
 
-State of 28 December 2026. For every work in this collection: what is complete, and what is missing. The links to read are on the [front page](../README.md).
+State of 29 December 2026. For every work in this collection: what is complete, and what is missing. The links to read are on the [front page](../README.md).
 
 "Whole" means that the text runs from the first page of the work to the last. How each text was made and checked is said on its own page. The texts are AI-produced, and no person has checked them unless the page says so.
 
@@ -21,25 +21,32 @@ State of 28 December 2026. For every work in this collection: what is complete, 
 | [Gotthold Eisenstein](https://github.com/KokunoYumeto/eisenstein-mathematical-papers), all 54 papers, notes and letters | the original languages, English | |
 | [Sophus Lie and Friedrich Engel](https://github.com/KokunoYumeto/lie-engel-transformationsgruppen), *Transformationsgruppen* II and III | German, English | Volume I (1888, 632 pages) is not here |
 | [Paul Gordan](https://github.com/KokunoYumeto/paul-gordan): *Invariantentheorie* I and II, the three short works, and *Abelsche Functionen* with Alfred Clebsch | German or Latin, English | |
+| [Gaston Floquet](../editions/floquet-papers/), the papers of 1883 and 1884 on periodic coefficients | French, English | his thesis of 1879 is not here |
 | [Felix Hausdorff](../editions/hausdorff/), *Grundzüge der Mengenlehre* (1914) | German, English | |
 | [Kurt Hensel](../editions/hensel/), *Zahlentheorie* (1913) | German, English | |
+| [Hensel](../editions/hensel-papers/), the papers of 1897, 1901 and 1904 on p-adic numbers, and *Theorie der algebraischen Zahlen* (1908) | German, English | his other papers are not here |
 | [Charles Hermite](../editions/hermite/), *Sur quelques applications des fonctions elliptiques* (1885) | French, English | his *Œuvres* are not here |
 | [Edmund Landau](../editions/landau/), *Handbuch der Lehre von der Verteilung der Primzahlen* I and II (1909) | German, English | |
 | [Landau](../editions/landau-einfuehrung/), *Einführung in die elementare und analytische Theorie der algebraischen Zahlen und der Ideale* (1918) | German, English | |
+| [Landau](../editions/landau-papers/), four papers of 1903, 1912 and 1918 | German, English | his other papers are not here |
 | [Hermann Minkowski](../editions/minkowski-geometrie/), *Geometrie der Zahlen* (1896, 1910) | German, English | the foreword and the list of signs and words by Hilbert and Speiser (1910) are left out, since they are still protected |
 | [Minkowski](../editions/minkowski-approximationen/), *Diophantische Approximationen* (1907) | German, English | |
 | [Erich Hecke](../editions/hecke/), *Vorlesungen über die Theorie der algebraischen Zahlen* (1923) | German, English | |
+| [Hecke](../editions/hecke-papers/), twelve papers on zeta functions and modular forms (1917–1928) | German, English | four papers from the *Abhandlungen* of the Hamburg seminar (1926 to 1930) are not here, because no scan of them was at hand; nor are his papers after 1928 |
 | [Felix Klein and Robert Fricke](../editions/klein-fricke/), *Vorlesungen über die Theorie der elliptischen Modulfunctionen* I and II (1890, 1892) | German, English | |
 | [Leopold Kronecker](../editions/kronecker/), *Grundzüge einer arithmetischen Theorie der algebraischen Grössen* (1882) with *De unitatibus complexis* (1845) | German, Latin, English | his *Werke* are not here |
 | [Ernst Eduard Kummer](../editions/kummer/), the papers on the theory of numbers (1837–1874) and the letters to Kronecker | German, Latin, French, English | his papers on functions, geometry and optics are not here |
 | [Émile Picard](../editions/picard/), *Traité d’analyse* I (1891) | French, English | Volumes II and III are not here |
 | [Henri Poincaré](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1), *Œuvres* I (1928), the papers on differential equations | French, English | some lines of a note on p. 336, after N. E. Nörlund, are left out, since they are still protected; the other volumes are not here |
+| [Poincaré](../editions/poincare-papers/), seven papers of 1887 to 1912 on Fuchsian functions, uniformization, rational points and the last geometric theorem | French, English | the great papers of 1882 to 1884 on Fuchsian functions are not here |
 | [Ernst Lindelöf](../editions/lindelof/), *Le calcul des résidus* (1905) | French, English | |
+| [Lindelöf](../editions/lindelof-papers/), three papers of 1894 and 1908, one of them with Edvard Phragmén | French, English | his other papers are not here |
 | [Friedrich Schottky](../editions/schottky/), *Abriss einer Theorie der Abel’schen Functionen von drei Variabeln* (1880) | German, English | |
 | [Seki Takakazu](../editions/seki/), *Hatsubi sanpō* (1674) | Kanbun, English | the small reading marks between the columns are left out; the writings that were printed after his death are not here |
 | [Karl Weierstrass](../editions/weierstrass/), *Theorie der Abel’schen Functionen* (1849, 1854, 1856) | German, English | his *Werke* are not here |
 | [James Clerk Maxwell](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism), *A Treatise on Electricity and Magnetism* I and II (1873) | English | |
 | [J. Willard Gibbs](https://github.com/KokunoYumeto/gibbs-scientific-papers), *Scientific Papers* I and II (1906) | English | |
+| [Jacob Steiner](../editions/steiner-werke/), *Gesammelte Werke* I and II (1881, 1882) | German, French, Italian, English | his lectures, which others published in 1867, are not here |
 | [Ernst Steinitz](../editions/steinitz/), twenty-three papers | German, English; eighteen also in Chinese | two papers in the *Archiv der Mathematik und Physik* (1908 and 1910, 73 pages) are not here, because no scan of them was at hand |
 | [Adolf Kneser](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung), *Variationsrechnung* | German, English, Chinese | |
 | [Luigi Bianchi](https://github.com/KokunoYumeto/bianchi-lezioni), *Lezioni di geometria differenziale* I–III (1902, 1903, 1909) | Italian, English; Volume I also in Chinese | |
