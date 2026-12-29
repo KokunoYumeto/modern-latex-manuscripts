@@ -2,7 +2,7 @@
 
 For each of our translations we write down which English word stands for which word of the original, where it occurs, and which works in English use that word. The lists are printed at the end of the books. Here they are as tables, so that one can search them, correct them and use them for other translations.
 
-**All of them in one table:** [all_terms.tsv](all_terms.tsv), 8,344 lines from 68 glossaries with 7,959 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
+**All of them in one table:** [all_terms.tsv](all_terms.tsv), 8,401 lines from 69 glossaries with 8,016 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
 
 **Side by side:** the lists belong together. One page for each language shows where the same word stands in several books, what each has for it, and why, where they differ: [Sanskrit](side-by-side/sanskrit.md) · [Chinese, with the Korean and the Japanese book](side-by-side/chinese.md) · [Arabic](side-by-side/arabic.md) · [German](side-by-side/german.md) · [French](side-by-side/french.md) · [Latin](side-by-side/latin.md) · [Italian](side-by-side/italian.md). For German, French, Latin and Italian the table is also the common list from which every new translation starts: one English word for one meaning in all our books, and the authors' own words kept with a note (29 December 2026). Whoever knows these languages is invited to check them: nobody here is an expert, and an [issue](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues) with one line is enough.
 
@@ -22,9 +22,10 @@ All into English.
 | al-Battānī | *Zīj*, with Nallino’s Latin | Arabic | 380 | [glossary](https://github.com/KokunoYumeto/al-battani/blob/main/EN/glossary.tsv) |
 | al-Battānī | the commentary on the *Zīj* | Arabic | 43 | [glossary](https://github.com/KokunoYumeto/al-battani/blob/main/EN/commentary/glossary.tsv) |
 | al-Ṭūsī | كتاب الشكل القطاع *On the Cutting Figure* | Arabic | 70 | [glossary](https://github.com/KokunoYumeto/arabic-mathematical-classics/blob/main/tusi-cutting-figure/glossary.tsv) |
-| Brahmagupta | *Brāhmasphuṭasiddhānta* | Sanskrit | 68 | [glossary](https://github.com/KokunoYumeto/brahmagupta/blob/main/translation/glossary_cited.tsv) |
+| Brahmagupta | *Brāhmasphuṭasiddhānta* | Sanskrit | 80 | [glossary](https://github.com/KokunoYumeto/brahmagupta/blob/main/translation/glossary_cited.tsv) |
 | Brahmagupta | *Khaṇḍakhādyaka*, with what the old commentators say | Sanskrit | 39 | [words](https://github.com/KokunoYumeto/brahmagupta/blob/main/khandakhadyaka/read/appendices/words.md) |
-| Nīlakaṇṭha | आर्यभटीयभाष्यम् *Commentary on the Āryabhaṭīya* | Sanskrit | 111 | [glossary](https://github.com/KokunoYumeto/nilakantha/blob/main/glossary.tsv) |
+| Nīlakaṇṭha | आर्यभटीयभाष्यम् *Commentary on the Āryabhaṭīya* | Sanskrit | 103 | [glossary](https://github.com/KokunoYumeto/nilakantha/blob/main/glossary.tsv) |
+| Nīlakaṇṭha | the words of his world, with what he and other Sanskrit authors say of them | Sanskrit | 53 | [words](https://github.com/KokunoYumeto/nilakantha/blob/main/glossary/words.tsv) |
 | Master Sun | 孫子算經 | Chinese | 65 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/sunzi-suanjing/glossary.tsv) |
 |  | 九章算術 *The Nine Chapters*, with Liu Hui’s commentary | Chinese | 92 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/jiuzhang-suanshu/glossary.tsv) |
 | Li Ye | 測圓海鏡 *Sea Mirror of Circle Measurements* | Chinese | 70 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/ceyuan-haijing/glossary.tsv) |
@@ -201,8 +202,8 @@ Some words of old books have no English counterpart, and the customary ones brin
 | Chinese | words of the prefaces of the four classics, with English | 47 | [table](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/jiuzhang-suanshu/translation-20261224/old-readers.tsv) |
 | Chinese | words of the *Introduction to Mathematical Studies*, with English | 25 | [table](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/suanxue-qimeng/quotations.tsv) |
 | Chinese | words of the *Outline of the Nine Numbers*, with English | 50 | [table](https://github.com/KokunoYumeto/gusuryak/blob/main/quotations.tsv) |
-| Sanskrit | words of the *Brāhmasphuṭasiddhānta* | 73 | [table](https://github.com/KokunoYumeto/brahmagupta/blob/main/translation/old_readers.tsv) |
-| Sanskrit | words of Nīlakaṇṭha's *Commentary on the Āryabhaṭīya*, with English | 35 | [table](https://github.com/KokunoYumeto/nilakantha/blob/main/quotations.tsv) |
+| Sanskrit | words of the *Brāhmasphuṭasiddhānta*, with English | 118 | [table](https://github.com/KokunoYumeto/brahmagupta/blob/main/translation/old_readers.tsv) |
+| Sanskrit | words of Nīlakaṇṭha's *Commentary on the Āryabhaṭīya*, with English | 210 | [table](https://github.com/KokunoYumeto/nilakantha/blob/main/glossary/witnesses.tsv) |
 | Sanskrit | words of the *Khaṇḍakhādyaka*, with what its old commentators say | | [page](https://github.com/KokunoYumeto/brahmagupta/blob/main/khandakhadyaka/read/appendices/words.md) |
 
 The large Arabic table contains the two of the single works.
