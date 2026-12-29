@@ -46,6 +46,7 @@ State of 29 December 2026. For every work in this collection: what is complete, 
 | [Karl Weierstrass](../editions/weierstrass/), *Theorie der Abel’schen Functionen* (1849, 1854, 1856) | German, English | his *Werke* are not here |
 | [James Clerk Maxwell](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism), *A Treatise on Electricity and Magnetism* I and II (1873) | English | |
 | [J. Willard Gibbs](https://github.com/KokunoYumeto/gibbs-scientific-papers), *Scientific Papers* I and II (1906) | English | |
+| [Jacob Steiner](../editions/steiner-werke/), *Gesammelte Werke* I and II (1881, 1882) | German, French, Italian, English | his lectures, which others published in 1867, are not here |
 | [Ernst Steinitz](../editions/steinitz/), twenty-three papers | German, English; eighteen also in Chinese | two papers in the *Archiv der Mathematik und Physik* (1908 and 1910, 73 pages) are not here, because no scan of them was at hand |
 | [Adolf Kneser](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung), *Variationsrechnung* | German, English, Chinese | |
 | [Luigi Bianchi](https://github.com/KokunoYumeto/bianchi-lezioni), *Lezioni di geometria differenziale* I–III (1902, 1903, 1909) | Italian, English; Volume I also in Chinese | |
