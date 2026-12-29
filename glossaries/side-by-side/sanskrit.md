@@ -1,10 +1,10 @@
 # Sanskrit: the words of our books side by side
 
-The lists were made for one book each, before it was translated, from sentences in old dictionaries and in the old books themselves. They are one piece of work all the same: the same word ought to have the same English in all books, or there ought to be a reason. This page shows where that is so. [`sanskrit.tsv`](sanskrit.tsv) beside it has all 682 words with one column for each book.
+The lists were made for one book each, before it was translated, from sentences in old dictionaries and in the old books themselves. They are one piece of work all the same: the same word ought to have the same English in all books, or there ought to be a reason. This page shows where that is so. [`sanskrit.tsv`](sanskrit.tsv) beside it has all 697 words with one column for each book.
 
 | Book | List |
 |---|---|
-| Brahmagupta, *Brāhmasphuṭasiddhānta* (628) | [399 words](https://github.com/KokunoYumeto/brahmagupta/blob/main/translation/glossary_cited.tsv) |
+| Brahmagupta, *Brāhmasphuṭasiddhānta* (628) | [416 words](https://github.com/KokunoYumeto/brahmagupta/blob/main/translation/glossary_cited.tsv) |
 | Brahmagupta, *Khaṇḍakhādyaka* (665) | [106 words](https://github.com/KokunoYumeto/brahmagupta/blob/main/khandakhadyaka/read/appendices/words.md) |
 | Nīlakaṇṭha (16th century) | [446 words](https://github.com/KokunoYumeto/nilakantha/blob/main/glossary.tsv) |
 
@@ -16,7 +16,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 
 ## The table
 
-213 words stand in two lists or more. Where the English is the same, it is given once. Where it is not, every book has its own, and the last column says why. **In the next version** marks words that differ without a good reason; they are made one when the book is set again.
+214 words stand in two lists or more. Where the English is the same, it is given once. Where it is not, every book has its own, and the last column says why. **In the next version** marks words that differ without a good reason; they are made one when the book is set again.
 
 | Word | English | |
 |---|---|---|
@@ -25,7 +25,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | अगस्त्य *agastya* | Agastya | in 2 lists |
 | अग्र *agra* | remainder | in 2 lists |
 | अहर्गण *ahargaṇa* | number of days elapsed | in 3 lists |
-| अज *aja* | *Brāhmasphuṭasiddhānta*: Aries · Nīlakaṇṭha: the one who is never born | Two words of the same form: ram, for Aries, and “not born,” for the one who is never born. |
+| अज *aja* | *Brāhmasphuṭasiddhānta*: Aries · Nīlakaṇṭha: the Unborn | Two words of the same form: ram, for Aries, and “not born,” for the Unborn. |
 | अक्ष *akṣa* | geographical latitude | in 3 lists |
 | अमर *amara* | gods | in 2 lists |
 | अन्तर *antara* | difference | in 2 lists |
@@ -44,7 +44,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | भ *bha* | asterism | in 3 lists |
 | भगण *bhagaṇa* | revolution | in 2 lists |
 | भगोल *bhagola* | sphere of the stars | in 2 lists |
-| भेद *bheda* | one covering the other | in 2 lists |
+| भेद *bheda* | *Brāhmasphuṭasiddhānta*: feature · *Khaṇḍakhādyaka*: one covering the other · Nīlakaṇṭha: one covering the other |  |
 | भुक्ति *bhukti* | daily motion | in 3 lists |
 | भाग *bhāga* | degree | in 2 lists |
 | भागहार *bhāgahāra* | *Brāhmasphuṭasiddhānta*: division · Nīlakaṇṭha: divisor | Taking away the parts: the dividing, and the number that divides. |
@@ -65,7 +65,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | देशान्तर *deśāntara* | difference of longitude | in 2 lists |
 | धन *dhana* | positive | in 2 lists |
 | धनुस् *dhanus* | arc | in 2 lists |
-| धर्म *dharma* | *Brāhmasphuṭasiddhānta*: what is right to do · Nīlakaṇṭha: what is right | What holds things up: what is right. In a rule about rites, what is right to do. |
+| धर्म *dharma* | *Brāhmasphuṭasiddhānta*: what does good · Nīlakaṇṭha: what does good | What does good. Śabara (on *Mīmāṃsāsūtra* 1.1.2): just what brings about the better is called by the word dharma. |
 | ध्रुवक *dhruvaka* | *Khaṇḍakhādyaka*: polar longitude · Nīlakaṇṭha: epoch constant | What stays fixed: the polar longitude of a star, and a constant for the epoch of a handbook. |
 | द्युगण *dyugaṇa* | number of days elapsed | in 3 lists |
 | द्युज्या *dyujyā* | day radius | in 2 lists |
@@ -104,7 +104,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | कर्ण *karṇa* | hypotenuse | in 3 lists |
 | केन्द्र *kendra* | anomaly | in 3 lists |
 | खगोल *khagola* | sphere of the sky | in 2 lists |
-| खमध्य *khamadhya* | zenith | in 2 lists |
+| खमध्य *khamadhya* | *Brāhmasphuṭasiddhānta*: the middle of the sky · Nīlakaṇṭha: zenith | The middle of the sky. In Brahmagupta (2.18) it is the meridian, where the Sun stands at noon; in Nīlakaṇṭha it is mostly the zenith. |
 | कोटि *koṭi* | upright | in 2 lists |
 | कोटिज्या *koṭijyā* | Cosine | in 2 lists |
 | कोटिफल *koṭiphala* | upright result | in 2 lists |
@@ -147,13 +147,13 @@ Nobody behind these books is an expert on this language. They were made by a per
 | फल *phala* | *Brāhmasphuṭasiddhānta*: the fruit · *Khaṇḍakhādyaka*: correction, result · Nīlakaṇṭha: the fruit; interest; area | Fruit: the third number in the rule of three, and what any calculation bears: a result, a correction, an area, interest. |
 | पितृ *pitṛ* | ancestors | in 2 lists |
 | प्रग्रह *pragraha* | the touch | in 2 lists |
-| प्रलय *pralaya* | *Brāhmasphuṭasiddhānta*: to dissolve, when everything sinks back · Nīlakaṇṭha: the time when everything has sunk back | Dissolving. At the end of Brahmā’s day everything sinks back. |
+| प्रलय *pralaya* | *Brāhmasphuṭasiddhānta*: the time when everything sinks back · Nīlakaṇṭha: the time when everything has sunk back | At the end of Brahmā’s day everything sinks back into what it came from. |
 | प्रमाण *pramāṇa* | the measure | in 2 lists |
 | प्रायश्चित्त *prāyaścitta* | *Brāhmasphuṭasiddhānta*: a rite that puts things right · Nīlakaṇṭha: putting things right | What one does to put right something that was done wrong. |
 | प्राण *prāṇa* | breath | in 3 lists |
 | पुण्य *puṇya* | what does good | in 2 lists |
 | पाद *pāda* | *Brāhmasphuṭasiddhānta*: foot-book · Nīlakaṇṭha: chapter | Foot, quarter: one of the four chapters of the *Āryabhaṭīya*, and short for a kind of handbook, the foot-book. |
-| पात *pāta* | node | in 3 lists |
+| पात *pāta* | *pāta*; node | in 3 lists |
 | रेखा *rekhā* | prime meridian | in 2 lists |
 | राहु *rāhu* | Rāhu | in 2 lists |
 | राशि *rāśi* | sign | in 2 lists |
@@ -198,6 +198,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | वक्र *vakra* | retrograde | in 3 lists |
 | वलन *valana* | deflection | in 3 lists |
 | वर्ग *varga* | square | in 2 lists |
+| विकल *vikala* | *Brāhmasphuṭasiddhānta*: fraction in sixtieths · *Khaṇḍakhādyaka*: residual arc |  |
 | विकला *vikalā* | second | in 2 lists |
 | विक्षेप *vikṣepa* | latitude | in 3 lists |
 | विमर्द *vimarda* | totality | in 2 lists |

@@ -1,6 +1,6 @@
 # Chinese, with the Korean and the Japanese book: the words of our books side by side
 
-The lists were made for one book each, before it was translated, from sentences in old dictionaries and in the old books themselves. They are one piece of work all the same: the same word ought to have the same English in all books, or there ought to be a reason. This page shows where that is so. [`chinese.tsv`](chinese.tsv) beside it has all 925 words with one column for each book.
+The lists were made for one book each, before it was translated, from sentences in old dictionaries and in the old books themselves. They are one piece of work all the same: the same word ought to have the same English in all books, or there ought to be a reason. This page shows where that is so. [`chinese.tsv`](chinese.tsv) beside it has all 927 words with one column for each book.
 
 Choi Seok-jeong wrote in Korea and Seki in Japan, both in Chinese. Units and names stand in the Korean and the Japanese reading there.
 
@@ -12,7 +12,7 @@ Choi Seok-jeong wrote in Korea and Seki in Japan, both in Chinese. Units and nam
 | 測圓海鏡 Li Ye (1248) | [97 words](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/ceyuan-haijing/glossary.tsv) |
 | 算學啓蒙 Zhu Shijie (1299) | [339 words](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/suanxue-qimeng/glossary.tsv) |
 | 發微算法 Seki (1674) | [67 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/seki/glossary.tsv) |
-| 九數略 Choi Seok-jeong (about 1700) | [375 words](https://github.com/KokunoYumeto/gusuryak/blob/main/glossary.tsv) |
+| 九數略 Choi Seok-jeong (about 1700) | [377 words](https://github.com/KokunoYumeto/gusuryak/blob/main/glossary.tsv) |
 
 The sentences that show what the words of the *Gusuryak* meant: [quotations](https://github.com/KokunoYumeto/gusuryak/blob/main/quotations.tsv).
 
