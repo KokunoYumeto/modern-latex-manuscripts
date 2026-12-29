@@ -2,7 +2,7 @@
 
 For each of our translations we write down which English word stands for which word of the original, where it occurs, and which works in English use that word. The lists are printed at the end of the books. Here they are as tables, so that one can search them, correct them and use them for other translations.
 
-**All of them in one table:** [all_terms.tsv](all_terms.tsv), 7,679 lines from 63 glossaries with 7,294 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
+**All of them in one table:** [all_terms.tsv](all_terms.tsv), 7,732 lines from 64 glossaries with 7,347 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
 
 **Side by side:** the lists belong together. One page for each language shows where the same word stands in several books, what each has for it, and why, where they differ: [Sanskrit](side-by-side/sanskrit.md) · [Chinese, with the Korean and the Japanese book](side-by-side/chinese.md) · [Arabic](side-by-side/arabic.md) · [German](side-by-side/german.md) · [French](side-by-side/french.md) · [Latin](side-by-side/latin.md) · [Italian](side-by-side/italian.md). For German, French, Latin and Italian the table is also the common list from which every new translation starts: one English word for one meaning in all our books, and the authors' own words kept with a note (29 December 2026). Whoever knows these languages is invited to check them: nobody here is an expert, and an [issue](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues) with one line is enough.
 
@@ -73,6 +73,7 @@ All into English.
 | Edmund Landau | *Papers on Prime Numbers, Prime Ideals and Class Numbers* (1903–1918) | German | 105 | [glossary](../editions/landau-papers/glossary.tsv) |
 | Sophus Lie and Friedrich Engel | *Theorie der Transformationsgruppen* II, III | German | 231 | [glossary](https://github.com/KokunoYumeto/lie-engel-transformationsgruppen/blob/main/terms/glossary.tsv) |
 | Ernst Lindelöf | *Le calcul des résidus* | French | 83 | [glossary](../editions/lindelof/glossary.tsv) |
+| Ernst Lindelöf | *Three Papers* (1894, 1908), one with Edvard Phragmén | French | 53 | [glossary](../editions/lindelof-papers/glossary.tsv) |
 | Hermann Minkowski | *Geometrie der Zahlen* | German | 98 | [glossary](../editions/minkowski-geometrie/glossary.tsv) |
 | Hermann Minkowski | *Diophantische Approximationen* | German | 68 | [glossary](../editions/minkowski-approximationen/glossary.tsv) |
 | Émile Picard | *Traité d’analyse* I | French | 71 | [glossary](../editions/picard/glossary.tsv) |
