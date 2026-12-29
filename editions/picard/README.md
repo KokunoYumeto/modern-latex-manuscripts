@@ -2,6 +2,8 @@
 
 *Traité d’analyse*, tome I: simple and multiple integrals, Laplace’s equation and its applications, expansions in series, geometric applications of infinitesimal calculus. The first edition, whole, in French and in English, with the 21 figures.
 
+**An earlier translation.** Chlee translated this volume into English before us: *Treatise on Analysis, Vol I*, 28 August 2025, [on Scribd](https://www.scribd.com/document/962782804/Traite-Danalyse-Picard-2) (416 pages, the text of 1891 in English). We did not know of it when we made ours from the French. We then compared the two sentence by sentence and changed 53 places of ours; three slips of the print were found on the way, and the glossary gives Chlee’s word beside ours. What this edition has besides: the French text, linked page by page, a guide to the notation and a list of the misprints.
+
 **Reader, 27 December 2026, corrected on 29 December:** [PDF](reader/Picard_Traite_d_analyse_I_1891_French_English_Reader.pdf) (578 pages) · [LaTeX source](reader/source/)
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Picard_Treatise_on_Analysis_I_original_and_English.epub) (EPUB, 1.3 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Picard_Treatise_on_Analysis_I_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
