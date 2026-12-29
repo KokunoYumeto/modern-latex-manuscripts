@@ -2,7 +2,7 @@
 
 For each of our translations we write down which English word stands for which word of the original, where it occurs, and which works in English use that word. The lists are printed at the end of the books. Here they are as tables, so that one can search them, correct them and use them for other translations.
 
-**All of them in one table:** [all_terms.tsv](all_terms.tsv), 8,401 lines from 69 glossaries with 8,016 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
+**All of them in one table:** [all_terms.tsv](all_terms.tsv), 8,604 lines from 70 glossaries with 8,219 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
 
 **Side by side:** the lists belong together. One page for each of the old languages shows where the same word stands in several books, what each has for it, and why, where they differ: [Sanskrit](side-by-side/sanskrit.md) · [Chinese, with the Korean and the Japanese book](side-by-side/chinese.md) · [Arabic](side-by-side/arabic.md). Whoever knows these languages is invited to check them: nobody here is an expert, and an [issue](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues) with one line is enough.
 
@@ -79,6 +79,7 @@ All into English.
 | Ernst Lindelöf | *Three Papers* (1894, 1908), one with Edvard Phragmén | French | 53 | [glossary](../editions/lindelof-papers/glossary.tsv) |
 | Hermann Minkowski | *Geometrie der Zahlen* | German | 98 | [glossary](../editions/minkowski-geometrie/glossary.tsv) |
 | Hermann Minkowski | *Diophantische Approximationen* | German | 68 | [glossary](../editions/minkowski-approximationen/glossary.tsv) |
+| Hermann Minkowski | *Papers on the Geometry of Numbers and on Convex Bodies* (1891–1911) | German, French | 203 | [glossary](../editions/minkowski-papers/glossary.tsv) |
 | Émile Picard | *Traité d’analyse* I | French | 71 | [glossary](../editions/picard/glossary.tsv) |
 | Henri Poincaré | *Papers on Fuchsian Functions, Uniformization and the Arithmetic of Curves* (1887–1912) | French | 129 | [glossary](../editions/poincare-papers/glossary.tsv) |
 | Henri Poincaré | *Œuvres* I | French | 81 | [glossary](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1/blob/main/glossary.tsv) |
