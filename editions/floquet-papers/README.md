@@ -1,8 +1,8 @@
 # Gaston Floquet, *Papers on Linear Differential Equations with Periodic Coefficients*, 1883 and 1884, in French and English
 
-The two papers in which Gaston Floquet (1847–1920) found what the solutions of a linear differential equation look like when its coefficients are periodic, and the short addition that followed them. Floquet theory began here. We know of no earlier English version.
+The two papers in which Gaston Floquet (1847–1920) found what the solutions of a linear differential equation look like when its coefficients are periodic, and the short addition that followed them. Floquet theory began here. A. R. Forsyth retells the two papers in English in his [*Theory of Differential Equations*](https://archive.org/details/bwb_KV-620-604), volume IV (1902). A search on 29 December 2026 found no translation; the places searched are named at the end of the book, under “Earlier translations”.
 
-**Reader, 29 December 2026:** [PDF](reader/Floquet_Papers_on_Differential_Equations_with_Periodic_Coefficients_1883-1884_Original_and_English.pdf) (130 pages) · [LaTeX source](reader/source/)
+**Reader, 29 December 2026:** [PDF](reader/Floquet_Papers_on_Differential_Equations_with_Periodic_Coefficients_1883-1884_Original_and_English.pdf) (129 pages) · [LaTeX source](reader/source/)
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Floquet_Periodic_Coefficients_original_and_English.epub) (EPUB, 0.5 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Floquet_Periodic_Coefficients_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
@@ -10,7 +10,7 @@ The two papers in which Gaston Floquet (1847–1920) found what the solutions of
 - **Doubly periodic coefficients (1884).** The same question for two periods, after Hermite’s work on Lamé’s equation and a theorem of Picard.
 - **Addition to a memoir (1884).** When a differential expression cannot be decomposed into factors of the first order.
 - The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Where Floquet refers to a formula or a section of the same paper, the reference is a link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
-- The appendix has a glossary of 54 entries with works in English that use the terms, a guide to the notation, a list of 42 misprints, a table of seven errors and gaps in the mathematics, and notes on what became of the results.
+- The appendix has a glossary of 45 entries with works in English that use the terms, a guide to the notation, a list of 42 misprints, a table of seven errors and gaps in the mathematics, and notes on what became of the results.
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 

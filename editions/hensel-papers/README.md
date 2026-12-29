@@ -1,8 +1,8 @@
-# Kurt Hensel, *Papers on p-adic Numbers* (1897–1904) and *Theorie der algebraischen Zahlen* (Theory of Algebraic Numbers, 1908), in German and English
+# Kurt Hensel, *Papers on p-adic Numbers* (1897–1905) and *Theorie der algebraischen Zahlen* (Theory of Algebraic Numbers, 1908), in German and English
 
-The writings in which Kurt Hensel (1861–1941) founded the p-adic numbers: the announcement of 1897, the papers of 1901 and 1904, and the book of 1908, whole.
+Five of the writings in which Kurt Hensel (1861–1941) founded the p-adic numbers: the lecture of 1897, the papers of 1901, 1904 and 1905, and the book of 1908 with its preface, its twelve chapters and its index. Daniel E. Otero translated the preface and the first four chapters of the book into English in 2018, for a [reading group at Xavier University](https://www.exhibit.xavier.edu/oresme_2018Oct/1/); we could not obtain his text and have not compared it. A search on 29 December 2026 found no translation of the four papers; the places searched are named at the end of the book, under “Earlier translations”.
 
-**Reader, 29 December 2026:** [PDF](reader/Hensel_Papers_on_p-adic_Numbers_and_Theory_of_Algebraic_Numbers_1897-1908_Original_and_English.pdf) (617 pages) · [LaTeX source](reader/source/)
+**Reader, 29 December 2026:** [PDF](reader/Hensel_Papers_on_p-adic_Numbers_and_Theory_of_Algebraic_Numbers_1897-1908_Original_and_English.pdf) (616 pages) · [LaTeX source](reader/source/)
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hensel_p-adic_Numbers_original_and_English.epub) (EPUB, 1.5 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hensel_p-adic_Numbers_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
@@ -11,7 +11,7 @@ The writings in which Kurt Hensel (1861–1941) founded the p-adic numbers: the 
 - **New foundations of arithmetic (1904).** The field of the p-adic numbers, equations in it, and the theorem now called Hensel’s lemma.
 - **Theory of Algebraic Numbers (1908).** Twelve chapters: numbers and functions for the domain of a prime, the factoring of polynomials, prime divisors, ramification, the discriminant and its common inessential divisors, the sizes of numbers. A second volume did not appear.
 - The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Where Hensel refers to a formula or a section of the same paper, the reference is a link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
-- The appendix has a glossary of 159 entries with works in English that use the terms, a guide to the notation, a list of 206 misprints and 15 uncertain places, a table of 46 errors and gaps in the mathematics, and notes on what became of the results.
+- The appendix has a glossary of 151 entries with works in English that use the terms, a guide to the notation, a list of 206 misprints and 15 uncertain places, a table of 49 errors and gaps in the mathematics, and notes on what became of the results.
 
 Hensel’s [*Zahlentheorie*](../hensel/) of 1913, which builds the elementary theory of numbers on the p-adic numbers, stands in this series.
 
@@ -30,7 +30,7 @@ The last two columns give the page of the reader.
 | 1 | On a New Foundation for the Theory of Algebraic Numbers (*Über eine neue Begründung der Theorie der algebraischen Zahlen*) | Jahresber. Deutsch. Math.-Verein. 6 (1897), pp. 83–88 | 4 | 302 |
 | 2 | On the Expansion of Algebraic Numbers in Power Series (*Ueber die Entwickelung der algebraischen Zahlen in Potenzreihen*) | Math. Ann. 55 (1901), pp. 301–336 | 7 | 304 |
 | 3 | New Foundations of Arithmetic (*Neue Grundlagen der Arithmetik*) | J. reine angew. Math. 127 (1904), pp. 51–84 | 31 | 328 |
-| 4 | On a New Foundation for the Theory of Algebraic Numbers (*Über eine neue Begründung der Theorie der algebraischen Zahlen*) | J. reine angew. Math. 128 (1904), pp. 1–32 | 51 | 348 |
+| 4 | On a New Foundation for the Theory of Algebraic Numbers (*Über eine neue Begründung der Theorie der algebraischen Zahlen*) | J. reine angew. Math. 128 (1905), pp. 1–32 | 51 | 348 |
 | 5 | Preface (*Vorrede*) | Leipzig and Berlin: Teubner, 1908, pp. III--VII | 70 | 366 |
 | 5.1 | Chapter One. The Positive Integers and the Elementary Operations of Arithmetic (*Erstes Kapitel. Die positiven ganzen Zahlen und die elementaren Rechenoperationen*) | Leipzig and Berlin: Teubner, 1908, pp. 1–16 | 72 | 368 |
 | 5.2 | Chapter Two. The Numbers of the Field $K(p)$ and the Elementary Operations of Arithmetic (*Zweites Kapitel. Die Zahlen des Körpers $K(p)$ und die elementaren Rechenoperationen*) | Leipzig and Berlin: Teubner, 1908, pp. 17–46 | 83 | 378 |

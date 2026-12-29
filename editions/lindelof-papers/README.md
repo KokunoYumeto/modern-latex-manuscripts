@@ -1,8 +1,8 @@
 # Ernst Lindelöf, *Three Papers on Differential Equations and the Growth of Analytic Functions*, 1894 and 1908, the second with Edvard Phragmén, in French and English
 
-Three papers by Ernst Lindelöf (1870–1946): the short proof of 1894 that a differential equation has one solution and no other; the principle of Phragmén and Lindelöf, in the paper of 1908 that both of them signed; and the paper of the same year on the zeta function, from which Lindelöf’s hypothesis comes. We know of no earlier English version.
+Three papers by Ernst Lindelöf (1870–1946): the short proof of 1894 that a differential equation has one solution and no other; the principle of Phragmén and Lindelöf, in the paper of 1908 that both of them signed; and the paper of the same year on the zeta function, from which Lindelöf’s hypothesis comes. What is in them has long been told in English, by E. Goursat (1917), E. L. Ince (1926) and E. C. Titchmarsh (1932) among others. A search on 29 December 2026 found no translation of the papers; the places searched are named at the end of the book, under “Earlier translations”.
 
-**Reader, 29 December 2026:** [PDF](reader/Lindelof_Three_Papers_1894-1908_Original_and_English.pdf) (80 pages) · [LaTeX source](reader/source/)
+**Reader, 29 December 2026:** [PDF](reader/Lindelof_Three_Papers_1894-1908_Original_and_English.pdf) (81 pages) · [LaTeX source](reader/source/)
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Lindelof_Three_Papers_original_and_English.epub) (EPUB, 0.4 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Lindelof_Three_Papers_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
@@ -10,7 +10,7 @@ Three papers by Ernst Lindelöf (1870–1946): the short proof of 1894 that a di
 - **The principle of Phragmén and Lindelöf (1908).** An analytic function that is bounded on the sides of an angle is bounded inside, or it grows very fast.
 - **The growth of ζ(s) (1908).** How fast the zeta function grows on a line, and the question whether it stays bounded to the right of the middle line.
 - The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Where Lindelöf refers to a formula or a section of the same paper, the reference is a link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
-- The appendix has a glossary of 53 entries with works in English that use the terms, a guide to the notation, a list of 30 misprints and two uncertain places, the one error in the mathematics that we noticed, and notes on what became of the results.
+- The appendix has a glossary of 48 entries with works in English that use the terms, a guide to the notation, a list of 30 misprints and two uncertain places, the one error in the mathematics that we noticed, and notes on what became of the results.
 
 Lindelöf’s book [*Le calcul des résidus*](../lindelof/) of 1905 stands in this series.
 

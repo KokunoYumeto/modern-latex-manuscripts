@@ -1,16 +1,16 @@
 # Edmund Landau, *Four Papers on Prime Numbers, Prime Ideals and Class Numbers*, 1903–1918, in German and English
 
-Four papers by Edmund Landau (1877–1938): the short proof of the prime number theorem of 1903, which gave him the prime ideal theorem as well; the address of 1912 in Cambridge on solved and unsolved problems, whose four questions are now called Landau’s problems; and two papers of 1918 on the class numbers of imaginary quadratic fields. We know of no earlier English version.
+Four papers by Edmund Landau (1877–1938): the short proof of the prime number theorem of 1903, which gave him the prime ideal theorem as well; the address of 1912 in Cambridge on solved and unsolved problems, whose four questions are now called Landau’s problems; and two papers of 1918 on the class numbers of imaginary quadratic fields. An English abstract of the address with its four questions was printed in the [*Bulletin of the American Mathematical Society*](https://doi.org/10.1090/s0002-9904-1912-02309-1) in 1912 (p. 119). A search on 29 December 2026 found no complete English translation of these papers; the places searched are named at the end of the book, under “Earlier translations”.
 
-**Reader, 29 December 2026:** [PDF](reader/Landau_Papers_on_Prime_Numbers_and_Class_Numbers_1903-1918_Original_and_English.pdf) (110 pages) · [LaTeX source](reader/source/)
+**Reader, 29 December 2026:** [PDF](reader/Landau_Papers_on_Prime_Numbers_and_Class_Numbers_1903-1918_Original_and_English.pdf) (109 pages) · [LaTeX source](reader/source/)
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Landau_Four_Papers_original_and_English.epub) (EPUB, 0.3 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Landau_Four_Papers_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
 - **The prime ideal theorem (1903).** A proof that needs the zeta function only a little to the left of the line σ = 1. So it holds for every number field, of whose zeta function nothing more was known then.
 - **Solved and unsolved problems (1912).** What was known about the distribution of the prime numbers, and four questions that Landau held to be out of reach.
-- **Class numbers (1918).** Remak’s remark on real zeros close to 1, and Hecke’s theorem on the size of the class number, which Landau gives with a proof.
+- **Class numbers (1918).** Remak’s remark on the value of these series at 1, what Landau makes of it for the class numbers of two fields, and Hecke’s theorem on the size of the class number, which Landau gives with a proof.
 - The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Where Landau refers to a formula or a section of the same paper, the reference is a link. A small circle marks a misprint and leads to the list.
-- The appendix has a glossary of 105 entries with works in English that use the terms, a guide to the notation, a list of 15 misprints and one uncertain place, and notes on what became of the results.
+- The appendix has a glossary of 94 entries with works in English that use the terms, a guide to the notation, a list of 15 misprints and one uncertain place, and notes on what became of the results.
 
 Two books by Landau stand in this series: the [*Handbuch*](../landau/) of 1909 and the [*Einführung*](../landau-einfuehrung/) of 1918.
 
