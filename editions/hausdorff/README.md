@@ -1,8 +1,8 @@
 # Felix Hausdorff, *Grundzüge der Mengenlehre* (1914)
 
-The whole book of 1914, in German and in English. As far as we know, no other complete English translation of this edition exists.
+Felix Hausdorff’s 1914 book in German and English, including the index. [Chlee’s English translation](https://www.scribd.com/document/962776950/Hausdorff) of the same book runs from the preface through the final note to Chapter X. Its title page is dated 25 September 2024.
 
-**Reader, 23 December 2026:** [PDF](reader/Hausdorff_Grundzuege_der_Mengenlehre_1914_German_English_Reader.pdf) (667 pages) · [LaTeX source](reader/source/)
+**Reader, 29 December 2026:** [PDF](reader/Hausdorff_Grundzuege_der_Mengenlehre_1914_German_English_Reader.pdf) (667 pages) · [LaTeX source](reader/source/)
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hausdorff_Set_Theory_1914_original_and_English.epub) (EPUB, 1.8 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hausdorff_Set_Theory_1914_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
@@ -19,7 +19,7 @@ To set the reader, run pdfLaTeX on `main.tex` in the source folder until the ref
 
 ## How it was made
 
-AI-transcribed, AI-translated and AI-edited on 23 December 2026.
+AI-transcribed and AI-translated on 23 December 2026. OpenAI GPT-6.3 Astra at reasoning effort max checked the coverage of the earlier English version and compared selected passages on 29 December 2026.
 
 - **German.** Claude Opus 5.6 (Anthropic) at effort low read all 476 printed pages and the front matter from photographs of the original leaves. Claude Sonnet 5.6 at effort low read them a second time without seeing the first text. The two readings were identical on 413 of 483 pages. The 233 differences on the other pages were decided on enlarged photographs by Claude Opus 5.6 at effort max. The book has two families of signs that look alike in a narrow formula, round ones between sets and angular ones between numbers; they were also compared by shape, by program, with the same signs elsewhere in the print. The words were compared with the machine reading of the library.
 - **Figures.** Claude Opus 5.6 at effort high drew them from the text and from descriptions of what each figure shows.
@@ -35,7 +35,7 @@ Errors may remain. Corrections are welcome through the [issues page](https://git
 
 ## The other editions of the book
 
-- The second edition (*Mengenlehre*, 1927) is a new and much shorter book. The third edition of it (1935) was translated into English as *Set Theory* (New York: Chelsea, 1957).
+- [Chlee’s English translation](https://www.scribd.com/document/962776950/Hausdorff), *Fundamental of set theory*, is a translation of the 1914 book. In Chapter VII, § 7, Chlee uses *connection* for *Zusammenhang*. This edition uses *connectedness*. The much shorter book translated as Set Theory by John R. Aumann and others in 1957 follows the third edition of Mengenlehre (1935).
 - The scholarly edition of the book of 1914, with a commentary in German, is volume II of Hausdorff's *Gesammelte Werke* (Berlin: Springer, 2002).
 - Henry Blumberg put some passages of the book of 1914 into English in his [review](https://doi.org/10.1090/S0002-9904-1920-03378-1) (Bulletin of the American Mathematical Society 27, 1920, pages 116 to 129).
 
