@@ -1,6 +1,6 @@
 # What the translating model was given
 
-These 40 lists went with the text to the model that translated it: the word of the original (several forms divided by semicolons), the English to use, and a note where the word is easily misunderstood. Each request held the instruction, the part of this list whose words occur in the text, and the text.
+These 41 lists went with the text to the model that translated it: the word of the original (several forms divided by semicolons), the English to use, and a note where the word is easily misunderstood. Each request held the instruction, the part of this list whose words occur in the text, and the text.
 
 The glossaries printed in the books give the page and works in English as well. They are in the [index of all glossaries](../).
 
@@ -40,6 +40,7 @@ The glossaries printed in the books give the page and works in English as well. 
 | [Minkowski, *Diophantische Approximationen*](minkowski_approximationen.tsv) | 55 |
 | [Minkowski, *Geometrie der Zahlen*](minkowski_geometrie.tsv) | 66 |
 | [Emmy Noether, selected papers](noether.tsv) | 190 |
+| [Poincaré, *Papers*](poincare_papers.tsv) | 129 |
 | [Riemann, *Werke*](riemann.tsv) | 349 |
 | [Schottky, *Drei Variabeln*](schottky.tsv) | 42 |
 | [Weber, *Algebra*](weber.tsv) | 200 |

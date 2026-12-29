@@ -2,7 +2,7 @@
 
 For each of our translations we write down which English word stands for which word of the original, where it occurs, and which works in English use that word. The lists are printed at the end of the books. Here they are as tables, so that one can search them, correct them and use them for other translations.
 
-**All of them in one table:** [all_terms.tsv](all_terms.tsv), 7,732 lines from 64 glossaries with 7,347 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
+**All of them in one table:** [all_terms.tsv](all_terms.tsv), 7,861 lines from 65 glossaries with 7,476 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
 
 **Side by side:** the lists belong together. One page for each language shows where the same word stands in several books, what each has for it, and why, where they differ: [Sanskrit](side-by-side/sanskrit.md) · [Chinese, with the Korean and the Japanese book](side-by-side/chinese.md) · [Arabic](side-by-side/arabic.md) · [German](side-by-side/german.md) · [French](side-by-side/french.md) · [Latin](side-by-side/latin.md) · [Italian](side-by-side/italian.md). For German, French, Latin and Italian the table is also the common list from which every new translation starts: one English word for one meaning in all our books, and the authors' own words kept with a note (29 December 2026). Whoever knows these languages is invited to check them: nobody here is an expert, and an [issue](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues) with one line is enough.
 
@@ -77,6 +77,7 @@ All into English.
 | Hermann Minkowski | *Geometrie der Zahlen* | German | 98 | [glossary](../editions/minkowski-geometrie/glossary.tsv) |
 | Hermann Minkowski | *Diophantische Approximationen* | German | 68 | [glossary](../editions/minkowski-approximationen/glossary.tsv) |
 | Émile Picard | *Traité d’analyse* I | French | 71 | [glossary](../editions/picard/glossary.tsv) |
+| Henri Poincaré | *Papers on Fuchsian Functions, Uniformization and the Arithmetic of Curves* (1887–1912) | French | 129 | [glossary](../editions/poincare-papers/glossary.tsv) |
 | Henri Poincaré | *Œuvres* I | French | 81 | [glossary](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1/blob/main/glossary.tsv) |
 | Bernhard Riemann | *Gesammelte mathematische Werke* | German, French, Latin | 318 | [glossary](https://github.com/KokunoYumeto/riemann-collected-works/blob/main/glossary.tsv) |
 | Friedrich Schottky | *Abel’sche Functionen von drei Variabeln* | German | 74 | [glossary](../editions/schottky/glossary.tsv) |
