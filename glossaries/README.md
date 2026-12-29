@@ -210,6 +210,10 @@ Some words of old books have no English counterpart, and the customary ones brin
 
 The large Arabic table contains the two of the single works.
 
+## Pre-translation master glossaries and compact book layout
+
+Before a classical Sanskrit, Arabic, or Chinese text is translated, it is matched against its Three-Plane pre-translation master glossary (793 entries, 421 verbatim primary-language witnesses, 6 pre-translation bundles for queued works, and a compact two-column pdfLaTeX book-appendix formatter): [pre-translation](pre-translation/) · [specimen PDF](pre-translation/pre_translation_glossary_specimen.pdf).
+
 ## What the translator gets
 
 The model that translates gets a shorter list, with notes on what it must watch: [for-the-translator](for-the-translator/), 34 lists. The instructions that go with them are on the page [The two prompts](../editions/method/prompts.md).
