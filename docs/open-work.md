@@ -33,9 +33,16 @@ State of 30 December 2026. For every work in this collection: what is complete, 
 | [Hermann Minkowski](../editions/minkowski-geometrie/), *Geometrie der Zahlen* (1896, 1910) | German, English | the foreword and the list of signs and words by Hilbert and Speiser (1910) are left out, since they are still protected |
 | [Minkowski](../editions/minkowski-approximationen/), *Diophantische Approximationen* (1907) | German, English | |
 | [Minkowski](../editions/minkowski-papers/), twenty papers of 1891 to 1911 | German, French, English | his other papers on quadratic forms and those on physics are not here |
+| [August Ferdinand Möbius](../editions/moebius-werke-1/), *Gesammelte Werke* I (1885) | German, English | paper 8 and the first half of paper 15 in English only through the links to D. H. Delphenich’s translations |
+| [August Ferdinand Möbius](../editions/moebius-werke-2/), *Gesammelte Werke* II (1886) | German, English |  |
+| [August Ferdinand Möbius](../editions/moebius-werke-3/), *Gesammelte Werke* III (1886) | German, English |  |
+| [August Ferdinand Möbius](../editions/moebius-werke-4/), *Gesammelte Werke* IV (1887) | German, Latin, English |  |
 | [Erich Hecke](../editions/hecke/), *Vorlesungen über die Theorie der algebraischen Zahlen* (1923) | German, English | |
 | [Hecke](../editions/hecke-papers/), twelve papers on zeta functions and modular forms (1917–1928) | German, English | the selection omits, among others, six papers in the Hamburg *Abhandlungen*, the Göttingen paper of 1921 on class numbers, the paper on Riemann’s functional equation in *Math. Z.* 16, and everything after 1928 |
 | [Felix Klein and Robert Fricke](../editions/klein-fricke/), *Vorlesungen über die Theorie der elliptischen Modulfunctionen* I and II (1890, 1892) | German, English | |
+| [Robert Fricke](../editions/fricke-algebra-1/), *Lehrbuch der Algebra* I (1924) | German, English |  |
+| [Robert Fricke](../editions/fricke-algebra-2/), *Lehrbuch der Algebra* II (1926) | German, English |  |
+| [Robert Fricke](../editions/fricke-algebra-3/), *Lehrbuch der Algebra* III (1928) | German, English |  |
 | [Leopold Kronecker](../editions/kronecker/), *Grundzüge einer arithmetischen Theorie der algebraischen Grössen* (1882) with *De unitatibus complexis* (1845) | German, Latin, English | his *Werke* are not here |
 | [Ernst Eduard Kummer](../editions/kummer/), the papers on the theory of numbers (1837–1874) and the letters to Kronecker | German, Latin, French, English | his papers on functions, geometry and optics are not here |
 | [Émile Picard](../editions/picard/), *Traité d’analyse* I (1891) | French, English | Volumes II and III are not here |
