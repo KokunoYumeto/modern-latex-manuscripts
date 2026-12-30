@@ -35,7 +35,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | अस्तमय *astamaya* | setting | in 2 lists |
 | असु *asu* | breath | in 2 lists |
 | असुर *asura* | asuras | in 2 lists |
-| अवलम्बक *avalambaka* | *Brāhmasphuṭasiddhānta*: colatitude; perpendicular · Nīlakaṇṭha: perpendicular; plumb line | As *lamba*. |
+| अवलम्बक *avalambaka* | *Brāhmasphuṭasiddhānta*: colatitude; perpendicular · Nīlakaṇṭha: plumb line | As *lamba*. |
 | अवम *avama* | omitted lunar day | in 3 lists |
 | अवनति *avanati* | parallax in latitude | in 2 lists |
 | अयन *ayana* | half of the year, solstice | in 2 lists |
@@ -44,7 +44,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | भ *bha* | asterism | in 3 lists |
 | भगण *bhagaṇa* | revolution | in 2 lists |
 | भगोल *bhagola* | sphere of the stars | in 2 lists |
-| भेद *bheda* | *Brāhmasphuṭasiddhānta*: feature · *Khaṇḍakhādyaka*: one covering the other · Nīlakaṇṭha: one covering the other |  |
+| भेद *bheda* | *Brāhmasphuṭasiddhānta*: feature · *Khaṇḍakhādyaka*: one covering the other · Nīlakaṇṭha: one covering the other | The word has many senses: a feature that distinguishes, and the covering of one planet by another. |
 | भुक्ति *bhukti* | daily motion | in 3 lists |
 | भाग *bhāga* | degree | in 2 lists |
 | भागहार *bhāgahāra* | *Brāhmasphuṭasiddhānta*: division · Nīlakaṇṭha: divisor | Taking away the parts: the dividing, and the number that divides. |
@@ -117,7 +117,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | क्षितिज *kṣitija* | horizon | in 2 lists |
 | क्षितिज्या *kṣitijyā* | Earth Sine | in 2 lists |
 | लग्न *lagna* | ascendant | in 3 lists |
-| लम्ब *lamba* | *Brāhmasphuṭasiddhānta*: colatitude · *Khaṇḍakhādyaka*: colatitude · Nīlakaṇṭha: perpendicular; plumb line | What hangs down: the plumb line, the perpendicular in a figure, and the complement of the geographical latitude. |
+| लम्ब *lamba* | *Brāhmasphuṭasiddhānta*: colatitude · *Khaṇḍakhādyaka*: colatitude · Nīlakaṇṭha: perpendicular | What hangs down: the plumb line, the perpendicular in a figure, and the complement of the geographical latitude. |
 | लम्बक *lambaka* | colatitude | in 2 lists |
 | लम्बन *lambana* | parallax in longitude | in 3 lists |
 | लिप्ता *liptā* | minute | in 2 lists |
@@ -198,7 +198,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | वक्र *vakra* | retrograde | in 3 lists |
 | वलन *valana* | deflection | in 3 lists |
 | वर्ग *varga* | square | in 2 lists |
-| विकल *vikala* | *Brāhmasphuṭasiddhānta*: fraction in sixtieths · *Khaṇḍakhādyaka*: residual arc |  |
+| विकल *vikala* | *Brāhmasphuṭasiddhānta*: fraction in sixtieths · *Khaṇḍakhādyaka*: residual arc | What is left over: of a degree the sixtieths, of a calculation the arc that remains. |
 | विकला *vikalā* | second | in 2 lists |
 | विक्षेप *vikṣepa* | latitude | in 3 lists |
 | विमर्द *vimarda* | totality | in 2 lists |
