@@ -1,6 +1,6 @@
 # Ernst Lindelöf, *Three Papers on Differential Equations and the Growth of Analytic Functions*, 1894 and 1908, the second with Edvard Phragmén, in French and English
 
-Three papers by Ernst Lindelöf (1870–1946): the short proof of 1894 that a differential equation has one solution and no other; the principle of Phragmén and Lindelöf, in the paper of 1908 that both of them signed; and the paper of the same year on the zeta function, from which Lindelöf’s hypothesis comes. What is in them has long been told in English, by E. Goursat (1917), E. L. Ince (1926) and E. C. Titchmarsh (1932) among others. A search on 29 December 2026 found no translation of the papers; the places searched are named at the end of the book, under “Earlier translations”.
+Three papers by Ernst Lindelöf (1870–1946): the short proof of 1894 that under Lipschitz’s condition a differential equation has one solution with given initial values and no other; the principle of Phragmén and Lindelöf, in the paper of 1908 that both of them signed; and the paper of the same year on the zeta function, from which Lindelöf’s hypothesis comes. What is in them has long been told in English, by E. Goursat (1917), E. L. Ince (1926) and E. C. Titchmarsh (1932) among others. A search on 29 December 2026 found no translation of the papers; the places searched are named at the end of the book, under “Earlier translations”.
 
 **Reader, 29 December 2026:** [PDF](reader/Lindelof_Three_Papers_1894-1908_Original_and_English.pdf) (81 pages) · [LaTeX source](reader/source/)
 
