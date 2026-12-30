@@ -1,6 +1,6 @@
 # August Ferdinand Möbius, *Gesammelte Werke* I, The Barycentric Calculus and Papers on Geometry (1885), in German and English
 
-August Ferdinand Möbius (1790–1868) published his *Barycentric Calculus* in 1827. A point is written as the center of gravity of weights at the corners of a triangle or a tetrahedron. Fifteen shorter papers on geometry follow, from 1823 to 1856. D. H. Delphenich has translated [paper 8](https://www.neo-classical-physics.info/uploads/3/4/3/6/34363841/moebius_-_dual_figures_in_space.pdf) and the [first half of paper 15](https://neo-classical-physics.info/uploads/3/4/3/6/34363841/moebius_-_barycentric_calculus.pdf); in their place the English part has the links. Extracts from the *Calculus* by J. P. Kormes and by Henry P. Manning are in D. E. Smith’s [*Source Book in Mathematics*](https://archive.org/details/sourcebookinmath1929smit/page/670/mode/2up) (1929), pp. 525–526 and 670–676. We compared them with ours.
+August Ferdinand Möbius (1790–1868) published his *Barycentric Calculus* in 1827. A point is written as the center of gravity of weights at the corners of a triangle or a tetrahedron. Fifteen shorter papers on geometry follow, from 1823 to 1856. D. H. Delphenich has translated [paper 8](https://www.neo-classical-physics.info/uploads/3/4/3/6/34363841/moebius_-_dual_figures_in_space.pdf) and the [first half of paper 15](https://neo-classical-physics.info/uploads/3/4/3/6/34363841/moebius_-_barycentric_calculus.pdf); in their place the English part has the links. Extracts from the *Calculus* by J. P. Kormes and by Henry P. Manning are in D. E. Smith’s [*Source Book in Mathematics*](https://archive.org/details/sourcebookinmath1929smit/page/670/mode/2up) (1929), pp. 525–526 and 670–676. We compared them with ours. **All four volumes stand in one book: [*Gesammelte Werke* I to IV](../moebius-werke/).**
 
 **Reader, 30 December 2026:** [PDF](reader/Moebius_Collected_Works_I_1885_Original_and_English.pdf) (833 pages) · [LaTeX source](reader/source/)
 
@@ -11,7 +11,7 @@ August Ferdinand Möbius (1790–1868) published his *Barycentric Calculus* in 1
 - **On Grassmann (1847).** What Grassmann’s magnitudes mean, explained with ordinary ones.
 - **The life of Möbius** by the editor, Richard Baltzer.
 - The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same piece. Where Möbius refers to a formula or a section of the same piece, the reference is a link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
-- The appendix has a glossary of 95 entries with works in English that use the terms, a guide to the notation, a list of 175 misprints and three uncertain places, a table of eleven errors and gaps in the mathematics, and notes on what became of the results.
+- The appendix has a glossary of 95 entries with works in English that use the terms, a guide to the notation, a list of 176 misprints and three uncertain places, a table of eleven errors and gaps in the mathematics, and notes on what became of the results.
 
 The other volumes: [II, *Papers on Geometry and Topology*](../moebius-werke-2/), [III, *The Textbook of Statics and Papers*](../moebius-werke-3/), [IV, *Celestial Mechanics, Optics and Analysis*](../moebius-werke-4/).
 
@@ -48,7 +48,7 @@ The last two columns give the page of the reader.
 | 14 | On Dr. Baltzer's Paper in the 1855 Volume of the Berichte, p. 62, Concerning Leibniz's Quadrature of Sectors of Conic Sections (*Zu dem Aufsatze des Herrn Dr. Baltzer im Jahrgang 1855 der Berichte S. 62, die Leibniz'sche Quadratur der Sectoren von Kegelschnitten betreffend*) | Leipziger Sitzungsberichte math.-phys. Classe 8 (1856). Gesammelte Werke I (1885), pp. 597–600 | 403 | 788 |
 | 15 | On the Composition of Line Segments and a Resulting New Way to Establish the Barycentric Calculus (*Ueber die Zusammensetzung gerader Linien und eine daraus entspringende neue Begründungsweise des barycentrischen Calculs*) | Crelle’s Journal 28 (1844). Gesammelte Werke I (1885), pp. 601–612 | 404 | 790 |
 | 16 | Grassmann's Theory of Point Magnitudes and the Forms of Magnitude That Depend on Them (*Die Grassmann'sche Lehre von Punctgrössen und den davon abhängenden Grössenformen*) | Anhang zu Grassmann’s Geometrische Analyse (1847). Gesammelte Werke I (1885), pp. 613–633 | 411 | 793 |
-|  | Notes (*Anmerkungen*) | Gesammelte Werke I (1885), p. 634 | 424 | 805 |
+|  | Notes (*Anmerkungen*) | Gesammelte Werke I (1885), p. 634 | 424 | 806 |
 
 ## What is left out
 

@@ -1,6 +1,6 @@
 # August Ferdinand Möbius, *Gesammelte Werke* II, Papers on Geometry and Topology (1886), in German and English
 
-The papers in which Möbius asked when two figures are to count as related: circular transformations, the symmetry of crystals, and the “elementary relationship” that is now called homeomorphism, with the classification of closed surfaces (1863) and the surface with one side (1865). Curt Reinhardt edited some 200 pages from the papers he left, on polyhedra and on symmetric figures. We found no English translation of a whole paper of this volume. Gregory H. Moore translates the definition of elementary relationship in [*Historia Mathematica* 34 (2007)](https://doi.org/10.1016/j.hm.2006.07.006), p. 337.
+The papers in which Möbius asked when two figures are to count as related: circular transformations, the symmetry of crystals, and the “elementary relationship” that is now called homeomorphism, with the classification of closed surfaces (1863) and the surface with one side (1865). Curt Reinhardt edited some 200 pages from the papers he left, on polyhedra and on symmetric figures. We found no English translation of a whole paper of this volume. Gregory H. Moore translates the definition of elementary relationship in [*Historia Mathematica* 34 (2007)](https://doi.org/10.1016/j.hm.2006.07.006), p. 337. **All four volumes stand in one book: [*Gesammelte Werke* I to IV](../moebius-werke/).**
 
 **Reader, 30 December 2026:** [PDF](reader/Moebius_Collected_Works_II_1886_Original_and_English.pdf) (876 pages) · [LaTeX source](reader/source/)
 
