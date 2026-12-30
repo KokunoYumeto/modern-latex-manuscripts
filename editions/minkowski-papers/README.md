@@ -4,6 +4,8 @@ Twenty papers by Hermann Minkowski (1864–1909): how questions about whole numb
 
 **Reader, 29 December 2026:** [PDF](reader/Minkowski_Papers_on_the_Geometry_of_Numbers_and_on_Convex_Bodies_1891-1911_Original_and_English.pdf) (539 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Minkowski_Twenty_Papers_original_and_English.epub) (EPUB, 1.7 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Minkowski_Twenty_Papers_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - **Quadratic forms and number fields (1891 to 1896).** A lattice point other than the center in every ellipsoid that is large enough, and with it critical primes for every number field except that of the rational numbers.
 - **Convex polyhedra (1897).** The directions and the areas of the faces determine the polyhedron.
 - **Algebraic numbers and units (1899 to 1902).** A criterion for algebraic numbers, and approximations of real numbers and of pairs of numbers by fractions.

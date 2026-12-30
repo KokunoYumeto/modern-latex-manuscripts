@@ -4,6 +4,8 @@ In January 1843 Charles Hermite, aged twenty, wrote to Jacobi on the division of
 
 **Reader, 30 December 2026:** [PDF](reader/Hermite_Papers_and_Letters_on_Numbers_Forms_and_Functions_1843-1873_Original_and_English.pdf) (439 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hermite_Sixteen_Papers_and_Letters_original_and_English.epub) (EPUB, 1.0 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hermite_Sixteen_Papers_and_Letters_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - **Letters to Jacobi (1–2).** Two on Abelian and elliptic functions and four on numbers. Hermite asks how to distinguish different kinds of algebraic irrationalities.
 - **Forms (3–4).** Substitutions that preserve a quadratic form in three variables. How a sum of four squares leads to a form in two complex variables and their conjugates.
 - **Equations (5–10).** Five separate expressions for the roots of a quintic. Two papers on the quartic. A letter from Enrico Betti in the paper on modular equations and a letter to Brioschi on lowering the degree from eight to seven.

@@ -4,6 +4,8 @@ A continuous function can have no derivative anywhere. On any closed finite inte
 
 **Reader, 30 December 2026:** [PDF](reader/Weierstrass_Papers_on_the_Theory_of_Functions_and_on_Bilinear_Forms_1856-1886_Original_and_English.pdf) (433 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Weierstrass_Eleven_Papers_original_and_English.epub) (EPUB, 1.0 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Weierstrass_Eleven_Papers_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - **Bilinear and quadratic forms (1868).** What can the minors of a determinant tell us about transforming a pair of forms at once? The notes explain why the proof of the auxiliary theorem on pp. 321–324 disappears from the collected works.
 - **Real functions (1872 and 1885).** The cosine series, the two stages of polynomial approximation and the passage to several real variables.
 - **Lindemann’s theorems (1885).** A statement about exponentials of distinct algebraic numbers gives the transcendence of π.

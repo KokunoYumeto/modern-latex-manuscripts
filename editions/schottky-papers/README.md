@@ -4,6 +4,8 @@ Eight papers by Friedrich Schottky (1877–1912), the last three with Heinrich J
 
 **Reader, 29 December 2026:** [PDF](reader/Schottky_Papers_on_Conformal_Mapping_Schottky_Groups_and_Abelian_Functions_1877-1912_Original_and_English.pdf) (317 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Schottky_Jung_Eight_Papers_original_and_English.epub) (EPUB, 0.8 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Schottky_Jung_Eight_Papers_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - **Conformal mapping (1877).** Schottky studies domains with several boundary curves. In §16 he begins with circles and continues the functions by reflection.
 - **The group of linear transformations (1887).** The product on p. 242 is the Schottky–Klein prime function.
 - **Four variables (1888).** The first paper gives the relation among the theta constants of a curve of genus four. The second takes the special case in which an even theta constant vanishes.

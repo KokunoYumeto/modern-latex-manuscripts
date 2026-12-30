@@ -4,7 +4,7 @@ Karl Weierstrass’s edition of Jacob Steiner (1796–1863) brings together his 
 
 **Reader, 29 December 2026:** [PDF](reader/Steiner_Collected_Works_1826-1868_Original_and_English.pdf) (1,478 pages) · [LaTeX source](reader/source/)
 
-**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Steiner_Collected_Works_original_and_English.epub) (EPUB, 4.7 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Steiner_Collected_Works_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Steiner_Collected_Works_original_and_English.epub) (EPUB, 6.5 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Steiner_Collected_Works_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
 - **Circles (1826).** The power of a point, the centers of similitude, and Malfatti’s problem.
 - **The Systematic Development (1832).** How lines, pencils of rays and pencils of planes are related to one another, and how the conic sections and the ruled surfaces of the second degree arise from them. The theorems that correspond to each other stand side by side, as in the print.

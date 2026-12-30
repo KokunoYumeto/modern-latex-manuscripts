@@ -2,7 +2,7 @@
 
 [Authors and works](#authors-and-works) · [Grothendieck and the French school](#grothendieck-and-the-french-school) · [Older collections](#older-collections) · [Working texts](working-texts/) · [Glossaries](glossaries/) · [Sources](#source-files) · [What is whole, and what is open](docs/open-work.md)
 
-**For the phone.** 61 of these books can be read on a telephone and listened to: [the books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/).
+**For the phone.** 65 of these books can be read on a telephone and listened to: [the books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/).
 
 Open a title for its editions, credits and source files. The language links in the tables open PDFs. **Working texts** include partial translations, alternative readings and sections that are available only in LaTeX. Their guides give page ranges and identify gaps.
 
