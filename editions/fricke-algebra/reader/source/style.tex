@@ -1,0 +1,92 @@
+% Reader navigation, common to both texts.
+\usepackage{bookmark}
+\usepackage{etoolbox}
+\definecolor{Ink}{HTML}{182D3E}
+\definecolor{Sea}{HTML}{185966}
+\definecolor{Ochre}{HTML}{88471F}
+\definecolor{Hairline}{HTML}{A8BCC0}
+\hypersetup{pdflinkmargin=0pt,pdftitle={Robert Fricke, Textbook of Algebra I to III, 1924 to 1928. Original text with an AI translation into English},
+pdfsubject={The three volumes of Robert Fricke's Lehrbuch der Algebra (1924, 1926, 1928), written with the use of Heinrich Weber's book of the same name: the theory of algebraic equations with Galois's theory, equations of low degree with the icosahedral, the Klein and the Valentiner group, and algebraic numbers with cyclotomic and quadratic fields and the class equations, in German with a translation into English. Generated under the coordination of Floris Alderliefste.},
+pdfauthor={Robert Fricke},pdfdisplaydoctitle=true,pdfstartview=FitH,linkcolor=Sea,urlcolor=Sea}
+% ---- a large book: every link inside it is written in its shortest form. The link is the same as hyperref's; the entries for its border and highlight, which are invisible here, are one shared object. Hexagon's
+% server can't work on a PDF with much more than 1.3 million values in it (measured in December 2026); this takes about a third away.
+\makeatletter\immediate\pdfobj{[0 0 0]}\edef\LightLinks@border{\the\pdflastobj\space 0 R}
+\def\Hy@StartlinkName#1#2{\pdfstartlink attr{/Border \LightLinks@border}user{/Subtype/Link/Dest(#2)}\relax}\makeatother
+\hypersetup{pageanchor=false}\pdfdecimaldigits=2
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\renewcommand*{\HyperDestNameFilter}[1]{Fricke-#1}
+\makeatletter
+% \VP the number of the volume, which stands in front of every key; \BL how far the bookmarks of a volume are moved down
+\newcommand{\VP}{}\newcommand{\VolNo}{}\newcommand{\BL}{0}
+\newcommand{\AtKey}[1]{\Hy@raisedlink{\hypertarget{\VP#1}{}}\zref@labelbyprops{\VP#1}{abspage}}
+\newcommand{\PageFor}[1]{\zref@extractdefault{\VP#1}{abspage}{--}}
+\interfootnotelinepenalty=1800
+\makeatother
+% long notes with displays: more of them on a page, less air around their displays, and a note may begin on the page of its mark
+\AtBeginDocument{\dimen\footins=690pt\relax}
+\newcommand{\NoteDisplays}{\abovedisplayskip=5pt plus 2pt\belowdisplayskip=5pt plus 2pt\abovedisplayshortskip=2pt plus 2pt\belowdisplayshortskip=3pt plus 2pt\relax}
+\makeatletter\AtBeginDocument{\patchcmd{\@footnotetext}{\footnotesize}{\footnotesize\NoteDisplays}{\typeout{NOTES: displays set}}{\patchcmd{\H@@footnotetext}{\footnotesize}{\footnotesize\NoteDisplays}{\typeout{NOTES: displays set (hyperref)}}{\typeout{NOTES: displays NOT set}}}}\makeatother
+\makeatletter\AtBeginDocument{\patchcmd{\@footnotetext}{\floatingpenalty\@MM}{\floatingpenalty900 }{\typeout{NOTES: floating penalty changed}}{\patchcmd{\H@@footnotetext}{\floatingpenalty\@MM}{\floatingpenalty900 }{\typeout{NOTES: floating penalty changed (hyperref)}}{\typeout{NOTES: floating penalty NOT changed}}}}\makeatother
+\newcommand{\Go}[2]{\hyperlink{\VP#1}{\textcolor{Sea}{#2}}}
+% a key of the whole book, not of a volume: \GoG{key}{text}, \PageG{key}
+\newcommand{\GoG}[2]{{\def\VP{}\Go{#1}{#2}}}\newcommand{\PageG}[1]{{\def\VP{}\PageFor{#1}}}
+% a key of another volume: \GoV{number}{key}{text}
+\newcommand{\GoV}[3]{{\def\VP{#1.}\Go{#2}{\mbox{#3}}}}
+% \Volume{number}{step of the bookmarks}: from here on the keys are those of this volume
+\newcommand{\Volume}[2]{\clearpage\gdef\VP{#1.}\gdef\VolNo{#1}\gdef\BL{#2}\csname Vol@each@#1\endcsname}\newcommand{\NoVolume}{\clearpage\gdef\VP{}\gdef\VolNo{}\gdef\BL{0}}
+\newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=Fricke-\VP#1,level=\number\numexpr#2+\BL\relax]{#3}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
+\newcommand{\Banner}[2]{\par\noindent\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\noindent #2\par}\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\Subhead}[1]{\par\addvspace{12pt}\Needspace{5\baselineskip}\noindent{\large\bfseries\boldmath\color{Ink}#1}\par\nobreak\smallskip}
+\newmarks\UnitMarks
+\newcommand{\TopID}{\firstmarks\UnitMarks}
+% ---- the two texts: \EnterLanguage{code}{code of the other}{name}{name of the other}
+\newcommand{\Here}{or}
+\newcommand{\Other}{en}
+\newcommand{\HereName}{Original}
+\newcommand{\OtherName}{English}
+\newcommand{\Languages}{or,en}
+\csdef{L@or@code}{ORIGINAL}\csdef{L@en@code}{ENGLISH}
+\newcommand{\EnterLanguage}[4]{\renewcommand{\Here}{#1}\renewcommand{\Other}{#2}\renewcommand{\HereName}{#3}\renewcommand{\OtherName}{#4}\setcounter{footnote}{0}}
+\makeatletter
+\newcommand{\LangCodes}{\@for\LC:=\Languages\do{%
+ \ifnum\pdfstrcmp{\LC}{\Here}=0 {\bfseries\csname L@\LC @code\endcsname}\else\Go{\LC-\Current}{\csname L@\LC @code\endcsname}\fi\hskip.5em\relax}\unskip}
+\newcommand{\ReadHeader}{%
+ \begingroup\normalfont\sffamily\footnotesize\color{Ink}\edef\Current{\TopID}%
+ \vbox{\hbox to\textwidth{\GoG{cover}{\bfseries Fricke, Algebra\ifx\VolNo\@empty\else\ \VolNo\fi}\quad\ifx\Current\@empty\else\UName{\Current}\fi
+ \hfil\GoG{list-1}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\qquad\LangCodes}\kern4pt\Rule}\endgroup}
+\newcommand{\GuideHeader}{\vbox{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\GoG{cover}{\bfseries Fricke, Algebra\ifx\VolNo\@empty\else\ \VolNo\fi}\quad Editorial appendix\hfil
+ \GoG{list-1}{Contents}\quad\ifx\VolNo\@empty\else\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\fi\GoG{edition}{Edition}}\kern4pt\Rule}}
+\def\ps@reading{\def\@oddhead{\ReadHeader}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+\def\ps@guide{\def\@oddhead{\GuideHeader}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+% contents in front: every part in both languages
+\newlength{\PageCol}\setlength{\PageCol}{13mm}
+\newcommand{\THead}{\noindent\hbox to\linewidth{\hfil\sffamily\footnotesize\bfseries\color{Ink}\makebox[\PageCol][r]{Original}\makebox[\PageCol][r]{English}}\par\vskip 5pt\Rule}
+% the foot of every page of the contents
+\newcommand{\ContentsLine}{{\sffamily\small\GoG{cover}{Title}\hfill\GoG{list-1}{Contents}\hfill\GoG{edition}{Edition}\hfill\thepage}}
+\def\ps@contents{\let\@mkboth\@gobbletwo\let\@oddhead\@empty\let\@evenhead\@empty\def\@oddfoot{\ContentsLine}\let\@evenfoot\@oddfoot}
+\newcommand{\ContentsFoot}{}
+% \NFolio{volume}{page}: a page of the print begins here. Its number stands in the margin and opens the same page in the other language; \NFolioR: where it begins in the right one of two facing columns
+
+\newcommand{\PlacePrint}[6]{\csgappto{PrintSide@#4}{\put(192mm,\dimexpr#5sp-\paperheight\relax){%
+ \makebox[14mm][l]{\normalfont\sffamily\footnotesize\Go{#1-f-#2-#3#6}{\ifcsname Vol@#2\endcsname{\scriptsize\csname Vol@#2\endcsname}\,\fi#3}}}}}
+\AddToHook{shipout/foreground}{\csname PrintSide@\number\c@page\endcsname}
+\newcommand{\NF@place}[3]{\AtKey{\Here-f-#1-#2#3}\pdfsavepos
+ \begingroup\edef\X{\endgroup\noexpand\write\noexpand\@auxout{\string\PlacePrint{\Other}{#1}{#2}{\noexpand\number\noexpand\c@page}{\noexpand\number\noexpand\pdflastypos}{#3}}}\X}
+\newcommand{\NFolio}[2]{\NF@place{#1}{#2}{}}
+\newcommand{\NFolioR}[2]{\leavevmode\NF@place{#1}{#2}{r}}
+\makeatother
+\setlength\parindent{1.35em}
+\setlength\emergencystretch{3em}
+\setlength{\skip\footins}{12pt plus 3pt minus 3pt}
+\widowpenalty=3000 \clubpenalty=3000 \displaywidowpenalty=3000
+\brokenpenalty=2500
+\raggedbottom
+\pagestyle{empty}
+\input{book}
+\input{names}
