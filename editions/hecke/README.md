@@ -2,9 +2,9 @@
 
 Erich Hecke (1887–1947) takes readers who know no number theory to what was the summit of the subject in 1923, and uses the language of groups from the start. Chapters I to III treat the rational numbers and Abelian groups. Chapters IV and V build up algebraic number fields: ideals, units, class groups, different and discriminant, relative fields. Chapter VI brings in analysis, with the density of ideals, the class number and Dirichlet’s theorem on primes. Chapter VII is about quadratic fields, with genera, class number formulas and binary quadratic forms. Chapter VIII proves the quadratic reciprocity law in any number field by means of theta functions and Gauss sums, a proof Hecke had found himself, and ends with the class fields of relative degree 2.
 
-The edition contains the whole book, with the preface, the chronological table and the references. An English translation was published in 1981; it is protected and was not consulted.
+The edition contains the whole book, with the preface, the chronological table and the references. An English translation of the whole book by George U. Brauer and Jay R. Goldman, with the assistance of R. Kotzen, was published by Springer in 1981 and is for sale; ours was made without it, and was compared afterwards with the preface and the chapter openings that the publisher shows freely.
 
-**Reader, 23 December 2026:** [PDF](reader/Hecke_Vorlesungen_Theorie_der_algebraischen_Zahlen_1923_German_English_Reader.pdf) (375 pages) · [LaTeX source](reader/source/)
+**Reader, 23 December 2026:** [PDF](reader/Hecke_Vorlesungen_Theorie_der_algebraischen_Zahlen_1923_German_English_Reader.pdf) (376 pages) · [LaTeX source](reader/source/)
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hecke_Algebraic_Numbers_1923_original_and_English.epub) (EPUB, 1.2 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Hecke_Algebraic_Numbers_1923_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
