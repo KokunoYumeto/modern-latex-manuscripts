@@ -4,6 +4,8 @@ August Ferdinand Möbius (1790–1868) taught astronomy in Leipzig. The four vol
 
 **Reader, 30 December 2026:** [PDF](reader/Moebius_Collected_Works_I-IV_1885-1887_Original_and_English.pdf) (3,347 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Moebius_Collected_Works_original_and_English.epub) (EPUB, 10.6 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Moebius_Collected_Works_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - **I, *The Barycentric Calculus and Papers on Geometry* (1885).** The book of 1827, in which a point is written as the center of gravity of weights at the corners of a triangle or a tetrahedron, with affinity, collineation and conic sections; polygons in a circle; two tetrahedra, each inscribed in the other; the null system; Grassmann’s magnitudes; and the life of Möbius by Richard Baltzer.
 - **II, *Papers on Geometry and Topology* (1886).** The sphere and spherical trigonometry, plane cubics, circular transformations, now called Möbius transformations, the symmetry of crystals, the classification of closed surfaces (1863), the strip with one side (1865), and the posthumous works on polyhedra and symmetric figures.
 - **III, *The Textbook of Statics and Papers* (1886).** Forces in space treated as geometry: couples and moments, the stability of equilibrium, connected bodies and their infinitesimal mobility, chains and elastic strings.

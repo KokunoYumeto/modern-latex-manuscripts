@@ -4,6 +4,8 @@ Robert Fricke (1861–1930) wrote his textbook of algebra to take the place of H
 
 **Reader, 30 December 2026:** [PDF](reader/Fricke_Lehrbuch_der_Algebra_I-III_1924-1928_Original_and_English.pdf) (2,119 pages) · [LaTeX source](reader/source/)
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Fricke_Algebra_original_and_English.epub) (EPUB, 6.3 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Fricke_Algebra_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 - **I, *General Theory of Algebraic Equations* (1924).** Polynomials, matrices and determinants, symmetric functions and elimination; Sturm’s theorem, Hurwitz’s condition and the numerical calculation of roots; finite groups with the theorems of Sylow and Frobenius; Galois’s theory, cyclotomic equations, and the equations of prime degree that can be solved by radicals.
 - **II, *Equations of Low Degree* (1926).** The icosahedral equation and its solution by modular functions, Bring’s equation, the general equation of the fifth degree and Kronecker’s theorem; Klein’s group of order 168 and equations of the seventh degree; the group of order 360 named after Valentiner and the general equation of the sixth degree; the points of inflection of a cubic and the bitangents of a quartic.
 - **III, *Algebraic Numbers* (1928).** Dedekind’s theory of ideals, the different, Minkowski’s theorem, units and the class number, Galois fields; cyclotomic and quadratic fields and quadratic forms; the class equations from the transformation of the modular functions, and class invariants for many discriminants, with drawings of the regions on which the calculation rests.
