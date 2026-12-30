@@ -1,8 +1,8 @@
 # Ernst Eduard Kummer, *Arbeiten zur Zahlentheorie* (Papers on the Theory of Numbers), 1837–1874, with his letters to Leopold Kronecker
 
-Kummer's papers on the theory of numbers and his letters to his pupil Kronecker, in German, Latin and French and in English: thirty-six papers and thirty-seven letters, 874 printed pages. We found an earlier English version of only one of them, the short paper on ideal numbers of 1846.
+Kummer's papers on the theory of numbers and his letters to his pupil Kronecker, in German, Latin and French and in English: thirty-six papers and thirty-seven letters, 874 printed pages. Two of them were already in English, the short paper on ideal numbers and the letter to Liouville of 1847.
 
-**Reader, 28 December 2026:** [PDF](reader/Kummer_Papers_on_the_Theory_of_Numbers_1837-1874_Original_and_English.pdf) (1,080 pages) · [LaTeX source](reader/source/)
+**Reader, 28 December 2026, corrected on 30 December:** [PDF](reader/Kummer_Papers_on_the_Theory_of_Numbers_1837-1874_Original_and_English.pdf) (1,081 pages) · [LaTeX source](reader/source/)
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Kummer_Papers_on_the_Theory_of_Numbers_original_and_English.epub) (EPUB, 2.5 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Kummer_Papers_on_the_Theory_of_Numbers_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
@@ -14,7 +14,7 @@ Kummer's papers on the theory of numbers and his letters to his pupil Kronecker,
 - **Cubic sums and quadrilaterals.** A question on cubic sums, asked in 1842, which was answered in 1979; and a paper of 1848 on quadrilaterals with rational sides and diagonals, which begins with Brahmagupta.
 - **The letters.** Four to his mother (1828–1834), thirty-two to Kronecker (1842–1865), in which he tells of his discoveries as he makes them, and Kronecker's letter to him of 1881.
 - The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Where Kummer refers to a formula, a theorem, a section or a page of his own papers, the reference is a link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right or a proof has a gap.
-- The appendix has a glossary of 82 entries with works in English that use the terms, a guide to the notation, a list of 844 misprints and 22 uncertain places, a table of 185 errors and gaps in the mathematics, and notes on what became of the results.
+- The appendix has a glossary of 82 entries with works in English that use the terms, a guide to the notation, a list of 844 misprints and 22 uncertain places, a table of 186 errors and gaps in the mathematics, and notes on what became of the results.
 
 **The words, side by side.** The glossary of this book is not a list for it alone: the German, French and Latin words of all our books side by side ([German](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/german.md) · [French](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/french.md) · [Latin](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/latin.md)) show where the same word occurs in several of our books, what each has for it, and why, where they differ. Since 29 December 2026 those tables are also the common lists from which our translations start: one English word for one meaning, and the authors' own words kept with a note.
 
@@ -95,7 +95,7 @@ Errors may remain. Corrections are welcome through the [issues page](https://git
 ## Other editions
 
 - *Collected Papers*, edited by André Weil, two volumes (Berlin, Heidelberg, New York: Springer, 1975). Volume I has the papers of this edition in facsimile.
-- Paper 6 was translated by Thomas Freeman Cope in D. E. Smith, *A Source Book in Mathematics* (1929), pp. 119–126. K. Chemla has translated large parts of its first version ([*SIGMA* 20 (2024), 066](https://doi.org/10.3842/SIGMA.2024.066)). The translation here was made without these two.
+- Paper 6 was translated by Thomas Freeman Cope in D. E. Smith, *A Source Book in Mathematics* (1929), pp. 119–126, and in large parts, after its first version, by K. Chemla ([*SIGMA* 20 (2024), 066](https://doi.org/10.3842/SIGMA.2024.066)). C. D. Hollings translated Paper 10 for a [reading course at Oxford](https://courses.maths.ox.ac.uk/mod/resource/view.php?id=65876) (2026). The translation here was made without them and then compared with all three; the account of the edition in the reader says what came of it.
 
 ## Rights
 
