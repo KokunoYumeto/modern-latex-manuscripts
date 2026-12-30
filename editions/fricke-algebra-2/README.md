@@ -2,7 +2,7 @@
 
 The equations of the fifth and sixth degrees, and those of the seventh with Felix Klein’s group. Each is brought to the simplest problem of its group, and modular or other automorphic functions solve that problem. The last part is on the nine points of inflection of a plane cubic and the 28 bitangents of a plane quartic. We found no English translation of this volume; the places searched are named at the end of the book, under “Earlier translations”. Works of Klein on which it rests have been translated by G. G. Morrice, Silvio Levy and Alexander Sutherland; the book links to them. **All three volumes stand in one book: [*Lehrbuch der Algebra* I to III](../fricke-algebra/).**
 
-**Reader, 30 December 2026:** [PDF](reader/Fricke_Lehrbuch_der_Algebra_II_1926_Original_and_English.pdf) (624 pages) · [LaTeX source](reader/source/)
+**Reader, 30 December 2026:** [PDF](reader/Fricke_Lehrbuch_der_Algebra_II_1926_Original_and_English.pdf) (623 pages) · [LaTeX source](reader/source/)
 
 - **The icosahedron.** The finite groups of linear substitutions, the icosahedral equation and its solution by modular functions.
 - **The fifth degree.** Bring’s equation, the general equation, and Kronecker’s theorem that one parameter is not enough without auxiliary equations.
@@ -26,21 +26,21 @@ The last two columns give the page of the reader.
 
 | | Chapter | First printed in | Original | English |
 | --- | --- | --- | ---: | ---: |
-|  | Preface (*Vorwort*) | Braunschweig: Vieweg, 1926, pp. III–IV | 4 | 305 |
-|  | Introduction (*Einleitung*) | Braunschweig: Vieweg, 1926, p. 1 | 5 | 306 |
-| 1.1 | Chapter One. Preliminary Theorems on Groups of Linear Substitutions (*Erstes Kapitel. Einleitende Sätze über Gruppen linearer Substitutionen*) | Braunschweig: Vieweg, 1926, pp. 2–23 | 6 | 307 |
-| 1.2 | Chapter Two. Polyhedral Groups (*Zweites Kapitel. Polyedergruppen*) | Braunschweig: Vieweg, 1926, pp. 24–51 | 21 | 321 |
-| 1.3 | Chapter Three. The Icosahedral Equation and Its Resolvents (*Drittes Kapitel. Ikosaedergleichung und ihre Resolventen*) | Braunschweig: Vieweg, 1926, pp. 52–75 | 41 | 340 |
-| 1.4 | Chapter Four. Transcendental Solution of the Icosahedral Equation (*Viertes Kapitel. Transzendente Lösung der Ikosaedergleichung*) | Braunschweig: Vieweg, 1926, pp. 76–99 | 58 | 357 |
-| 1.5 | Chapter Five. Bring's Equation of the Fifth Degree (*Fünftes Kapitel. Bringsche Gleichung fünften Grades*) | Braunschweig: Vieweg, 1926, pp. 100–137 | 74 | 373 |
-| 1.6 | Chapter Six. The General Equation of the Fifth Degree (*Sechstes Kapitel. Allgemeine Gleichung fünften Grades*) | Braunschweig: Vieweg, 1926, pp. 138–181 | 104 | 402 |
-| 2.1 | Chapter One. Klein's Group and the Associated Invariant Forms (*Erstes Kapitel. Kleinsche Gruppe und zugehörige invariante Formen*) | Braunschweig: Vieweg, 1926, pp. 182–210 | 135 | 432 |
-| 2.2 | Chapter Two. The Form Problem of Klein's Group and Equations of the Seventh Degree (*Zweites Kapitel. Formenproblem der Kleinschen Gruppe und Gleichungen siebenten Grades*) | Braunschweig: Vieweg, 1926, pp. 211–240 | 156 | 452 |
-| 2.3 | Chapter Three. The Valentiner Group and Its Invariant Forms (*Drittes Kapitel. Valentinergruppe und zugehörige invariante Formen*) | Braunschweig: Vieweg, 1926, pp. 241–294 | 177 | 472 |
-| 2.4 | Chapter Four. The Form Problem of the Valentiner Group and the General Equation of the Sixth Degree (*Viertes Kapitel. Formenproblem der Valentinergruppe und allgemeine Gleichung sechsten Grades*) | Braunschweig: Vieweg, 1926, pp. 295–329 | 215 | 508 |
-| 3.1 | Chapter One. Points of Inflection of Plane Curves of the Third Degree (*Erstes Kapitel. Wendepunkte ebener Kurven dritten Grades*) | Braunschweig: Vieweg, 1926, pp. 330–356 | 240 | 531 |
-| 3.2 | Chapter Two. Bitangents of Plane Curves of the Fourth Degree (*Zweites Kapitel. Doppeltangenten ebener Kurven vierten Grades*) | Braunschweig: Vieweg, 1926, pp. 357–414 | 259 | 549 |
-|  | Index (*Register*) | Braunschweig: Vieweg, 1926, pp. 415–418 | 300 | 586 |
+|  | Preface (*Vorwort*) | Braunschweig: Vieweg, 1926, pp. III–IV | 4 | 304 |
+|  | Introduction (*Einleitung*) | Braunschweig: Vieweg, 1926, p. 1 | 5 | 305 |
+| 1.1 | Chapter One. Preliminary Theorems on Groups of Linear Substitutions (*Erstes Kapitel. Einleitende Sätze über Gruppen linearer Substitutionen*) | Braunschweig: Vieweg, 1926, pp. 2–23 | 6 | 306 |
+| 1.2 | Chapter Two. Polyhedral Groups (*Zweites Kapitel. Polyedergruppen*) | Braunschweig: Vieweg, 1926, pp. 24–51 | 21 | 320 |
+| 1.3 | Chapter Three. The Icosahedral Equation and Its Resolvents (*Drittes Kapitel. Ikosaedergleichung und ihre Resolventen*) | Braunschweig: Vieweg, 1926, pp. 52–75 | 41 | 339 |
+| 1.4 | Chapter Four. Transcendental Solution of the Icosahedral Equation (*Viertes Kapitel. Transzendente Lösung der Ikosaedergleichung*) | Braunschweig: Vieweg, 1926, pp. 76–99 | 58 | 356 |
+| 1.5 | Chapter Five. Bring's Equation of the Fifth Degree (*Fünftes Kapitel. Bringsche Gleichung fünften Grades*) | Braunschweig: Vieweg, 1926, pp. 100–137 | 74 | 372 |
+| 1.6 | Chapter Six. The General Equation of the Fifth Degree (*Sechstes Kapitel. Allgemeine Gleichung fünften Grades*) | Braunschweig: Vieweg, 1926, pp. 138–181 | 104 | 401 |
+| 2.1 | Chapter One. Klein's Group and the Associated Invariant Forms (*Erstes Kapitel. Kleinsche Gruppe und zugehörige invariante Formen*) | Braunschweig: Vieweg, 1926, pp. 182–210 | 135 | 431 |
+| 2.2 | Chapter Two. The Form Problem of Klein's Group and Equations of the Seventh Degree (*Zweites Kapitel. Formenproblem der Kleinschen Gruppe und Gleichungen siebenten Grades*) | Braunschweig: Vieweg, 1926, pp. 211–240 | 156 | 451 |
+| 2.3 | Chapter Three. The Valentiner Group and Its Invariant Forms (*Drittes Kapitel. Valentinergruppe und zugehörige invariante Formen*) | Braunschweig: Vieweg, 1926, pp. 241–294 | 177 | 471 |
+| 2.4 | Chapter Four. The Form Problem of the Valentiner Group and the General Equation of the Sixth Degree (*Viertes Kapitel. Formenproblem der Valentinergruppe und allgemeine Gleichung sechsten Grades*) | Braunschweig: Vieweg, 1926, pp. 295–329 | 215 | 507 |
+| 3.1 | Chapter One. Points of Inflection of Plane Curves of the Third Degree (*Erstes Kapitel. Wendepunkte ebener Kurven dritten Grades*) | Braunschweig: Vieweg, 1926, pp. 330–356 | 240 | 530 |
+| 3.2 | Chapter Two. Bitangents of Plane Curves of the Fourth Degree (*Zweites Kapitel. Doppeltangenten ebener Kurven vierten Grades*) | Braunschweig: Vieweg, 1926, pp. 357–414 | 259 | 548 |
+|  | Index (*Register*) | Braunschweig: Vieweg, 1926, pp. 415–418 | 300 | 585 |
 
 ## What is left out
 
