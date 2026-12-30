@@ -1,6 +1,6 @@
 # What is whole, and what is open
 
-State of 29 December 2026. For every work in this collection: what is complete, and what is missing. The links to read are on the [front page](../README.md).
+State of 30 December 2026. For every work in this collection: what is complete, and what is missing. The links to read are on the [front page](../README.md).
 
 "Whole" means that the text runs from the first page of the work to the last. How each text was made and checked is said on its own page. The texts are AI-produced, and no person has checked them unless the page says so.
 
@@ -26,6 +26,7 @@ State of 29 December 2026. For every work in this collection: what is complete, 
 | [Kurt Hensel](../editions/hensel/), *Zahlentheorie* (1913) | German, English | |
 | [Hensel](../editions/hensel-papers/), the papers of 1897, 1901 and 1904 on p-adic numbers, and *Theorie der algebraischen Zahlen* (1908) | German, English | his other papers are not here |
 | [Charles Hermite](../editions/hermite/), *Sur quelques applications des fonctions elliptiques* (1885) | French, English | his *Œuvres* are not here |
+| [Charles Hermite](../editions/hermite-papers/), sixteen papers and letters of 1843 to 1873 | French, English | the rest of his *Œuvres* is not here |
 | [Edmund Landau](../editions/landau/), *Handbuch der Lehre von der Verteilung der Primzahlen* I and II (1909) | German, English | |
 | [Landau](../editions/landau-einfuehrung/), *Einführung in die elementare und analytische Theorie der algebraischen Zahlen und der Ideale* (1918) | German, English | |
 | [Landau](../editions/landau-papers/), four papers of 1903, 1912 and 1918 | German, English | his other papers are not here |
@@ -46,6 +47,7 @@ State of 29 December 2026. For every work in this collection: what is complete, 
 | [Schottky and Jung](../editions/schottky-papers/), eight papers of 1877 to 1912 | German, English | his other papers are not here |
 | [Seki Takakazu](../editions/seki/), *Hatsubi sanpō* (1674) | Kanbun, English | the small reading marks between the columns are left out; the writings that were printed after his death are not here |
 | [Karl Weierstrass](../editions/weierstrass/), *Theorie der Abel’schen Functionen* (1849, 1854, 1856) | German, English | his *Werke* are not here |
+| [Karl Weierstrass](../editions/weierstrass-papers/), four papers of 1868 to 1885 and *Abhandlungen aus der Functionenlehre* (1886) | German, English | his lectures and his other papers are not here |
 | [James Clerk Maxwell](https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism), *A Treatise on Electricity and Magnetism* I and II (1873) | English | |
 | [J. Willard Gibbs](https://github.com/KokunoYumeto/gibbs-scientific-papers), *Scientific Papers* I and II (1906) | English | |
 | [Jacob Steiner](../editions/steiner-werke/), *Gesammelte Werke* I and II (1881, 1882) | German, French, Italian, English | his lectures, which others published in 1867, are not here |
