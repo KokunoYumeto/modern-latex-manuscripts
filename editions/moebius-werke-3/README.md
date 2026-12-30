@@ -1,6 +1,6 @@
 # August Ferdinand Möbius, *Gesammelte Werke* III, The Textbook of Statics and Papers (1886), in German and English
 
-The *Textbook of Statics* (1837) in its two parts, and six papers on statics. Möbius treats the equilibrium of forces in space as geometry: couples and moments, the stability of equilibrium, connected bodies and their infinitesimal mobility, chains and elastic strings. We found no English translation of this volume; the places searched are named at the end of the book, under “Earlier translations”.
+The *Textbook of Statics* (1837) in its two parts, and six papers on statics. Möbius treats the equilibrium of forces in space as geometry: couples and moments, the stability of equilibrium, connected bodies and their infinitesimal mobility, chains and elastic strings. We found no English translation of this volume; the places searched are named at the end of the book, under “Earlier translations”. **All four volumes stand in one book: [*Gesammelte Werke* I to IV](../moebius-werke/).**
 
 **Reader, 30 December 2026:** [PDF](reader/Moebius_Collected_Works_III_1886_Original_and_English.pdf) (717 pages) · [LaTeX source](reader/source/)
 
