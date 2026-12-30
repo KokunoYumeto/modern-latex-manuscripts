@@ -1,8 +1,8 @@
 # Robert Fricke, *Lehrbuch der Algebra* II, Equations of Low Degree (1926), in German and English
 
-The equations of the fifth and sixth degrees, and those of the seventh with Felix Klein’s group. Each is brought to the simplest problem of its group, and modular or other automorphic functions solve that problem. The last part is on the nine points of inflection of a plane cubic and the 28 bitangents of a plane quartic. We found no English translation of this volume; the places searched are named at the end of the book, under “Earlier translations”. Works of Klein on which it rests have been translated by G. G. Morrice, Silvio Levy and Alexander Sutherland; the book links to them.
+The equations of the fifth and sixth degrees, and those of the seventh with Felix Klein’s group. Each is brought to the simplest problem of its group, and modular or other automorphic functions solve that problem. The last part is on the nine points of inflection of a plane cubic and the 28 bitangents of a plane quartic. We found no English translation of this volume; the places searched are named at the end of the book, under “Earlier translations”. Works of Klein on which it rests have been translated by G. G. Morrice, Silvio Levy and Alexander Sutherland; the book links to them. **All three volumes stand in one book: [*Lehrbuch der Algebra* I to III](../fricke-algebra/).**
 
-**Reader, 30 December 2026:** [PDF](reader/Fricke_Lehrbuch_der_Algebra_II_1926_Original_and_English.pdf) (625 pages) · [LaTeX source](reader/source/)
+**Reader, 30 December 2026:** [PDF](reader/Fricke_Lehrbuch_der_Algebra_II_1926_Original_and_English.pdf) (624 pages) · [LaTeX source](reader/source/)
 
 - **The icosahedron.** The finite groups of linear substitutions, the icosahedral equation and its solution by modular functions.
 - **The fifth degree.** Bring’s equation, the general equation, and Kronecker’s theorem that one parameter is not enough without auxiliary equations.
@@ -27,7 +27,7 @@ The last two columns give the page of the reader.
 | | Chapter | First printed in | Original | English |
 | --- | --- | --- | ---: | ---: |
 |  | Preface (*Vorwort*) | Braunschweig: Vieweg, 1926, pp. III–IV | 4 | 305 |
-|  | Introduction (*Einleitung*) | Braunschweig: Vieweg, 1926, pp. 1 | 5 | 306 |
+|  | Introduction (*Einleitung*) | Braunschweig: Vieweg, 1926, p. 1 | 5 | 306 |
 | 1.1 | Chapter One. Preliminary Theorems on Groups of Linear Substitutions (*Erstes Kapitel. Einleitende Sätze über Gruppen linearer Substitutionen*) | Braunschweig: Vieweg, 1926, pp. 2–23 | 6 | 307 |
 | 1.2 | Chapter Two. Polyhedral Groups (*Zweites Kapitel. Polyedergruppen*) | Braunschweig: Vieweg, 1926, pp. 24–51 | 21 | 321 |
 | 1.3 | Chapter Three. The Icosahedral Equation and Its Resolvents (*Drittes Kapitel. Ikosaedergleichung und ihre Resolventen*) | Braunschweig: Vieweg, 1926, pp. 52–75 | 41 | 340 |

@@ -1,8 +1,8 @@
 # Robert Fricke, *Lehrbuch der Algebra* III, Algebraic Numbers (1928), in German and English
 
-Robert Fricke’s volume on algebraic numbers, in the manner of Dedekind: ideals, differents, units and classes, then cyclotomic and quadratic fields, and at the end the class equations of complex multiplication with their numerical calculation. We found no English translation of this volume; the places searched are named at the end of the book, under “Earlier translations”.
+Robert Fricke’s volume on algebraic numbers, in the manner of Dedekind: ideals, differents, units and classes, then cyclotomic and quadratic fields, and at the end the class equations of complex multiplication with their numerical calculation. We found no English translation of this volume; the places searched are named at the end of the book, under “Earlier translations”. **All three volumes stand in one book: [*Lehrbuch der Algebra* I to III](../fricke-algebra/).**
 
-**Reader, 30 December 2026:** [PDF](reader/Fricke_Lehrbuch_der_Algebra_III_1928_Original_and_English.pdf) (795 pages) · [LaTeX source](reader/source/)
+**Reader, 30 December 2026:** [PDF](reader/Fricke_Lehrbuch_der_Algebra_III_1928_Original_and_English.pdf) (794 pages) · [LaTeX source](reader/source/)
 
 - **Ideals and discriminants.** Dedekind’s theory of ideals, congruences of polynomials, the different, Minkowski’s theorem, Dirichlet’s theorem on units and the class number.
 - **Relative fields and Galois fields.** Decomposition, inertia and ramification.
@@ -26,7 +26,7 @@ The last two columns give the page of the reader.
 | | Chapter | First printed in | Original | English |
 | --- | --- | --- | ---: | ---: |
 |  | Preface (*Vorwort*) | Braunschweig: Vieweg, 1928, pp. III–IV | 3 | 390 |
-|  | Introduction (*Einleitung*) | Braunschweig: Vieweg, 1928, pp. 1 | 4 | 391 |
+|  | Introduction (*Einleitung*) | Braunschweig: Vieweg, 1928, p. 1 | 4 | 391 |
 | 1.1 | Chapter One. Algebraic Numbers, Number Fields, and Ideals (*Erstes Kapitel. Algebraische Zahlen, Zahlkörper und Ideale*) | Braunschweig: Vieweg, 1928, pp. 2–35 | 5 | 392 |
 | 1.2 | Chapter Two. Polynomial Congruences and Decompositions of Ideals (*Zweites Kapitel. Funktionenkongruenzen und Idealzerlegungen*) | Braunschweig: Vieweg, 1928, pp. 36–78 | 30 | 416 |
 | 1.3 | Chapter Three. Differents and Discriminants of Number Fields (*Drittes Kapitel. Differenten und Diskriminanten der Zahlkörper*) | Braunschweig: Vieweg, 1928, pp. 79–120 | 63 | 448 |

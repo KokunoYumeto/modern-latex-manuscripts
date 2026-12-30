@@ -1,8 +1,8 @@
 # Robert Fricke, *Lehrbuch der Algebra* I, General Theory of Algebraic Equations (1924), in German and English
 
-Robert Fricke (1861–1930) wrote three volumes on algebra to take the place of Heinrich Weber’s textbook, which was out of print. The first gives the theory of algebraic equations from the beginning, from polynomials and determinants to Galois’s theory and the equations that can be solved by radicals. We found no English translation of this volume; the places searched are named at the end of the book, under “Earlier translations”.
+Robert Fricke (1861–1930) wrote three volumes on algebra to take the place of Heinrich Weber’s textbook, which was out of print. The first gives the theory of algebraic equations from the beginning, from polynomials and determinants to Galois’s theory and the equations that can be solved by radicals. We found no English translation of this volume; the places searched are named at the end of the book, under “Earlier translations”. **All three volumes stand in one book: [*Lehrbuch der Algebra* I to III](../fricke-algebra/).**
 
-**Reader, 30 December 2026:** [PDF](reader/Fricke_Lehrbuch_der_Algebra_I_1924_Original_and_English.pdf) (709 pages) · [LaTeX source](reader/source/)
+**Reader, 30 December 2026:** [PDF](reader/Fricke_Lehrbuch_der_Algebra_I_1924_Original_and_English.pdf) (708 pages) · [LaTeX source](reader/source/)
 
 - **The tools.** Polynomials, matrices and determinants, symmetric functions and elimination, invariants of binary forms, quadratic forms, and the transformations of Tschirnhaus.
 - **Equations with real coefficients.** Sturm’s theorem, Kronecker’s theorem on systems of functions, Hurwitz’s condition for roots with negative real part, and the numerical calculation of roots.

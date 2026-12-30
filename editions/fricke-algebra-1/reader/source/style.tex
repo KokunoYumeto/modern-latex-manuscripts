@@ -54,7 +54,10 @@ pdfauthor={Robert Fricke},pdfdisplaydoctitle=true,pdfstartview=FitH,linkcolor=Se
 % contents in front: every part in both languages
 \newlength{\PageCol}\setlength{\PageCol}{13mm}
 \newcommand{\THead}{\noindent\hbox to\linewidth{\hfil\sffamily\footnotesize\bfseries\color{Ink}\makebox[\PageCol][r]{Original}\makebox[\PageCol][r]{English}}\par\vskip 5pt\Rule}
-\newcommand{\ContentsFoot}{\vskip 12pt\par\noindent{\sffamily\small\Go{cover}{Title}\hfill\Go{list-1}{Contents}\hfill\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}\hfill\thepage}\par}
+% the foot of every page of the contents
+\newcommand{\ContentsLine}{{\sffamily\small\Go{cover}{Title}\hfill\Go{list-1}{Contents}\hfill\Go{glossary}{Glossary}\quad\Go{symbols}{Notation}\quad\Go{misprints}{Misprints}\quad\Go{edition}{Edition}\hfill\thepage}}
+\def\ps@contents{\let\@mkboth\@gobbletwo\let\@oddhead\@empty\let\@evenhead\@empty\def\@oddfoot{\ContentsLine}\let\@evenfoot\@oddfoot}
+\newcommand{\ContentsFoot}{}
 % \NFolio{volume}{page}: a page of the print begins here. Its number stands in the margin and opens the same page in the other language; \NFolioR: where it begins in the right one of two facing columns
 
 \newcommand{\PlacePrint}[6]{\csgappto{PrintSide@#4}{\put(192mm,\dimexpr#5sp-\paperheight\relax){%
