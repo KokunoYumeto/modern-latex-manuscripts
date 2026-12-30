@@ -2,7 +2,7 @@
 
 For each of our translations we write down which English word stands for which word of the original, where it occurs, and which works in English use that word. The lists are printed at the end of the books. Here they are as tables, so that one can search them, correct them and use them for other translations.
 
-**All of them in one table:** [all_terms.tsv](all_terms.tsv), 8,832 lines from 72 glossaries with 8,447 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
+**All of them in one table:** [all_terms.tsv](all_terms.tsv), 8,938 lines from 73 glossaries with 8,553 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
 
 **Side by side:** the lists belong together. One page for each of the old languages shows where the same word stands in several books, what each has for it, and why, where they differ: [Sanskrit](side-by-side/sanskrit.md) · [Chinese, with the Korean and the Japanese book](side-by-side/chinese.md) · [Arabic](side-by-side/arabic.md). Whoever knows these languages is invited to check them: nobody here is an expert, and an [issue](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues) with one line is enough.
 
@@ -67,6 +67,7 @@ All into English.
 | Kurt Hensel | *Zahlentheorie* | German | 82 | [glossary](../editions/hensel/glossary.tsv) |
 | Kurt Hensel | *Papers on p-adic Numbers* and *Theorie der algebraischen Zahlen* (1897–1908) | German | 159 | [glossary](../editions/hensel-papers/glossary.tsv) |
 | Charles Hermite | *Sur quelques applications des fonctions elliptiques* | French | 72 | [glossary](../editions/hermite/glossary.tsv) |
+| Charles Hermite | *Papers and Letters on Numbers, Forms and Functions* (1843–1873) | French | 106 | [glossary](../editions/hermite-papers/glossary.tsv) |
 | Felix Klein and Robert Fricke | *Elliptische Modulfunctionen* I, II | German | 113 | [glossary](../editions/klein-fricke/glossary.tsv) |
 | Adolf Kneser | *Lehrbuch der Variationsrechnung*, with Chinese | German | 72 | [glossary](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung/blob/main/glossary.tsv) |
 | Leopold Kronecker | *Grundzüge einer arithmetischen Theorie der algebraischen Grössen*, *De unitatibus complexis* | German, Latin | 55 | [glossary](../editions/kronecker/glossary.tsv) |

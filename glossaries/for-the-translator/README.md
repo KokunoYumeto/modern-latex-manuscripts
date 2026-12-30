@@ -1,6 +1,6 @@
 # What the translating model was given
 
-These 47 lists went with the text to the model that translated it: the word of the original (several forms divided by semicolons), the English to use, and a note where the word is easily misunderstood. Each request held the instruction, the part of this list whose words occur in the text, and the text.
+These 48 lists went with the text to the model that translated it: the word of the original (several forms divided by semicolons), the English to use, and a note where the word is easily misunderstood. Each request held the instruction, the part of this list whose words occur in the text, and the text.
 
 The glossaries printed in the books give the page and works in English as well. They are in the [index of all glossaries](../).
 
@@ -30,6 +30,7 @@ The glossaries printed in the books give the page and works in English as well. 
 | [Hensel, *Zahlentheorie*](hensel.tsv) | 89 |
 | [Hensel, *Papers* and *Theorie der algebraischen Zahlen*](hensel_papers.tsv) | 159 |
 | [Hermite, *Fonctions elliptiques*](hermite.tsv) | 45 |
+| [Hermite, *Papers and Letters*](hermite_papers.tsv) | 106 |
 | [Klein and Fricke, *Modulfunctionen*](klein_fricke.tsv) | 71 |
 | [Kneser, *Variationsrechnung*](kneser.tsv) | 110 |
 | [Kummer, *Papers on the Theory of Numbers*](kummer.tsv) | 147 |
