@@ -2,7 +2,7 @@
 
 Robert Fricke (1861–1930) wrote his textbook of algebra to take the place of Heinrich Weber’s, which was out of print. All three volumes are here in one book: the theory of equations with Galois’s theory; the equations of the fifth and sixth degrees, and those of the seventh with Felix Klein’s group; and algebraic numbers with the class equations of complex multiplication. We found no English translation of this book; the places searched are named at its end, under “Earlier translations”. Works of Klein on which volume II rests have been translated by G. G. Morrice, Silvio Levy and Alexander Sutherland; the book links to them.
 
-**Reader, 30 December 2026:** [PDF](reader/Fricke_Lehrbuch_der_Algebra_I-III_1924-1928_Original_and_English.pdf) (2,119 pages) · [LaTeX source](reader/source/)
+**Reader, 30 December 2026:** [PDF](reader/Fricke_Lehrbuch_der_Algebra_I-III_1924-1928_Original_and_English.pdf) (2,118 pages) · [LaTeX source](reader/source/)
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Fricke_Algebra_original_and_English.epub) (EPUB, 6.3 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Fricke_Algebra_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
@@ -26,54 +26,54 @@ The last two columns give the page of the reader.
 
 | | Piece | First printed in | Original | English |
 | --- | --- | --- | ---: | ---: |
-| **I** | **General Theory of Algebraic Equations (1924)** | | 5 | 1041 |
-|  | Preface (*Vorwort*) | Braunschweig: Vieweg, 1924, pp. III–IV | 5 | 1041 |
-|  | Introduction (*Einleitung*) | Braunschweig: Vieweg, 1924, pp. 1–3 | 6 | 1042 |
-| 1.1 | Chapter One. Rational Functions (*Erstes Kapitel. Rationale Funktionen*) | Braunschweig: Vieweg, 1924, pp. 4–47 | 8 | 1044 |
-| 1.2 | Chapter Two. Matrices and Determinants (*Zweites Kapitel. Matrizen und Determinanten*) | Braunschweig: Vieweg, 1924, pp. 48–82 | 42 | 1076 |
-| 1.3 | Chapter Three. Analytic Developments on Polynomials (*Drittes Kapitel. Analytische Entwicklungen über ganze Funktionen*) | Braunschweig: Vieweg, 1924, pp. 83–98 | 68 | 1101 |
-| 1.4 | Chapter Four. Symmetric Functions and Elimination (*Viertes Kapitel. Symmetrische Funktionen und Elimination*) | Braunschweig: Vieweg, 1924, pp. 99–123 | 79 | 1112 |
-| 1.5 | Chapter Five. Linear Transformations (*Fünftes Kapitel. Lineare Transformationen*) | Braunschweig: Vieweg, 1924, pp. 124–162 | 97 | 1129 |
-| 1.6 | Chapter Six. Transformations of Higher Degree (*Sechstes Kapitel. Transformationen höheren Grades*) | Braunschweig: Vieweg, 1924, pp. 163–185 | 127 | 1158 |
-| 2.1 | Chapter One. Reality of the Roots of Real Equations and Bounds for Them (*Erstes Kapitel. Realität und Eingrenzung der Wurzeln reeller Gleichungen*) | Braunschweig: Vieweg, 1924, pp. 186–209 | 146 | 1176 |
-| 2.2 | Chapter Two. Sturm's Theorem and Related Developments (*Zweites Kapitel. Satz von Sturm und verwandte Entwicklungen*) | Braunschweig: Vieweg, 1924, pp. 210–241 | 163 | 1192 |
-| 2.3 | Chapter Three. Numerical Solution of Real Equations (*Drittes Kapitel. Numerische Lösung reeller Gleichungen*) | Braunschweig: Vieweg, 1924, pp. 242–264 | 187 | 1215 |
-| 3.1 | Chapter One. Finite Groups (*Erstes Kapitel. Endliche Gruppen*) | Braunschweig: Vieweg, 1924, pp. 265–309 | 205 | 1232 |
-| 3.2 | Chapter Two. Abelian Groups (*Zweites Kapitel. Abelsche Gruppen*) | Braunschweig: Vieweg, 1924, pp. 310–328 | 237 | 1261 |
-| 3.3 | Chapter Three. Permutation Groups (*Drittes Kapitel. Permutationsgruppen*) | Braunschweig: Vieweg, 1924, pp. 329–353 | 251 | 1274 |
-| 3.4 | Chapter Four. Principles of Galois's Theory of Equations (*Viertes Kapitel. Grundsätze der Galoisschen Gleichungstheorie*) | Braunschweig: Vieweg, 1924, pp. 354–398 | 268 | 1290 |
-| 3.5 | Chapter Five. Algebraically Solvable Equations (*Fünftes Kapitel. Algebraisch lösbare Gleichungen*) | Braunschweig: Vieweg, 1924, pp. 399–461 | 300 | 1320 |
-|  | Index (*Register*) | Braunschweig: Vieweg, 1924, pp. 463–468 | 347 | 1365 |
-| **II** | **Equations of Low Degree (1926)** | | 353 | 1371 |
-|  | Preface (*Vorwort*) | Braunschweig: Vieweg, 1926, pp. III–IV | 353 | 1371 |
-|  | Introduction (*Einleitung*) | Braunschweig: Vieweg, 1926, p. 1 | 354 | 1372 |
-| 1.1 | Chapter One. Preliminary Theorems on Groups of Linear Substitutions (*Erstes Kapitel. Einleitende Sätze über Gruppen linearer Substitutionen*) | Braunschweig: Vieweg, 1926, pp. 2–23 | 355 | 1373 |
-| 1.2 | Chapter Two. Polyhedral Groups (*Zweites Kapitel. Polyedergruppen*) | Braunschweig: Vieweg, 1926, pp. 24–51 | 370 | 1387 |
-| 1.3 | Chapter Three. The Icosahedral Equation and Its Resolvents (*Drittes Kapitel. Ikosaedergleichung und ihre Resolventen*) | Braunschweig: Vieweg, 1926, pp. 52–75 | 390 | 1406 |
-| 1.4 | Chapter Four. Transcendental Solution of the Icosahedral Equation (*Viertes Kapitel. Transzendente Lösung der Ikosaedergleichung*) | Braunschweig: Vieweg, 1926, pp. 76–99 | 407 | 1423 |
-| 1.5 | Chapter Five. Bring's Equation of the Fifth Degree (*Fünftes Kapitel. Bringsche Gleichung fünften Grades*) | Braunschweig: Vieweg, 1926, pp. 100–137 | 423 | 1439 |
-| 1.6 | Chapter Six. The General Equation of the Fifth Degree (*Sechstes Kapitel. Allgemeine Gleichung fünften Grades*) | Braunschweig: Vieweg, 1926, pp. 138–181 | 453 | 1468 |
-| 2.1 | Chapter One. Klein's Group and the Associated Invariant Forms (*Erstes Kapitel. Kleinsche Gruppe und zugehörige invariante Formen*) | Braunschweig: Vieweg, 1926, pp. 182–210 | 484 | 1498 |
-| 2.2 | Chapter Two. The Form Problem of Klein's Group and Equations of the Seventh Degree (*Zweites Kapitel. Formenproblem der Kleinschen Gruppe und Gleichungen siebenten Grades*) | Braunschweig: Vieweg, 1926, pp. 211–240 | 505 | 1518 |
-| 2.3 | Chapter Three. The Valentiner Group and Its Invariant Forms (*Drittes Kapitel. Valentinergruppe und zugehörige invariante Formen*) | Braunschweig: Vieweg, 1926, pp. 241–294 | 526 | 1538 |
-| 2.4 | Chapter Four. The Form Problem of the Valentiner Group and the General Equation of the Sixth Degree (*Viertes Kapitel. Formenproblem der Valentinergruppe und allgemeine Gleichung sechsten Grades*) | Braunschweig: Vieweg, 1926, pp. 295–329 | 564 | 1574 |
-| 3.1 | Chapter One. Points of Inflection of Plane Curves of the Third Degree (*Erstes Kapitel. Wendepunkte ebener Kurven dritten Grades*) | Braunschweig: Vieweg, 1926, pp. 330–356 | 589 | 1597 |
-| 3.2 | Chapter Two. Bitangents of Plane Curves of the Fourth Degree (*Zweites Kapitel. Doppeltangenten ebener Kurven vierten Grades*) | Braunschweig: Vieweg, 1926, pp. 357–414 | 608 | 1615 |
-|  | Index (*Register*) | Braunschweig: Vieweg, 1926, pp. 415–418 | 649 | 1652 |
-| **III** | **Algebraic Numbers (1928)** | | 654 | 1657 |
-|  | Preface (*Vorwort*) | Braunschweig: Vieweg, 1928, pp. III–IV | 654 | 1657 |
-|  | Introduction (*Einleitung*) | Braunschweig: Vieweg, 1928, p. 1 | 655 | 1658 |
-| 1.1 | Chapter One. Algebraic Numbers, Number Fields, and Ideals (*Erstes Kapitel. Algebraische Zahlen, Zahlkörper und Ideale*) | Braunschweig: Vieweg, 1928, pp. 2–35 | 656 | 1659 |
-| 1.2 | Chapter Two. Polynomial Congruences and Decompositions of Ideals (*Zweites Kapitel. Funktionenkongruenzen und Idealzerlegungen*) | Braunschweig: Vieweg, 1928, pp. 36–78 | 681 | 1683 |
-| 1.3 | Chapter Three. Differents and Discriminants of Number Fields (*Drittes Kapitel. Differenten und Diskriminanten der Zahlkörper*) | Braunschweig: Vieweg, 1928, pp. 79–120 | 714 | 1715 |
-| 1.4 | Chapter Four. Theory of Units and Equivalence of Ideals (*Viertes Kapitel. Theorie der Einheiten und Äquivalenz der Ideale*) | Braunschweig: Vieweg, 1928, pp. 121–155 | 746 | 1746 |
-| 1.5 | Chapter Five. Relative Considerations and Galois Number Fields (*Fünftes Kapitel. Relativbetrachtungen und Galoissche Körper*) | Braunschweig: Vieweg, 1928, pp. 156–189 | 773 | 1772 |
-| 2.1 | Chapter One. Cyclotomic Fields (*Erstes Kapitel. Kreiskörper*) | Braunschweig: Vieweg, 1928, pp. 190–231 | 798 | 1796 |
-| 2.2 | Chapter Two. Quadratic Number Fields (*Zweites Kapitel. Quadratische Zahlkörper*) | Braunschweig: Vieweg, 1928, pp. 232–260 | 831 | 1828 |
-| 2.3 | Chapter Three. Quadratic Forms (*Drittes Kapitel. Quadratische Formen*) | Braunschweig: Vieweg, 1928, pp. 261–291 | 853 | 1849 |
-| 2.4 | Chapter Four. Class Invariants and Class Equations (*Viertes Kapitel. Klasseninvarianten und Klassengleichungen*) | Braunschweig: Vieweg, 1928, pp. 292–389 | 876 | 1870 |
-| 2.5 | Chapter Five. Numerical Calculation of the Class Invariants (*Fünftes Kapitel. Numerische Berechnung der Klasseninvarianten*) | Braunschweig: Vieweg, 1928, pp. 390–502 | 948 | 1938 |
-|  | Index (*Register*) | Braunschweig: Vieweg, 1928, pp. 503–506 | 1037 | 2023 |
+| **I** | **General Theory of Algebraic Equations (1924)** | | 5 | 1040 |
+|  | Preface (*Vorwort*) | Braunschweig: Vieweg, 1924, pp. III–IV | 5 | 1040 |
+|  | Introduction (*Einleitung*) | Braunschweig: Vieweg, 1924, pp. 1–3 | 6 | 1041 |
+| 1.1 | Chapter One. Rational Functions (*Erstes Kapitel. Rationale Funktionen*) | Braunschweig: Vieweg, 1924, pp. 4–47 | 8 | 1043 |
+| 1.2 | Chapter Two. Matrices and Determinants (*Zweites Kapitel. Matrizen und Determinanten*) | Braunschweig: Vieweg, 1924, pp. 48–82 | 42 | 1075 |
+| 1.3 | Chapter Three. Analytic Developments on Polynomials (*Drittes Kapitel. Analytische Entwicklungen über ganze Funktionen*) | Braunschweig: Vieweg, 1924, pp. 83–98 | 68 | 1100 |
+| 1.4 | Chapter Four. Symmetric Functions and Elimination (*Viertes Kapitel. Symmetrische Funktionen und Elimination*) | Braunschweig: Vieweg, 1924, pp. 99–123 | 79 | 1111 |
+| 1.5 | Chapter Five. Linear Transformations (*Fünftes Kapitel. Lineare Transformationen*) | Braunschweig: Vieweg, 1924, pp. 124–162 | 97 | 1128 |
+| 1.6 | Chapter Six. Transformations of Higher Degree (*Sechstes Kapitel. Transformationen höheren Grades*) | Braunschweig: Vieweg, 1924, pp. 163–185 | 127 | 1157 |
+| 2.1 | Chapter One. Reality of the Roots of Real Equations and Bounds for Them (*Erstes Kapitel. Realität und Eingrenzung der Wurzeln reeller Gleichungen*) | Braunschweig: Vieweg, 1924, pp. 186–209 | 146 | 1175 |
+| 2.2 | Chapter Two. Sturm's Theorem and Related Developments (*Zweites Kapitel. Satz von Sturm und verwandte Entwicklungen*) | Braunschweig: Vieweg, 1924, pp. 210–241 | 163 | 1191 |
+| 2.3 | Chapter Three. Numerical Solution of Real Equations (*Drittes Kapitel. Numerische Lösung reeller Gleichungen*) | Braunschweig: Vieweg, 1924, pp. 242–264 | 187 | 1214 |
+| 3.1 | Chapter One. Finite Groups (*Erstes Kapitel. Endliche Gruppen*) | Braunschweig: Vieweg, 1924, pp. 265–309 | 205 | 1231 |
+| 3.2 | Chapter Two. Abelian Groups (*Zweites Kapitel. Abelsche Gruppen*) | Braunschweig: Vieweg, 1924, pp. 310–328 | 237 | 1260 |
+| 3.3 | Chapter Three. Permutation Groups (*Drittes Kapitel. Permutationsgruppen*) | Braunschweig: Vieweg, 1924, pp. 329–353 | 251 | 1273 |
+| 3.4 | Chapter Four. Principles of Galois's Theory of Equations (*Viertes Kapitel. Grundsätze der Galoisschen Gleichungstheorie*) | Braunschweig: Vieweg, 1924, pp. 354–398 | 268 | 1289 |
+| 3.5 | Chapter Five. Algebraically Solvable Equations (*Fünftes Kapitel. Algebraisch lösbare Gleichungen*) | Braunschweig: Vieweg, 1924, pp. 399–461 | 300 | 1319 |
+|  | Index (*Register*) | Braunschweig: Vieweg, 1924, pp. 463–468 | 347 | 1364 |
+| **II** | **Equations of Low Degree (1926)** | | 353 | 1370 |
+|  | Preface (*Vorwort*) | Braunschweig: Vieweg, 1926, pp. III–IV | 353 | 1370 |
+|  | Introduction (*Einleitung*) | Braunschweig: Vieweg, 1926, p. 1 | 354 | 1371 |
+| 1.1 | Chapter One. Preliminary Theorems on Groups of Linear Substitutions (*Erstes Kapitel. Einleitende Sätze über Gruppen linearer Substitutionen*) | Braunschweig: Vieweg, 1926, pp. 2–23 | 355 | 1372 |
+| 1.2 | Chapter Two. Polyhedral Groups (*Zweites Kapitel. Polyedergruppen*) | Braunschweig: Vieweg, 1926, pp. 24–51 | 370 | 1386 |
+| 1.3 | Chapter Three. The Icosahedral Equation and Its Resolvents (*Drittes Kapitel. Ikosaedergleichung und ihre Resolventen*) | Braunschweig: Vieweg, 1926, pp. 52–75 | 390 | 1405 |
+| 1.4 | Chapter Four. Transcendental Solution of the Icosahedral Equation (*Viertes Kapitel. Transzendente Lösung der Ikosaedergleichung*) | Braunschweig: Vieweg, 1926, pp. 76–99 | 407 | 1422 |
+| 1.5 | Chapter Five. Bring's Equation of the Fifth Degree (*Fünftes Kapitel. Bringsche Gleichung fünften Grades*) | Braunschweig: Vieweg, 1926, pp. 100–137 | 423 | 1438 |
+| 1.6 | Chapter Six. The General Equation of the Fifth Degree (*Sechstes Kapitel. Allgemeine Gleichung fünften Grades*) | Braunschweig: Vieweg, 1926, pp. 138–181 | 453 | 1467 |
+| 2.1 | Chapter One. Klein's Group and the Associated Invariant Forms (*Erstes Kapitel. Kleinsche Gruppe und zugehörige invariante Formen*) | Braunschweig: Vieweg, 1926, pp. 182–210 | 484 | 1497 |
+| 2.2 | Chapter Two. The Form Problem of Klein's Group and Equations of the Seventh Degree (*Zweites Kapitel. Formenproblem der Kleinschen Gruppe und Gleichungen siebenten Grades*) | Braunschweig: Vieweg, 1926, pp. 211–240 | 505 | 1517 |
+| 2.3 | Chapter Three. The Valentiner Group and Its Invariant Forms (*Drittes Kapitel. Valentinergruppe und zugehörige invariante Formen*) | Braunschweig: Vieweg, 1926, pp. 241–294 | 526 | 1537 |
+| 2.4 | Chapter Four. The Form Problem of the Valentiner Group and the General Equation of the Sixth Degree (*Viertes Kapitel. Formenproblem der Valentinergruppe und allgemeine Gleichung sechsten Grades*) | Braunschweig: Vieweg, 1926, pp. 295–329 | 564 | 1573 |
+| 3.1 | Chapter One. Points of Inflection of Plane Curves of the Third Degree (*Erstes Kapitel. Wendepunkte ebener Kurven dritten Grades*) | Braunschweig: Vieweg, 1926, pp. 330–356 | 589 | 1596 |
+| 3.2 | Chapter Two. Bitangents of Plane Curves of the Fourth Degree (*Zweites Kapitel. Doppeltangenten ebener Kurven vierten Grades*) | Braunschweig: Vieweg, 1926, pp. 357–414 | 608 | 1614 |
+|  | Index (*Register*) | Braunschweig: Vieweg, 1926, pp. 415–418 | 649 | 1651 |
+| **III** | **Algebraic Numbers (1928)** | | 653 | 1656 |
+|  | Preface (*Vorwort*) | Braunschweig: Vieweg, 1928, pp. III–IV | 653 | 1656 |
+|  | Introduction (*Einleitung*) | Braunschweig: Vieweg, 1928, p. 1 | 654 | 1657 |
+| 1.1 | Chapter One. Algebraic Numbers, Number Fields, and Ideals (*Erstes Kapitel. Algebraische Zahlen, Zahlkörper und Ideale*) | Braunschweig: Vieweg, 1928, pp. 2–35 | 655 | 1658 |
+| 1.2 | Chapter Two. Polynomial Congruences and Decompositions of Ideals (*Zweites Kapitel. Funktionenkongruenzen und Idealzerlegungen*) | Braunschweig: Vieweg, 1928, pp. 36–78 | 680 | 1682 |
+| 1.3 | Chapter Three. Differents and Discriminants of Number Fields (*Drittes Kapitel. Differenten und Diskriminanten der Zahlkörper*) | Braunschweig: Vieweg, 1928, pp. 79–120 | 713 | 1714 |
+| 1.4 | Chapter Four. Theory of Units and Equivalence of Ideals (*Viertes Kapitel. Theorie der Einheiten und Äquivalenz der Ideale*) | Braunschweig: Vieweg, 1928, pp. 121–155 | 745 | 1745 |
+| 1.5 | Chapter Five. Relative Considerations and Galois Number Fields (*Fünftes Kapitel. Relativbetrachtungen und Galoissche Körper*) | Braunschweig: Vieweg, 1928, pp. 156–189 | 772 | 1771 |
+| 2.1 | Chapter One. Cyclotomic Fields (*Erstes Kapitel. Kreiskörper*) | Braunschweig: Vieweg, 1928, pp. 190–231 | 797 | 1795 |
+| 2.2 | Chapter Two. Quadratic Number Fields (*Zweites Kapitel. Quadratische Zahlkörper*) | Braunschweig: Vieweg, 1928, pp. 232–260 | 830 | 1827 |
+| 2.3 | Chapter Three. Quadratic Forms (*Drittes Kapitel. Quadratische Formen*) | Braunschweig: Vieweg, 1928, pp. 261–291 | 852 | 1848 |
+| 2.4 | Chapter Four. Class Invariants and Class Equations (*Viertes Kapitel. Klasseninvarianten und Klassengleichungen*) | Braunschweig: Vieweg, 1928, pp. 292–389 | 875 | 1869 |
+| 2.5 | Chapter Five. Numerical Calculation of the Class Invariants (*Fünftes Kapitel. Numerische Berechnung der Klasseninvarianten*) | Braunschweig: Vieweg, 1928, pp. 390–502 | 947 | 1937 |
+|  | Index (*Register*) | Braunschweig: Vieweg, 1928, pp. 503–506 | 1036 | 2022 |
 
 ## What is left out
 
