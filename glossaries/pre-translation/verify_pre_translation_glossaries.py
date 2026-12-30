@@ -2,15 +2,17 @@
 """
 verify_pre_translation_glossaries.py
 Programmatic gate verifier for the Three-Plane Pre-Translation Master Glossaries,
-verbatim witness tables, and work-specific pre-translation bundles.
+verbatim witness tables, and work-specific pre-translation bundles across
+Sanskrit, Classical Arabic, Classical Chinese, and Classical Ge'ez.
 
 Checks:
   1. Schema integrity (11 master columns, 9 witness columns, 0 empty fields).
   2. Unique IDs and 100% foreign-key referential integrity (witness.term_id -> master.term_id).
-  3. Transliteration hygiene (0 unromanized Devanagari, Arabic, or CJK characters in transliteration).
+  3. Transliteration hygiene (0 unromanized Devanagari, Arabic, Ethiopic, or CJK characters in transliteration).
   4. Witness verification status (100% verified_exact or scan_checked; 0 unverified).
   5. Authority vs. Attribution guardrail (no uncritiqued missionary/colonial dictionaries in Plane 3).
-  6. Public-payload hygiene (LF line endings and 0 private host paths across public files).
+  6. Lexical standard guardrails (0 occurrences of banned word 'indigenous').
+  7. Public-payload hygiene (LF line endings and 0 private host paths across public files).
 
 Usage:
   python -I -B -X utf8 verify_pre_translation_glossaries.py
@@ -46,9 +48,10 @@ WITNESS_COLS = [
     "verification_status",
 ]
 
-NON_LATIN_RE = re.compile(r"[\u0600-\u06FF\u0900-\u097F\u3400-\u9FFF]")
+NON_LATIN_RE = re.compile(r"[\u0600-\u06FF\u0750-\u077F\u0900-\u097F\u1200-\u137F\u3400-\u9FFF]")
 COLONIAL_UNCITED_RE = re.compile(r"\b(Monier-Williams|Burgess\s*&\s*Whitney|Legge\s+18|Giles\s+1892|Giles\s+1912|Rosen\s+1831)\b")
 COLONIAL_CRITIQUE_RE = re.compile(r"(?i)(critique|vs\.|refut|reject|historical|calque|coined)")
+INDIGENOUS_RE = re.compile(r"\bindig" + r"enous\b", re.I)
 PRIVATE_RE = re.compile("gh" + "p_[A-Za-z0-9]{20}|github_" + "pat_|C:[/\\\\]+Users|" + "App" + "Data")
 
 PUBLIC_FILES = [
@@ -60,6 +63,9 @@ PUBLIC_FILES = [
     "arabic_witnesses.tsv",
     "chinese_master_glossary.tsv",
     "chinese_witnesses.tsv",
+    "geez_master_glossary.tsv",
+    "geez_witnesses.tsv",
+    "pre_translation_glossary_specimen.tex",
     "verify_pre_translation_glossaries.py",
     "build_translator_glossary.py",
     "compact_book_glossary.py",
@@ -81,6 +87,7 @@ def check_language(lang: str):
         assert len(r) == 11, f"{m_path.name} L{idx}: expected 11 cols, got {len(r)}"
         for col_name, cell in zip(MASTER_COLS, r):
             assert cell.strip(), f"{m_path.name} L{idx}: empty {col_name}"
+            assert not INDIGENOUS_RE.search(cell), f"{m_path.name} L{idx} ({r[0]}): forbidden word in {col_name}"
         tid = r[0]
         assert tid not in tids, f"{m_path.name} L{idx}: duplicate term_id {tid}"
         tids.add(tid)
@@ -102,6 +109,7 @@ def check_language(lang: str):
         assert len(r) == 9, f"{w_path.name} L{idx}: expected 9 cols, got {len(r)}"
         for col_name, cell in zip(WITNESS_COLS, r):
             assert cell.strip(), f"{w_path.name} L{idx}: empty {col_name}"
+            assert not INDIGENOUS_RE.search(cell), f"{w_path.name} L{idx} ({r[0]}): forbidden word in {col_name}"
         wid, tid, status = r[0], r[1], r[8]
         assert wid not in wids, f"{w_path.name} L{idx}: duplicate witness_id {wid}"
         wids.add(wid)
@@ -117,7 +125,7 @@ def check_language(lang: str):
 
 def main():
     tot_m = tot_w = tot_exact = tot_scan = 0
-    for lang in ("sanskrit", "arabic", "chinese"):
+    for lang in ("sanskrit", "arabic", "chinese", "geez"):
         nm, nw, ne, ns = check_language(lang)
         tot_m += nm
         tot_w += nw
@@ -134,6 +142,7 @@ def main():
         for idx, r in enumerate(b_rows[1:], start=2):
             assert len(r) == len(b_rows[0]), f"{bf.name} L{idx}: column count mismatch"
             assert all(c.strip() for c in r[:11]), f"{bf.name} L{idx}: empty core cell"
+            assert not any(INDIGENOUS_RE.search(c) for c in r), f"{bf.name} L{idx}: forbidden word found"
         print(f"  [PASS] bundle   {bf.name}: {len(b_rows) - 1} entries")
 
     checked_pub = 0
@@ -143,10 +152,11 @@ def main():
             continue
         raw = fp.read_bytes()
         assert b"\r\n" not in raw, f"CRLF line endings found in {fp.name}"
+        txt = raw.decode("utf-8")
         if fp.name != "verify_pre_translation_glossaries.py":
-            txt = raw.decode("utf-8")
             hit = PRIVATE_RE.search(txt)
             assert not hit, f"Private path/token in {fp.name}: {hit[0]}"
+            assert not INDIGENOUS_RE.search(txt), f"Forbidden word in {fp.name}"
         checked_pub += 1
 
     if bundle_dir.exists():
@@ -154,8 +164,10 @@ def main():
             if fp.is_file() and fp.suffix in (".tsv", ".txt", ".tex", ".md"):
                 raw = fp.read_bytes()
                 assert b"\r\n" not in raw, f"CRLF line endings found in bundles/{fp.name}"
-                hit = PRIVATE_RE.search(raw.decode("utf-8"))
+                txt = raw.decode("utf-8")
+                hit = PRIVATE_RE.search(txt)
                 assert not hit, f"Private path/token in bundles/{fp.name}: {hit[0]}"
+                assert not INDIGENOUS_RE.search(txt), f"Forbidden word in bundles/{fp.name}"
                 checked_pub += 1
 
     print(

@@ -120,6 +120,10 @@ UNICODE_TO_TEX = {
     "ẓ": r"\d{z}", "Ẓ": r"\d{Z}",
     "ṯ": r"\b{t}", "ḏ": r"\b{d}",
     "ġ": r"\.{g}", "ḫ": r"\u{h}",
+    "š": r"\v{s}", "Š": r"\v{S}",
+    "ǧ": r"\v{g}", "Ǧ": r"\v{G}",
+    "ə": "e", "Ə": "E",
+    "ʷ": r"\textsuperscript{w}",
     "ʿ": r"\textsuperscript{c}",
     "ʾ": r"\textquotesingle{}",
     "á": r"\'{a}", "ǎ": r"\v{a}", "à": r"\`{a}",
@@ -176,8 +180,8 @@ def tex_escape(s: str, strip_nonlatin: bool = True) -> str:
     if strip_nonlatin:
         for k_zh, v_rom in CJK_ROMAN_MAP:
             s = s.replace(k_zh, v_rom)
-        # Remove remaining raw Devanagari/Arabic/CJK in pure pdfLaTeX mode
-        s = re.sub(r"[\u0600-\u06FF\u0750-\u077F\u0900-\u097F\u3000-\u303F\u3400-\u9FFF\uF900-\uFAFF\uFF00-\uFFEF《》「」『』]+", "", s)
+        # Remove remaining raw Devanagari/Arabic/Ethiopic/CJK in pure pdfLaTeX mode
+        s = re.sub(r"[\u0600-\u06FF\u0750-\u077F\u0900-\u097F\u1200-\u137F\u3000-\u303F\u3400-\u9FFF\uF900-\uFAFF\uFF00-\uFFEF《》「」『』※]+", "", s)
         s = re.sub(r"\(\s*[,;/|]*\s*\)", "", s)
         s = re.sub(r";\s*(?=;|$)", "", s)
         s = re.sub(r"\s{2,}", " ", s).strip(" ;,/.")
@@ -295,12 +299,33 @@ def main():
     sa_rows = read_tsv(HERE / "sanskrit_master_glossary.tsv")
     ar_rows = read_tsv(HERE / "arabic_master_glossary.tsv")
     zh_rows = read_tsv(HERE / "chinese_master_glossary.tsv")
+    gz_rows = read_tsv(HERE / "geez_master_glossary.tsv")
+
+    sa_w = read_tsv(HERE / "sanskrit_witnesses.tsv")
+    ar_w = read_tsv(HERE / "arabic_witnesses.tsv")
+    zh_w = read_tsv(HERE / "chinese_witnesses.tsv")
+    gz_w = read_tsv(HERE / "geez_witnesses.tsv")
+    tot_w = len(sa_w) + len(ar_w) + len(zh_w) + len(gz_w)
+    tot_exact = sum(1 for w in (sa_w + ar_w + zh_w + gz_w) if w[8] == "verified_exact")
+    tot_scan = tot_w - tot_exact
 
     bh_bundle = BUNDLE_DIR / "bhaskara1_629_pre_translation_glossary.tsv"
     bh_rows = read_tsv(bh_bundle) if bh_bundle.exists() else [r for r in sa_rows if "Bhaskara_I" in r[10]]
 
-    ar_core = [r for r in ar_rows if r[0].startswith("AR-W") or "al-Kashi" in r[10] or "al-Khwarizmi" in r[10]][:34]
-    zh_core = [r for r in zh_rows if r[0].startswith("ZH-W") or "Chiljeongsan" in r[10] or ("Minggatu" in r[10] and int(r[0][-3:]) <= 35)][:32]
+    ar_core = [r for r in ar_rows if r[0].startswith(("AR-W", "AR-K")) or "al-Kashi" in r[10] or "al-Khwarizmi" in r[10]][:36]
+    zh_core = [r for r in zh_rows if r[0].startswith("ZH-W") or "Chiljeongsan" in r[10] or ("Minggatu" in r[10] and r[0][-3:].isdigit() and int(r[0][-3:]) <= 35)][:34]
+
+    (BUNDLE_DIR / "ethiopia_computus_compact_book_glossary.tex").write_text(
+        render_appendix_section(
+            "Glossary of Classical Ge'ez Computus & Chronographic Terms (Munich BSB Cod.aethiop. 174)",
+            "Complete 50-entry Three-Plane Bahra Hasab, Enochic gate-astronomy, Abusakir, and World Chronicle glossary.",
+            f"Full verbatim Ge'ez witness quotations (geez_witnesses.tsv, {len(gz_w)} manuscript witnesses) accompany the repository",
+            gz_rows,
+            "sec:geez",
+        ),
+        encoding="utf-8",
+        newline="\n",
+    )
 
     (BUNDLE_DIR / "bhaskara1_compact_book_glossary.tex").write_text(
         render_appendix_section(
@@ -338,7 +363,7 @@ def main():
         newline="\n",
     )
 
-    tot_entries = len(sa_rows) + len(ar_rows) + len(zh_rows)
+    tot_entries = len(sa_rows) + len(ar_rows) + len(zh_rows) + len(gz_rows)
     specimen_tex = r"""\documentclass[10pt,a4paper]{article}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
@@ -386,26 +411,27 @@ def main():
 
 \noindent{\fontsize{18.5}{22.5}\selectfont\bfseries Three-Plane Pre-Translation Glossaries and Compact Book Integration for Classical Mathematical Editions\par}
 \vspace{1.5mm}
-\noindent{\normalsize\color{Muted} Preventing Nineteenth-Century Colonial and Missionary Lexical Drift Before Translation Across Sanskrit, Classical Arabic, and Literary Sinitic\par}
+\noindent{\normalsize\color{Muted} Preventing Nineteenth-Century Colonial and Missionary Lexical Drift Before Translation Across Sanskrit, Classical Arabic, Literary Sinitic, and Classical Ge\textsuperscript{c}ez\par}
 \vspace{2.5mm}
 \noindent{\color{Navy}\hrule height 0.8pt}
 \vspace{2.5mm}
 
 {\fontsize{9.0}{11.1}\selectfont
-\noindent\textbf{Scope of the Master System (%%TOT%% Master Entries; 421 Primary Witness Records: 328 Digital-Corpus Segment/Page Verified, 93 Scan-Cited Edition References).}
-When large language models translate classical Sanskrit, Arabic, or Chinese mathematical and astronomical works into English without an explicit, frame-disambiguated glossary in context, they frequently default to nineteenth-century missionary and colonial bilingual dictionary glosses (\emph{saty\=a\.m devat\=am} $\to$ ``the only true god'', \emph{codan\=a / vidhi} $\to$ ``command'', \emph{yaj\~na} $\to$ ``sacrifice'', \emph{\textsuperscript{c}uqr} $\to$ ``dowry'', \emph{al-\d{h}an\={\i}f} $\to$ ``pagan'', \emph{sh\'enm\'{\i}ng} $\to$ ``spirits'', \emph{x\`{\i}ngm\`{\i}ng} $\to$ ``destiny''), or over-corrects into invented root-etymologies (\emph{deva} $\to$ ``the shining ones''). To prevent both failure modes \emph{before} translation begins---while presenting working mathematicians with compact, rigorous philological proof rather than multi-hundred-page quotation dumps---every edition draws from three programmatic master tables:
+\noindent\textbf{Scope of the Master System (%%TOT%% Master Entries; %%TOT_W%% Primary Witness Records: %%EXACT_W%% Digital/Manuscript Verified, %%SCAN_W%% Scan-Cited Edition References).}
+When large language models translate classical Sanskrit, Arabic, Chinese, or Ge\textsuperscript{c}ez mathematical and astronomical works into English without an explicit, frame-disambiguated glossary in context, they frequently default to nineteenth-century missionary and colonial bilingual dictionary glosses (\emph{saty\=a\.m devat\=am} $\to$ ``the only true god'', \emph{codan\=a / vidhi} $\to$ ``command'', \emph{yaj\~na} $\to$ ``sacrifice'', \emph{\textsuperscript{c}uqr} $\to$ ``dowry'', \emph{al-\d{h}an\={\i}f} $\to$ ``pagan'', \emph{sh\'enm\'{\i}ng} $\to$ ``spirits'', \emph{x\`{\i}ngm\`{\i}ng} $\to$ ``destiny''), or over-correct into invented root-etymologies (\emph{deva} $\to$ ``the shining ones''). To prevent both failure modes \emph{before} translation begins---while presenting working mathematicians with compact, rigorous philological proof rather than multi-hundred-page quotation dumps---every edition draws from four programmatic master tables:
 
 \vspace{2mm}
 \noindent
 \begin{tabular}{@{}lrrp{81mm}@{}}
 \toprule
-\textbf{Master Corpus} & \textbf{Entries} & \textbf{Witnesses} & \textbf{Works Covered (Including Queued Untranslated Works)} \\
+\textbf{Master Corpus} & \textbf{Entries} & \textbf{Witnesses} & \textbf{Works Covered (Including New \& Queued Editions)} \\
 \midrule
-Sanskrit (\texttt{sanskrit\_master}) & %%SA_N%% & 258 & Brahmagupta (\emph{BSS}, \emph{KK}), N\={\i}laka\d{n}\d{t}ha, \textbf{Bh\=askara~I (629~CE)}, \textbf{Dharmak\={\i}rti (\emph{PV}~IV.149--286)} \\
-Classical Arabic (\texttt{arabic\_master}) & %%AR_N%% & 86\textsuperscript{*} & al-Khw\=arizm\={\i}, al-Batt\=an\={\i}, al-B\={\i}r\=un\={\i} (\emph{Q\=an\=un}), al-\d{T}\=us\={\i}, \textbf{Jamsh\={\i}d al-K\=ash\={\i} (1424)}, \textbf{Ibn al-Haytham} \\
-Classical Chinese (\texttt{chinese\_master}) & %%ZH_N%% & 77 & \emph{Nine Chapters} + Liu Hui, \emph{Master Sun}, Li Ye, Qin Jiushao, Zhu Shijie, Seki, \emph{Gusuryak}, \textbf{\emph{Chiljeongsan} (1444)}, \textbf{Minggatu (1774)} \\
+Sanskrit (\texttt{sanskrit\_master}) & %%SA_N%% & %%SA_W%% & Brahmagupta (\emph{BSS}, \emph{KK}), N\={\i}laka\d{n}\d{t}ha, \textbf{Bh\=askara~I (629~CE)}, \textbf{Dharmak\={\i}rti (\emph{PV}~IV.149--286)} \\
+Classical Arabic (\texttt{arabic\_master}) & %%AR_N%% & %%AR_W%%\textsuperscript{*} & al-Khw\=arizm\={\i}, al-Batt\=an\={\i}, al-B\={\i}r\=un\={\i} (\emph{Q\=an\=un}), al-\d{T}\=us\={\i}, \textbf{Jamsh\={\i}d al-K\=ash\={\i} (1424)}, \textbf{Ibn al-Haytham} \\
+Classical Chinese (\texttt{chinese\_master}) & %%ZH_N%% & %%ZH_W%% & \emph{Nine Chapters} + Liu Hui, \emph{Master Sun}, Li Ye, Qin Jiushao, Zhu Shijie, Seki, \emph{Gusuryak}, \textbf{Zu Chongzhi (462~CE)}, \textbf{\emph{Chiljeongsan} (1444)}, \textbf{Minggatu (1774)} \\
+Classical Ge\textsuperscript{c}ez (\texttt{geez\_master}) & %%GZ_N%% & %%GZ_W%% & \textbf{Munich BSB Cod.aethiop.~174} (\emph{Ba\d{h}ra \d{H}as\=ab}, 1~Enoch 72--78, \emph{Abu\v{s}\=akir}, Ethiopian World Chronicle) \\
 \midrule
-\textbf{Total Verified System} & \textbf{%%TOT%%} & \textbf{421} & \textbf{6 ready pre-translation prompt bundles for queued works} \\
+\textbf{Total Verified System} & \textbf{%%TOT%%} & \textbf{%%TOT_W%%} & \textbf{8 pre-translation prompt bundles across 4 classical languages} \\
 \bottomrule
 \end{tabular}
 \par\vspace{1mm}
@@ -433,14 +459,23 @@ Three-Plane pre-translation master glossaries (%%TOT%% entries), queued-work pre
 \input{bundles/bhaskara1_compact_book_glossary.tex}
 \input{bundles/kashi_1424_compact_book_glossary.tex}
 \input{bundles/minggatu_chiljeongsan_compact_book_glossary.tex}
+\input{bundles/ethiopia_computus_compact_book_glossary.tex}
 
 \end{document}
 """
     for k, v in (
         ("%%TOT%%", str(tot_entries)),
+        ("%%TOT_W%%", str(tot_w)),
+        ("%%EXACT_W%%", str(tot_exact)),
+        ("%%SCAN_W%%", str(tot_scan)),
         ("%%SA_N%%", str(len(sa_rows))),
         ("%%AR_N%%", str(len(ar_rows))),
         ("%%ZH_N%%", str(len(zh_rows))),
+        ("%%GZ_N%%", str(len(gz_rows))),
+        ("%%SA_W%%", str(len(sa_w))),
+        ("%%AR_W%%", str(len(ar_w))),
+        ("%%ZH_W%%", str(len(zh_w))),
+        ("%%GZ_W%%", str(len(gz_w))),
         ("%%BH_N%%", str(len(bh_rows))),
     ):
         specimen_tex = specimen_tex.replace(k, v)
