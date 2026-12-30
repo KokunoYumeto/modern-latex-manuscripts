@@ -2,7 +2,7 @@
 
 For each of our translations we write down which English word stands for which word of the original, where it occurs, and which works in English use that word. The lists are printed at the end of the books. Here they are as tables, so that one can search them, correct them and use them for other translations.
 
-**All of them in one table:** [all_terms.tsv](all_terms.tsv), 8,721 lines from 71 glossaries with 8,336 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
+**All of them in one table:** [all_terms.tsv](all_terms.tsv), 8,832 lines from 72 glossaries with 8,447 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
 
 **Side by side:** the lists belong together. One page for each of the old languages shows where the same word stands in several books, what each has for it, and why, where they differ: [Sanskrit](side-by-side/sanskrit.md) · [Chinese, with the Korean and the Japanese book](side-by-side/chinese.md) · [Arabic](side-by-side/arabic.md). Whoever knows these languages is invited to check them: nobody here is an expert, and an [issue](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues) with one line is enough.
 
@@ -90,6 +90,7 @@ All into English.
 | Jacob Steiner | *Gesammelte Werke* (1881, 1882) | German, French, Italian | 129 | [glossary](../editions/steiner-werke/glossary.tsv) |
 | Heinrich Weber | *Lehrbuch der Algebra* I–III | German | 179 | [glossary](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra/blob/main/proofreading/glossary.tsv) |
 | Karl Weierstrass | *Theorie der Abel’schen Functionen*, with the papers of 1849 and 1854 | German | 44 | [glossary](../editions/weierstrass/glossary.tsv) |
+| Karl Weierstrass | *Papers on the Theory of Functions and on Bilinear Forms* (1856–1886) | German | 111 | [glossary](../editions/weierstrass-papers/glossary.tsv) |
 
 ## Emmy Noether
 
