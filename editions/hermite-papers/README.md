@@ -49,7 +49,7 @@ The selection follows the *Œuvres* at the pages listed. Leopold Kronecker’s l
 
 ## How it was made
 
-AI-transcribed, AI-translated and AI-edited on 30 December 2026.
+AI-transcribed, AI-translated and AI-edited on 29 and 30 December 2026.
 
 - **Original text.** Claude Opus 5.6 (Anthropic) at effort low read the 333 pages from photographs, and Claude Sonnet 5.6 at effort low read them a second time without seeing the first text. The two readings were the same on 268 pages, apart from different ways of writing the same print. The 124 differences on the other 65 were decided on the photographs by Claude Opus 5.6 at effort medium, in two runs. The letter to Tannery stands beside the solution of the quintic, as in volume II.
 - **Last test.** Four runs of Claude Opus 5.6 at effort high read 48 pages of this volume and of three others against the photographs (12 from this one). The pages were drawn at random, and a program had put 96 errors into them. All 96 were found. What the readers noted besides concerns only the form of a dash, a comma and the indentation of some paragraphs.
