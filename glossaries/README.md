@@ -2,7 +2,7 @@
 
 For each of our translations we write down which English word stands for which word of the original, where it occurs, and which works in English use that word. The lists are printed at the end of the books. Here they are as tables, so that one can search them, correct them and use them for other translations.
 
-**All of them in one table:** [all_terms.tsv](all_terms.tsv), 9,038 lines from 74 glossaries with 8,653 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
+**All of them in one table:** [all_terms.tsv](all_terms.tsv), 9,228 lines from 75 glossaries with 8,843 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
 
 **Side by side:** the lists belong together. One page for each of the old languages shows where the same word stands in several books, what each has for it, and why, where they differ: [Sanskrit](side-by-side/sanskrit.md) · [Chinese, with the Korean and the Japanese book](side-by-side/chinese.md) · [Arabic](side-by-side/arabic.md). Whoever knows these languages is invited to check them: nobody here is an expert, and an [issue](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues) with one line is enough.
 
@@ -57,6 +57,7 @@ All into English.
 | Georg Frobenius | the papers | German | 143 | [glossary](../editions/frobenius/glossary.tsv) |
 | Gaston Floquet | *Papers on Linear Differential Equations with Periodic Coefficients* (1883, 1884) | French | 54 | [glossary](../editions/floquet-papers/glossary.tsv) |
 | Robert Fricke | *Lehrbuch der Algebra* I (1924) | German | 100 | [glossary](../editions/fricke-algebra-1/glossary.tsv) |
+| Robert Fricke | *Lehrbuch der Algebra* II (1926) | German | 190 | [glossary](../editions/fricke-algebra-2/glossary.tsv) |
 | Évariste Galois | *Œuvres mathématiques*, *Manuscrits* | French | 68 | [glossary](https://github.com/KokunoYumeto/evariste-galois-en/blob/main/reader_french_english/glossary.tsv) |
 | Carl Friedrich Gauss | *Werke*: the parts translated anew in December 2026 | German, Latin, French | 194 | [glossary](https://github.com/KokunoYumeto/gauss-collected-works/blob/main/reading-editions/new-english/glossary.tsv) |
 | Paul Gordan | *Vorlesungen über Invariantentheorie* I | German | 75 | [glossary](https://github.com/KokunoYumeto/paul-gordan/blob/main/vorlesungen/translation/glossary_I.tsv) |
