@@ -2,7 +2,7 @@
 
 For each of our translations we write down which English word stands for which word of the original, where it occurs, and which works in English use that word. The lists are printed at the end of the books. Here they are as tables, so that one can search them, correct them and use them for other translations.
 
-**All of them in one table:** [all_terms.tsv](all_terms.tsv), 9,775 lines from 80 glossaries with 9,390 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
+**All of them in one table:** [all_terms.tsv](all_terms.tsv), 10,289 lines from 85 glossaries with 9,904 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
 
 **Side by side:** the lists belong together. One page for each of the old languages shows where the same word stands in several books, what each has for it, and why, where they differ: [Sanskrit](side-by-side/sanskrit.md) · [Chinese, with the Korean and the Japanese book](side-by-side/chinese.md) · [Arabic](side-by-side/arabic.md). Whoever knows these languages is invited to check them: nobody here is an expert, and an [issue](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues) with one line is enough.
 
@@ -22,6 +22,9 @@ All into English.
 | al-Battānī | *Zīj*, with Nallino’s Latin | Arabic | 380 | [glossary](https://github.com/KokunoYumeto/al-battani/blob/main/EN/glossary.tsv) |
 | al-Battānī | the commentary on the *Zīj* | Arabic | 43 | [glossary](https://github.com/KokunoYumeto/al-battani/blob/main/EN/commentary/glossary.tsv) |
 | al-Ṭūsī | كتاب الشكل القطاع *On the Cutting Figure* | Arabic | 70 | [glossary](https://github.com/KokunoYumeto/arabic-mathematical-classics/blob/main/tusi-cutting-figure/glossary.tsv) |
+| al-Bīrūnī | القانون المسعودي *The Canon of Masʿūd* | Arabic | 185 | [glossary](https://github.com/KokunoYumeto/arabic-mathematical-classics/blob/main/biruni-masudi-canon/glossary.tsv) |
+| al-Kāshī | الرسالة المحيطية *The Treatise on the Circumference* | Arabic | 68 | [glossary](https://github.com/KokunoYumeto/arabic-mathematical-classics/blob/main/kashi-circumference/glossary.tsv) |
+| an Ethiopian handbook | ባሕረ፡ሐሳብ *Baḥra Ḥasāb, The Sea of Reckoning*, on the calendar | Geʿez | 88 | [glossary](https://github.com/KokunoYumeto/bahra-hasab/blob/main/glossary.tsv) |
 | Brahmagupta | *Brāhmasphuṭasiddhānta* | Sanskrit | 87 | [glossary](https://github.com/KokunoYumeto/brahmagupta/blob/main/translation/glossary_cited.tsv) |
 | Brahmagupta | *Khaṇḍakhādyaka*, with what the old commentators say | Sanskrit | 39 | [words](https://github.com/KokunoYumeto/brahmagupta/blob/main/khandakhadyaka/read/appendices/words.md) |
 | Nīlakaṇṭha | आर्यभटीयभाष्यम् *Commentary on the Āryabhaṭīya* | Sanskrit | 103 | [glossary](https://github.com/KokunoYumeto/nilakantha/blob/main/glossary.tsv) |
@@ -30,7 +33,9 @@ All into English.
 |  | 九章算術 *The Nine Chapters*, with Liu Hui’s commentary | Chinese | 92 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/jiuzhang-suanshu/glossary.tsv) |
 | Li Ye | 測圓海鏡 *Sea Mirror of Circle Measurements* | Chinese | 70 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/ceyuan-haijing/glossary.tsv) |
 | Qin Jiushao | 數書九章 *Nine Sections* | Chinese | 81 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/shushu-jiuzhang/glossary.tsv) |
-| Zhu Shijie | 算學啓蒙 *Introduction to Mathematical Studies* | Chinese | 184 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/suanxue-qimeng/glossary.tsv) |
+| Zhu Shijie | 算學啓蒙 *Introduction to Mathematical Studies* | Chinese | 185 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/suanxue-qimeng/glossary.tsv) |
+| Zu Chongzhi | 大明曆 *A New Reckoning of the Heavens* | Chinese | 94 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/zu-chongzhi/glossary.tsv) |
+| Minggatu | 割圜密率捷法 *Swift Methods for Circle-Division and Precise Rates* | Chinese | 78 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/minggatu/glossary.tsv) |
 | Choi Seok-jeong | 九數略 *Outline of the Nine Numbers*, from Korea | Chinese | 162 | [glossary](https://github.com/KokunoYumeto/gusuryak/blob/main/glossary.tsv) |
 | Seki Takakazu | 發微算法 *Hatsubi sanpō* | Chinese (kanbun) | 55 | [glossary](../editions/seki/glossary.tsv) |
 | Yoshio Mikami | *The Development of Mathematics in China and Japan*: its terms and titles in characters | Chinese, Japanese | 747 | [glossary](https://github.com/KokunoYumeto/mikami-development-of-mathematics-in-china-and-japan/blob/main/appendix-20261223/glossary_en.tsv) |
@@ -210,6 +215,7 @@ Some words of old books have no English counterpart, and the customary ones brin
 | Arabic | words of al-Khwārizmī's *Algebra* | 816 | [table](https://github.com/KokunoYumeto/al-khwarizmi-public/blob/main/algebra_rosen/old_readers/old_readers_ar.tsv) |
 | Arabic | words of al-Battānī's *Zīj* | 826 | [table](https://github.com/KokunoYumeto/al-battani/blob/main/EN/old_readers/old_readers_ar.tsv) |
 | Arabic | words of al-Ṭūsī's *On the Cutting Figure*, with English | 33 | [table](https://github.com/KokunoYumeto/arabic-mathematical-classics/blob/main/tusi-cutting-figure/quotations.tsv) |
+| Arabic | what al-Bīrūnī says about his own words in the *Canon of Masʿūd*, with English | 143 | [table](https://github.com/KokunoYumeto/arabic-mathematical-classics/blob/main/biruni-masudi-canon/his-own-words.tsv) |
 | Chinese | words of the prefaces of the four classics, with English | 47 | [table](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/jiuzhang-suanshu/translation-20261224/old-readers.tsv) |
 | Chinese | words of the *Introduction to Mathematical Studies*, with English | 25 | [table](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/suanxue-qimeng/quotations.tsv) |
 | Chinese | words of the *Outline of the Nine Numbers*, with English | 50 | [table](https://github.com/KokunoYumeto/gusuryak/blob/main/quotations.tsv) |
