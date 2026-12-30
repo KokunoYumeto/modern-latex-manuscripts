@@ -2,7 +2,7 @@
 
 Seven papers in which Henri Poincaré (1854–1912) opens a subject, thinking aloud. A search on 29 December 2026 found no complete English translation of them; the places searched are named at the end of the book, under “Earlier translations”. Andrew Graven and John Hubbard give [part of the opening paragraph of the last paper in English](https://arxiv.org/pdf/2111.08855#page=2) (p. 62, note 1). [Kiyotaka Tanikawa translated that paper into Japanese](http://th.nao.ac.jp/MEMBER/tanikawa/list01/list011.html).
 
-**Reader, 29 December 2026:** [PDF](reader/Poincare_Papers_on_Fuchsian_Functions_and_the_Arithmetic_of_Curves_1887-1912_Original_and_English.pdf) (497 pages) · [LaTeX source](reader/source/)
+**Reader, 29 December 2026:** [PDF](reader/Poincare_Papers_on_Fuchsian_Functions_and_the_Arithmetic_of_Curves_1887-1912_Original_and_English.pdf) (498 pages) · [LaTeX source](reader/source/)
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Poincare_Seven_Papers_original_and_English.epub) (EPUB, 1.5 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Poincare_Seven_Papers_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
@@ -33,10 +33,10 @@ The last two columns give the page of the reader.
 | 1 | Fuchsian Functions and Arithmetic (*Les fonctions fuchsiennes et l'Arithmétique*) | J. Math. Pures Appl. (4) 3 (1887), pp. 405–464 | 3 | 235 |
 | 2 | Fuchsian Functions and the Equation $\Delta u=e^u$ (*Les fonctions fuchsiennes et l'équation $\Delta u=e^u$*) | J. Math. Pures Appl. (5) 4 (1898), pp. 137–230 | 34 | 266 |
 | 3 | On the Arithmetic Properties of Algebraic Curves (*Sur les propriétés arithmétiques des courbes algébriques*) | J. Math. Pures Appl. (5) 7 (1901), pp. 161–233 | 89 | 319 |
-| 4 | On the Uniformization of Analytic Functions (*Sur l'uniformisation des fonctions analytiques*) | Acta Math. 31 (1907), pp. 1–63 | 126 | 355 |
-| 5 | Analytic Functions of Two Variables and Conformal Representation (*Les fonctions analytiques de deux variables et la représentation conforme*) | Rend. Circ. Mat. Palermo 23 (1907), pp. 185–220 | 166 | 393 |
-| 6 | Modular Functions and Fuchsian Functions (*Fonctions modulaires et fonctions fuchsiennes*) | Ann. Fac. Sci. Toulouse (3) 3 (1911), pp. 125–149 | 194 | 421 |
-| 7 | On a Theorem of Geometry (*Sur un théorème de Géométrie*) | Rend. Circ. Mat. Palermo 33 (1912), pp. 375–407 | 211 | 437 |
+| 4 | On the Uniformization of Analytic Functions (*Sur l'uniformisation des fonctions analytiques*) | Acta Math. 31 (1907), pp. 1–63 | 126 | 356 |
+| 5 | Analytic Functions of Two Variables and Conformal Representation (*Les fonctions analytiques de deux variables et la représentation conforme*) | Rend. Circ. Mat. Palermo 23 (1907), pp. 185–220 | 166 | 394 |
+| 6 | Modular Functions and Fuchsian Functions (*Fonctions modulaires et fonctions fuchsiennes*) | Ann. Fac. Sci. Toulouse (3) 3 (1911), pp. 125–149 | 194 | 422 |
+| 7 | On a Theorem of Geometry (*Sur un théorème de Géométrie*) | Rend. Circ. Mat. Palermo 33 (1912), pp. 375–407 | 211 | 438 |
 
 ## How it was made
 

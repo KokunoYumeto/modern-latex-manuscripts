@@ -31,7 +31,7 @@ The last two columns give the page of the reader.
 | 2 | On the Expansion of Algebraic Numbers in Power Series (*Ueber die Entwickelung der algebraischen Zahlen in Potenzreihen*) | Math. Ann. 55 (1901), pp. 301–336 | 7 | 304 |
 | 3 | New Foundations of Arithmetic (*Neue Grundlagen der Arithmetik*) | J. reine angew. Math. 127 (1904), pp. 51–84 | 31 | 328 |
 | 4 | On a New Foundation for the Theory of Algebraic Numbers (*Über eine neue Begründung der Theorie der algebraischen Zahlen*) | J. reine angew. Math. 128 (1905), pp. 1–32 | 51 | 348 |
-| 5 | Preface (*Vorrede*) | Leipzig and Berlin: Teubner, 1908, pp. III--VII | 70 | 366 |
+| 5 | Preface (*Vorrede*) | Leipzig and Berlin: Teubner, 1908, pp. III–VII | 70 | 366 |
 | 5.1 | Chapter One. The Positive Integers and the Elementary Operations of Arithmetic (*Erstes Kapitel. Die positiven ganzen Zahlen und die elementaren Rechenoperationen*) | Leipzig and Berlin: Teubner, 1908, pp. 1–16 | 72 | 368 |
 | 5.2 | Chapter Two. The Numbers of the Field $K(p)$ and the Elementary Operations of Arithmetic (*Zweites Kapitel. Die Zahlen des Körpers $K(p)$ und die elementaren Rechenoperationen*) | Leipzig and Berlin: Teubner, 1908, pp. 17–46 | 83 | 378 |
 | 5.3 | Chapter Three. Polynomials with $p$-Adic Coefficients (*Drittes Kapitel. Die ganzen rationalen Funktionen mit $p$-adischen Koeffizienten*) | Leipzig and Berlin: Teubner, 1908, pp. 47–61 | 103 | 397 |
