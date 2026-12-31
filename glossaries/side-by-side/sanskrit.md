@@ -1,10 +1,10 @@
 # Sanskrit: the words of our books side by side
 
-The lists were made for one book each, before it was translated, from sentences in old dictionaries and in the old books themselves. They are one piece of work all the same: the same word ought to have the same English in all books, or there ought to be a reason. This page shows where that is so. [`sanskrit.tsv`](sanskrit.tsv) beside it has all 732 words with one column for each book.
+The lists were made for one book each, before it was translated, from sentences in old dictionaries and in the old books themselves. They are one piece of work all the same: the same word ought to have the same English in all books, or there ought to be a reason. This page shows where that is so. [`sanskrit.tsv`](sanskrit.tsv) beside it has all 717 words with one column for each book.
 
 | Book | List |
 |---|---|
-| Brahmagupta, *Brāhmasphuṭasiddhānta* (628) | [416 words](https://github.com/KokunoYumeto/brahmagupta/blob/main/translation/glossary_cited.tsv) |
+| Brahmagupta, *Brāhmasphuṭasiddhānta* (628) | [393 words](https://github.com/KokunoYumeto/brahmagupta/blob/main/translation/glossary_cited.tsv) |
 | Bhāskara I (629) | [182 words](https://github.com/KokunoYumeto/bhaskara-i/blob/main/glossary.tsv) |
 | Brahmagupta, *Khaṇḍakhādyaka* (665) | [106 words](https://github.com/KokunoYumeto/brahmagupta/blob/main/khandakhadyaka/read/appendices/words.md) |
 | Nīlakaṇṭha (16th century) | [446 words](https://github.com/KokunoYumeto/nilakantha/blob/main/glossary.tsv) |
@@ -17,7 +17,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 
 ## The table
 
-264 words stand in two lists or more. Where the English is the same, it is given once. Where it is not, every book has its own, and the last column says why. **In the next version** marks words that differ without a good reason; they are made one when the book is set again.
+259 words stand in two lists or more. Where the English is the same, it is given once. Where it is not, every book has its own, and the last column says why. **In the next version** marks words that differ without a good reason; they are made one when the book is set again.
 
 | Word | English | |
 |---|---|---|
@@ -30,7 +30,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | अक्ष *akṣa* | geographical latitude | in 4 lists |
 | अमर *amara* | gods | in 2 lists |
 | अन्तर *antara* | difference | in 2 lists |
-| अन्त्यधन *antyadhana* | last term | in 2 lists |
+| अन्त्यधन *antyadhana* | last term | in 3 lists |
 | अनुवक्र *anuvakra* | *Brāhmasphuṭasiddhānta*: retrograde ends · Bhāskara I: going forward again | What follows the retrograde motion: the planet goes forward again. |
 | अपक्रम *apakrama* | declination | in 4 lists |
 | अपमण्डल *apamaṇḍala* | ecliptic | in 2 lists |
@@ -51,7 +51,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | बडवामुख *baḍavāmukha* | the Mare’s Mouth | in 2 lists |
 | भ *bha* | asterism | in 3 lists |
 | भगण *bhagaṇa* | revolution | in 3 lists |
-| भगोल *bhagola* | sphere of the stars | in 3 lists |
+| भगोल *bhagola* | sphere of the stars | in 2 lists |
 | भेद *bheda* | *Brāhmasphuṭasiddhānta*: feature · *Khaṇḍakhādyaka*: one covering the other · Nīlakaṇṭha: one covering the other | The word has many senses: a feature that distinguishes, and the covering of one planet by another. |
 | भुजा *bhujā* | side; base | in 2 lists |
 | भुक्ति *bhukti* | daily motion | in 4 lists |
@@ -84,7 +84,6 @@ Nobody behind these books is an expert on this language. They were made by a per
 | धर्म *dharma* | *Brāhmasphuṭasiddhānta*: what does good · Nīlakaṇṭha: what does good | What does good. Śabara (on *Mīmāṃsāsūtra* 1.1.2): just what brings about the better is called by the word dharma. |
 | ध्रुवक *dhruvaka* | *Khaṇḍakhādyaka*: polar longitude · Nīlakaṇṭha: epoch constant | What stays fixed: the polar longitude of a star, and a constant for the epoch of a handbook. |
 | द्युगण *dyugaṇa* | number of days elapsed | in 3 lists |
-| द्युज्या *dyujyā* | day radius | in 2 lists |
 | दृग्गति *dṛggati* | *Brāhmasphuṭasiddhānta*: Sine of the altitude of the highest point of the ecliptic · Bhāskara I: zenith distance in longitude · Nīlakaṇṭha: zenith distance in longitude | Two quantities. Brahmagupta means the Sine of the altitude of the highest point of the ecliptic, Āryabhaṭa and Nīlakaṇṭha the part of the Sun’s zenith distance that lies along the ecliptic. |
 | दृग्ज्या *dṛgjyā* | Sine of the zenith distance | in 2 lists |
 | दृक्कर्मन् *dṛkkarman* | correction for the observer | in 2 lists |
@@ -124,7 +123,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | कर्ण *karṇa* | hypotenuse | in 4 lists |
 | केन्द्र *kendra* | anomaly | in 4 lists |
 | ख *kha* | *Brāhmasphuṭasiddhānta*: zero · Bhāskara I: empty place | The sky, and so what is empty: a zero, and the empty place of a number. |
-| खगोल *khagola* | sphere of the sky | in 3 lists |
+| खगोल *khagola* | sphere of the sky | in 2 lists |
 | खमध्य *khamadhya* | *Brāhmasphuṭasiddhānta*: the middle of the sky · Nīlakaṇṭha: zenith | The middle of the sky. In Brahmagupta (2.18) it is the meridian, where the Sun stands at noon; in Nīlakaṇṭha it is mostly the zenith. |
 | कोटि *koṭi* | upright | in 3 lists |
 | कोटिज्या *koṭijyā* | Cosine | in 2 lists |
@@ -143,17 +142,15 @@ Nobody behind these books is an expert on this language. They were made by a per
 | लम्बन *lambana* | parallax in longitude | in 4 lists |
 | लिप्ता *liptā* | minute | in 2 lists |
 | मध्य *madhya* | mean | in 2 lists |
-| मध्यधन *madhyadhana* | Bhāskara I: middle amount · Nīlakaṇṭha: middle term | The mean of the terms of a series. When their number is even, no term has this value; so Bhāskara I has “amount.” |
+| मध्यधन *madhyadhana* | *Brāhmasphuṭasiddhānta*: middle amount · Bhāskara I: middle amount · Nīlakaṇṭha: middle term | The mean of the terms of a series. When their number is even, no term has this value; so Bhāskara I has “amount.” |
 | मध्यम *madhyama* | mean | in 4 lists |
 | मन्दोच्च *mandocca* | slow apogee | in 4 lists |
 | मनु *manu* | Manu | in 2 lists |
 | मन्वन्तर *manvantara* | the time of a Manu | in 2 lists |
 | मति *mati* | the number thought of | in 2 lists |
-| मौर्वी *maurvī* | Sine | in 2 lists |
 | मङ्गल *maṅgala* | *Brāhmasphuṭasiddhānta*: rite of good promise · Nīlakaṇṭha: good promise | Good promise: of the verse with which a book begins, and of a rite such as a wedding. |
 | मेरु *meru* | Meru | in 3 lists |
 | मोक्ष *mokṣa* | the release | in 4 lists |
-| मुहूर्त *muhūrta* | muhūrta | in 2 lists |
 | मुख *mukha* | first term | in 3 lists |
 | मुनि *muni* | sage | in 2 lists |
 | मूल *mūla* | *Brāhmasphuṭasiddhānta*: square root · Bhāskara I: root; capital · Nīlakaṇṭha: square root; capital | Root: of a square or a cube; in calculations of interest the capital. |
@@ -217,7 +214,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | स्वर्भानु *svarbhānu* | Svarbhānu | in 2 lists |
 | स्वाहोरात्र *svāhorātra* | day circle | in 3 lists |
 | सावन *sāvana* | civil | in 3 lists |
-| सांवत्सर *sāṃvatsara* | astronomer | in 3 lists |
+| सांवत्सर *sāṃvatsara* | astronomer | in 2 lists |
 | सूक्ष्म *sūkṣma* | exact | in 3 lists |
 | सृज् *sṛj* | to bring forth | in 2 lists |
 | सृष्टि *sṛṣṭi* | *Brāhmasphuṭasiddhānta*: to bring forth · Nīlakaṇṭha: the coming forth of the world | Letting go, sending out: what Brahmā does, to bring forth, and what happens, the coming forth of the world. |
@@ -234,7 +231,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | उद्देशक *uddeśaka* | example | in 2 lists |
 | उन्मण्डल *unmaṇḍala* | six o'clock circle | in 3 lists |
 | उन्मीलन *unmīlana* | the opening | in 2 lists |
-| उपपत्ति *upapatti* | proof | in 3 lists |
+| उपपत्ति *upapatti* | proof | in 2 lists |
 | उत्क्रमज्या *utkramajyā* | Versed Sine | in 4 lists |
 | उत्तर *uttara* | *Brāhmasphuṭasiddhānta*: common difference; answer · Bhāskara I: common difference · *Khaṇḍakhādyaka*: supplement · Nīlakaṇṭha: common difference | What comes after: the answer to a question, the common difference of a series, and the second part of a book. |
 | वध *vadha* | product | in 2 lists |
@@ -257,13 +254,11 @@ Nobody behind these books is an expert on this language. They were made by a per
 | व्यवहार *vyavahāra* | *Brāhmasphuṭasiddhānta*: procedure · *Khaṇḍakhādyaka*: the everyday work | Doing, dealing: one of the eight procedures of arithmetic, and the everyday work of somebody who calculates for others. |
 | व्यास *vyāsa* | diameter | in 3 lists |
 | व्यासार्ध *vyāsārdha* | Radius | in 4 lists |
-| वासना *vāsanā* | proof | in 2 lists |
 | यज्ञ *yajña* | offering | in 3 lists |
 | योग *yoga* | *Brāhmasphuṭasiddhānta*: yoga; conjunction; addition, sum · *Khaṇḍakhādyaka*: yoga · Nīlakaṇṭha: sum | Joining: a sum, a meeting of planets, and the 27 *yogas* of the calendar. |
 | योजन *yojana* | yojana | in 3 lists |
 | युद्ध *yuddha* | *Brāhmasphuṭasiddhānta*: battle of planets · *Khaṇḍakhādyaka*: battle | Of planets that come very close to one another. |
 | युग *yuga* | cycle | in 3 lists |
-| यावत्तावत् *yāvattāvat* | *Brāhmasphuṭasiddhānta*: unknown, color · Bhāskara I: so much | “As much as, so much”: the unknown quantity. In Bhāskara I one still hears the words; in Brahmagupta it is the name of the first unknown. |
 | आचार्य *ācārya* | master | in 3 lists |
 | आदि *ādi* | first term | in 3 lists |
 | आर्क्ष *ārkṣa* | sidereal | in 2 lists |
@@ -273,7 +268,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | शर *śara* | *Brāhmasphuṭasiddhānta*: latitude; arrow · Bhāskara I: arrow · Nīlakaṇṭha: arrow | Arrow. Brahmagupta calls the latitude of the Moon so, too. |
 | शङ्कु *śaṅku* | gnomon | in 4 lists |
 | शङ्क्वग्र *śaṅkvagra* | base of the gnomon | in 2 lists |
-| श्रेढी *śreḍhī* | series | in 3 lists |
+| श्रेढी *śreḍhī* | series | in 2 lists |
 | श्रुति *śruti* | the Veda | in 2 lists |
 | शुक्ल *śukla* | the bright part | in 2 lists |
 | शाक *śāka* | Śaka year | in 2 lists |
