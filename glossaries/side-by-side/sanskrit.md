@@ -1,6 +1,6 @@
 # Sanskrit: the words of our books side by side
 
-The lists were made for one book each, before it was translated, from sentences in old dictionaries and in the old books themselves. They are one piece of work all the same: the same word ought to have the same English in all books, or there ought to be a reason. This page shows where that is so. [`sanskrit.tsv`](sanskrit.tsv) beside it has all 731 words with one column for each book.
+The lists were made for one book each, before it was translated, from sentences in old dictionaries and in the old books themselves. They are one piece of work all the same: the same word ought to have the same English in all books, or there ought to be a reason. This page shows where that is so. [`sanskrit.tsv`](sanskrit.tsv) beside it has all 732 words with one column for each book.
 
 | Book | List |
 |---|---|
@@ -17,7 +17,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 
 ## The table
 
-265 words stand in two lists or more. Where the English is the same, it is given once. Where it is not, every book has its own, and the last column says why. **In the next version** marks words that differ without a good reason; they are made one when the book is set again.
+264 words stand in two lists or more. Where the English is the same, it is given once. Where it is not, every book has its own, and the last column says why. **In the next version** marks words that differ without a good reason; they are made one when the book is set again.
 
 | Word | English | |
 |---|---|---|
@@ -46,7 +46,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | अवनति *avanati* | parallax in latitude | in 2 lists |
 | अविशेष *aviśeṣa* | repeating until nothing changes | in 2 lists |
 | अयन *ayana* | half of the year, solstice | in 3 lists |
-| अंश *aṃśa* | numerator, denominator | in 3 lists |
+| अंश *aṃśa* | numerator | in 3 lists |
 | अङ्गुल *aṅgula* | fingerbreadth | in 2 lists |
 | बडवामुख *baḍavāmukha* | the Mare’s Mouth | in 2 lists |
 | भ *bha* | asterism | in 3 lists |
@@ -56,7 +56,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | भुजा *bhujā* | side; base | in 2 lists |
 | भुक्ति *bhukti* | daily motion | in 4 lists |
 | भाग *bhāga* | degree | in 2 lists |
-| भागहार *bhāgahāra* | *Brāhmasphuṭasiddhānta*: division · Bhāskara I: multiplier, divisor · Nīlakaṇṭha: divisor | Taking away the parts: the dividing, and the number that divides. |
+| भागहार *bhāgahāra* | *Brāhmasphuṭasiddhānta*: division · Bhāskara I: divisor · Nīlakaṇṭha: divisor | Taking away the parts: the dividing, and the number that divides. |
 | भू *bhū* | ground | in 2 lists |
 | भूच्छाया *bhūcchāyā* | shadow of the Earth | in 2 lists |
 | भूगोल *bhūgola* | globe of the Earth | in 3 lists |
@@ -67,7 +67,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | चर *cara* | ascensional difference | in 3 lists |
 | चरदल *caradala* | ascensional difference | in 3 lists |
 | चय *caya* | common difference | in 2 lists |
-| छेद *cheda* | *Brāhmasphuṭasiddhānta*: denominator, divisor · Bhāskara I: numerator, denominator · *Khaṇḍakhādyaka*: divisor · Nīlakaṇṭha: denominator; beginning, end | Cut: what cuts, the divisor or denominator. |
+| छेद *cheda* | *Brāhmasphuṭasiddhānta*: denominator, divisor · Bhāskara I: denominator · *Khaṇḍakhādyaka*: divisor · Nīlakaṇṭha: denominator; beginning, end | Cut: what cuts, the divisor or denominator. |
 | छेद्यक *chedyaka* | drawing | in 2 lists |
 | छादक *chādaka* | the one that seizes, covers | in 3 lists |
 | छाद्य *chādya* | the one that is seized, covered | in 3 lists |
@@ -114,7 +114,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | ज्या *jyā* | *Brāhmasphuṭasiddhānta*: Sine · Bhāskara I: chord · *Khaṇḍakhādyaka*: Sine · Nīlakaṇṭha: Sine | Bowstring: the whole chord. For the half-chord, the Sine, Bhāskara I also says *ardhajyā*; later the short word means the Sine alone. |
 | ज्यार्ध *jyārdha* | Sine | in 2 lists |
 | जीवा *jīvā* | Sine | in 3 lists |
-| क *ka* | Ka, Prajāpati | in 2 lists |
+| क *ka* | Ka | in 2 lists |
 | कक्ष्या *kakṣyā* | orbit | in 2 lists |
 | कक्षा *kakṣā* | orbit | in 2 lists |
 | कल्प *kalpa* | day of Brahmā | in 3 lists |
@@ -194,7 +194,6 @@ Nobody behind these books is an expert on this language. They were made by a per
 | रोमक *romaka* | Romaka | in 2 lists |
 | राहु *rāhu* | Rāhu | in 2 lists |
 | राशि *rāśi* | sign | in 2 lists |
-| सम *sama* | Bhāskara I: triangle with all sides equal · Nīlakaṇṭha: even | Equal, and therefore even: “even” of a number or an arc, “with equal sides” of a figure. |
 | समचतुरश्र *samacaturaśra* | Bhāskara I: figure with four equal sides · Nīlakaṇṭha: square | Āryabhaṭa’s word for the square. Bhāskara I objects that a rhombus has four equal sides too, and there the English keeps the word apart. |
 | सममण्डल *samamaṇḍala* | prime vertical | in 3 lists |
 | समागम *samāgama* | conjunction | in 2 lists |
