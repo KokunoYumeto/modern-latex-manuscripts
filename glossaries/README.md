@@ -2,7 +2,7 @@
 
 For each of our translations we write down which English word stands for which word of the original, where it occurs, and which works in English use that word. The lists are printed at the end of the books. Here they are as tables, so that one can search them, correct them and use them for other translations.
 
-**All of them in one table:** [all_terms.tsv](all_terms.tsv), 10,419 lines from 86 glossaries with 10,034 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
+**All of them in one table:** [all_terms.tsv](all_terms.tsv), 10,423 lines from 86 glossaries with 10,038 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
 
 **Side by side:** the lists belong together. One page for each of the old languages shows where the same word stands in several books, what each has for it, and why, where they differ: [Sanskrit](side-by-side/sanskrit.md) · [Chinese, with the Korean and the Japanese book](side-by-side/chinese.md) · [Arabic](side-by-side/arabic.md). Whoever knows these languages is invited to check them: nobody here is an expert, and an [issue](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues) with one line is enough.
 
@@ -38,7 +38,7 @@ All into English.
 | Zu Chongzhi | 大明曆 *A New Reckoning of the Heavens* | Chinese | 94 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/zu-chongzhi/glossary.tsv) |
 | Minggatu | 割圜密率捷法 *Swift Methods for Circle-Division and Precise Rates* | Chinese | 78 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/minggatu/glossary.tsv) |
 | Choi Seok-jeong | 九數略 *Outline of the Nine Numbers*, from Korea | Chinese | 162 | [glossary](https://github.com/KokunoYumeto/gusuryak/blob/main/glossary.tsv) |
-| Seki Takakazu | 發微算法 *Hatsubi sanpō* | Chinese (kanbun) | 55 | [glossary](../editions/seki/glossary.tsv) |
+| Seki Takakazu | 發微算法 *Hatsubi sanpō* | Chinese (kanbun) | 59 | [glossary](../editions/seki/glossary.tsv) |
 | Yoshio Mikami | *The Development of Mathematics in China and Japan*: its terms and titles in characters | Chinese, Japanese | 747 | [glossary](https://github.com/KokunoYumeto/mikami-development-of-mathematics-in-china-and-japan/blob/main/appendix-20261223/glossary_en.tsv) |
 
 ## Latin, Italian, French and German
