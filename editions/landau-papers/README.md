@@ -9,7 +9,7 @@ Four papers by Edmund Landau (1877–1938): the short proof of the prime number 
 - **The prime ideal theorem (1903).** A proof that needs the zeta function only a little to the left of the line σ = 1. So it holds for every number field, of whose zeta function nothing more was known then.
 - **Solved and unsolved problems (1912).** What was known about the distribution of the prime numbers, and four questions that Landau held to be out of reach.
 - **Class numbers (1918).** Remak’s remark on the value of these series at 1, what Landau makes of it for the class numbers of two fields, and Hecke’s theorem on the size of the class number, which Landau gives with a proof.
-- The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Where Landau refers to a formula or a section of the same paper, the reference is a link. A small circle marks a misprint and leads to the list.
+- The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Landau’s references to numbered formulas and sections are links, also those from one paper to another. Where more than one formula of a paper has the number, the place was decided by reading. References to pages, to his Handbuch and to other works have no link. A small circle marks a misprint and leads to the list.
 - The appendix has a glossary of 94 entries with works in English that use the terms, a guide to the notation, a list of 15 misprints and one uncertain place, and notes on what became of the results.
 
 Two books by Landau stand in this series: the [*Handbuch*](../landau/) of 1909 and the [*Einführung*](../landau-einfuehrung/) of 1918.
@@ -33,7 +33,7 @@ The last two columns give the page of the reader.
 
 ## How it was made
 
-AI-transcribed, AI-translated and AI-edited on 29 December 2026.
+AI-transcribed, AI-translated and AI-edited on 29 and 31 December 2026.
 
 - **Original text.** Claude Opus 5.6 (Anthropic) at effort low read the 66 pages from photographs, and Claude Sonnet 5.6 at effort low read them a second time without seeing the first text. The two readings were the same on 59 pages, apart from different ways of writing the same print. The 10 differences on the other seven were decided on the photographs by Claude Opus 5.6 at effort medium, in one run.
 - **Last test.** Four runs of Claude Opus 5.6 at effort high read 48 pages of this volume and of five others against the photographs (4 from this one). The pages were drawn at random, and a program had put 96 errors into them. All 96 were found, and besides one difference from the print, in the spacing of a word. One of the four saw in a program, while working, that every page had two planted errors.

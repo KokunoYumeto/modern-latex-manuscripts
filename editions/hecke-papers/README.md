@@ -10,7 +10,7 @@ Twelve papers by Erich Hecke (1887–1947), from the proof that the zeta functio
 - **Größencharaktere (1918, 1920).** Characters that depend on the magnitudes of the conjugates, and with them the prime numbers in every angle.
 - **The law of reciprocity (1919).** Quadratic reciprocity in real quadratic fields from Gauss sums and theta functions.
 - **Modular forms (1925–1928).** Modular forms of weight 1 from real quadratic fields, class number relations, the function Σ exp(2πiτ|m² − 2n²|/8), and integrals whose periods lie in class fields.
-- The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Where Hecke refers to a formula or a section of the same paper, the reference is a link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
+- The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Hecke’s references to numbered formulas, sections and theorems are links, also those from one paper to another. References to pages, to items such as “2)” inside a paragraph and to other works have no link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
 - The appendix has a glossary of 185 entries with works in English that use the terms, a guide to the notation, a list of 172 misprints and five uncertain places, a table of 33 errors and gaps in the mathematics, and notes on what became of the results.
 
 Hecke’s [*Vorlesungen über die Theorie der algebraischen Zahlen*](../hecke/) of 1923 stand in this series.
@@ -46,7 +46,7 @@ Among the papers outside this selection are six in the Hamburg *Abhandlungen* (v
 
 ## How it was made
 
-AI-transcribed, AI-translated and AI-edited on 29 December 2026.
+AI-transcribed, AI-translated and AI-edited on 29 and 31 December 2026.
 
 - **Original text.** Claude Opus 5.6 (Anthropic) at effort low read the 205 pages from photographs, and Claude Sonnet 5.6 at effort low read them a second time without seeing the first text. The two readings were the same on 159 pages, apart from different ways of writing the same print. The 76 differences on the other 46 were decided on the photographs by Claude Opus 5.6 at effort medium, in three runs.
 - **Last test.** Four runs of Claude Opus 5.6 at effort high read 48 pages of this volume and of five others against the photographs (9 from this one). The pages were drawn at random, and a program had put 96 errors into them. All 96 were found, and besides one difference from the print, in the spacing of a word. One of the four saw in a program, while working, that every page had two planted errors.
@@ -66,4 +66,4 @@ Errors may remain. Corrections are welcome through the [issues page](https://git
 
 ## Rights
 
-Erich Hecke died on 13 February 1947. The writings are in the public domain in the European Union and in the United States. The project dedicates its rights in the AI-produced transcription, translation, corrections and typesetting to the public domain under CC0 1.0. The edition is published for educational, non-profit purposes. If you hold rights in this work and object to its publication here, please open an issue and we will take it down.
+Erich Hecke died on 13 February 1947. The writings are in the public domain in the United States and in the countries that protect a work for 70 years after its author’s death, Germany among them. Spain keeps a term of 80 years for authors who died before 7 December 1987; there they may be protected until the end of 2027. The project dedicates its rights in the AI-produced transcription, translation, corrections and typesetting to the public domain under CC0 1.0. The edition is published for educational, non-profit purposes. If you hold rights in this work and object to its publication here, please open an issue and we will take it down.

@@ -11,7 +11,7 @@ In January 1843 Charles Hermite, aged twenty, wrote to Jacobi on the division of
 - **Equations (5–10).** Five separate expressions for the roots of a quintic. Two papers on the quartic. A letter from Enrico Betti in the paper on modular equations and a letter to Brioschi on lowering the degree from eight to seven.
 - **Expansions (11–12).** The derivatives of a Gaussian and two families of polynomials in several variables.
 - **Approximations (13–16).** The irrationality of e, letters to Gordan and Borchardt, and two arguments for the transcendence of e. The last pages give simultaneous approximations to e and its square.
-- The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Where Hermite refers to a formula or a section of the same paper, the reference is a link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
+- The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Hermite’s references to numbered formulas and sections are links. Where more than one formula of a paper has the number, the place was decided by reading. References to pages and to other works have no link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
 - The appendix has a glossary of 106 entries with works in English that use the terms, a guide to the notation, a list of 151 misprints and nine uncertain places, a table of 66 errors and gaps in the mathematics, and notes on what became of the results.
 
 The notes translate two passages by Hermite in the [printing of 1859](https://archive.org/details/surlathoriedesq00hermgoog), the argument after the table on [p. 42](https://archive.org/details/surlathoriedesq00hermgoog/page/n54/mode/1up) and the example with √37 on [p. 50](https://archive.org/details/surlathoriedesq00hermgoog/page/n62/mode/1up). They also distinguish Hermite’s figures from the calculations that Émile Picard reports on Bourget’s authority.
@@ -51,7 +51,7 @@ The selection follows the *Œuvres* at the pages listed. Leopold Kronecker’s l
 
 ## How it was made
 
-AI-transcribed, AI-translated and AI-edited on 29 and 30 December 2026.
+AI-transcribed, AI-translated and AI-edited on 29 to 31 December 2026.
 
 - **Original text.** Claude Opus 5.6 (Anthropic) at effort low read the 333 pages from photographs, and Claude Sonnet 5.6 at effort low read them a second time without seeing the first text. The two readings were the same on 268 pages, apart from different ways of writing the same print. The 124 differences on the other 65 were decided on the photographs by Claude Opus 5.6 at effort medium, in two runs. The letter to Tannery stands beside the solution of the quintic, as in volume II.
 - **Last test.** Four runs of Claude Opus 5.6 at effort high read 48 pages of this volume and of three others against the photographs (12 from this one). The pages were drawn at random, and a program had put 96 errors into them. All 96 were found. What the readers noted besides concerns only the form of a dash, a comma and the indentation of some paragraphs.

@@ -9,7 +9,7 @@ Three papers by Ernst Lindelöf (1870–1946): the short proof of 1894 that unde
 - **Successive approximations (1894).** Existence and uniqueness for systems of differential equations, with a better interval than before.
 - **The principle of Phragmén and Lindelöf (1908).** An analytic function that is bounded on the sides of an angle is bounded inside, or it grows very fast.
 - **The growth of ζ(s) (1908).** How fast the zeta function grows on a line, and the question whether it stays bounded to the right of the middle line.
-- The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Where Lindelöf refers to a formula or a section of the same paper, the reference is a link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
+- The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Lindelöf’s references to numbered articles and formulas are links. Where more than one formula of a paper has the number, the place was decided by reading. References to conditions, such as “condition 2°” or “(A)”, and to other works have no link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
 - The appendix has a glossary of 48 entries with works in English that use the terms, a guide to the notation, a list of 30 misprints and two uncertain places, the one error in the mathematics that we noticed, and notes on what became of the results.
 
 Lindelöf’s book [*Le calcul des résidus*](../lindelof/) of 1905 stands in this series.
@@ -32,7 +32,7 @@ The last two columns give the page of the reader.
 
 ## How it was made
 
-AI-transcribed, AI-translated and AI-edited on 29 December 2026.
+AI-transcribed, AI-translated and AI-edited on 29 and 31 December 2026.
 
 - **Original text.** Claude Opus 5.6 (Anthropic) at effort low read the 54 pages from photographs, and Claude Sonnet 5.6 at effort low read them a second time without seeing the first text. The two readings were the same on 39 pages, apart from different ways of writing the same print. The 71 differences on the other 15 were decided on the photographs by Claude Opus 5.6 at effort medium, in one run.
 - **Last test.** Four runs of Claude Opus 5.6 at effort high read 48 pages of this volume and of five others against the photographs (3 from this one). The pages were drawn at random, and a program had put 96 errors into them. All 96 were found, and besides one difference from the print, in the spacing of a word. One of the four saw in a program, while working, that every page had two planted errors.

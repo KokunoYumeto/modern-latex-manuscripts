@@ -10,7 +10,7 @@ A continuous function can have no derivative anywhere. On any closed finite inte
 - **Real functions (1872 and 1885).** The cosine series, the two stages of polynomial approximation and the passage to several real variables.
 - **Lindemann’s theorems (1885).** A statement about exponentials of distinct algebraic numbers gives the transcendence of π.
 - **The book of 1886.** How to prescribe zeros or principal parts, how a single series can represent different functions, how to reduce a local equation to a polynomial, and how to count systems of periods. The last paper asks what becomes of a product of equally spaced factors when the number of factors ceases to be an integer.
-- The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Where Weierstrass refers to a formula or a section of the same paper, the reference is a link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
+- The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Weierstrass’s references to numbered formulas, sections and theorems are links, also those from one paper to another. Where more than one formula of a paper has the number, the place was decided by reading. References to pages, to conditions, cases and a few numbered items inside a section, and to other works have no link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
 - The appendix has a glossary of 111 entries with works in English that use the terms, a guide to the notation, a list of 270 misprints and four uncertain places, a table of 25 errors and gaps in the mathematics, and notes on what became of the results.
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
@@ -44,7 +44,7 @@ The text of the 1886 book includes the preface and seven papers. The separate ti
 
 ## How it was made
 
-AI-transcribed, AI-translated and AI-edited on 30 December 2026.
+AI-transcribed, AI-translated and AI-edited on 29 to 31 December 2026.
 
 - **Original text.** Claude Opus 5.6 (Anthropic) at effort low read the 352 pages from photographs, and Claude Sonnet 5.6 at effort low read them a second time without seeing the first text. The two readings were the same on 314 pages, apart from different ways of writing the same print. The 86 differences on the other 38 were decided on the photographs by Claude Opus 5.6 at effort medium, in one run.
 - **Last test.** Four runs of Claude Opus 5.6 at effort high read 48 pages of this volume and of three others against the photographs (12 from this one). The pages were drawn at random, and a program had put 96 errors into them. All 96 were found. What the readers noted besides concerns only the form of a dash, a comma and the indentation of some paragraphs.

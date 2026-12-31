@@ -2,7 +2,7 @@
 
 Seven papers in which Henri Poincaré (1854–1912) opens a subject, thinking aloud. A search on 29 December 2026 found no complete English translation of them; the places searched are named at the end of the book, under “Earlier translations”. Andrew Graven and John Hubbard give [part of the opening paragraph of the last paper in English](https://arxiv.org/pdf/2111.08855#page=2) (p. 62, note 1). [Kiyotaka Tanikawa translated that paper into Japanese](http://th.nao.ac.jp/MEMBER/tanikawa/list01/list011.html).
 
-**Reader, 29 December 2026:** [PDF](reader/Poincare_Papers_on_Fuchsian_Functions_and_the_Arithmetic_of_Curves_1887-1912_Original_and_English.pdf) (498 pages) · [LaTeX source](reader/source/)
+**Reader, 29 December 2026:** [PDF](reader/Poincare_Papers_on_Fuchsian_Functions_and_the_Arithmetic_of_Curves_1887-1912_Original_and_English.pdf) (499 pages) · [LaTeX source](reader/source/)
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Poincare_Seven_Papers_original_and_English.epub) (EPUB, 1.5 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Poincare_Seven_Papers_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
@@ -13,7 +13,7 @@ Seven papers in which Henri Poincaré (1854–1912) opens a subject, thinking al
 - **Functions of two variables (1907).** When can one surface of three dimensions in the space of two complex variables be mapped onto another?
 - **Modular functions (1912).** The coefficients of the series that bear his name, with the sums now named after Kloosterman.
 - **The last geometric theorem (1912).** An area-preserving twist of the annulus has two distinct fixed points. G. D. Birkhoff established one in [1913](https://doi.org/10.1090/S0002-9947-1913-1500933-9) and dealt with the possibility of a single point of index zero in [1925](https://doi.org/10.1007/BF02559515).
-- The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Where Poincaré refers to a formula or a section of the same paper, the reference is a link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
+- The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Poincaré’s references to numbered formulas, sections and lemmas are links, also when he names them by “the preceding section”. Where more than one formula of a paper has the number, the place was decided by reading. References to pages, to conditions inside a paragraph, such as “1°”, and to other works have no link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
 - The appendix has a glossary of 125 entries with works in English that use the terms, a guide to the notation, a list of 340 misprints and 13 uncertain places, a table of 106 errors and gaps in the mathematics, and notes on what became of the results.
 
 Volume I of the *Œuvres*, with the papers on differential equations, stands [in this series too](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1).
@@ -40,7 +40,7 @@ The last two columns give the page of the reader.
 
 ## How it was made
 
-AI-transcribed, AI-translated and AI-edited on 29 December 2026.
+AI-transcribed, AI-translated and AI-edited on 29 and 31 December 2026.
 
 - **Original text.** Claude Opus 5.6 (Anthropic) at effort low read the 391 pages from photographs, and Claude Sonnet 5.6 at effort low read them a second time without seeing the first text. The two readings were the same on 335 pages, apart from different ways of writing the same print. The 108 differences on the other 56 were decided on the photographs by Claude Opus 5.6 at effort medium, in four runs.
 - **Last test.** Four runs of Claude Opus 5.6 at effort high read 48 pages of this volume and of five others against the photographs (13 from this one). The pages were drawn at random, and a program had put 96 errors into them. All 96 were found, and besides one difference from the print, in the spacing of a word. One of the four saw in a program, while working, that every page had two planted errors.

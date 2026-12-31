@@ -9,7 +9,7 @@ The two papers in which Gaston Floquet (1847–1920) found what the solutions of
 - **Periodic coefficients (1883).** Adding the period multiplies suitable solutions by constants, or makes polynomials of them whose coefficients behave in this way. The whole system falls into groups, which are the blocks of Jordan’s normal form.
 - **Doubly periodic coefficients (1884).** The same question for two periods, after Hermite’s work on Lamé’s equation and a theorem of Picard.
 - **Addition to a memoir (1884).** When a differential expression cannot be decomposed into factors of the first order.
-- The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Where Floquet refers to a formula or a section of the same paper, the reference is a link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
+- The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Floquet’s references to the numbered articles, formulas and theorems of the two papers are links, and each was read with the place it leads to. References to his thesis and to other works have no link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
 - The appendix has a glossary of 45 entries with works in English that use the terms, a guide to the notation, a list of 42 misprints, a table of seven errors and gaps in the mathematics, and notes on what became of the results.
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
@@ -30,7 +30,7 @@ The last two columns give the page of the reader.
 
 ## How it was made
 
-AI-transcribed, AI-translated and AI-edited on 29 December 2026.
+AI-transcribed, AI-translated and AI-edited on 29 and 31 December 2026.
 
 - **Original text.** Claude Opus 5.6 (Anthropic) at effort low read the 104 pages from photographs, and Claude Sonnet 5.6 at effort low read them a second time without seeing the first text. The two readings were the same on 82 pages, apart from different ways of writing the same print. The 29 differences on the other 22 were decided on the photographs by Claude Opus 5.6 at effort medium, in two runs.
 - **Last test.** Four runs of Claude Opus 5.6 at effort high read 48 pages of this volume and of five others against the photographs (5 from this one). The pages were drawn at random, and a program had put 96 errors into them. All 96 were found, and besides one difference from the print, in the spacing of a word. One of the four saw in a program, while working, that every page had two planted errors.
