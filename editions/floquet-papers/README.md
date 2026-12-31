@@ -2,7 +2,7 @@
 
 The two papers in which Gaston Floquet (1847–1920) found what the solutions of a linear differential equation look like when its coefficients are periodic, and the short addition that followed them. Floquet theory began here. A. R. Forsyth retells the two papers in English in his [*Theory of Differential Equations*](https://archive.org/details/bwb_KV-620-604), volume IV (1902). A search on 29 December 2026 found no translation; the places searched are named at the end of the book, under “Earlier translations”.
 
-**Reader, 29 December 2026:** [PDF](reader/Floquet_Papers_on_Differential_Equations_with_Periodic_Coefficients_1883-1884_Original_and_English.pdf) (129 pages) · [LaTeX source](reader/source/)
+**Reader, 29 December 2026:** [PDF](reader/Floquet_Papers_on_Differential_Equations_with_Periodic_Coefficients_1883-1884_Original_and_English.pdf) (131 pages) · [LaTeX source](reader/source/)
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Floquet_Periodic_Coefficients_original_and_English.epub) (EPUB, 0.5 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Floquet_Periodic_Coefficients_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
@@ -24,9 +24,9 @@ The last two columns give the page of the reader.
 
 | | Paper | First printed in | Original | English |
 | --- | --- | --- | ---: | ---: |
-| 1 | On Linear Differential Equations with Periodic Coefficients (*Sur les équations différentielles linéaires à coefficients périodiques*) | Ann. Sci. École Norm. Sup. (2) 12 (1883), pp. 47–88 | 3 | 61 |
-| 2 | On Linear Differential Equations with Doubly Periodic Coefficients (*Sur les équations différentielles linéaires à coefficients doublement périodiques*) | Ann. Sci. École Norm. Sup. (3) 1 (1884), pp. 181–238 | 26 | 83 |
-| 3 | Addition to a Memoir on Linear Differential Equations (*Addition à un mémoire sur les équations différentielles linéaires*) | Ann. Sci. École Norm. Sup. (3) 1 (1884), pp. 405–408 | 58 | 115 |
+| 1 | On Linear Differential Equations with Periodic Coefficients (*Sur les équations différentielles linéaires à coefficients périodiques*) | Ann. Sci. École Norm. Sup. (2) 12 (1883), pp. 47–88 | 3 | 62 |
+| 2 | On Linear Differential Equations with Doubly Periodic Coefficients (*Sur les équations différentielles linéaires à coefficients doublement périodiques*) | Ann. Sci. École Norm. Sup. (3) 1 (1884), pp. 181–238 | 26 | 85 |
+| 3 | Addition to a Memoir on Linear Differential Equations (*Addition à un mémoire sur les équations différentielles linéaires*) | Ann. Sci. École Norm. Sup. (3) 1 (1884), pp. 405–408 | 59 | 116 |
 
 ## How it was made
 
