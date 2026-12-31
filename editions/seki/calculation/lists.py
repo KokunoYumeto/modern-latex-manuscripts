@@ -50,22 +50,22 @@ def efac(s):
     m = re.fullmatch(r'the (square|cube) of (.+)', s); q = re.fullmatch(r'the power of (.+) formed by (\S+) multiplications', s)
     if m: p = {'square': 2, 'cube': 3}[m[1]]; s = m[2]
     elif q: p = enum(q[2]) + 1; s = q[1]
-    m = re.fullmatch(r'the number in position (.)', s)
+    m = re.fullmatch(r'the number in place (.)', s)
     if m: return [(m[1], p)]
-    m = re.fullmatch(r'the numbers in positions (.+)', s)
+    m = re.fullmatch(r'the numbers in places (.+)', s)
     if m: return [(x, p) for x in re.findall(r'[\u4e00-\u9fff]', m[1])]
     if s in EN: return [(EN[s], p)]
     raise ValueError('factor ' + s)
 def split(s):
     """the factors of a product, at the commas and 'and' that stand between factors"""
-    s = re.sub(r'(positions )([^a-z]+?(?:, )?and .)', lambda m: m[1] + re.sub(r',? and |, ', '+', m[2]), s)
+    s = re.sub(r'(places )([^a-z]+?(?:, )?and .)', lambda m: m[1] + re.sub(r',? and |, ', '+', m[2]), s)
     return [x for x in re.split(r',\s+(?:and\s+)?|\s+and\s+', s) if x.strip()]
 def eline(s):
-    s = re.sub(r'\\footnote\{(?:[^{}]|\{[^{}]*\})*\}', '', s).replace('○', '').strip(); s = re.sub(r' Put the result in position .\.$', '', s); s = re.sub(r' and put the result in position .\.$', '.', s)
+    s = re.sub(r'\\footnote\{(?:[^{}]|\{[^{}]*\})*\}', '', s).replace('○', '').strip(); s = re.sub(r' Put the result in place .\.$', '', s); s = re.sub(r' and put the result in place .\.$', '.', s)
     m = re.fullmatch(r'(.+?)\. Take it ([a-z -]+)\.', s)
     if not m: return None
     n = enum(m[2]); b = m[1]; f = {}
-    q = re.fullmatch(r'(Square|Cube) (.+)', b); r = re.fullmatch(r'Start with (.+?) and multiply by it (\S+) times', b); t = re.fullmatch(r'Multiply (?:together |(?=the numbers in positions .(?:,? and .)?$))(.+)', b); u = re.fullmatch(r'Multiply (.+?) by (the .+)', b)
+    q = re.fullmatch(r'(Square|Cube) (.+)', b); r = re.fullmatch(r'Start with (.+?) and multiply by it (\S+) times', b); t = re.fullmatch(r'Multiply (?:together |(?=the numbers in places .(?:,? and .)?$))(.+)', b); u = re.fullmatch(r'Multiply (.+?) by (the .+)', b)
     if q: F = [(x, {'Square': 2, 'Cube': 3}[q[1]]) for x, _ in efac(q[2])]
     elif r: F = [(x, enum(r[2]) + 1) for x, _ in efac(r[1])]
     elif t: F = [y for x in split(t[1]) for y in efac(x)]
