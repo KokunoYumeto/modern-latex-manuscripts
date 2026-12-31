@@ -148,7 +148,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | 勾股田 | base-and-altitude field | in 2 lists |
 | 半 | *Master Sun*: halve · Zu Chongzhi: half | The deed and its result. |
 | 只云 | Zhu Shijie: all you are told is · Seki: we are told only | **In the next version:** *all you are told is* in Seki’s book too. |
-| 合分 | *Nine Chapters*: combining fractions · Choi: joining fractions | **In the next version:** *combining fractions* in the *Gusuryak* too. |
+| 合分 | combining fractions | in 2 lists |
 | 周 | circumference | in 2 lists |
 | 命之 | name it | in 2 lists |
 | 商除 | division by trial | in 2 lists |
@@ -225,7 +225,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | 矢 | *Nine Chapters*: arrow · Minggatu: sagitta | The same line, the height of the arc over its chord. In Minggatu it is calculated from the arc by a series, and there it has the name that this quantity has in the books on trigonometry, which is Latin for arrow. |
 | 稅 | tax | in 2 lists |
 | 程 | norm | in 2 lists |
-| 空 | Zhu Shijie: empty · Seki: void | **In the next version:** *empty* in Seki’s book too. |
+| 空 | Zhu Shijie: empty · Seki: void | In Zhu Shijie a place on the board is empty. In Seki 空 is the hole that one figure leaves in another, and he counts them: 平圓空三箇, three circular voids. |
 | 穿地 | dug ground | in 2 lists |
 | 立圓 | sphere | in 2 lists |
 | 答曰 | answer | in 2 lists |
