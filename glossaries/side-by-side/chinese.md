@@ -1,6 +1,6 @@
 # Chinese, with the Korean and the Japanese book: the words of our books side by side
 
-The lists were made for one book each, before it was translated, from sentences in old dictionaries and in the old books themselves. They are one piece of work all the same: the same word ought to have the same English in all books, or there ought to be a reason. This page shows where that is so. [`chinese.tsv`](chinese.tsv) beside it has all 1075 words with one column for each book.
+The lists were made for one book each, before it was translated, from sentences in old dictionaries and in the old books themselves. They are one piece of work all the same: the same word ought to have the same English in all books, or there ought to be a reason. This page shows where that is so. [`chinese.tsv`](chinese.tsv) beside it has all 1077 words with one column for each book.
 
 Choi Seok-jeong wrote in Korea and Seki in Japan, both in Chinese. Units and names stand in the Korean and the Japanese reading there.
 
@@ -12,7 +12,7 @@ Choi Seok-jeong wrote in Korea and Seki in Japan, both in Chinese. Units and nam
 | 數書九章 Qin Jiushao (1247) | [141 words](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/shushu-jiuzhang/glossary.tsv) |
 | 測圓海鏡 Li Ye (1248) | [97 words](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/ceyuan-haijing/glossary.tsv) |
 | 算學啓蒙 Zhu Shijie (1299) | [340 words](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/suanxue-qimeng/glossary.tsv) |
-| 發微算法 Seki (1674) | [67 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/seki/glossary.tsv) |
+| 發微算法 Seki (1674) | [72 words](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/seki/glossary.tsv) |
 | 九數略 Choi Seok-jeong (about 1700) | [377 words](https://github.com/KokunoYumeto/gusuryak/blob/main/glossary.tsv) |
 | 割圜密率捷法 Minggatu (1774) | [76 words](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/minggatu/glossary.tsv) |
 
@@ -24,7 +24,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 
 ## The table
 
-230 words stand in two lists or more. Where the English is the same, it is given once. Where it is not, every book has its own, and the last column says why. **In the next version** marks words that differ without a good reason; they are made one when the book is set again.
+231 words stand in two lists or more. Where the English is the same, it is given once. Where it is not, every book has its own, and the last column says why. **In the next version** marks words that differ without a good reason; they are made one when the book is set again.
 
 | Word | English | |
 |---|---|---|
@@ -34,7 +34,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | 弦 | *Nine Chapters*: hypotenuse · Zu Chongzhi: quarter · Li Ye: hypotenuse · Zhu Shijie: hypotenuse · Seki: hypotenuse · Minggatu: hypotenuse | The bowstring. In a right triangle it is the hypotenuse, in the circle the chord, in the sky the half Moon, whose edge is a straight string. |
 | 置 | set out | in 6 lists |
 | 術曰 | *Nine Chapters*: method · *Master Sun*: method · Qin Jiushao: method · Zhu Shijie: method · Seki: procedure · Choi: Method | In the problem books it opens a short *method*. With Seki it opens the whole way of a solution, so *procedure*. |
-| 今有 | *Nine Chapters*: suppose there is · *Master Sun*: suppose there is · Zhu Shijie: suppose there is; suppose you want to · Seki: now we have, now there are · Choi: suppose there is | **In the next version:** *suppose there is* in Seki’s book too. |
+| 今有 | suppose there is | in 5 lists |
 | 分 | *Nine Chapters*: part · *Master Sun*: part; tenth · Zu Chongzhi: fen · Seki: bu · Choi: pun; seo, ru, su, chi, pun, nyang, geun, gyun | A part; as a unit a tenth of the inch or of a weight. The Korean and the Japanese book have the Korean and the Japanese names of the units. |
 | 方程 | measures side by side | in 5 lists |
 | 盈 | *Nine Chapters*: excess · *Master Sun*: excess · Zu Chongzhi: in excess · Zhu Shijie: excess · Choi: excess | The same: too much. Zu Chongzhi names a number so that lies a little above the true one. |
@@ -44,9 +44,11 @@ Nobody behind these books is an expert on this language. They were made by a per
 | 不盡 | *Master Sun*: what is left over · Qin Jiushao: what is left over · Zhu Shijie: what is left over · Minggatu: inexact | What a division or a root leaves. In Minggatu’s book of a value that does not come out: inexact. |
 | 不足 | shortfall | in 4 lists |
 | 互乘 | cross-multiply | in 4 lists |
-| 位 | *Nine Chapters*: place · *Master Sun*: place · Seki: position · Choi: place; first place; last place | **In the next version:** *place* in Seki’s book too. |
+| 位 | place | in 4 lists |
 | 分母 | denominator | in 4 lists |
 | 合問 | this agrees with the question | in 4 lists |
+| 和 | sum | in 4 lists |
+| 因 | *Master Sun*: multiply · Zhu Shijie: multiply by one digit · Seki: the product of … and … · Choi: multiply by one digit | From Zhu Shijie on the word is kept for multiplying by one digit. |
 | 圓田 | round field | in 4 lists |
 | 平方 | square | in 4 lists |
 | 從方 | Qin Jiushao: appended linear coefficient · Li Ye: appended coefficient · Zhu Shijie: appended square · Choi: appended square | In the extraction of a square root the appended square; in an equation the coefficient of the unknown. |
@@ -69,19 +71,17 @@ Nobody behind these books is an expert on this language. They were made by a per
 | 丁 | *Master Sun*: adult man · Zhu Shijie: D · Choi: D | The fourth of the ten signs of the calendar, used like A, B, C, D. In the counting of people a grown man. |
 | 乘 | multiply | in 3 lists |
 | 併 | Li Ye: add together · Zhu Shijie: add together · Seki: add | The same. |
-| 列 | Qin Jiushao: set out · Zhu Shijie: set out · Seki: set down | **In the next version:** *set out* in Seki’s book too. |
+| 列 | set out | in 3 lists |
 | 副置 | *Nine Chapters*: set out on the side · Li Ye: set out in duplicate · Zhu Shijie: set out twice, side by side | To set a number out a second time beside the first. In the *Nine Chapters* other numbers are set out on the side as well. |
 | 勾 | Li Ye: base · Choi: strike out · Minggatu: base | The shorter leg of a right triangle. As a verb, to strike out. |
 | 勾股 | Qin Jiushao: Base and Altitude · Choi: Excess and Lag; Measures Side by Side; Base and Altitude · Minggatu: base-and-altitude | The same. With capitals it is the name of the ninth of the Nine Chapters. |
 | 同名 | the same name | in 3 lists |
 | 命分 | name the parts | in 3 lists |
-| 和 | sum | in 3 lists |
 | 商功 | Assessing Labor | in 3 lists |
-| 因 | *Master Sun*: multiply · Zhu Shijie: multiply by one digit · Choi: multiply by one digit | From Zhu Shijie on the word is kept for multiplying by one digit. |
 | 均輸 | fair transport | in 3 lists |
 | 天元 | celestial element | in 3 lists |
 | 子 | *Nine Chapters*: numerator · *Master Sun*: numerator · Choi: child; number | Child. In a fraction the numerator; Choi explains it as mother and child. |
-| 寄左 | Li Ye: set it aside on the left · Zhu Shijie: set it aside on the left · Seki: put the result on the left | **In the next version:** *set it aside on the left* in Seki’s book too. |
+| 寄左 | Li Ye: set it aside on the left · Zhu Shijie: set it aside on the left · Seki: set aside on the left | The same. |
 | 密率 | *Nine Chapters*: close rate · Zu Chongzhi: fine rate · Minggatu: precise rate | 密 is close-woven, fine; its opposite is 疏, loose, rough. Zu Chongzhi argues with this pair from beginning to end, so in his book the two ratios are the fine one and the rough one. In the others 密率 stands alone. |
 | 寸 | Zu Chongzhi: cun · Seki: sun · Choi: chon | A tenth of the foot: Japanese *sun*, Korean *chon*. |
 | 少 | Zu Chongzhi: quarter · Zhu Shijie: short · Minggatu: minus | Little, less. In calendars the smallest of three parts, a quarter; in Minggatu the sign of what is taken away; in Zhu Shijie short of the right amount. |
@@ -98,7 +98,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | 深 | depth | in 3 lists |
 | 環田 | ring field | in 3 lists |
 | 異名 | different names | in 3 lists |
-| 立天元一 | Qin Jiushao: set up one as the celestial element; set up the celestial element · Li Ye: set up the celestial element · Seki: set up one celestial unknown | **In the next version:** *set up the celestial element* in Seki’s book too. |
+| 立天元一 | set up the celestial element | in 3 lists |
 | 米 | hulled grain | in 3 lists |
 | 粟 | millet | in 3 lists |
 | 糲米 | coarse hulled grain | in 3 lists |
@@ -147,7 +147,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | 初商 | Choi: the first digit of the quotient · Minggatu: first quotient | The same. |
 | 勾股田 | base-and-altitude field | in 2 lists |
 | 半 | *Master Sun*: halve · Zu Chongzhi: half | The deed and its result. |
-| 只云 | Zhu Shijie: all you are told is · Seki: we are told only | **In the next version:** *all you are told is* in Seki’s book too. |
+| 只云 | all you are told is | in 2 lists |
 | 合分 | combining fractions | in 2 lists |
 | 周 | circumference | in 2 lists |
 | 命之 | name it | in 2 lists |
@@ -174,6 +174,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | 小餘 | Zu Chongzhi: Lesser Remainder · Minggatu: fractional | The small remainder. In a calendar the part of a day that is left after the whole days; in Minggatu what stands behind the unit of a number. |
 | 少半 | 1/3 | in 2 lists |
 | 少廣 | Small Width | in 2 lists |
+| 差 | difference | in 2 lists |
 | 平分 | equalizing fractions | in 2 lists |
 | 平實 | equalized dividend | in 2 lists |
 | 并 | add | in 2 lists |
@@ -249,7 +250,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | 通數 | Qin Jiushao: converted number · Choi: a number that suits all | With Qin Jiushao the name of a number in his method; Choi takes the words as they are. |
 | 銀 | silver | in 2 lists |
 | 錦 | brocade | in 2 lists |
-| 開方式 | Zhu Shijie: the expression for root extraction · Seki: equation for root extraction | **In the next version:** *expression for root extraction* in Seki’s book too. The row of coefficients from which a root is extracted. |
+| 開方式 | Zhu Shijie: the expression for root extraction · Seki: expression for root extraction | The row of coefficients from which a root is extracted. |
 | 閏 | Zu Chongzhi: intercalary months; intercalations · Qin Jiushao: intercalation | The same: the added month and the adding of it. |
 | 闊 | width | in 2 lists |
 | 隔位 | a place farther on | in 2 lists |
