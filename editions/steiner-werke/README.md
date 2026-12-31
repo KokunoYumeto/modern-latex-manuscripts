@@ -14,7 +14,7 @@ Karl Weierstrass’s edition of Jacob Steiner (1796–1863) brings together his 
 - **Problems and theorems.** Hundreds of theorems that he only stated, for others to prove.
 - **An answer.** On p. 559 of volume II Steiner asks how three curves of the third degree that belong to a point are related. The notes give the answer, by a calculation of a few lines.
 - The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same piece. Where Steiner refers to a formula or a section of the same piece, the reference is a link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
-- The appendix has a glossary of 129 entries with works in English that use the terms, a guide to the notation, a list of 257 misprints and ten uncertain places, a table of 155 errors and gaps in the mathematics, and notes on what became of the results.
+- The appendix has a glossary of 129 entries with works in English that use the terms, a guide to the notation, a list of 261 misprints and ten uncertain places, a table of 155 errors and gaps in the mathematics, and notes on what became of the results.
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
 
