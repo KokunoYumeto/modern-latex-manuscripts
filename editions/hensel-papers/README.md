@@ -10,7 +10,7 @@ Five of the writings in which Kurt Hensel (1861–1941) founded the p-adic numbe
 - **Expansion in power series (1901).** The expansions at a prime divisor, also where it divides the discriminant.
 - **New foundations of arithmetic (1904).** The field of the p-adic numbers, equations in it, and the theorem now called Hensel’s lemma.
 - **Theory of Algebraic Numbers (1908).** Twelve chapters: numbers and functions for the domain of a prime, the factoring of polynomials, prime divisors, ramification, the discriminant and its common inessential divisors, the sizes of numbers. A second volume did not appear.
-- The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Where Hensel refers to a formula or a section of the same paper, the reference is a link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
+- The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same paper. Hensel’s references to numbered formulas, sections and theorems are links, also where he names a page or a chapter. Where a number stands more than once, the section, the page or the chapter that he names decided the place, or reading. References to pages alone, to pages of his earlier papers and to other works have no link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
 - The appendix has a glossary of 151 entries with works in English that use the terms, a guide to the notation, a list of 206 misprints and 15 uncertain places, a table of 49 errors and gaps in the mathematics, and notes on what became of the results.
 
 Hensel’s [*Zahlentheorie*](../hensel/) of 1913, which builds the elementary theory of numbers on the p-adic numbers, stands in this series.
@@ -48,7 +48,7 @@ The last two columns give the page of the reader.
 
 ## How it was made
 
-AI-transcribed, AI-translated and AI-edited on 29 December 2026.
+AI-transcribed, AI-translated and AI-edited on 29 and 31 December 2026.
 
 - **Original text.** Claude Opus 5.6 (Anthropic) at effort low read the 468 pages from photographs, and Claude Sonnet 5.6 at effort low read them a second time without seeing the first text. The two readings were the same on 401 pages, apart from different ways of writing the same print. The 219 differences on the other 67 were decided on the photographs by Claude Opus 5.6 at effort medium, in three runs. The list of misprints that Hensel put at the end of his book has been carried out in the text.
 - **Last test.** Four runs of Claude Opus 5.6 at effort high read 48 pages of this volume and of five others against the photographs (14 from this one). The pages were drawn at random, and a program had put 96 errors into them. All 96 were found, and besides one difference from the print, in the spacing of a word. One of the four saw in a program, while working, that every page had two planted errors.
