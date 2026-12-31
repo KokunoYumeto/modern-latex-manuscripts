@@ -1,12 +1,12 @@
 # Chinese, with the Korean and the Japanese book: the words of our books side by side
 
-The lists were made for one book each, before it was translated, from sentences in old dictionaries and in the old books themselves. They are one piece of work all the same: the same word ought to have the same English in all books, or there ought to be a reason. This page shows where that is so. [`chinese.tsv`](chinese.tsv) beside it has all 1077 words with one column for each book.
+The lists were made for one book each, before it was translated, from sentences in old dictionaries and in the old books themselves. They are one piece of work all the same: the same word ought to have the same English in all books, or there ought to be a reason. This page shows where that is so. [`chinese.tsv`](chinese.tsv) beside it has all 1093 words with one column for each book.
 
-Choi Seok-jeong wrote in Korea and Seki in Japan, both in Chinese. Units and names stand in the Korean and the Japanese reading there.
+Choi Seok-jeong wrote in Korea and Seki in Japan, both in Chinese. What a careful Japanese translation has for the technical words of the *Nine Chapters* and of Master Sun, and what each of them gave us, stands in two tables of its own: [Nine Chapters](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/jiuzhang-suanshu/words-in-japanese.tsv), [Master Sun](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/sunzi-suanjing/words-in-japanese.tsv). Units and names stand in the Korean and the Japanese reading there.
 
 | Book | List |
 |---|---|
-| 九章算術 *Nine Chapters* (1st to 3rd century) | [154 words](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/jiuzhang-suanshu/glossary.tsv) |
+| 九章算術 *Nine Chapters* (1st to 3rd century) | [171 words](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/jiuzhang-suanshu/glossary.tsv) |
 | 孫子算經 *Master Sun* (about 400) | [85 words](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/sunzi-suanjing/glossary.tsv) |
 | 大明曆 Zu Chongzhi (462) | [121 words](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/zu-chongzhi/glossary.tsv) |
 | 數書九章 Qin Jiushao (1247) | [141 words](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/shushu-jiuzhang/glossary.tsv) |
@@ -24,7 +24,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 
 ## The table
 
-231 words stand in two lists or more. Where the English is the same, it is given once. Where it is not, every book has its own, and the last column says why. **In the next version** marks words that differ without a good reason; they are made one when the book is set again.
+232 words stand in two lists or more. Where the English is the same, it is given once. Where it is not, every book has its own, and the last column says why. **In the next version** marks words that differ without a good reason; they are made one when the book is set again.
 
 | Word | English | |
 |---|---|---|
@@ -150,6 +150,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | 只云 | all you are told is | in 2 lists |
 | 合分 | combining fractions | in 2 lists |
 | 周 | circumference | in 2 lists |
+| 命 | name | in 2 lists |
 | 命之 | name it | in 2 lists |
 | 商除 | division by trial | in 2 lists |
 | 問 | question | in 2 lists |
@@ -237,7 +238,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | 約分 | reducing fractions | in 2 lists |
 | 約率 | Zu Chongzhi: rough rate · Minggatu: simple rate | 22 to 7. In Zu Chongzhi the rough one beside the fine one; in Minggatu the simple one, with small numbers. |
 | 絹 | plain silk | in 2 lists |
-| 經分 | *Nine Chapters*: sharing by fractions · Zhu Shijie: sharing by fractions | So many coins among so many people, where both numbers have fractions. |
+| 經分 | *Nine Chapters*: direct sharing · Zhu Shijie: direct sharing | So many coins among so many people, also where both numbers have fractions. 經 stands for 徑, straight: the *Writings on Reckoning* have 徑分, and Li Chunfeng says that it directly seeks the share of one person. |
 | 續商 | the next digit | in 2 lists |
 | 虛 | Zu Chongzhi: Xu; Lodge Xu · Choi: empty | Empty. In the sky it is the name of a lodge. |
 | 行 | column | in 2 lists |
