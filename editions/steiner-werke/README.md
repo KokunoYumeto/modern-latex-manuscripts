@@ -13,7 +13,7 @@ Karl Weierstrass’s edition of Jacob Steiner (1796–1863) brings together his 
 - **Curves and surfaces (1840–1868).** The center of gravity of curvature, parallel surfaces, polars and kernel curves, bitangents, and the twenty-seven lines on the surface of the third degree.
 - **Problems and theorems.** Hundreds of theorems that he only stated, for others to prove.
 - **An answer.** On p. 559 of volume II Steiner asks how three curves of the third degree that belong to a point are related. The notes give the answer, by a calculation of a few lines.
-- The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same piece. Where Steiner refers to a formula or a section of the same piece, the reference is a link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
+- The original text has the spelling, the punctuation and the notation of the print. The numbers in the margin are its page numbers. They lead to the same page in the other language, and the words at the head of a page lead to the same piece. Steiner’s references to numbered articles, sections, theorems, formulas and figures are links. Where a number alone could mean more than one thing, its place was decided by reading, and a program compared the links of the English with those of the original paragraph by paragraph. References to a step of the same paragraph or to another work, and a few whose place is not certain, have no link. A small circle marks a misprint and leads to the list; a raised S with a number marks a place where the mathematics is not right.
 - The appendix has a glossary of 129 entries with works in English that use the terms, a guide to the notation, a list of 261 misprints and ten uncertain places, a table of 155 errors and gaps in the mathematics, and notes on what became of the results.
 
 To set the reader, run pdfLaTeX on `main.tex` in the source folder until the references settle.
@@ -104,7 +104,7 @@ The last two columns give the page of the reader.
 
 ## How it was made
 
-AI-transcribed, AI-translated and AI-edited on 29 December 2026.
+AI-transcribed, AI-translated and AI-edited on 29 to 31 December 2026.
 
 - **Original text.** Claude Opus 5.6 (Anthropic) at effort low read the 1,200 pages from photographs, and Claude Sonnet 5.6 at effort low read them a second time without seeing the first text. The two readings were the same on 882 pages, apart from different ways of writing the same print. The 599 differences on the other 318 were decided on the photographs by Claude Opus 5.6 at effort medium, in ten runs. The letters of the book of 1832, German and Latin, upright and slanted, differ in meaning; three runs of Claude Opus 5.6 at effort medium looked up the rare ones once more.
 - **Last test.** Four runs of Claude Opus 5.6 at effort high read 48 pages, drawn at random, against the photographs. A program had put 96 errors into them. All 96 were found, and besides a spaced word and a letter that the print sets upright on one page. Two of the four saw in a program, while working, that every page had two planted errors.
