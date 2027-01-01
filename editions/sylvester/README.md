@@ -2,6 +2,8 @@
 
 Sylvester's collected papers (Cambridge University Press, 1904 to 1912, edited by H. F. Baker), set anew in LaTeX: all four volumes, 342 papers. He published 105 of them in French. These stand in English at their place, and the French originals follow after the last paper of each volume.
 
+**For the phone:** [*Collected Mathematical Papers, Volume I*](https://kokunoyumeto.github.io/mathematical-classics-epub/#sylvester-1) · [*Collected Mathematical Papers, Volume II*](https://kokunoyumeto.github.io/mathematical-classics-epub/#sylvester-2) · [*Collected Mathematical Papers, Volume III*](https://kokunoyumeto.github.io/mathematical-classics-epub/#sylvester-3) · [*Collected Mathematical Papers, Volume IV*](https://kokunoyumeto.github.io/mathematical-classics-epub/#sylvester-4) (each to read, and to be read aloud) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 | Volume | Papers | Reader, 28 December 2026 | Source |
 | --- | --- | --- | --- |
 | I, 1837–1853 | 68, three of them in French | [PDF](reader/Sylvester_Collected_Mathematical_Papers_I_Reader.pdf) (484 pages) | [LaTeX](reader/source/) |
