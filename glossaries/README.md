@@ -1,8 +1,10 @@
 # Glossaries
 
+**All our glossaries stand together in [mathematical-glossaries](https://github.com/KokunoYumeto/mathematical-glossaries)** since 2 January 2027: every list in the same form, a table for each language, and [a page where you can look up a word](https://kokunoyumeto.github.io/mathematical-glossaries/) in all of them. A program renews it every night from the editions. It also has lists that are not on this page: the term decisions of EGA, FGA and SGA in Spanish, Portuguese, Vietnamese, Chinese, Japanese and Korean, SGA 2 and SGA 6, Grothendieck's archive, Illusie, Verdier and Deligne, every defined term of the Stacks project and of the Open Logic Text, and Emmy Noether in Turkish, Ukrainian, Russian and Interslavic. This page goes further into the old books: it sets their words side by side, explains them in their own language, and says how the lists are made.
+
 For each of our translations we write down which English word stands for which word of the original, where it occurs, and which works in English use that word. The lists are printed at the end of the books. Here they are as tables, so that one can search them, correct them and use them for other translations.
 
-**All of them in one table:** [all_terms.tsv](all_terms.tsv), 11,039 lines from 90 glossaries with 10,654 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
+**All of them in one table:** [all_terms.tsv](all_terms.tsv), 11,048 lines from 90 glossaries with 10,663 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
 
 **Side by side:** the lists belong together. One page for each of the old languages shows where the same word stands in several books, what each has for it, and why, where they differ: [Sanskrit](side-by-side/sanskrit.md) · [Chinese, with the Korean and the Japanese book](side-by-side/chinese.md) · [Arabic](side-by-side/arabic.md). Whoever knows these languages is invited to check them: nobody here is an expert, and an [issue](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues) with one line is enough.
 
@@ -65,7 +67,7 @@ All into English.
 | Gotthold Eisenstein | the papers in Crelle’s journal | German, French, Latin | 136 | [glossary](https://github.com/KokunoYumeto/eisenstein-mathematical-papers/blob/main/glossary.tsv) |
 | Federigo Enriques | *Le superficie algebriche* | Italian | 133 | [glossary](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/glossary.tsv) |
 | Georg Frobenius | the papers | German | 143 | [glossary](../editions/frobenius/glossary.tsv) |
-| Gaston Floquet | *Papers on Linear Differential Equations with Periodic Coefficients* (1883, 1884) | French | 54 | [glossary](../editions/floquet-papers/glossary.tsv) |
+| Gaston Floquet | *Papers on Linear Differential Equations with Periodic Coefficients* (1883, 1884) | French | 45 | [glossary](../editions/floquet-papers/glossary.tsv) |
 | Robert Fricke | *Lehrbuch der Algebra* I (1924) | German | 100 | [glossary](../editions/fricke-algebra-1/glossary.tsv) |
 | Robert Fricke | *Lehrbuch der Algebra* II (1926) | German | 190 | [glossary](../editions/fricke-algebra-2/glossary.tsv) |
 | Robert Fricke | *Lehrbuch der Algebra* III (1928) | German | 169 | [glossary](../editions/fricke-algebra-3/glossary.tsv) |
@@ -76,9 +78,9 @@ All into English.
 | Paul Gordan | dissertation, theta functions, *Formensystem* | Latin, German | 92 | [glossary](https://github.com/KokunoYumeto/paul-gordan/blob/main/short-works/glossary.tsv) |
 | Felix Hausdorff | *Grundzüge der Mengenlehre* | German | 101 | [glossary](../editions/hausdorff/glossary.tsv) |
 | Erich Hecke | *Theorie der algebraischen Zahlen* | German | 119 | [glossary](../editions/hecke/glossary.tsv) |
-| Erich Hecke | *Papers on Zeta Functions and Modular Forms* (1917–1928) | German | 195 | [glossary](../editions/hecke-papers/glossary.tsv) |
+| Erich Hecke | *Papers on Zeta Functions and Modular Forms* (1917–1928) | German | 185 | [glossary](../editions/hecke-papers/glossary.tsv) |
 | Kurt Hensel | *Zahlentheorie* | German | 82 | [glossary](../editions/hensel/glossary.tsv) |
-| Kurt Hensel | *Papers on p-adic Numbers* and *Theorie der algebraischen Zahlen* (1897–1908) | German | 159 | [glossary](../editions/hensel-papers/glossary.tsv) |
+| Kurt Hensel | *Papers on p-adic Numbers* and *Theorie der algebraischen Zahlen* (1897–1908) | German | 151 | [glossary](../editions/hensel-papers/glossary.tsv) |
 | Charles Hermite | *Sur quelques applications des fonctions elliptiques* | French | 72 | [glossary](../editions/hermite/glossary.tsv) |
 | Charles Hermite | *Papers and Letters on Numbers, Forms and Functions* (1843–1873) | French | 106 | [glossary](../editions/hermite-papers/glossary.tsv) |
 | Felix Klein and Robert Fricke | *Elliptische Modulfunctionen* I, II | German | 113 | [glossary](../editions/klein-fricke/glossary.tsv) |
@@ -87,10 +89,10 @@ All into English.
 | Ernst Eduard Kummer | *Papers on the Theory of Numbers*, 1837–1874, with his letters to Kronecker | German, Latin, French | 82 | [glossary](../editions/kummer/glossary.tsv) |
 | Edmund Landau | *Handbuch der Lehre von der Verteilung der Primzahlen* | German | 163 | [glossary](../editions/landau/glossary.tsv) |
 | Edmund Landau | *Einführung in die … Theorie der algebraischen Zahlen und der Ideale* | German | 45 | [glossary](../editions/landau-einfuehrung/glossary.tsv) |
-| Edmund Landau | *Papers on Prime Numbers, Prime Ideals and Class Numbers* (1903–1918) | German | 105 | [glossary](../editions/landau-papers/glossary.tsv) |
+| Edmund Landau | *Papers on Prime Numbers, Prime Ideals and Class Numbers* (1903–1918) | German | 94 | [glossary](../editions/landau-papers/glossary.tsv) |
 | Sophus Lie and Friedrich Engel | *Theorie der Transformationsgruppen* II, III | German | 231 | [glossary](https://github.com/KokunoYumeto/lie-engel-transformationsgruppen/blob/main/terms/glossary.tsv) |
 | Ernst Lindelöf | *Le calcul des résidus* | French | 83 | [glossary](../editions/lindelof/glossary.tsv) |
-| Ernst Lindelöf | *Three Papers* (1894, 1908), one with Edvard Phragmén | French | 53 | [glossary](../editions/lindelof-papers/glossary.tsv) |
+| Ernst Lindelöf | *Three Papers* (1894, 1908), one with Edvard Phragmén | French | 48 | [glossary](../editions/lindelof-papers/glossary.tsv) |
 | Hermann Minkowski | *Geometrie der Zahlen* | German | 98 | [glossary](../editions/minkowski-geometrie/glossary.tsv) |
 | Hermann Minkowski | *Diophantische Approximationen* | German | 68 | [glossary](../editions/minkowski-approximationen/glossary.tsv) |
 | Hermann Minkowski | *Papers on the Geometry of Numbers and on Convex Bodies* (1891–1911) | German, French | 203 | [glossary](../editions/minkowski-papers/glossary.tsv) |
@@ -98,8 +100,8 @@ All into English.
 | August Ferdinand Möbius | *Gesammelte Werke* II (1886) | German | 99 | [glossary](../editions/moebius-werke-2/glossary.tsv) |
 | August Ferdinand Möbius | *Gesammelte Werke* III (1886) | German | 74 | [glossary](../editions/moebius-werke-3/glossary.tsv) |
 | August Ferdinand Möbius | *Gesammelte Werke* IV (1887) | German, Latin | 110 | [glossary](../editions/moebius-werke-4/glossary.tsv) |
-| Émile Picard | *Traité d’analyse* I | French | 71 | [glossary](../editions/picard/glossary.tsv) |
-| Henri Poincaré | *Papers on Fuchsian Functions, Uniformization and the Arithmetic of Curves* (1887–1912) | French | 129 | [glossary](../editions/poincare-papers/glossary.tsv) |
+| Émile Picard | *Traité d’analyse* I | French | 127 | [glossary](../editions/picard/glossary.tsv) |
+| Henri Poincaré | *Papers on Fuchsian Functions, Uniformization and the Arithmetic of Curves* (1887–1912) | French | 125 | [glossary](../editions/poincare-papers/glossary.tsv) |
 | Henri Poincaré | *Œuvres* I | French | 81 | [glossary](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1/blob/main/glossary.tsv) |
 | Bernhard Riemann | *Gesammelte mathematische Werke* | German, French, Latin | 318 | [glossary](https://github.com/KokunoYumeto/riemann-collected-works/blob/main/glossary.tsv) |
 | Friedrich Schottky | *Abel’sche Functionen von drei Variabeln* | German | 74 | [glossary](../editions/schottky/glossary.tsv) |
@@ -120,7 +122,7 @@ All into English.
 | Collected works, German–Vietnamese | 421 | [list](https://github.com/KokunoYumeto/emmy-noether-vi/blob/main/GLOSSARY_vi.tsv) |
 | Collected works, German–Korean | 273 | [list](https://github.com/KokunoYumeto/emmy-noether-ko/blob/main/source/terms.csv) |
 | Collected works, German–Japanese | 18 | [list](https://github.com/KokunoYumeto/emmy-noether-ja/blob/main/source/terms.csv) |
-| Interslavic: the dictionary of the edition | | [release with the files](https://github.com/KokunoYumeto/emmy-noether-isv/releases/tag/noether-isv-selected-2026-12-22) |
+| Interslavic: the dictionary of the edition, with Russian and Ukrainian | 1,191 | [list](https://github.com/KokunoYumeto/mathematical-glossaries/blob/main/lists/noether_interslavic-mathematical-dictionary.tsv) · [release with the files](https://github.com/KokunoYumeto/emmy-noether-isv/releases/tag/noether-isv-selected-2026-12-22) |
 
 ## Grothendieck and his school
 
@@ -157,7 +159,7 @@ The [Open Logic Text](https://openlogicproject.org/), from English.
 | Marathi | 264 | [list](https://github.com/KokunoYumeto/OpenLogic-mr-Deva-IN/blob/main/TERMS.tsv) |
 | Pashto | 448 | [list](https://github.com/KokunoYumeto/openlogic-ps-Arab-PK/blob/main/TERMS.tsv) |
 | Persian | 696 | [list](https://github.com/KokunoYumeto/OpenLogic-fa-ir/blob/main/TERMS.tsv) |
-| Portuguese | 155 | [list](https://github.com/KokunoYumeto/OpenLogic-pt/blob/main/courses/set-theory/include/glossario-termos.tex) |
+| Portuguese, the glossary of Pedro Lima’s own translation of *Set Theory* | 155 | [list](https://github.com/KokunoYumeto/OpenLogic-pt/blob/main/courses/set-theory/include/glossario-termos.tex) |
 | Punjabi (Gurmukhi script) | 1,420 | [list](https://github.com/KokunoYumeto/OpenLogic-pa-Guru-IN/blob/main/TERMS.tsv) |
 | Punjabi (Shahmukhi script) | 282 | [list](https://github.com/KokunoYumeto/OpenLogic-pnb-Arab-PK/blob/main/TERMS.tsv) |
 | Romance interlingua (constructed) | 204 | [list](https://github.com/KokunoYumeto/OpenLogic-romance-interlingua/blob/main/TERMINOLOGY_WORKING.tsv) |
@@ -221,7 +223,7 @@ From English and French into mainland Simplified Chinese (`zh-Hans-CN`), with ci
 |---|---:|---|
 | **Standard source-cited Simplified Chinese open-source mathematics glossary** (OpenStax *Prealgebra 2e*, *Algebra and Trigonometry 2e*, *Calculus Volumes 1–3*, Open Logic, Stacks, EGA) | 1,725 | [glossary](https://github.com/KokunoYumeto/openstax-foundational-stem-zh-hans-cn/blob/main/glossary_zh_open_math.tsv) · [30 conflict & review decisions](https://github.com/KokunoYumeto/openstax-foundational-stem-zh-hans-cn/blob/main/CONFLICT_DECISIONS_ZH.tsv) |
 | *Éléments de géométrie algébrique* (EGA I–IV), French–English–Chinese | 115 | [glossary](https://github.com/KokunoYumeto/ega-zh-hans-cn/blob/main/GLOSSARY_zh.tsv) · [resolved open terms](https://github.com/KokunoYumeto/ega-zh-hans-cn/blob/main/TERMINOLOGY_DECISIONS_20270102.tsv) |
-| al-Battānī, *Zīj*, Arabic–Chinese | 334 | [glossary](https://github.com/KokunoYumeto/al-battani/blob/main/ZH/DICTIONARY_ZH.tsv) |
+| al-Battānī, *Zīj*, Arabic–Chinese | 243 | [glossary](https://github.com/KokunoYumeto/al-battani/blob/main/ZH/DICTIONARY_ZH.tsv) |
 
 ## Words explained in their own language
 
@@ -234,22 +236,22 @@ Some words of old books have no English counterpart, and the customary ones brin
 | Arabic | words of al-Battānī's *Zīj* | 826 | [table](https://github.com/KokunoYumeto/al-battani/blob/main/EN/old_readers/old_readers_ar.tsv) |
 | Arabic | words of al-Ṭūsī's *On the Cutting Figure*, with English | 33 | [table](https://github.com/KokunoYumeto/arabic-mathematical-classics/blob/main/tusi-cutting-figure/quotations.tsv) |
 | Arabic | what al-Bīrūnī says about his own words in the *Canon of Masʿūd*, with English | 143 | [table](https://github.com/KokunoYumeto/arabic-mathematical-classics/blob/main/biruni-masudi-canon/his-own-words.tsv) |
-| Chinese | words of the prefaces of the four classics, with English | 47 | [table](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/jiuzhang-suanshu/translation-20261224/old-readers.tsv) |
+| Chinese | words of the prefaces of the four classics, with English | 52 | [table](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/jiuzhang-suanshu/translation-20261224/old-readers.tsv) |
 | Chinese | words of the *Introduction to Mathematical Studies*, with English | 25 | [table](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/suanxue-qimeng/quotations.tsv) |
 | Chinese | words of the *Outline of the Nine Numbers*, with English | 50 | [table](https://github.com/KokunoYumeto/gusuryak/blob/main/quotations.tsv) |
 | Sanskrit | words of the *Brāhmasphuṭasiddhānta*, with English | 124 | [table](https://github.com/KokunoYumeto/brahmagupta/blob/main/translation/old_readers.tsv) |
-| Sanskrit | words of Nīlakaṇṭha's *Commentary on the Āryabhaṭīya*, with English | 210 | [table](https://github.com/KokunoYumeto/nilakantha/blob/main/glossary/witnesses.tsv) |
+| Sanskrit | words of Nīlakaṇṭha's *Commentary on the Āryabhaṭīya*, with English | 227 | [table](https://github.com/KokunoYumeto/nilakantha/blob/main/glossary/witnesses.tsv) |
 | Sanskrit | words of the *Khaṇḍakhādyaka*, with what its old commentators say | | [page](https://github.com/KokunoYumeto/brahmagupta/blob/main/khandakhadyaka/read/appendices/words.md) |
 
 The large Arabic table contains the two of the single works.
 
 ## Pre-translation master glossaries and compact book layout
 
-Before a classical Sanskrit, Arabic, or Chinese text is translated, it is matched against its Three-Plane pre-translation master glossary (793 entries, 421 verbatim primary-language witnesses, 6 pre-translation bundles for queued works, and a compact two-column pdfLaTeX book-appendix formatter): [pre-translation](pre-translation/) · [specimen PDF](pre-translation/pre_translation_glossary_specimen.pdf).
+Before an old book in Sanskrit, Arabic, Chinese or Geʿez is translated, its words are looked up in a list that was made for the whole language: 1,064 entries with 1,054 passages from the old texts themselves, excerpts for eight books, and a program that sets such a list as the appendix of a book: [pre-translation](pre-translation/) · [specimen PDF](pre-translation/pre_translation_glossary_specimen.pdf).
 
 ## What the translator gets
 
-The model that translates gets a shorter list, with notes on what it must watch: [for-the-translator](for-the-translator/), 34 lists. The instructions that go with them are on the page [The two prompts](../editions/method/prompts.md).
+The model that translates gets a shorter list, with notes on what it must watch: [for-the-translator](for-the-translator/). The instructions that go with them are on the page [The two prompts](../editions/method/prompts.md).
 
 ## How a glossary is made
 
