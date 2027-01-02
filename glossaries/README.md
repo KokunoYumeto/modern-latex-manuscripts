@@ -184,6 +184,7 @@ From English, with the places where each word stands.
 |---|---:|---|
 | **All 40 courses (A00–D120): standard source-cited Indonesian mathematics glossary** | 1,738 | [glossary](https://github.com/KokunoYumeto/program-matematika-indonesia/blob/main/glossary_id_mathematics.tsv) · [479 conflict decisions](https://github.com/KokunoYumeto/program-matematika-indonesia/blob/main/CONFLICT_DECISIONS_479.tsv) |
 | **All 40 courses (A00–D120): unified cross-book concept DAG (English–Indonesian–Chinese, 2,116 edges)** | 3,587 | [table](https://github.com/KokunoYumeto/program-matematika-indonesia/blob/main/docs/data/unified-concepts-v1/unified_concepts_v1.tsv) · [explorer](https://kokunoyumeto.github.io/program-matematika-indonesia/backend/unified-concepts/index.html) |
+| Emmy Noether, *Kumpulan Karya Matematika* (Jerman–Indonesia, 46 karya) | 384 | [glossary](https://github.com/KokunoYumeto/emmy-noether-id/blob/main/GLOSSARY_id.tsv) |
 | Brenner, *Algebraische Kurven* and *Bündel, Garben und Kohomologie* | 343 | [list](https://github.com/KokunoYumeto/algebraic-geometry-bridge-id/blob/main/00_control/TERMINOLOGY.csv) |
 | Brenner, *Differentialgeometrie* | 314 | [list](https://github.com/KokunoYumeto/brenner-differentialgeometrie-id/blob/main/00_control/TERMINOLOGY.csv) |
 | Brin, *Tea Time Numerical Analysis* | 593 | [list](https://github.com/KokunoYumeto/tea-time-numerical-analysis-id/blob/main/backend/translation/terms.id-ID.jsonl) |
