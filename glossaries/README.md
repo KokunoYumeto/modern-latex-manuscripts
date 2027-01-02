@@ -2,7 +2,7 @@
 
 For each of our translations we write down which English word stands for which word of the original, where it occurs, and which works in English use that word. The lists are printed at the end of the books. Here they are as tables, so that one can search them, correct them and use them for other translations.
 
-**All of them in one table:** [all_terms.tsv](all_terms.tsv), 10,940 lines from 89 glossaries with 10,555 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
+**All of them in one table:** [all_terms.tsv](all_terms.tsv), 11,039 lines from 90 glossaries with 10,654 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
 
 **Side by side:** the lists belong together. One page for each of the old languages shows where the same word stands in several books, what each has for it, and why, where they differ: [Sanskrit](side-by-side/sanskrit.md) · [Chinese, with the Korean and the Japanese book](side-by-side/chinese.md) · [Arabic](side-by-side/arabic.md). Whoever knows these languages is invited to check them: nobody here is an expert, and an [issue](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues) with one line is enough.
 
@@ -24,6 +24,7 @@ All into English.
 | al-Ṭūsī | كتاب الشكل القطاع *On the Cutting Figure* | Arabic | 70 | [glossary](https://github.com/KokunoYumeto/arabic-mathematical-classics/blob/main/tusi-cutting-figure/glossary.tsv) |
 | al-Bīrūnī | القانون المسعودي *The Canon of Masʿūd* | Arabic | 185 | [glossary](https://github.com/KokunoYumeto/arabic-mathematical-classics/blob/main/biruni-masudi-canon/glossary.tsv) |
 | al-Bīrūnī | استخراج الأوتار *On Finding the Chords in the Circle* | Arabic | 102 | [glossary](https://github.com/KokunoYumeto/arabic-mathematical-classics/blob/main/biruni-chords/glossary.tsv) |
+| al-Karajī | الكافي في الحساب *What Suffices in Arithmetic* | Arabic | 99 | [glossary](https://github.com/KokunoYumeto/arabic-mathematical-classics/blob/main/karaji-what-suffices/glossary.tsv) |
 | al-Kāshī | الرسالة المحيطية *The Treatise on the Circumference* | Arabic | 68 | [glossary](https://github.com/KokunoYumeto/arabic-mathematical-classics/blob/main/kashi-circumference/glossary.tsv) |
 | Bahāʾ al-Dīn al-ʿĀmilī | خلاصة الحساب *The Essence of Arithmetic* | Arabic | 104 | [glossary](https://github.com/KokunoYumeto/arabic-mathematical-classics/blob/main/bahai-essence-of-arithmetic/glossary.tsv) |
 | an Ethiopian handbook | ባሕረ፡ሐሳብ *Baḥra Ḥasāb, The Sea of Reckoning*, on the calendar | Geʿez | 88 | [glossary](https://github.com/KokunoYumeto/bahra-hasab/blob/main/glossary.tsv) |
