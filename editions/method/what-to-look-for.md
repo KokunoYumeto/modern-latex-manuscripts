@@ -70,7 +70,7 @@ Eight first-draft portions (`uk` 1–4 and `pa` 1–4, known ground-truth errors
 
 ### Stage 0 — Pre-Translation Groundwork & Glossary (`0_groundwork_glossary`)
 1. **Prior-translation search first (`HV-52`):** Run `python -B -X utf8 claude_tools/earlier_work.py` + target-language web search and write `EARLIER_WORK.tsv` before sending the first translation request.
-2. **Real textbook/dictionary attestation + `"Is this theorem halal?"` unprimed-reader connotation column (`OLP-70`):**
+2. **Real textbook/dictionary attestation + Unprimed-reader connotation column (`OLP-70`):**
    - Never populate glossary terms from a model's unverified memory (e.g., guessing Swahili *halali* for logical *valid*). Attest every key term against published school/university textbooks, official terminologies, or dictionaries.
    - For newly standardized or non-Western mathematical registers, add a mandatory column: **"What does this word suggest to a speaker who hasn't seen the English?"** If it suggests religious law, the mosque/church, colonial hierarchy, or a distracting everyday physical object, either replace it with an attested neutral term or pair it with a clear explanation at first defining use.
 3. **Uncovered ordinary math nouns (`OLP-01`):** Run `newlang/uncovered.py` over the source corpus so frequent structural nouns (*bracket, expression, clause, occurrence, entails, minimal element, strong induction, arbitrary, unique, single*) are pinned in `TERMS.tsv` before Wave 1.
