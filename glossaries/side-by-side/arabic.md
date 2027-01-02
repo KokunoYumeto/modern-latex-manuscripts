@@ -34,11 +34,11 @@ Nobody behind these books is an expert on this language. They were made by a per
 | إقليم | clime | in 3 lists |
 | بيت (في القسمة) | al-Battānī: a cell · on al-Battānī: the house · al-Kāshī: verse | House: a cell in a table, and a house in astrology. |
 | تبارك | al-Khwārizmī: exalted in blessing · his *Jewish calendar*: exalted in blessing · al-Battānī: overflowing in good; exalted in goodness | Said of God only. **In the next version:** *exalted in blessing* in all. |
-| توفيق | al-Khwārizmī: success · his *Jewish calendar*: success · al-Battānī: right enabling | **In the next version:** *right enabling* in all: that God makes a person able to do what is right. |
+| توفيق | al-Khwārizmī: success · his *Jewish calendar*: success · al-Battānī: success | **In the next version:** *right enabling* in all: that God makes a person able to do what is right. |
 | ثانية | al-Khwārizmī: seconds · al-Battānī: the second; the first / the second residue · al-Kāshī: second | Second, in every sense. |
 | جذر | root | in 3 lists |
 | جيب | sine | in 3 lists |
-| خط الاستواء | his *Geography*: the equator · al-Battānī: the line of equality · al-Bīrūnī: the terrestrial equator | The line where day and night are always equal, the equator. In al-Battānī’s book the image is kept. |
+| خط الاستواء | his *Geography*: the equator · al-Battānī: the line of equality; the terrestrial equator · al-Bīrūnī: the terrestrial equator | The line where day and night are always equal, the equator. In al-Battānī’s book the image is kept. |
 | دقيقة | al-Khwārizmī: minutes · al-Battānī: the minute · al-Kāshī: minute | The same: a minute. |
 | دور | al-Khwārizmī: returns; return; turn of fate; circumference · his *Jewish calendar*: cycle; revolution · al-Battānī: the revolution | A turn: of the sky, of the years, of fate; and the line around a circle. |
 | سنة كبيسة | al-Khwārizmī: leap year · his *Jewish calendar*: intercalated year · al-Battānī: the leap year | Stuffed year: in the solar calendar the leap year with one day more, in the Jewish calendar the year with one month more. |
@@ -63,7 +63,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | ارتفاع | the altitude | in 2 lists |
 | ازمان | al-Battānī: a time · al-Bīrūnī: time-degrees | The same, one and many: a 360th part of the turning of the sky. |
 | ازمان الساعات | al-Battānī: the times of the hours · al-Bīrūnī: the time-degrees of the hours | **In the next version:** *the time-degrees of the hours* in both: *azmān*, times, are here the degrees of the equator that turn in an hour. |
-| الاستعلاء | on al-Battānī: overpowering · al-Bīrūnī: standing over | The same: a planet that stands in the tenth sign from another stands over it and is the stronger one. |
+| الاستعلاء | on al-Battānī: standing over; overpowering · al-Bīrūnī: standing over | The same: a planet that stands in the tenth sign from another stands over it and is the stronger one. |
 | اصابع | al-Battānī: the digit · al-Bīrūnī: fingers | As اصبع. |
 | إصبع | al-Battānī: the digit · al-Kāshī: finger | A finger’s breadth. As a measure of length it stays a finger; the twelfth part of a gnomon or of the disk of the Sun or the Moon is a digit. |
 | الأصل | al-Battānī: the root · al-Bīrūnī: principle; base value | What something grows from. In the tables it is the value for the beginning of an era, the root in al-Battānī’s book, the base value in al-Bīrūnī’s. He also calls the principles of astronomy so. |
