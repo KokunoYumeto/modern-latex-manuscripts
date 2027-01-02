@@ -42,7 +42,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | دقيقة | al-Khwārizmī: minutes · al-Battānī: the minute · al-Kāshī: minute | The same: a minute. |
 | دور | al-Khwārizmī: returns; return; turn of fate; circumference · his *Jewish calendar*: cycle; revolution · al-Battānī: the revolution | A turn: of the sky, of the years, of fate; and the line around a circle. |
 | سنة كبيسة | al-Khwārizmī: leap year · his *Jewish calendar*: intercalated year · al-Battānī: the leap year | Stuffed year: in the solar calendar the leap year with one day more, in the Jewish calendar the year with one month more. |
-| ضرب | al-Khwārizmī: multiplication; multiply by · al-Battānī: multiplication · al-Ṭūsī: mood | To strike: in arithmetic to multiply; in logic the kind of an inference, its mood. |
+| ضرب | al-Khwārizmī: multiplication; multiply by · al-Battānī: multiplication · al-Ṭūsī: mood; case | To strike: in arithmetic to multiply; in logic the kind of an inference, its mood. |
 | ضلع | side | in 3 lists |
 | الفلك المستقيم | right sphere | in 3 lists |
 | قطر | diameter | in 3 lists |
