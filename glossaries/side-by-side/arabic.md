@@ -33,8 +33,8 @@ Nobody behind these books is an expert on this language. They were made by a per
 | استقبال | opposition | in 3 lists |
 | إقليم | clime | in 3 lists |
 | بيت (في القسمة) | al-Battānī: a cell · on al-Battānī: the house · al-Kāshī: verse | House: a cell in a table, and a house in astrology. |
-| تبارك | al-Khwārizmī: exalted in blessing; guidance to what is right; right enabling · his *Jewish calendar*: exalted in blessing · al-Battānī: overflowing in good; exalted in goodness | Said of God only. **In the next version:** *exalted in blessing* in all. |
-| توفيق | al-Khwārizmī: exalted in blessing; guidance to what is right; right enabling · his *Jewish calendar*: right guidance · al-Battānī: right enabling | **In the next version:** *right enabling* in all: that God makes a person able to do what is right. |
+| تبارك | al-Khwārizmī: exalted in blessing · his *Jewish calendar*: exalted in blessing · al-Battānī: overflowing in good; exalted in goodness | Said of God only. **In the next version:** *exalted in blessing* in all. |
+| توفيق | al-Khwārizmī: success · his *Jewish calendar*: success · al-Battānī: right enabling | **In the next version:** *right enabling* in all: that God makes a person able to do what is right. |
 | ثانية | al-Khwārizmī: seconds · al-Battānī: the second; the first / the second residue · al-Kāshī: second | Second, in every sense. |
 | جذر | root | in 3 lists |
 | جيب | sine | in 3 lists |
