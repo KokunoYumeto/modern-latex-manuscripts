@@ -6,7 +6,7 @@ For each of our translations we write down which English word stands for which w
 
 **Side by side:** the lists belong together. One page for each of the old languages shows where the same word stands in several books, what each has for it, and why, where they differ: [Sanskrit](side-by-side/sanskrit.md) · [Chinese, with the Korean and the Japanese book](side-by-side/chinese.md) · [Arabic](side-by-side/arabic.md). Whoever knows these languages is invited to check them: nobody here is an expert, and an [issue](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues) with one line is enough.
 
-[Arabic, Sanskrit, Chinese and Japanese](#arabic-sanskrit-chinese-and-japanese) · [Latin, Italian, French and German](#latin-italian-french-and-german) · [Emmy Noether](#emmy-noether) · [Grothendieck and his school](#grothendieck-and-his-school) · [Open Logic](#open-logic) · [Stacks project](#stacks-project) · [Courses in Indonesian](#courses-in-indonesian) · [Words explained in their own language](#words-explained-in-their-own-language) · [What the translator gets](#what-the-translator-gets) · [How a glossary is made](#how-a-glossary-is-made)
+[Arabic, Sanskrit, Chinese and Japanese](#arabic-sanskrit-chinese-and-japanese) · [Latin, Italian, French and German](#latin-italian-french-and-german) · [Emmy Noether](#emmy-noether) · [Grothendieck and his school](#grothendieck-and-his-school) · [Open Logic](#open-logic) · [Stacks project](#stacks-project) · [Courses in Indonesian](#courses-in-indonesian) · [Open-source mathematics in Chinese](#open-source-mathematics-in-chinese) · [Words explained in their own language](#words-explained-in-their-own-language) · [What the translator gets](#what-the-translator-gets) · [How a glossary is made](#how-a-glossary-is-made)
 
 ## Arabic, Sanskrit, Chinese and Japanese
 
@@ -182,6 +182,8 @@ From English, with the places where each word stands.
 
 | Course | Terms | |
 |---|---:|---|
+| **All 40 courses (A00–D120): standard source-cited Indonesian mathematics glossary** | 1,738 | [glossary](https://github.com/KokunoYumeto/program-matematika-indonesia/blob/main/glossary_id_mathematics.tsv) · [479 conflict decisions](https://github.com/KokunoYumeto/program-matematika-indonesia/blob/main/CONFLICT_DECISIONS_479.tsv) |
+| **All 40 courses (A00–D120): unified cross-book concept DAG (English–Indonesian–Chinese, 2,116 edges)** | 3,587 | [table](https://github.com/KokunoYumeto/program-matematika-indonesia/blob/main/docs/data/unified-concepts-v1/unified_concepts_v1.tsv) · [explorer](https://kokunoyumeto.github.io/program-matematika-indonesia/backend/unified-concepts/index.html) |
 | Brenner, *Algebraische Kurven* and *Bündel, Garben und Kohomologie* | 343 | [list](https://github.com/KokunoYumeto/algebraic-geometry-bridge-id/blob/main/00_control/TERMINOLOGY.csv) |
 | Brenner, *Differentialgeometrie* | 314 | [list](https://github.com/KokunoYumeto/brenner-differentialgeometrie-id/blob/main/00_control/TERMINOLOGY.csv) |
 | Brin, *Tea Time Numerical Analysis* | 593 | [list](https://github.com/KokunoYumeto/tea-time-numerical-analysis-id/blob/main/backend/translation/terms.id-ID.jsonl) |
@@ -206,6 +208,16 @@ From English, with the places where each word stands.
 | Wen-Wei Li, *Methods of Algebra* 1 | 690 | [list](https://github.com/KokunoYumeto/metode-aljabar-jilid-1-id/blob/main/00_control/TERMINOLOGY.id-ID.csv) |
 | Wen-Wei Li, *Methods of Algebra* 2 | 511 | [list](https://github.com/KokunoYumeto/metode-aljabar-jilid-2-id/blob/main/backend/terms.csv) |
 | Wen-Wei Li, *Methods of Algebra* 2, into English | 511 | [list](https://github.com/KokunoYumeto/methods-of-algebra-volume-2-en/blob/main/backend/terms.csv) |
+
+## Open-source mathematics in Chinese
+
+From English and French into mainland Simplified Chinese (`zh-Hans-CN`), with cited textbook and national-standard (*数学名词*) witnesses.
+
+| Corpus | Terms | |
+|---|---:|---|
+| **Standard source-cited Simplified Chinese open-source mathematics glossary** (OpenStax *Prealgebra 2e*, *Algebra and Trigonometry 2e*, *Calculus Volumes 1–3*, Open Logic, Stacks, EGA) | 1,725 | [glossary](https://github.com/KokunoYumeto/openstax-foundational-stem-zh-hans-cn/blob/main/glossary_zh_open_math.tsv) · [30 conflict & review decisions](https://github.com/KokunoYumeto/openstax-foundational-stem-zh-hans-cn/blob/main/CONFLICT_DECISIONS_ZH.tsv) |
+| *Éléments de géométrie algébrique* (EGA I–IV), French–English–Chinese | 115 | [glossary](https://github.com/KokunoYumeto/ega-zh-hans-cn/blob/main/GLOSSARY_zh.tsv) · [resolved open terms](https://github.com/KokunoYumeto/ega-zh-hans-cn/blob/main/TERMINOLOGY_DECISIONS_20270102.tsv) |
+| al-Battānī, *Zīj*, Arabic–Chinese | 334 | [glossary](https://github.com/KokunoYumeto/al-battani/blob/main/ZH/DICTIONARY_ZH.tsv) |
 
 ## Words explained in their own language
 
