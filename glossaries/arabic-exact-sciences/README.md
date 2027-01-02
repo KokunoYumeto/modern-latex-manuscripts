@@ -20,6 +20,8 @@
 
 A program found every one of the 2,530 quoted sentences, letter for letter, in the text that it names (vowel signs and the forms of alif and hamza left out). Where words are left out of a quotation, which is marked by ……, each piece was looked up by itself. In three rows the name of the file was another than that of the work cited, because the sentence stands in both; that has been corrected. The choice of the sentences, and what they are taken to show, are a model's judgment. Text and page numbers are those of the digital texts, which follow printed editions; whoever quotes from here should look at the book.
 
+**Page numbers, 2 January 2027.** In the digital texts a page mark closes its page. At first the marks had been read as opening it, so most page numbers were one too low. Claude Opus 5.6 at effort max looked up every quotation again: of the 1,609 citations with a page that could be tested, 1,220 have another number now. The remarks in `frames.tsv` and `terms_in_both_works.tsv` still name a few pages by the first count.
+
 ## Credits and rights
 
 Made on 25 and 26 December 2026 by two models of Google: Gemini 4 Neon at extra high effort collected the quotations, Gemini 4 Carbon at high effort worked out the method and made the relations and the search page. Claude Opus 5.6 (Anthropic) at effort max prepared the folder for publication on 28 December 2026, wrote this page, and added 477 quotations from the tables of the *Algebra* and the *Zīj* (from Q1852 on), which the program had passed over because words are left out in them. Under the coordination of Floris Alderliefste.
