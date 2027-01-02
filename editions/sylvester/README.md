@@ -4,7 +4,7 @@ Sylvester's collected papers (Cambridge University Press, 1904 to 1912, edited b
 
 **For the phone:** [*Collected Mathematical Papers, Volume I*](https://kokunoyumeto.github.io/mathematical-classics-epub/#sylvester-1) · [*Collected Mathematical Papers, Volume II*](https://kokunoyumeto.github.io/mathematical-classics-epub/#sylvester-2) · [*Collected Mathematical Papers, Volume III*](https://kokunoyumeto.github.io/mathematical-classics-epub/#sylvester-3) · [*Collected Mathematical Papers, Volume IV*](https://kokunoyumeto.github.io/mathematical-classics-epub/#sylvester-4) (each to read, and to be read aloud) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
-| Volume | Papers | Reader, 28 December 2026 | Source |
+| Volume | Papers | Reader, 2 January 2027 | Source |
 | --- | --- | --- | --- |
 | I, 1837–1853 | 68, three of them in French | [PDF](reader/Sylvester_Collected_Mathematical_Papers_I_Reader.pdf) (484 pages) | [LaTeX](reader/source/) |
 | II, 1854–1873 | 110, thirty-one of them in French | [PDF](reader/Sylvester_Collected_Mathematical_Papers_II_Reader.pdf) (611 pages) | [LaTeX](reader/source-II/) |
@@ -64,4 +64,4 @@ Translations of Volume I into Simplified Chinese, Japanese and Korean are [worki
 
 ## Rights
 
-Sylvester died in 1897; his papers are in the public domain. H. F. Baker died in 1956. His additions of 1904 to 1912 are in the public domain in the United States; in the European Union they are protected until the end of 2026. The project dedicates its rights in the AI-produced transcription, translation, corrections, drawings and typesetting to the public domain under CC0 1.0. The Hebrew letters in Volumes I and II come from the font Libertinus Serif; the file `hebrew.tex` in their source folders, which holds the outlines, stays under the SIL Open Font License, whose text stands at its top, and is not covered by CC0. The edition is published for educational, non-profit purposes. If you hold rights in this work and object to its publication here, please open an issue and we will take it down.
+Sylvester died in 1897; his papers are in the public domain. H. F. Baker died in 1956. His additions of 1904 to 1912 are in the public domain in the United States and, since 1 January 2027, in the European Union. The project dedicates its rights in the AI-produced transcription, translation, corrections, drawings and typesetting to the public domain under CC0 1.0. The Hebrew letters in Volumes I and II come from the font Libertinus Serif; the file `hebrew.tex` in their source folders, which holds the outlines, stays under the SIL Open Font License, whose text stands at its top, and is not covered by CC0. The edition is published for educational, non-profit purposes. If you hold rights in this work and object to its publication here, please open an issue and we will take it down.
