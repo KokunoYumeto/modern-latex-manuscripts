@@ -61,10 +61,10 @@ Nobody behind these books is an expert on this language. They were made by a per
 | الاجتماع المرئي | the apparent conjunction | in 2 lists |
 | أجزاء | his *Jewish calendar*: parts of the hour · al-Bīrūnī: parts; degrees | In al-Khwārizmī only as part of the phrase for the hour. |
 | ارتفاع | the altitude | in 2 lists |
-| ازمان | al-Battānī: a time · al-Bīrūnī: times | The same, one and many: a 360th part of the turning of the sky. |
-| ازمان الساعات | the times of the hours | in 2 lists |
+| ازمان | al-Battānī: a time · al-Bīrūnī: time-degrees | The same, one and many: a 360th part of the turning of the sky. |
+| ازمان الساعات | al-Battānī: the times of the hours · al-Bīrūnī: the time-degrees of the hours | **In the next version:** *the time-degrees of the hours* in both: *azmān*, times, are here the degrees of the equator that turn in an hour. |
 | الاستعلاء | on al-Battānī: overpowering · al-Bīrūnī: standing over | The same: a planet that stands in the tenth sign from another stands over it and is the stronger one. |
-| اصابع | al-Battānī: the digit · al-Bīrūnī: digits; fingers | As اصبع. |
+| اصابع | al-Battānī: the digit · al-Bīrūnī: fingers | As اصبع. |
 | إصبع | al-Battānī: the digit · al-Kāshī: finger | A finger’s breadth. As a measure of length it stays a finger; the twelfth part of a gnomon or of the disk of the Sun or the Moon is a digit. |
 | الأصل | al-Battānī: the root · al-Bīrūnī: principle; base value | What something grows from. In the tables it is the value for the beginning of an era, the root in al-Battānī’s book, the base value in al-Bīrūnī’s. He also calls the principles of astronomy so. |
 | أقاليم | his *Geography*: climes · al-Battānī: the clime | The same: the seven climes. |
