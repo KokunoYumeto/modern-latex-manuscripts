@@ -2,7 +2,7 @@
 
 For each of our translations we write down which English word stands for which word of the original, where it occurs, and which works in English use that word. The lists are printed at the end of the books. Here they are as tables, so that one can search them, correct them and use them for other translations.
 
-**All of them in one table:** [all_terms.tsv](all_terms.tsv), 10,436 lines from 86 glossaries with 10,051 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
+**All of them in one table:** [all_terms.tsv](all_terms.tsv), 10,728 lines from 87 glossaries with 10,343 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
 
 **Side by side:** the lists belong together. One page for each of the old languages shows where the same word stands in several books, what each has for it, and why, where they differ: [Sanskrit](side-by-side/sanskrit.md) · [Chinese, with the Korean and the Japanese book](side-by-side/chinese.md) · [Arabic](side-by-side/arabic.md). Whoever knows these languages is invited to check them: nobody here is an expert, and an [issue](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues) with one line is enough.
 
@@ -29,7 +29,8 @@ All into English.
 | Brahmagupta | *Khaṇḍakhādyaka*, with what the old commentators say | Sanskrit | 39 | [words](https://github.com/KokunoYumeto/brahmagupta/blob/main/khandakhadyaka/read/appendices/words.md) |
 | Nīlakaṇṭha | आर्यभटीयभाष्यम् *Commentary on the Āryabhaṭīya* | Sanskrit | 103 | [glossary](https://github.com/KokunoYumeto/nilakantha/blob/main/glossary.tsv) |
 | Nīlakaṇṭha | the words of his world, with what he and other Sanskrit authors say of them | Sanskrit | 53 | [words](https://github.com/KokunoYumeto/nilakantha/blob/main/glossary/words.tsv) |
-| Bhāskara I | आर्यभटीयभाष्यम् *Commentary on the Āryabhaṭīya* (629) | Sanskrit | 123 | [glossary](https://github.com/KokunoYumeto/bhaskara-i/blob/main/glossary.tsv) |
+| Bhāskara I | आर्यभटीयभाष्यम् *Commentary on the Āryabhaṭīya* (629) | Sanskrit | 133 | [glossary](https://github.com/KokunoYumeto/bhaskara-i/blob/main/glossary.tsv) |
+| Dharmakīrti | प्रमाणवार्त्तिकम् *Pramāṇavārttika*, on knowledge and proof | Sanskrit | 282 | [glossary](https://github.com/KokunoYumeto/dharmakirti/blob/main/glossary.tsv) |
 | Master Sun | 孫子算經 | Chinese | 65 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/sunzi-suanjing/glossary.tsv) |
 |  | 九章算術 *The Nine Chapters*, with Liu Hui’s commentary | Chinese | 112 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/jiuzhang-suanshu/glossary.tsv) |
 | Li Ye | 測圓海鏡 *Sea Mirror of Circle Measurements* | Chinese | 70 | [glossary](https://github.com/KokunoYumeto/chinese-mathematical-classics/blob/main/ceyuan-haijing/glossary.tsv) |
