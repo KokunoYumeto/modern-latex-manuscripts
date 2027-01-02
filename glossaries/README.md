@@ -2,7 +2,7 @@
 
 For each of our translations we write down which English word stands for which word of the original, where it occurs, and which works in English use that word. The lists are printed at the end of the books. Here they are as tables, so that one can search them, correct them and use them for other translations.
 
-**All of them in one table:** [all_terms.tsv](all_terms.tsv), 10,728 lines from 87 glossaries with 10,343 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
+**All of them in one table:** [all_terms.tsv](all_terms.tsv), 10,733 lines from 87 glossaries with 10,348 entries. The columns: original, English, language, author, work, place in the work, remarks and works in English, file. Al-Khwārizmī and al-Battānī appear there with the Latin and German words as well. The tables are plain text with tabs between the columns and open in any spreadsheet program. To look up a word in a downloaded copy: `grep -i "integral" all_terms.tsv`.
 
 **Side by side:** the lists belong together. One page for each of the old languages shows where the same word stands in several books, what each has for it, and why, where they differ: [Sanskrit](side-by-side/sanskrit.md) · [Chinese, with the Korean and the Japanese book](side-by-side/chinese.md) · [Arabic](side-by-side/arabic.md). Whoever knows these languages is invited to check them: nobody here is an expert, and an [issue](https://github.com/KokunoYumeto/modern-latex-manuscripts/issues) with one line is enough.
 
@@ -16,7 +16,7 @@ All into English.
 |---|---|---|---:|---|
 | al-Khwārizmī | *Algebra*, *Arithmetic*, astronomical tables, with the Latin and the German of the old translations | Arabic | 93 | [glossary](https://github.com/KokunoYumeto/al-khwarizmi-public/blob/main/book/glossary.tsv) |
 | al-Khwārizmī | *Algebra* in the Latin of Gerard of Cremona | Latin | 29 | [glossary](https://github.com/KokunoYumeto/al-khwarizmi-public/blob/main/algebra_gerard/glossary.tsv) |
-| al-Khwārizmī | *Arithmetic* (*Dixit Algorizmi*) | Latin | 30 | [glossary](https://github.com/KokunoYumeto/al-khwarizmi-public/blob/main/arithmetic/EN/glossary.tsv) |
+| al-Khwārizmī | *Arithmetic* (*Dixit Algorizmi*) | Latin | 35 | [glossary](https://github.com/KokunoYumeto/al-khwarizmi-public/blob/main/arithmetic/EN/glossary.tsv) |
 | al-Khwārizmī | the Jewish calendar | Arabic | 14 | [glossary](https://github.com/KokunoYumeto/al-khwarizmi-public/blob/main/calendar/EN/glossary.tsv) |
 | al-Khwārizmī | *Geography* | Arabic | 9 | [glossary](https://github.com/KokunoYumeto/al-khwarizmi-public/blob/main/geography/EN/glossary.tsv) |
 | al-Battānī | *Zīj*, with Nallino’s Latin | Arabic | 380 | [glossary](https://github.com/KokunoYumeto/al-battani/blob/main/EN/glossary.tsv) |
