@@ -1,6 +1,6 @@
 # Sanskrit: the words of our books side by side
 
-The lists were made for one book each, before it was translated, from sentences in old dictionaries and in the old books themselves. They are one piece of work all the same: the same word ought to have the same English in all books, or there ought to be a reason. This page shows where that is so. [`sanskrit.tsv`](sanskrit.tsv) beside it has all 1085 words with one column for each book.
+The lists were made for one book each, before it was translated, from sentences in old dictionaries and in the old books themselves. They are one piece of work all the same: the same word ought to have the same English in all books, or there ought to be a reason. This page shows where that is so. [`sanskrit.tsv`](sanskrit.tsv) beside it has all 1089 words with one column for each book.
 
 | Book | List |
 |---|---|
@@ -8,7 +8,7 @@ The lists were made for one book each, before it was translated, from sentences 
 | Brahmagupta, *Brāhmasphuṭasiddhānta* (628) | [393 words](https://github.com/KokunoYumeto/brahmagupta/blob/main/translation/glossary_cited.tsv) |
 | Bhāskara I (629) | [192 words](https://github.com/KokunoYumeto/bhaskara-i/blob/main/glossary.tsv) |
 | Brahmagupta, *Khaṇḍakhādyaka* (665) | [106 words](https://github.com/KokunoYumeto/brahmagupta/blob/main/khandakhadyaka/read/appendices/words.md) |
-| Nīlakaṇṭha (16th century) | [446 words](https://github.com/KokunoYumeto/nilakantha/blob/main/glossary.tsv) |
+| Nīlakaṇṭha (16th century) | [454 words](https://github.com/KokunoYumeto/nilakantha/blob/main/glossary.tsv) |
 
 The sentences that show what the loaded words meant: [for Nīlakaṇṭha](https://github.com/KokunoYumeto/nilakantha/blob/main/glossary/witnesses.tsv), [for Brahmagupta](https://github.com/KokunoYumeto/brahmagupta/blob/main/translation/old_readers.tsv). The meaning of such a word is taken from the author himself and from the old Sanskrit commentators, not from church language: *deva* and *sura* are gods, *asura* and *daitya* stay asuras, a *ṛṣi* is a seer, a *muni* a sage.
 
@@ -18,7 +18,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 
 ## The table
 
-299 words stand in two lists or more. Where the English is the same, it is given once. Where it is not, every book has its own, and the last column says why. **In the next version** marks words that differ without a good reason; they are made one when the book is set again.
+301 words stand in two lists or more. Where the English is the same, it is given once. Where it is not, every book has its own, and the last column says why. **In the next version** marks words that differ without a good reason; they are made one when the book is set again.
 
 | Word | English | |
 |---|---|---|
@@ -72,15 +72,15 @@ Nobody behind these books is an expert on this language. They were made by a per
 | बाहु *bāhu* | *Brāhmasphuṭasiddhānta*: base · Bhāskara I: side; base · Nīlakaṇṭha: side | Arm: of a figure the side, of an angle the base. |
 | बीज *bīja* | seed | in 2 lists |
 | चर *cara* | ascensional difference | in 3 lists |
-| चरदल *caradala* | ascensional difference | in 3 lists |
+| चरदल *caradala* | ascensional difference | in 4 lists |
 | चय *caya* | common difference | in 2 lists |
 | छेद *cheda* | *Brāhmasphuṭasiddhānta*: denominator, divisor · Bhāskara I: denominator · *Khaṇḍakhādyaka*: divisor · Nīlakaṇṭha: denominator; beginning, end | Cut: what cuts, the divisor or denominator. |
 | छेद्यक *chedyaka* | drawing | in 2 lists |
 | छादक *chādaka* | the one that seizes, covers | in 3 lists |
 | छाद्य *chādya* | the one that is seized, covered | in 3 lists |
 | छाया *chāyā* | shadow | in 4 lists |
-| चिति *citi* | *Brāhmasphuṭasiddhānta*: stack · Bhāskara I: pile | Something laid up in layers: in Brahmagupta a stack of bricks, in Āryabhaṭa a pile whose layers are the terms of a series. |
-| चितिघन *citighana* | Bhāskara I: solid pile · Nīlakaṇṭha: the pile | **In the next version:** *solid pile* in both: the layers together are thought of as a body. |
+| चिति *citi* | *Brāhmasphuṭasiddhānta*: stack · Bhāskara I: pile · Nīlakaṇṭha: pile | Something laid up in layers: in Brahmagupta a stack of bricks, in Āryabhaṭa a pile whose layers are the terms of a series. |
+| चितिघन *citighana* | Bhāskara I: solid pile · Nīlakaṇṭha: solid pile | **In the next version:** *solid pile* in both: the layers together are thought of as a body. |
 | चान्द्र *cāndra* | lunar | in 3 lists |
 | चाप *cāpa* | arc | in 4 lists |
 | दैवज्ञ *daivajña* | Bhāskara I: astrologer · Nīlakaṇṭha: astronomer | One who knows what is destined. Bhāskara I shows people who ask him what will happen; Nīlakaṇṭha speaks of the one who tests his calculation by the sky. |
@@ -162,7 +162,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | मन्त्र *mantra* | mantra | in 2 lists |
 | मनु *manu* | Manu | in 2 lists |
 | मन्वन्तर *manvantara* | the time of a Manu | in 2 lists |
-| मति *mati* | Dharmakīrti: thought · Bhāskara I: the number found by thinking · Nīlakaṇṭha: the number thought of | **In the next version:** *the number found by thinking* in the books on calculation: *mati* is insight. In Dharmakīrti it is thought. |
+| मति *mati* | Dharmakīrti: thought · Bhāskara I: the number found by thinking · Nīlakaṇṭha: the number found by thinking | **In the next version:** *the number found by thinking* in the books on calculation: *mati* is insight. In Dharmakīrti it is thought. |
 | मङ्गल *maṅgala* | *Brāhmasphuṭasiddhānta*: rite of good promise · Nīlakaṇṭha: good promise | Good promise: of the verse with which a book begins, and of a rite such as a wedding. |
 | मेरु *meru* | Meru | in 3 lists |
 | मोक्ष *mokṣa* | Dharmakīrti: liberation · *Brāhmasphuṭasiddhānta*: the release · Bhāskara I: the release · *Khaṇḍakhādyaka*: the release · Nīlakaṇṭha: the release | The release: the end of an eclipse, and liberation. |
@@ -199,6 +199,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | प्रतिमण्डल *pratimaṇḍala* | eccentric circle | in 2 lists |
 | प्रतिपत्ति *pratipatti* | Dharmakīrti: arriving at a conclusion · Nīlakaṇṭha: beginning, end | Arriving at: the moment at which a lunar day begins, and the conclusion to which one comes. |
 | प्रत्यक्ष *pratyakṣa* | perception | in 2 lists |
+| प्रत्यय *pratyaya* | Dharmakīrti: condition, cognition · Nīlakaṇṭha: check; being sure | What makes one sure, and so a check, in the astronomers; in Dharmakīrti a cognition, and a condition that helps to bring something about. |
 | प्रवह *pravaha* | Pravaha | in 2 lists |
 | प्रेत *preta* | the departed | in 2 lists |
 | प्रायश्चित्त *prāyaścitta* | *Brāhmasphuṭasiddhānta*: a rite that puts things right · Nīlakaṇṭha: putting things right | What one does to put right something that was done wrong. |
@@ -258,6 +259,7 @@ Nobody behind these books is an expert on this language. They were made by a per
 | उद्देशक *uddeśaka* | example | in 2 lists |
 | उन्मण्डल *unmaṇḍala* | six o'clock circle | in 3 lists |
 | उन्मीलन *unmīlana* | the opening | in 2 lists |
+| उपचिति *upaciti* | pile | in 2 lists |
 | उपलक्षण *upalakṣaṇa* | Dharmakīrti: one example standing for others · Nīlakaṇṭha: stands for others of its kind as well | The same in other words: one thing is named, and others of its kind are meant too. |
 | उपपत्ति *upapatti* | proof | in 2 lists |
 | उत्क्रमज्या *utkramajyā* | Versed Sine | in 4 lists |
